@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Board test | RoboCore</title>
+  <meta name="description" content="Test the RoboCore V2 controller with a live 3D twin: tilt, buttons, readings, LED, buzzer, servos and motors over USB.">
+  <link rel="stylesheet" href="css/twin.css">
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.min.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-mode="off">
+  <header class="bar">
+    <div class="brand">
+      <img class="robocore-logo" src="brand/robocore.svg" width="104" height="34" alt="RoboCore Zambia">
+      <h1>Board test</h1>
+      <div class="maker">
+        <span>by</span>
+        <img src="brand/plastal-bot-builders.svg" width="75" height="26" alt="Plastal-Bot Builders">
+      </div>
+    </div>
+    <div class="conn">
+      <span id="status" class="pill off" role="status">Not connected</span>
+      <button id="btnConnect" class="primary">Connect USB</button>
+      <button id="btnWifi">Connect Wi-Fi</button>
+      <button id="btnDemo">Run demo</button>
+      <button id="btnDisconnect" hidden>Disconnect</button>
+      <button id="btnStop" class="stop" title="Stop motors, servos and buzzer" hidden>Stop outputs <kbd>Esc</kbd></button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="viewer" aria-labelledby="viewerTitle">
+      <header class="viewer-head">
+        <h2 id="viewerTitle">RoboCore V2 <span>3D view</span></h2>
+        <div class="viewer-actions">
+          <span id="rate" class="rate"></span>
+          <button id="btnStopFull" class="stop" title="Stop motors, servos and buzzer" hidden>Stop outputs</button>
+          <button id="btnFull" aria-pressed="false" title="Show the 3D view on the whole screen (F)">Full screen</button>
+        </div>
+      </header>
+      <div class="stage" id="stage">
+        <div id="view3d"></div>
+        <div id="avatarHint" class="stage-hint" hidden></div>
+        <div id="game" class="game" hidden></div>
+        <div id="sonar" class="sonar" hidden></div>
+        <div id="motors" class="motors" hidden></div>
+        <div id="loading" class="loading" role="status">Loading board model…</div>
+        <div id="banners" class="banners" aria-live="polite"></div>
+        <div id="tooltip" class="tooltip" hidden></div>
+      </div>
+      <div class="viewtools" aria-label="3D view controls" hidden>
+        <div class="seg" role="group" aria-label="Model shown">
+          <button data-avatar="board" aria-pressed="true">Board</button>
+          <button data-avatar="plane" aria-pressed="false" title="A plane that tilts as the board does">Plane</button>
+          <button data-avatar="robot" aria-pressed="false" title="The RoboCore robot, lying as its own board does. USER closes its gripper, BOOT raises its lift.">Robot</button>
+        </div>
+        <div class="seg" role="group" aria-label="Camera angle">
+          <button data-view="iso">Angled</button>
+          <button data-view="top">Top</button>
+          <button data-view="front">Front</button>
+        </div>
+        <label><input type="checkbox" id="chkTags"> Part labels</label>
+        <label><input type="checkbox" id="chkAxes"> IMU axes</label>
+        <button id="btnRecentre" title="Use the board’s current heading as straight ahead" hidden>Re-centre heading</button>
+        <button id="btnPlay" class="play" title="Ring Run: tilt the board to fly a plane through rings" hidden>Play game</button>
+        <button id="btnSonar" class="play" title="Sonar test: the ultrasonic sensor on J403, live, with a check step by step" hidden>Sonar test</button>
+        <button id="btnMotors" class="play" title="Motor test: check each motor’s plug by turning its wheel by hand, then spin it both ways" hidden>Motor test</button>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="Board diagnostics">
+      <section id="empty" class="setup">
+        <h2>Wi-Fi setup</h2>
+        <ol>
+          <li>Install the Wi-Fi test sketch (<code>v2_bringup 1.3</code>; 1.2 works too, without the motors).</li>
+          <li>In a USB serial monitor at 115200 baud, type <code>wifi</code> to get the board’s network name and password.</li>
+          <li>Join that network, then select <strong>Connect Wi-Fi</strong>. The network works without internet.</li>
+        </ol>
+        <h2>USB setup</h2>
+        <ol>
+          <li>Upload the <code>v2_bringup</code> test sketch to the RoboCore V2.</li>
+          <li>Plug in a USB-C data cable and switch the board on.</li>
+          <li>Select <strong>Connect USB</strong>, then choose “USB JTAG/serial debug unit” if prompted.</li>
+        </ol>
+        <p id="noSerial" class="warn-text" hidden>For USB access, open this page in Chrome or Edge on a computer.</p>
+        <p class="setup-demo"><strong>Run demo</strong> to try the controls without a board.</p>
+      </section>
+      <div id="session" class="session" hidden>
+        <div id="ident" class="ident" hidden></div>
+        <section class="card demo" id="demoCard" hidden>
+          <h2>Demo settings</h2>
+          <div class="row">
+            <span>Power</span>
+            <label class="opt"><input type="radio" name="power" value="usb" checked> USB only</label>
+            <label class="opt"><input type="radio" name="power" value="battery"> Battery</label>
+          </div>
+          <div class="row">
+            <label class="opt"><input type="checkbox" name="sensors"> Sensors connected</label>
+            <label class="opt"><input type="checkbox" name="motion" checked> Board tilt</label>
+          </div>
+          <div class="row">
+            <span>Motor plugs</span>
+            <label class="opt"><input type="radio" name="plug" value="ok" checked> Right way round</label>
+            <label class="opt"><input type="radio" name="plug" value="e015"> Back to front (E-015)</label>
+          </div>
+          <p class="note">Click USER, BOOT or RESET on the model. Hold U or B to test USER or BOOT with the keyboard.
+            The arrow keys tilt the board.</p>
+        </section>
+        <nav class="sections" aria-label="Diagnostics views">
+          <button type="button" aria-pressed="true" aria-controls="readings">Readings</button>
+          <button type="button" aria-pressed="false" aria-controls="outputsView">Outputs</button>
+          <button type="button" aria-pressed="false" aria-controls="messages">Messages</button>
+        </nav>
+      </div>
+      <section id="readings" class="card readings" aria-label="Readings" hidden>
+        <p id="waitingReadings" class="note" role="status">Waiting for readings from the board…</p>
+        <div id="readingsData" hidden>
+          <div class="grid2">
+            <div class="cell" id="batCard">
+              <label>Battery input</label>
+              <div class="big"><span id="bat">—</span><small>V</small></div>
+              <div class="meter" id="batBar"></div>
+            </div>
+            <div class="cell">
+              <label>Motor driver</label>
+              <div class="big"><span id="nfault" class="chip">—</span></div>
+              <small class="note">nFAULT signal</small>
+            </div>
+            <div class="cell">
+              <label>Motor 1</label>
+              <div class="mid"><span id="ma1">—</span><small>mA</small></div>
+              <div class="meter" id="maBar1"></div>
+              <div class="sub">Encoder <b id="enc1">—</b> <span id="encRate1"></span></div>
+            </div>
+            <div class="cell">
+              <label>Motor 2</label>
+              <div class="mid"><span id="ma2">—</span><small>mA</small></div>
+              <div class="meter" id="maBar2"></div>
+              <div class="sub">Encoder <b id="enc2">—</b> <span id="encRate2"></span></div>
+            </div>
+          </div>
+          <div class="row buttons">
+            <label>Buttons</label>
+            <span id="user" class="key">USER</span><span id="boot" class="key">BOOT</span>
+          </div>
+          <div class="row imu">
+            <label>IMU</label>
+            <div class="kv"><span>Tilt, antenna end up</span><b><span id="pitch">—</span>°</b></div>
+            <div class="kv"><span>Tilt, left edge up</span><b><span id="roll">—</span>°</b></div>
+            <div class="kv"><span>Accel (g), |a| <b id="accMag">—</b></span><b id="acc" class="mono">—</b></div>
+            <div class="kv"><span>Gyro (°/s)</span><b id="gyr" class="mono">—</b></div>
+            <div class="kv"><span>Chip temperature</span><b><span id="temp">—</span> °C</b></div>
+          </div>
+          <div class="row line">
+            <label>Line sensor <small>mV</small></label>
+            <div class="bars3">
+              <div><div class="vmeter" id="lineBar0"></div><span>L <b id="line0">—</b></span></div>
+              <div><div class="vmeter" id="lineBar1"></div><span>C <b id="line1">—</b></span></div>
+              <div><div class="vmeter" id="lineBar2"></div><span>R <b id="line2">—</b></span></div>
+            </div>
+            <small class="note">Readings fluctuate when no sensor is connected.</small>
+          </div>
+          <div class="row">
+            <label>Ultrasonic</label><b id="us">—</b>
+            <span class="spacer"></span>
+            <label>Uptime</label><b><span id="uptime">—</span> s</b>
+          </div>
+        </div>
+      </section>
+
+      <section id="outputsView" class="card" aria-label="Outputs" hidden>
+        <fieldset id="outputs" class="outputs" disabled>
+          <legend class="sr-only">Output controls</legend>
+          <div class="row">
+            <label>RGB LED</label>
+            <input type="color" id="rgbPick" value="#000000" aria-label="LED colour">
+            <span class="swatches">
+              <button data-rgb="255,0,0" style="--c:#e5484d" aria-label="Red"></button>
+              <button data-rgb="0,255,0" style="--c:#30a46c" aria-label="Green"></button>
+              <button data-rgb="0,0,255" style="--c:#3e63dd" aria-label="Blue"></button>
+              <button data-rgb="255,255,255" style="--c:#ffffff" aria-label="White"></button>
+              <button data-rgb="0,0,0" class="offsw" aria-label="Off">Off</button>
+            </span>
+          </div>
+          <div class="row">
+            <label>Buzzer</label>
+            <input type="number" id="beepHz" value="2000" min="100" max="8000" step="100" aria-label="Pitch in Hz"><small>Hz</small>
+            <input type="number" id="beepMs" value="200" min="1" max="2000" step="50" aria-label="Length in ms"><small>ms</small>
+            <button id="btnBeep">Beep</button>
+          </div>
+          <h3>Servos</h3>
+          <div class="servo" data-servo="1"><label>S1</label><input type="range" min="500" max="2500" step="10" value="1500" aria-label="Servo 1 pulse"><output></output><button class="centre" title="1500 µs">Centre</button><button class="off">Off</button></div>
+          <div class="servo" data-servo="2"><label>S2</label><input type="range" min="500" max="2500" step="10" value="1500" aria-label="Servo 2 pulse"><output></output><button class="centre" title="1500 µs">Centre</button><button class="off">Off</button></div>
+          <div class="servo" data-servo="3"><label>S3</label><input type="range" min="500" max="2500" step="10" value="1500" aria-label="Servo 3 pulse"><output></output><button class="centre" title="1500 µs">Centre</button><button class="off">Off</button></div>
+          <div class="servo" data-servo="4"><label>S4</label><input type="range" min="500" max="2500" step="10" value="1500" aria-label="Servo 4 pulse"><output></output><button class="centre" title="1500 µs">Centre</button><button class="off">Off</button></div>
+          <h3>Motors <small>Hold to run. Release to stop. Each unlocks once its plug is checked.</small></h3>
+          <p id="motorNote" class="paused" hidden></p>
+          <div class="motor">
+            <label>M1</label>
+            <button class="hold" data-motor="1" data-dir="-1">◀ Back</button>
+            <button class="hold" data-motor="1" data-dir="1">Forward ▶</button>
+            <input type="range" id="speed1" min="10" max="100" step="5" value="40" aria-label="Motor 1 speed"><output id="speed1Out"></output>
+          </div>
+          <div class="motor">
+            <label>M2</label>
+            <button class="hold" data-motor="2" data-dir="-1">◀ Back</button>
+            <button class="hold" data-motor="2" data-dir="1">Forward ▶</button>
+            <input type="range" id="speed2" min="10" max="100" step="5" value="40" aria-label="Motor 2 speed"><output id="speed2Out"></output>
+          </div>
+        </fieldset>
+      </section>
+
+      <section id="messages" class="card log" aria-label="Messages" hidden>
+        <div class="log-head">
+          <h2>Board messages</h2>
+          <button id="btnCopyState" type="button" disabled>Copy last state</button>
+        </div>
+        <p id="copyFeedback" class="note" role="status"></p>
+        <ol id="log"></ol>
+      </section>
+    </aside>
+  </main>
+
+  <dialog id="wifiSetup" aria-labelledby="wifiTitle">
+    <form method="dialog">
+      <h2 id="wifiTitle">Connect over Wi-Fi</h2>
+      <p>Join the board’s RoboCore Wi-Fi network first.</p>
+      <label for="wifiKey">Board Wi-Fi password</label>
+      <input id="wifiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required minlength="16" maxlength="16" pattern="[a-f0-9]{16}">
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="connect" class="primary">Connect Wi-Fi</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="safety">
+    <form method="dialog">
+      <h2>Before motors or servos move</h2>
+      <p class="lead">Wheels off the table; servos without the arm fitted.</p>
+      <p>A motor runs only while you hold its button, and the board stops it by itself 1 s after the last command.
+        On USB power alone the motors and servos can't run: connect the battery or a bench supply to the XT30 plug.</p>
+      <div class="actions">
+        <button value="cancel">Cancel</button>
+        <button value="ok" class="primary">Wheels are off the table</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

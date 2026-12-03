@@ -1,0 +1,17 @@
+{
+  "name": "RoboCore Play Builder",
+  "id": "robocore-play-builder",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "devAllowedDomains": ["http://localhost:8768"],
+    "reasoning": "Development only: loads the robot render from a local asset server and sends review PNGs back to it."
+  },
+  "menu": [
+    { "name": "Build / Rebuild the RoboCore Play page", "command": "build" }
+  ]
+}

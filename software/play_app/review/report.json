@@ -1,0 +1,42 @@
+{
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "variables": 30,
+    "icons": 49,
+    "components": 4,
+    "screens": 39,
+    "selfLinksSkipped": 10,
+    "reactions": 241,
+    "frames": 39
+  },
+  "timings": {
+    "setup": 1721,
+    "components": 2506,
+    "screens": 15336,
+    "prototype": 16866,
+    "total": 21766
+  },
+  "fonts": {
+    "display": {
+      "family": "Barlow Condensed",
+      "style": "Bold"
+    },
+    "body": {
+      "family": "Barlow",
+      "style": "Medium"
+    },
+    "bodyR": {
+      "family": "Barlow",
+      "style": "Regular"
+    },
+    "bodyS": {
+      "family": "Barlow",
+      "style": "SemiBold"
+    },
+    "bodyB": {
+      "family": "Barlow",
+      "style": "Bold"
+    }
+  }
+}
