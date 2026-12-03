@@ -29,7 +29,7 @@ function buildFoundations(page) {
   const lock = CMP['Logo/Product Lockup'].createInstance(); cl.appendChild(lock); lock.rescale(1.8);
   txt('Design system', { style: 'Heading/Display', parent: cl, name: 'Title' });
   txt('Taken from the RoboCore V2 box: navy ink, RoboCore yellow and cream paper. One ink, one highlight, nothing else.', { style: 'Body/Default', parent: cl, name: 'Intro', w: 560 });
-  txt('Build. Code. Create.', { style: 'Heading/H2', parent: cl, name: 'Tagline' });
+  txt('Robotics that Zambian classrooms can own.', { style: 'Heading/H2', parent: cl, name: 'Tagline' });
   const art = artRect(cover, 'robot', 460, 'Robot line art');
   art.layoutPositioning = 'ABSOLUTE'; art.x = 1472 - 520; art.y = 10;
 

@@ -96,7 +96,7 @@ function homeScreen(page, x, y, o = {}) {
   const hc = box({ name: 'Hero text', dir: 'V', gap: 10, parent: hero, grow: true });
   txt('RoboCore · Classroom robot', { style: 'Caption/Overline', parent: hc, name: 'Overline' });
   txt('Welcome back, ' + PROFILE.name, { style: 'Heading/Display', parent: hc, name: 'Greeting' });
-  txt('Build. Code. Create.', { style: 'Body/Default', parent: hc, name: 'Tagline' });
+  txt('Program your RoboCore.', { style: 'Body/Default', parent: hc, name: 'Tagline' });
   const ac = box({ name: 'Actions', dir: 'H', gap: 8, pad: [10, 0, 0, 0], parent: hc });
   const b1 = inst('Button', { Variant: 'Primary', State: 'Default' }, ac, { name: 'New project' }); setProp(b1, 'Label', 'New project');
   const b2 = inst('Button', { Variant: 'Secondary', State: 'Default' }, ac, { name: 'Open Blink LED' }); setProp(b2, 'Label', 'Open Blink LED'); setProp(b2, 'Show icon', false);

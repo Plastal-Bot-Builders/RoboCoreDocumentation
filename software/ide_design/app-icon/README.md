@@ -50,3 +50,10 @@ Each command rebuilds its round's page from scratch, so manual edits there are l
 ## In the app
 
 Geared Ring is in robocore-ide on branch `app-icon-geared-ring`, which is not pushed: commit 4a83fb9 has the icons on every platform, and 1784eb1 the in-app logo. `tools/gen_app_icons.py` there runs `tools/app_icon/layout.js`, which holds copies of `geom.js` and `concepts.js`. If the master here changes, re-copy them.
+
+## Animation
+
+`CONCEPTS.gearring.glyph({ spin })` turns the gear in its own plane (degrees). After the squash and tilt, the teeth travel round the planet: front teeth cross it, and back teeth slip behind it. One tooth (30°) brings back the same shape, so loops are seamless. `animate/spin.js` writes per-frame path data (`node animate/spin.js out.json --frames 36`).
+
+The Mac app plays it at start-up: the icon grows in, the ring spins five teeth and eases to rest on the static icon, then the app fades in. A click or a key skips it, and Reduce motion keeps the icon still. robocore-ide draws this live with a Dart port of the glyph (`lib/ui/widgets/geared_ring.dart`, `logo_intro.dart`). `test/geared_ring_test.dart` checks the port against this master through `tools/app_icon/spin_fixture.js`; re-run that script after copying a new master there.
+

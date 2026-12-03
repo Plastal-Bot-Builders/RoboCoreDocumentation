@@ -1,0 +1,56 @@
+{
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "darkModes": "collection",
+    "variables": 143,
+    "variablesRemoved": 0,
+    "textStyles": 16,
+    "effectStyles": 4,
+    "icons": 89,
+    "stacked": 2848,
+    "blocks": 74,
+    "reactions": 2671,
+    "selfLinksSkipped": 24,
+    "styleLinks": 3534,
+    "styleLinkFailures": 0,
+    "protoFrames": 80,
+    "protoOverlays": 65,
+    "specRows": 145,
+    "darkFrames": 30,
+    "darkRepaints": 8851,
+    "ideFrames": 19,
+    "screenFrames": 11
+  },
+  "timings": {
+    "pages": 7060,
+    "tokens": 7791,
+    "components": 39511,
+    "foundations": 40977,
+    "ide": 48510,
+    "screens": 57539,
+    "prototypeBuild": 79513,
+    "prototype": 184539,
+    "dark": 212813,
+    "total": 241941
+  },
+  "fonts": {
+    "ui": "Barlow",
+    "cond": "Barlow Condensed",
+    "mono": "JetBrains Mono",
+    "loaded": [
+      "Barlow Condensed|Bold",
+      "Barlow Condensed|SemiBold",
+      "Barlow|SemiBold",
+      "Barlow|Regular",
+      "Barlow|Medium",
+      "JetBrains Mono|Regular",
+      "Inter|Regular",
+      "Barlow|Bold",
+      "JetBrains Mono|Bold"
+    ]
+  },
+  "themeNote": "one mode per collection on this plan — dark frames use the \"Color · Navy\" collection",
+  "exported": 222,
+  "export": "on"
+}

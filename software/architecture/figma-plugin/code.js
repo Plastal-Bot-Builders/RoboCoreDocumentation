@@ -1526,7 +1526,8 @@ function buildCover(page) {
     const c = box({ name: 'Meta ' + m, dir: 'H', pad: [4, 10, 4, 10], radius: 6, stroke: INK, parent: meta });
     txt(m, { style: 'Label/Default', parent: c, name: 'Text' });
   }
-  txt('Build. Code. Create.', { style: 'Heading/H2', parent: cl, name: 'Tagline' });
+  // headline since 2026-11-25 ("Build. Code. Create." retired: the XRP robot uses the same words)
+  txt('Robotics that Zambian classrooms can own.', { style: 'Heading/H2', parent: cl, name: 'Tagline' });
   const art = artRect(cover, 'robot', 560, 'Robot line art');
   art.layoutPositioning = 'ABSOLUTE'; art.x = 1720 - 640; art.y = 0;
 

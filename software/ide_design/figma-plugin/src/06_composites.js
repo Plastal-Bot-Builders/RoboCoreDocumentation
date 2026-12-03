@@ -65,9 +65,9 @@ function buildSidebar(parent) {
     const s = inst('Nav Item', { State: 'Default', Collapsed: collapsed }, c, { name: 'Nav/Settings' });
     if (exp) setProp(s, 'Label', 'Settings');
     setProp(s, 'Icon', ICON['settings'].id);
-    const foot = box({ name: 'Footer', dir: exp ? 'H' : 'V', gap: 8, pad: [10, 4, 0, 12], cross: 'center', parent: c, stroke: 'color/border/subtle', sides: { t: 1 } });
+    // No tagline in the footer (as in the app since v1.0.11): only the collapse button, right-aligned when expanded.
+    const foot = box({ name: 'Footer', dir: exp ? 'H' : 'V', gap: 8, pad: [10, 4, 0, 12], align: exp ? 'end' : 'start', cross: 'center', parent: c, stroke: 'color/border/subtle', sides: { t: 1 } });
     if (exp) foot.layoutSizingHorizontal = 'FILL';
-    if (exp) txt('Build. Code. Create.', { style: 'Caption/Overline', color: 'color/text/secondary', parent: foot, name: 'Tagline', grow: true });
     iconBtn(foot, exp ? 'panel-left' : 'panel-right', { name: 'Collapse sidebar', tipAbove: true, tip: exp ? 'Collapse sidebar · Ctrl+B' : 'Expand sidebar · Ctrl+B' });
     comps.push(c);
   }

@@ -89,12 +89,15 @@ async function main() {
 
   await figma.setCurrentPageAsync(pages.ide);
   const IDE = buildIdePage(pages.ide);
+  // the app as built (kept out of IDE/SCR so the prototype and dark page stay the design's)
+  const APP = buildAppIdeScreens(pages.ide);
   await applyLinks();
   mark('ide');
   await yieldUI();
 
   await figma.setCurrentPageAsync(pages.screens);
   const SCR = buildScreensPage(pages.screens);
+  Object.assign(APP, buildAppMoreScreens(pages.screens));
   await applyLinks();
   mark('screens');
   await yieldUI();
@@ -121,6 +124,7 @@ async function main() {
     const items = [];
     for (const [k, f] of Object.entries(IDE)) items.push(['ide_' + k + '.png', f, 1]);
     for (const [k, f] of Object.entries(SCR)) items.push(['screen_' + k + '.png', f, 1]);
+    for (const [k, f] of Object.entries(APP)) items.push(['app_' + k + '.png', f, 1]);
     await exportForReview(items);
     await figma.setCurrentPageAsync(pages.components);
     const comps = pages.components.children[0];
