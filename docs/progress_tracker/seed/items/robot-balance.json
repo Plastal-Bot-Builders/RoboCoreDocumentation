@@ -1,0 +1,10 @@
+{
+ "area": "robot",
+ "status": "parked",
+ "title": "Balance bot test rig",
+ "done": "Fusion model built (red DG01D-E motors, 3x18650 under the board, 392 g); STLs exported.",
+ "next": "Print and wire it 1S3P. Driving was blocked by E-015, which is now fixed.",
+ "waiting": "",
+ "started": "2026-11-09",
+ "updated": "2026-11-09"
+}

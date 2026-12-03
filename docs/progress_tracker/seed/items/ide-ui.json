@@ -1,0 +1,10 @@
+{
+ "area": "ide",
+ "status": "done",
+ "title": "IDE look and feel (UI/UX rounds)",
+ "done": "Round corners, block list and Zambian-stones colours (84ecba5, 23 Nov); motion, transitions, Figma cards, black-flash and input fixes (eb769b7, 24 Nov). 240 of 240 tests pass.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-11-17",
+ "updated": "2026-11-24"
+}

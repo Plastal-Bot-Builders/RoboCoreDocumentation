@@ -1,0 +1,10 @@
+{
+ "area": "ide",
+ "status": "idea",
+ "title": "V2.1 pinout and help in the IDE",
+ "done": "The IDE already has V2 pin names and help (324a80b).",
+ "next": "Add the V2.1 pinout note once the board is ordered.",
+ "waiting": "",
+ "started": "",
+ "updated": "2026-11-24"
+}

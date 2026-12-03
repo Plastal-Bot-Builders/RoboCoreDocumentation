@@ -1,0 +1,10 @@
+{
+ "area": "robot",
+ "status": "waiting",
+ "title": "First V3 test build (ball-caster robot)",
+ "done": "Test-build plan written (RC-AS-01); parts list matched to the supplier's packs.",
+ "next": "Build the ball-caster robot once the China order and cables reach Lusaka.",
+ "waiting": "Parts in transit",
+ "started": "2026-11-15",
+ "updated": "2026-11-23"
+}

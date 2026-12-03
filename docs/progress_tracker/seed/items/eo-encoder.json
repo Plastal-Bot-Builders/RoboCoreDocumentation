@@ -1,0 +1,10 @@
+{
+ "area": "eo",
+ "status": "active",
+ "title": "Encoder and joint driver boards",
+ "done": "MT6701 encoder board v1.0 done (draft fab files, not ordered). Joint driver 2.0 (23 mm round, ESP32-C3 + TMC2209 + CAN) placed.",
+ "next": "Route the 16 open connections, then decide whether to order.",
+ "waiting": "",
+ "started": "2026-11-18",
+ "updated": "2026-11-20"
+}

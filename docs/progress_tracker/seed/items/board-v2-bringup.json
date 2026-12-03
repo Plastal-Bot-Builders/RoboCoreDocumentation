@@ -1,0 +1,10 @@
+{
+ "area": "board",
+ "status": "you",
+ "title": "V2 bring-up on the real board",
+ "done": "Bring-up checklist and errata list (E-001 to E-017). The reversed motor cable fixes E-015: both motors and encoders run (21 Nov).",
+ "next": "Re-test E-014 on USB power only, check the RGB LED blink, and upload firmware 1.3 for the Wi-Fi motor test.",
+ "waiting": "Fred, at the bench with the board",
+ "started": "2026-11-06",
+ "updated": "2026-11-21"
+}

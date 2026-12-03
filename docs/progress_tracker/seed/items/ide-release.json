@@ -1,0 +1,10 @@
+{
+ "area": "ide",
+ "status": "you",
+ "title": "Next IDE release",
+ "done": "Cog and both UI rounds are on main. The website still offers v1.0.2.",
+ "next": "Tag a release, then raise IDE_VERSION on the download page.",
+ "waiting": "",
+ "started": "2026-11-24",
+ "updated": "2026-11-24"
+}

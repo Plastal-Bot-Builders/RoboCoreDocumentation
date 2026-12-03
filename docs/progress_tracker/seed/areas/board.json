@@ -1,0 +1,6 @@
+{
+ "name": "Controller board",
+ "order": 1,
+ "color": "#006C7B",
+ "blurb": "The RoboCore V2 controller: design, bring-up and the V2.1 update."
+}

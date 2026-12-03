@@ -1,0 +1,10 @@
+{
+ "area": "board",
+ "status": "active",
+ "title": "Board digital twin (browser test page)",
+ "done": "Web Serial + three.js page: live board view, motor test with a hand-turn encoder check, sonar test, Ring Run tilt game (played by visitors at ICTAZ).",
+ "next": "Retest on the real board in Chrome: Wi-Fi motors, sonar and wheel direction on screen.",
+ "waiting": "Fred",
+ "started": "2026-11-07",
+ "updated": "2026-11-21"
+}

@@ -1,0 +1,10 @@
+{
+ "area": "board",
+ "status": "done",
+ "title": "V2 controller design (ESP32-S3, XRP-style)",
+ "done": "Schematic and layout routed, DRC clean, back artwork added. Ordered from PCBWay (YU1827457), shipped 29 Oct, boards arrived 6 Nov.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-10-03",
+ "updated": "2026-11-06"
+}

@@ -1,0 +1,10 @@
+{
+ "area": "docs",
+ "status": "active",
+ "title": "RoboCore manuals",
+ "done": "Drafts in Figma: Quick Start, build guide, controller, IDE, safety, missions, kit prep, teacher's guide (12 sessions) and troubleshooting (15-16 Nov).",
+ "next": "Answer the open brainstorm questions; use the first test build to check the build guide.",
+ "waiting": "Fred's answers",
+ "started": "2026-11-15",
+ "updated": "2026-11-16"
+}

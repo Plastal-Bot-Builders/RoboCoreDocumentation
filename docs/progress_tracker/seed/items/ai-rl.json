@@ -1,0 +1,10 @@
+{
+ "area": "ai",
+ "status": "active",
+ "title": "Wheel-leg learned controller (PPO)",
+ "done": "MuJoCo + PPO training. Run ppo_v3_c on the v3 model is the best so far; still weak against pushes of 2.5 N or more.",
+ "next": "Start run d; measure the real robot's centre of mass.",
+ "waiting": "ML & AI chat",
+ "started": "2026-11-11",
+ "updated": "2026-11-24"
+}

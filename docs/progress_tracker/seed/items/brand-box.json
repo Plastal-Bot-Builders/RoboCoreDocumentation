@@ -1,0 +1,10 @@
+{
+ "area": "brand",
+ "status": "you",
+ "title": "Mailer box rev 2",
+ "done": "First pass in the packaging Figma: hero lid, START HERE panel with QR and IDE blink blocks, big parts guide (12 Nov).",
+ "next": "Review the design. The /robocore/start page it points to doesn't exist yet, and the blink demo is untested on V2.",
+ "waiting": "",
+ "started": "2026-11-12",
+ "updated": "2026-11-12"
+}

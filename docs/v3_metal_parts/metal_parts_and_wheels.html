@@ -1,0 +1,43 @@
+<!doctype html><html><head><meta charset="utf-8"><title>RoboCore V3 Lift Robot — Metal Parts and Wheels</title>
+<style>
+@page { size: A4; margin: 14mm 12mm; }
+body { font-family: -apple-system, Helvetica, Arial, sans-serif; color: #1B2A41; font-size: 9.5pt; }
+h1 { font-size: 18pt; margin: 0 0 2mm; } .by { color: #5b6573; margin-bottom: 4mm; }
+h2 { font-size: 13pt; margin: 6mm 0 2mm; border-bottom: 2px solid #F2B01E; padding-bottom: 1mm; }
+p { margin: 1.5mm 0 3mm; }
+table { width: 100%; border-collapse: collapse; page-break-inside: auto; }
+tr { page-break-inside: avoid; }
+th { background: #1B2A41; color: #fff; text-align: left; padding: 2mm; font-size: 9pt; }
+td { border-bottom: 1px solid #d9dde3; padding: 1.5mm 2mm; vertical-align: middle; }
+td.pic { width: 26mm; text-align: center; } td.pic img { width: 24mm; height: auto; }
+td.pic2 img { width: 22mm; }
+td.n { text-align: center; white-space: nowrap; }
+th.grp, th.sub { text-align: center; } th.grp { border-bottom: 1px solid #5b6573; } th.sub { font-weight: normal; padding: 1mm 1.5mm; }
+tr.total td { font-weight: bold; border-top: 2px solid #1B2A41; }
+.note { color: #5b6573; font-size: 8.5pt; }
+</style></head><body>
+<h1>RoboCore V3 Lift Robot — Metal Parts and Wheels</h1>
+<div class="by">4 November 2026 · Fredrick Mwepu · Plastal-Bot Builders</div>
+<p>Every metal part and every wheel one lift robot needs, with a picture of each, as the design stands after the Stage 19 screw changes (4 November 2026). Quantities are per robot and for the two prototypes; the V-wheel version (Stage 18) swaps the steel-ball casters for four V-slot wheels built into the frame.</p>
+<h2>Metal parts</h2>
+<p>One robot needs 61 metal parts in either version. In the V-wheel version the wheels sit in wells in the frame, so the 2 steel balls and the caster mounts' 6 screws and 4 inserts give way to 4 M5 screws, 4 M5 nuts and the 4 deck screws. Not counted here: the 5 screws that come in the two MG90S servo bags (4 tab screws and the lift arm's horn screw) and 2 small salvaged self-tappers for the gripper horn. Add about 20 % spares on the small screws.</p>
+<table><tr><th rowspan="2">Picture</th><th rowspan="2">Part</th><th rowspan="2">Spec</th><th colspan="2" class="grp">Ball-caster version</th><th colspan="2" class="grp">V-wheel version</th><th rowspan="2">Where it goes</th></tr>
+<tr><th class="sub">1 robot</th><th class="sub">2 robots</th><th class="sub">1 robot</th><th class="sub">2 robots</th></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/bearing_683zz.png"></td><td>Ball bearing 683ZZ</td><td>3 × 7 × 3 mm, shielded</td><td class="n">10</td><td class="n">20</td><td class="n">10</td><td class="n">20</td><td>Lift pivots P1 left, P2, H1 and H2 on both sides (7), jaw L (2), jaw R (1)</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/ball_12_7.png"></td><td>Steel ball</td><td>½" (12.7 mm), chrome steel</td><td class="n">2</td><td class="n">4</td><td class="n">—</td><td class="n">—</td><td>Front and rear casters (ball-caster version only)</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/screw_m3_button.png"></td><td>M3 button head screws</td><td>ISO 7380, hex socket: M3×10 × 19, M3×14 × 7, M3×25 × 4 (V-wheel version: M3×10 × 17)</td><td class="n">30</td><td class="n">60</td><td class="n">28</td><td class="n">56</td><td>×10: upper bridge, battery cradle, jaw stubs, line sensor, plus the caster bridge and rear saddle (ball caster) or the deck (V-wheel) · ×14: lift pivots · ×25: motors</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/nut_m3_nyloc.png"></td><td>M3 nyloc nut</td><td>ISO 10511</td><td class="n">7</td><td class="n">14</td><td class="n">7</td><td class="n">14</td><td>Lift pivots, inside the uprights and the head</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/insert_m3.png"></td><td>M3 heat-set insert</td><td>Brass, 4.0 × 5.0 mm; size the holes from the insert's datasheet</td><td class="n">8</td><td class="n">16</td><td class="n">4</td><td class="n">8</td><td>Motor walls (4), caster bridge (4, ball caster only)</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/screw_m2_pan.png"></td><td>M2 pan head screws</td><td>ISO 7045, Phillips: M2×6 × 4</td><td class="n">4</td><td class="n">8</td><td class="n">4</td><td class="n">8</td><td>Controller board corners (salvaged M2 screws 5–6 mm long work too)</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/screw_m5_button.png"></td><td>M5 button head screw</td><td>ISO 7380, M5×25</td><td class="n">—</td><td class="n">—</td><td class="n">4</td><td class="n">8</td><td>V-wheel axles, put in from outside through the frame's outer wall (V-wheel version only)</td></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/nut_m5.png"></td><td>M5 hex nut</td><td>ISO 4032</td><td class="n">—</td><td class="n">—</td><td class="n">4</td><td class="n">8</td><td>Captive in the frame beside each wheel well (V-wheel version only)</td></tr>
+<tr class="total"><td></td><td>Total</td><td></td><td class="n">61</td><td class="n">122</td><td class="n">61</td><td class="n">122</td><td></td></tr>
+</table>
+<h2>Wheels</h2>
+<p>The robot drives on two printed wheels; the V-wheel version adds four bought V-slot wheels, set into wells at the four corners of the frame, in place of the steel-ball casters.</p>
+<table><tr><th>Picture</th><th>Wheel</th><th>Spec</th><th>Per robot</th><th>2 robots</th><th>Where it goes</th></tr>
+<tr><td class="pic"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/drive_wheel.png"></td><td>Drive wheel + tyre (printed)</td><td>Wheel Ø50 mm in PETG yellow; tyre Ø56 × 10 mm in TPU 95A black, stretch fit</td><td class="n">2 + 2</td><td class="n">4 + 4</td><td>On the two DG01D-E motor shafts; axle 28 mm above the floor</td></tr>
+<tr><td class="pic pic2"><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/vwheel.png"><br><img src="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/docs/parts_pictures/vwheel_photo.png"></td><td>V-slot wheel, POM (bought)</td><td>OD 24 mm, about 10.2 mm wide, 2 × 625ZZ (5 × 16 × 5 mm) inside, 5 mm bore</td><td class="n">4</td><td class="n">8</td><td>V-wheel version only (Stage 18), in wells at the frame corners: front pair touching the floor (axle 12.0 mm up), rear pair 0.5 mm up as backstops (axle 12.5 mm up)</td></tr>
+</table>
+<p class="note">The steel balls of the ball-caster version are in the metal parts table. Each V-wheel runs on an M5×25 screw that goes in from outside, through the outer wall and the wheel, into a captive nut in the frame; both are listed there. Pictures: shaded views of the CAD models used in the robot; V-wheel photo as supplied.</p>
+</body></html>

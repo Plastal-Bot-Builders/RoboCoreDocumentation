@@ -1,0 +1,10 @@
+{
+ "area": "robot",
+ "status": "you",
+ "title": "V3 parts update (motors, holder, cells)",
+ "done": "Blue metal-gear motors are a drop-in fit. New 3x18650 holder with C-spring contacts, Samsung 26F cells and a 5 A protection board added to the plan.",
+ "next": "Send the new holder's contact measurements so the cradle can be fitted.",
+ "waiting": "",
+ "started": "2026-11-24",
+ "updated": "2026-11-24"
+}

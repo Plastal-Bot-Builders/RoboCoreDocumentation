@@ -1,0 +1,10 @@
+{
+ "area": "board",
+ "status": "done",
+ "title": "V1 board (ESP32-C3) power rework",
+ "done": "Power rework finished with 0 DRC errors; PCBWay files generated. Replaced by V2.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-09-24",
+ "updated": "2026-10-01"
+}

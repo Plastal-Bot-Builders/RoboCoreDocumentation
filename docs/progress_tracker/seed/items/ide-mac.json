@@ -1,0 +1,10 @@
+{
+ "area": "ide",
+ "status": "done",
+ "title": "RoboCore IDE Mac app",
+ "done": "Flutter app builds and runs on your Mac; Uno upload worked on real hardware (24 Oct); v1.0.2 DMGs for Apple silicon and Intel.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-10-18",
+ "updated": "2026-11-09"
+}

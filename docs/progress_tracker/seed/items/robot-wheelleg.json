@@ -1,0 +1,10 @@
+{
+ "area": "robot",
+ "status": "active",
+ "title": "Wheel-leg balance bot",
+ "done": "Rev 3 follows your video design. URDF and MuJoCo model for training. Print set sliced for the A1 mini: 11 h 44 min, 226 g PETG + 22 g TPU.",
+ "next": "Print the plates, then copy the tail-skid fix into Fusion and do the formal take-off of the leg plate.",
+ "waiting": "Fred (printing)",
+ "started": "2026-11-10",
+ "updated": "2026-11-24"
+}

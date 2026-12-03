@@ -1,0 +1,10 @@
+{
+ "area": "robot",
+ "status": "active",
+ "title": "V3 flat-pack robot (Stage 18 V-wheel build)",
+ "done": "Staged redesign in Fusion: V-wheel build, pack cut (v156), protection-board holder (Stage 20), cable harness C1-C9 and JST motor leads wire by wire (Stage 21, 25 Nov).",
+ "next": "Move the misplaced HC-SR04 from Stage 18, confirm motor pin 1 on the PH header, lengthen the left lead to about 160 mm, design the 1S3P cell-contact wiring.",
+ "waiting": "Mechanical-Design chat",
+ "started": "2026-10-24",
+ "updated": "2026-11-25"
+}

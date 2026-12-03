@@ -1,0 +1,10 @@
+{
+ "area": "eo",
+ "status": "parked",
+ "title": "Arm v2 rebuild",
+ "done": "Shoulder stage built, then shelved on 16 Nov in favour of improving the NEMA 14 arm.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-11-15",
+ "updated": "2026-11-16"
+}

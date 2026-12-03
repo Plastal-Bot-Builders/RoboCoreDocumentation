@@ -1,0 +1,10 @@
+{
+ "area": "board",
+ "status": "waiting",
+ "title": "V2.1 board update",
+ "done": "JST PH 2.0 motor sockets, on-board cell protection (U106 XB8089D0) and the E-017 FET-link fix. DRC clean. Pushed to RoboCoreDocumentation (4e3a2d0); order files in fab/PCBWay_V2.1_2026-11-24.",
+ "next": "Reviewer checks the files, then orders from PCBWay. Tidy the schematic that a KiCad save moved (the generated copy is kept in backups).",
+ "waiting": "Reviewer",
+ "started": "2026-11-14",
+ "updated": "2026-11-24"
+}

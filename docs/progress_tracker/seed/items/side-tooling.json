@@ -1,0 +1,10 @@
+{
+ "area": "side",
+ "status": "done",
+ "title": "Claude tooling",
+ "done": "KiCad MCP server, ECC plugin, Cloudflare plugin, and working Fusion and Figma workflows.",
+ "next": "",
+ "waiting": "",
+ "started": "2026-10-04",
+ "updated": "2026-11-19"
+}

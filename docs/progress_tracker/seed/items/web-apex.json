@@ -1,0 +1,10 @@
+{
+ "area": "web",
+ "status": "idea",
+ "title": "Bare domain returns 404",
+ "done": "www.plastalbotbuilders.com works; plastalbotbuilders.com without www shows a 404.",
+ "next": "Add a redirect from the bare domain to www.",
+ "waiting": "",
+ "started": "",
+ "updated": "2026-11-11"
+}

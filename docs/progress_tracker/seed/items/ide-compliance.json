@@ -1,0 +1,10 @@
+{
+ "area": "ide",
+ "status": "you",
+ "title": "Compliance and security audit",
+ "done": "Audit docs written (27 and 29 Oct). IDE fixes made on branch compliance-fixes, not pushed. Two server holes still open: build_opt.h is accepted by the compile server, and keys sit beside compiles.",
+ "next": "Answer the audit's questions (company details, inbox, licence), then decide on pushing the fixes and closing the server holes.",
+ "waiting": "",
+ "started": "2026-10-27",
+ "updated": "2026-11-18"
+}
