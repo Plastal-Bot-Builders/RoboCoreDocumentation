@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;font-weight:400;src:url(../assets/Barlow-400.woff2)}
+@font-face{font-family:B;font-weight:500;src:url(../assets/Barlow-500.woff2)}
+@font-face{font-family:B;font-weight:600;src:url(../assets/Barlow-600.woff2)}
+@font-face{font-family:B;font-weight:700;src:url(../assets/Barlow-700.woff2)}
+@font-face{font-family:BC;font-weight:600;src:url(../assets/BarlowCondensed-600.woff2)}
+@font-face{font-family:BC;font-weight:700;src:url(../assets/BarlowCondensed-700.woff2)}
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent}
+.c{position:relative;overflow:hidden;font-family:B;font-weight:500}
+.bg-y{background:#F2B01E;color:#1B2A41}
+.bg-n{background:#1B2A41;color:#F7F1E3}
+.bg-c{background:#F7F1E3;color:#1B2A41}
+.topo{position:absolute;inset:-2%;background-position:center;background-size:cover;background-repeat:no-repeat}
+.bg-y>.topo{background-image:url(../assets/contours_y.svg);opacity:.55}
+.bg-n>.topo{background-image:url(../assets/contours_n.svg);opacity:.9}
+.bg-c>.topo{background-image:url(../assets/contours_c.svg);opacity:.9}
+.abs{position:absolute}
+p{margin:0}
+.h{font-family:BC;font-weight:700;text-transform:uppercase;letter-spacing:.5px;line-height:.94;margin:0}
+.y{color:#F2B01E}
+.kicker{font:700 22px B;letter-spacing:2.5px;text-transform:uppercase;padding:10px 20px;border-radius:999px;white-space:nowrap}
+.k-n{background:#1B2A41;color:#F7F1E3}
+.k-y{background:#F2B01E;color:#1B2A41}
+.pill{font:700 30px B;padding:18px 32px;border-radius:999px;background:#1B2A41;color:#F7F1E3;white-space:nowrap}
+.shadow{filter:drop-shadow(0 14px 24px rgba(27,42,65,.22))}
+.foot{position:absolute;left:64px;right:64px;bottom:54px;display:flex;justify-content:space-between;align-items:center;font-size:25px;font-weight:600}
+.foot b{font-weight:700}
+.chip{background:#F7F1E3;border-radius:16px;padding:16px 22px;line-height:0}
+
+.sheet{width:2400px;height:1620px;padding:76px 90px;display:flex;flex-direction:column;gap:46px}
+.row{display:flex;gap:38px;align-items:flex-end}
+.item{display:flex;flex-direction:column;gap:14px}
+.item img{box-shadow:0 6px 18px rgba(27,42,65,.16)}
+.cap{font:700 22px B}.cap small{display:block;font:500 19px B;opacity:.72;margin-top:2px}
+.sw{width:210px;height:210px;border-radius:12px;padding:20px;font:700 22px/1.35 B;display:flex;align-items:flex-end;box-shadow:0 6px 18px rgba(27,42,65,.16)}
+.tile{width:400px;height:210px;border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(27,42,65,.16)}
+.tile img{width:290px;box-shadow:none}
+.type{display:flex;flex-direction:column;gap:6px;justify-content:flex-end;height:210px}
+.lab{font:700 20px B;letter-spacing:2.5px;text-transform:uppercase;opacity:.6;margin-bottom:-22px}
+</style></head><body><div class="c bg-c sheet"><div class="topo"></div>
+<div style="position:relative;display:flex;justify-content:space-between;align-items:flex-end">
+ <div><div class="h" style="font-size:86px">RoboCore social branding kit</div>
+ <div style="font:600 28px B;margin-top:10px">Version 1, 11 November 2026. For the RoboCore pages on Facebook, Instagram, LinkedIn, YouTube and TikTok.</div></div>
+ <img src="../assets/logo_navy.svg" style="width:300px"></div>
+<div class="lab" style="position:relative">Logo, colour, type</div>
+<div class="row" style="position:relative">
+ <div class="item"><div class="tile" style="background:#F2B01E"><img src="../assets/logo_navy.svg"></div><div class="cap">Logo on yellow<small>first choice</small></div></div>
+ <div class="item"><div class="tile" style="background:#1B2A41"><img src="../assets/logo_cream.svg"></div><div class="cap">Logo on navy<small>cream ink</small></div></div>
+ <div class="item"><div class="sw" style="background:#F2B01E;color:#1B2A41">Yellow<br>#F2B01E</div></div><div class="item"><div class="sw" style="background:#1B2A41;color:#F7F1E3">Navy<br>#1B2A41</div></div>
+ <div class="item"><div class="sw" style="background:#F7F1E3;color:#1B2A41;border:2px solid #E3D7BC">Cream<br>#F7F1E3</div></div>
+ <div class="type"><div class="h" style="font-size:92px">Barlow Condensed</div>
+ <div style="font:600 27px B">Headlines: Barlow Condensed Bold, capitals.</div>
+ <div style="font:500 27px B">Text: Barlow Medium and SemiBold. Both free on Google Fonts.</div></div>
+</div>
+<div class="lab" style="position:relative">Profile picture and covers</div>
+<div class="row" style="position:relative">
+ <div class="item"><img src="../../out/profile/robocore-profile-yellow.png" style="height:220px;border-radius:50%"><div class="cap">Profile picture<small>1080 x 1080, first choice</small></div></div>
+ <div class="item"><img src="../../out/profile/robocore-profile-navy.png" style="height:220px;border-radius:50%"><div class="cap">On navy<small>alternative</small></div></div>
+ <div class="item"><img src="../../out/covers/facebook-cover-1640x720.png" style="height:220px;border-radius:12px"><div class="cap">Facebook cover<small>1640 x 720</small></div></div>
+ <div class="item"><img src="../../out/covers/youtube-banner-2560x1440.png" style="height:220px;border-radius:12px"><div class="cap">YouTube banner<small>2560 x 1440, words in the middle</small></div></div>
+ <div class="item"><img src="../../out/covers/linkedin-cover-2256x382.png" style="height:100px;border-radius:12px"><div class="cap">LinkedIn cover<small>2256 x 382 (shows as 1128 x 191)</small></div></div>
+</div>
+<div class="lab" style="position:relative">Post templates</div>
+<div class="row" style="position:relative">
+ <div class="item"><img src="../../out/templates/post-square-announce.png" style="height:340px;border-radius:12px"><div class="cap">Square post<small>1080 x 1080</small></div></div>
+ <div class="item"><img src="../../out/templates/post-portrait-photo.png" style="height:340px;border-radius:12px"><div class="cap">Photo post<small>1080 x 1350</small></div></div>
+ <div class="item"><img src="../../out/templates/carousel-1-cover.png" style="height:340px;border-radius:12px"><div class="cap">Carousel cover<small>1080 x 1350</small></div></div>
+ <div class="item"><img src="../../out/templates/carousel-2-slide.png" style="height:340px;border-radius:12px"><div class="cap">Carousel slide<small>1080 x 1350</small></div></div>
+ <div class="item"><img src="../../out/templates/carousel-3-end.png" style="height:340px;border-radius:12px"><div class="cap">Carousel end<small>1080 x 1350</small></div></div>
+ <div class="item"><img src="../../out/templates/reel-cover.png" style="height:340px;border-radius:12px"><div class="cap">Vertical cover<small>1080 x 1920</small></div></div>
+ <div class="item"><img src="../../out/templates/post-square-code.png" style="height:340px;border-radius:12px"><div class="cap">Square post, cream<small>1080 x 1080</small></div></div>
+</div>
+<div style="position:relative;font:600 26px B">Always: "Designed and built in Zambia". The robot and kit are "RoboCore"; the board is the "RoboCore V2 controller". One ask per post. plastalbotbuilders.com/robocore</div>
+</div></body></html>
