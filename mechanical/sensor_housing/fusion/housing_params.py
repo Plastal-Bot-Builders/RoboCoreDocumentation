@@ -1,0 +1,68 @@
+"""RoboCore ultrasonic sensor housing: every dimension is a named Fusion user parameter (mm).
+Groups: sensor (HC-SR04), housing (the look from Fred's sketch IMG_2770), interface (measured on the V3 tray, 2026-10-26).
+
+Housing frame: x across (0 = centre), y forward (rear, chassis-facing plane at y 0; sensor face at y housing_depth),
+z up (0 = housing bottom edge = the chassis floor's underside level). On the robot the rear plane sits
+chassis_interface_clearance in front of the floor's front edge (robot y 60) and z 0 is robot z 10.5."""
+SENSOR = [
+    ('sensor_pcb_w', 45.0, 'mm', 'HC-SR04 PCB width'),
+    ('sensor_pcb_h', 20.0, 'mm', 'HC-SR04 PCB height'),
+    ('sensor_pcb_t', 1.6, 'mm', 'HC-SR04 PCB thickness'),
+    ('sensor_can_d', 16.0, 'mm', 'transducer can diameter'),
+    ('sensor_can_pitch', 26.0, 'mm', 'transducer centre distance'),
+    ('sensor_can_len', 12.0, 'mm', 'can length in front of the PCB'),
+    ('sensor_header_w', 10.2, 'mm', '4-pin header width at the top edge (body behind the PCB, pins point up)'),
+    ('sensor_header_rise', 6.6, 'mm', 'measured: pins reach this far above the PCB top edge'),
+    ('sensor_back_depth', 4.6, 'mm', 'measured: back-side parts and pin tips behind the PCB back face (kept clear)'),
+    ('sensor_edge_clear', 21.0, 'mm', 'measured: back-side parts reach |x| 21, so clips may only touch the outer 1 mm of the PCB edge'),
+    ('sensor_fit', 0.3, 'mm', 'clearance per side round the PCB in its pocket'),
+]
+HOUSING = [
+    ('housing_width', 57.0, 'mm', 'overall width at the shoulders (fits between the truss legs at x +-29.5 with 1 mm)'),
+    ('housing_bottom_w', 46.0, 'mm', 'width of the bottom edge (angular lower shoulders)'),
+    ('housing_shoulder_z', 8.0, 'mm', 'height where the sides reach full width'),
+    ('housing_side_z', 26.0, 'mm', 'height where the sides start sloping in to the ears'),
+    ('housing_top_z', 34.0, 'mm', 'top edge between the ears (the header passes above it)'),
+    ('ear_w', 10.0, 'mm', 'ear width (the raised upper corners)'),
+    ('ear_z', 40.0, 'mm', 'ear top height'),
+    ('ear_window_w', 5.0, 'mm', 'window in each ear, as sketched'),
+    ('ear_window_h', 4.0, 'mm', 'window height'),
+    ('wall_t', 2.4, 'mm', 'face, side and top wall thickness (shell)'),
+    ('housing_depth', 19.0, 'mm', 'rear plane to the front face (cans end flush with the face)'),
+    ('eye_d', 16.6, 'mm', 'transducer openings'),
+    ('eye_z', 20.0, 'mm', 'transducer axis height above the bottom edge'),
+    ('eye_bezel', 1.0, 'mm', 'raised ring round each eye'),
+    ('front_chamfer', 2.0, 'mm', 'chamfer on the vertical front edges'),
+    ('pcb_z', 10.0, 'mm', 'bottom edge of the PCB above the housing bottom'),
+    ('retain_lip', 1.0, 'mm', 'PCB clip lip over the PCB edge (PCB retention, independent of the chassis snap)'),
+    ('retain_clip_w', 4.5, 'mm', 'height of the two PCB clip tabs in the side walls'),
+    ('retain_clip_z', 2.75, 'mm', 'clip centre above the PCB bottom edge: the back side is bare there at the edges (measured)'),
+]
+INTERFACE = [
+    ('chassis_wall_thickness', 4.0, 'mm', 'measured: the tray floor plate the housing clips onto (robot z 10.5..14.5)'),
+    ('chassis_mount_width', 50.0, 'mm', 'measured: centre distance of the two floor openings (x +-25)'),
+    ('chassis_mount_height', 4.0, 'mm', 'measured: height of the floor edge = the plate thickness'),
+    ('chassis_slot_width', 6.0, 'mm', 'measured: floor opening width across x (22..28)'),
+    ('chassis_slot_height', 5.0, 'mm', 'measured: floor opening length along y (54.5..59.5)'),
+    ('chassis_slot_setback', 5.5, 'mm', 'measured: rear edge of the opening behind the floor edge (60 - 54.5)'),
+    ('chassis_bay_width', 72.0, 'mm', 'measured: clear width between the nose prongs (curb faces at x +-36)'),
+    ('chassis_bay_depth', 26.0, 'mm', 'measured: floor edge to the prong tips (y 60..86)'),
+    ('chassis_leg_x', 29.5, 'mm', 'measured: inner faces of the truss front legs'),
+    ('chassis_leg_t', 4.0, 'mm', 'measured: truss plate thickness'),
+    ('chassis_leg_front_y', 9.8, 'mm', 'measured: front face of the truss legs ahead of the floor edge (69.8 - 60)'),
+    ('chassis_leg_z0', 13.1, 'mm', 'measured: bottom of the legs front face above z 0 (23.6 - 10.5)'),
+    ('chassis_curb_z', 14.0, 'mm', 'measured: top of the prong curbs above z 0 (24.5 - 10.5)'),
+    ('chassis_leg_chamfer', 9.1, 'mm', 'measured: the legs front-bottom corner is cut back from (y 0, z 4) up to (y 8.3, z 13.1)'),
+    ('wing_h', 3.8, 'mm', 'wing height (stays under the legs chamfer)'),
+    ('rib_z1', 26.0, 'mm', 'top of the side ribs that bear on the legs inner faces'),
+    ('chassis_interface_clearance', 0.3, 'mm', 'air between the housing rear plane and the floor edge'),
+    ('housing_mount_offset', 0.0, 'mm', 'housing bottom edge relative to the floor underside'),
+    ('snap_hook_engagement', 1.5, 'mm', 'lip of the fixed hooks up into the openings / latch nub drop onto the floor top'),
+    ('snap_hook_thickness', 2.0, 'mm', 'fixed hook material thickness'),
+    ('latch_t', 1.6, 'mm', 'flexible latch finger thickness'),
+    ('latch_w', 6.0, 'mm', 'latch finger width'),
+    ('latch_x', 12.0, 'mm', 'latch finger centre from the middle (solid floor there, beside the openings)'),
+    ('latch_len', 13.0, 'mm', 'free length of the latch fingers inside the housing (strain ~1.7 % at 1.2 mm lift)'),
+    ('foot_w', 5.0, 'mm', 'fixed hook width = chassis_slot_width - 1'),
+]
+ALL = SENSOR + HOUSING + INTERFACE
