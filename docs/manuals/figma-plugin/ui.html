@@ -1,0 +1,29 @@
+<!doctype html>
+<html><body style="font:12px sans-serif">RoboCore Docs Builder is running…
+<script>
+const S = 'http://localhost:8771';
+function reply(id, data) { parent.postMessage({ pluginMessage: Object.assign({ id }, data || {}) }, '*'); }
+onmessage = async (e) => {
+  const m = e.data && e.data.pluginMessage; if (!m) return;
+  try {
+    if (m.type === 'ping') { await fetch(S + '/ping'); reply(m.id, { ok: true }); }
+    else if (m.type === 'assets') {
+      const r = await fetch(S + '/assets/board_top_crop.png');
+      if (!r.ok) throw new Error('board image ' + r.status);
+      reply(m.id, { board: new Uint8Array(await r.arrayBuffer()) });
+    }
+    else if (m.type === 'get') {
+      const r = await fetch(S + '/assets/' + m.path);
+      if (!r.ok) throw new Error(m.path + ' ' + r.status);
+      reply(m.id, { bytes: new Uint8Array(await r.arrayBuffer()) });
+    }
+    else if (m.type === 'json') {
+      const r = await fetch(S + '/assets/' + m.path);
+      if (!r.ok) throw new Error(m.path + ' ' + r.status);
+      reply(m.id, { data: await r.json() });
+    }
+    else if (m.type === 'file') { await fetch(S + '/upload?name=' + encodeURIComponent(m.name), { method: 'POST', body: m.bytes }); reply(m.id, { ok: true }); }
+    else if (m.type === 'report') { await fetch(S + '/upload?name=report.json', { method: 'POST', body: JSON.stringify(m.report, null, 2) }); reply(m.id, { ok: true }); }
+  } catch (err) { reply(m.id, { error: String(err) }); }
+};
+</script></body></html>

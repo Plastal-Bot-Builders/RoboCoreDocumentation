@@ -1,0 +1,14 @@
+{
+  "name": "RoboCore Docs Builder",
+  "id": "robocore-docs-builder-local",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "devAllowedDomains": ["http://localhost:8771"],
+    "reasoning": "Development only: fetches the board render from and posts review PNG/PDF exports to a local server on this Mac."
+  }
+}

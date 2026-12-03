@@ -1,0 +1,51 @@
+{
+  "file": "jhYjLcrLKLDwdDy2pu9LbG",
+  "pages": {
+    "system": "0:1",
+    "templates": "2:2",
+    "quickstart": "2:3"
+  },
+  "collection": "VariableCollectionId:2:4",
+  "mode": "2:0",
+  "styles": {
+    "Docs/Display": "S:daf5beabbe46d437cd9cb7705f41d8624effc383,",
+    "Docs/Heading 1": "S:f4982b06d0b0227516010133ec006c7c2fb91951,",
+    "Docs/Heading 2": "S:6b99c1033a52f517ea0ffaf85b3c70c55a75b5ed,",
+    "Docs/Step number": "S:eb999e2c00db24381315bb07325e6d8674484e5c,",
+    "Docs/Body": "S:f2279c88ceabd24c344eb989237e3e37ea675373,",
+    "Docs/Body strong": "S:9e7ac741d6e58e7e6ad9a21ab25caf3a2b1f7fb6,",
+    "Docs/Small": "S:4828a4d58cfa09623640ea9ee3e2d3b78d56419e,",
+    "Docs/Label": "S:02e1c52d562faf5a1ad28f60874dd1aa17f078e2,",
+    "Docs/Block": "S:5e324dea6ebc0e19718ab7ec9d58eec29e6fb140,"
+  },
+  "completedSteps": [
+    "pages",
+    "variables(26)",
+    "text-styles(9)",
+    "components",
+    "foundations sheet",
+    "templates (plugin)",
+    "quick start front+back (plugin, run 3)"
+  ],
+  "components": {
+    "cover": "4:34",
+    "footer": "3:163",
+    "heading": "3:71",
+    "step": "3:99",
+    "ruler": "4:49",
+    "need": "3:105",
+    "label": "3:74",
+    "statusLightSet": "3:88",
+    "ideBlockSet": "3:95",
+    "calloutSet": "3:146",
+    "qrDownload": "3:152",
+    "qrStart": "3:155",
+    "logo": "4:33",
+    "componentsFrame": "3:2",
+    "foundationsFrame": "4:98"
+  },
+  "quickStart": {
+    "front": "5:757",
+    "back": "5:917"
+  }
+}
