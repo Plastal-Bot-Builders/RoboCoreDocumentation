@@ -6,12 +6,18 @@
     python3 tools/posters.py --src DIR       # sources from another folder (e.g. a scratch export)
 
 Pages: V2 board (renders, connectors, GPIO, copper layers), V2 schematic sheets (split into tiles
-when a sheet would print too small), sensor boards + schematics, the rev 5 robot (CAD renders,
-arm, chassis details, expansion bus), and the V1 board + schematics.
+when a sheet would print too small), sensor boards + schematics, the robot (5 pages on the V-wheel
+version with the lift and gripper: overview + key facts, views at 1 : 2.5, lift and gripper, frame and
+printed parts, fasteners and assembly), and the V1 board + schematics. On the posters the robot is
+just "RoboCore"; the board is the "RoboCore V2 controller".
 
-Sources: kicad-cli renders (transparent background) and SVG plots go to SRC; the Fusion renders in
-mech/robot/renders get their grey studio background removed (flood fill from the border) so they sit
-on the white page. Output: docs/posters/RoboCore_posters_A4.pdf, preview/page_NN.png, posters.html.
+Sources: kicad-cli renders (transparent background) and SVG plots go to SRC. The robot pictures are
+the transparent Blender renders and navy line drawings in ~/RoboCoreProjects/RoboCore_V3_Renders/renders
+(full/, lineart/final/); they are copied into docs/posters/src_robot/v3 unchanged (orthographic views
+cropped to the bounding box, the top view turned to match the side view), with no background removal.
+Robot facts: mech/robot_v3/docs/Stage18_refinement_2026-11-02.md and Stage19_pack_cut_2026-11-03.md.
+strip_background() is kept for the old rev 5 Fusion renders (grey studio) but is no longer called.
+Output: docs/posters/RoboCore_posters_A4.pdf, preview/page_NN.png, posters.html.
 Needs: Google Chrome (headless print), Pillow, numpy, scipy, PyMuPDF (fitz).
 """
 import argparse, os, re, shutil, subprocess, sys, tempfile, datetime
@@ -23,6 +29,7 @@ DESIGN = V2.parent                                 # RoboCoreDesign/
 V1 = DESIGN / "RoboCore"
 KICAD = "/Applications/KiCad.app/Contents/MacOS/kicad-cli"
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+V3_RENDERS = Path.home() / "RoboCoreProjects/RoboCore_V3_Renders/renders"   # robot renders + line drawings (transparent PNG)
 DATE = datetime.date.today().isoformat()
 
 # ----------------------------------------------------------------------------- sources
@@ -67,6 +74,7 @@ def export_sources(src: Path):
             run([KICAD, "pcb", "render", "-o", src / f"renders/{b}_{name}.png", "--background", "transparent", "--quality", "high", *opts, f])
 
 # ----------------------------------------------------------------------------- robot renders: drop the grey studio
+# (for the old rev 5 Fusion renders only; the current robot renders are already transparent and must NOT go through it)
 def strip_background(src: Path, dst: Path):
     """Make the Fusion render's grey background transparent. Background = low-saturation, mid-brightness
     pixels connected to the image border (so grey parts inside the robot stay)."""
@@ -249,6 +257,26 @@ h2 { font-size: 8.5pt; color: #0b3d91; margin: 0 0 1.2mm 0; text-transform: uppe
 .badge { display: inline-block; font-size: 6.5pt; padding: .3mm 1.5mm; border-radius: 1mm; background: #e8eef9; color: #0b3d91; font-weight: 600; margin-left: 2mm; }
 .layers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; }
 .layers .fig svg { border: .25mm solid #dbe1e8; }
+.steps { font-size: 7.1pt; line-height: 1.36; margin: 0; padding-left: 4.5mm; }
+.steps li { margin-bottom: .7mm; }
+.orow { display: flex; gap: 9mm; align-items: flex-start; }
+.ov { display: flex; flex-direction: column; flex: none; }
+.ovr { display: flex; gap: 1.2mm; align-items: stretch; }
+.ov img { display: block; }
+.ov .cap { text-align: left; margin-top: .8mm; }
+.dimh { position: relative; height: 3.2mm; border-left: .25mm solid #0b3d91; border-right: .25mm solid #0b3d91; box-sizing: border-box; margin-top: .8mm; }
+.dimh::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: .25mm solid #0b3d91; }
+.dimv { position: relative; width: 3.2mm; flex: none; border-top: .25mm solid #0b3d91; border-bottom: .25mm solid #0b3d91; box-sizing: border-box; }
+.dimv::before { content: ""; position: absolute; top: 0; bottom: 0; left: 50%; border-left: .25mm solid #0b3d91; }
+.dimh span, .dimv span { position: absolute; left: 50%; top: 50%; background: #fff; padding: 0 1mm; font-size: 6.6pt; color: #0b3d91; font-weight: 600; white-space: nowrap; line-height: 1; }
+.dimh span { transform: translate(-50%, -50%); }
+.dimv span { transform: translate(-50%, -50%) rotate(-90deg); }
+.sbar { display: inline-flex; height: 1.6mm; border: .2mm solid #1c2430; vertical-align: middle; margin: 0 1.5mm; }
+.sbar i { width: 4mm; }
+.sbar i:nth-child(odd) { background: #1c2430; }
+.big table { font-size: 8.3pt; } .big th { font-size: 7.9pt; } .big td.m { font-size: 7.8pt; } .big td { padding: .8mm 1.3mm; }
+.big .steps, .big .facts { font-size: 8.5pt; line-height: 1.42; } .big .steps li { margin-bottom: 1mm; } .big .note { font-size: 8pt; }
+.big td:first-child { white-space: nowrap; }
 """
 
 class Doc:
@@ -288,19 +316,35 @@ def build(src: Path, out: Path):
     for p in sorted((src / "renders").glob("*.png")):
         if not (R / p.name).exists() or (R / p.name).stat().st_mtime < p.stat().st_mtime:
             prep_render(p, R / p.name)
-    ROB = out / "src_robot"; ROB.mkdir(parents=True, exist_ok=True)
-    renders = V2 / "mech/robot/renders"
-    robot_imgs = ["robot_hero", "robot_hero_noarm", "robot_top", "robot_side", "robot_iso_front", "robot_iso_rear", "robot_under_iso",
-                  "robot_noarm_iso", "arm_poses", "arm_closeup", "arm_closeup_left", "arm_gripper_under", "chassis_wheel_side",
-                  "chassis_rear", "chassis_deck", "sonar_pod", "sonar_pod_rear", "bus_clip", "robot_arm_floor_side"]
-    for n in robot_imgs:
-        s = renders / f"{n}.png"
-        if s.exists() and not (ROB / f"{n}.png").exists():
-            print("  robot render", n, strip_background(s, ROB / f"{n}.png"))
-    for n in ["schemes/colour_schemes", "rev5/bus_spec"]:
-        s = renders / f"{n}.png"; d = ROB / (Path(n).name + ".png")
-        if s.exists() and not d.exists():
-            print("  robot render", n, strip_background(s, d))
+    # Robot pictures: the Blender renders and line drawings in RoboCore_V3_Renders are already transparent, so they are
+    # copied as they are (NO strip_background: it would eat the grey parts). The orthographic views are only cropped to
+    # their bounding box (so the views page can print them at one scale) and the top view is turned so the front points
+    # right, like the side view. The old rev 5 files in src_robot/ stay on disk but are no longer used.
+    ROB = out / "src_robot" / "v3"; ROB.mkdir(parents=True, exist_ok=True)
+    def robot_pic(src_path: Path, name: str, crop=False, turn=None):
+        dst = ROB / name
+        if not src_path.exists():
+            print("  missing robot picture", src_path); return
+        if dst.exists() and dst.stat().st_mtime >= src_path.stat().st_mtime:
+            return
+        if not crop and turn is None:
+            shutil.copy2(src_path, dst); return
+        from PIL import Image
+        im = Image.open(src_path).convert("RGBA")
+        if crop: im = crop_alpha(im, margin=0)
+        if turn is not None: im = im.transpose(turn)
+        im.save(dst); print("  robot picture", name)
+    from PIL import Image as _Im
+    for n in ["robot_iso_fl", "robot_iso_fr", "robot_iso_rl", "robot-arm-motion",
+              "kit-printed_iso_fl", "kit-battery_iso_fl", "kit-wheel_iso_fl", "kit-vwheel_iso_fl"]:
+        robot_pic(V3_RENDERS / f"full/{n}.png", f"{n}.png")
+    for n in ["arm-44_left", "arm0_left", "arm40_left"]:
+        robot_pic(V3_RENDERS / f"full/{n}.png", f"{n}.png")
+    for n in ["robot_front", "robot_back", "robot_left"]:
+        robot_pic(V3_RENDERS / f"full/{n}.png", f"{n}_box.png", crop=True)
+    robot_pic(V3_RENDERS / "full/robot_top.png", "robot_top_box.png", crop=True, turn=_Im.Transpose.ROTATE_90)
+    for n in ["part_frame", "part_lift", "part_deck", "part_handle", "part_cradle", "part_vwheel", "part_wheel", "robot_lineart"]:
+        robot_pic(V3_RENDERS / f"lineart/final/{n}_iso_fl.png", f"{n}_iso_fl.png")
     rb = lambda n: ROB / f"{n}.png"
 
     doc = Doc()
@@ -449,62 +493,162 @@ def build(src: Path, out: Path):
                 "sensors/ultrasonic/RoboCore_Ultrasonic.kicad_sch")
 
     # ---------------------------------------------------------------- robot
+    # The robot is called just "RoboCore" on the posters; the board is the "RoboCore V2 controller".
+    # Facts: mech/robot_v3/docs/Stage18_refinement_2026-11-02.md (the V-wheel version) and Stage19_pack_cut_2026-11-03.md.
+    RSRC = "mech/robot_v3/docs/Stage18_refinement_2026-11-02.md"
+    PSRC = "mech/robot_v3/docs/Stage19_pack_cut_2026-11-03.md"
+    REND = "renders: RoboCore_V3_Renders/renders"
+
+    # 1. overview
     body = f"""
-<div class="col" style="flex:1.45">{img(rb('robot_hero'), '<b>Rev 5 with the arm module</b> — construction-yellow scheme. Deck-down print, no supports; motors snap in from below; battery slides in from the back')}
-<div style="height:30mm;display:flex">{img(rb('colour_schemes'), 'Colour schemes: teal, orange, construction yellow')}</div></div>
+<div class="col" style="flex:1.45">{img(rb('robot_iso_fl'), '<b>RoboCore with the lift level</b> — navy frame, yellow lift arms and jaws, cream gripper head, bridge and deck')}
+<div style="height:36mm;display:flex;gap:4mm">{img(rb('kit-wheel_iso_fl'), '<b>Drive wheel</b> — 56 mm, TPU tyre')}{img(rb('kit-vwheel_iso_fl'), '<b>V-wheel</b> — POM, 24 mm, 2 × 625ZZ')}{img(rb('kit-battery_iso_fl'), '<b>Cells</b> — 3 × 18650 in parallel (1S)')}</div></div>
 <div class="col" style="flex:1">
-<h2>Key numbers</h2>
-{table(["Item", "Value"], [("Body", "162 × 166 mm over the walls, 52 mm to the deck top; cross-shaped plan, every corner chamfered 45°"),
- ("Drive", "2 × TT gear motors with encoders (6 V, 160 rpm), wheels clamp to the shaft; twin ½\" ball casters at the rear"),
- ("Board", "RoboCore V2 on the deck, 4 × M2 heat-set inserts; IMU over the wheel axle"),
- ("Battery", "BatteryHolder3S, 3 × 18650 wired 1S3P, slides in from the back behind two snap flaps"),
- ("Sensors", "HC-SR04 in a headlight-style pod on the front dock; line-sensor sled under the nose (3 heights)"),
- ("Arm", "excavator-style boom, MG90S shoulder, SG90 gripper; bolts to the front dock with 2 × M3"),
- ("Expansion", "flush bus groove with 54 detents, 10 Technic-pitch holes, M3 dock inserts, 8 mm grid"),
- ("Printing", "chassis deck-down with no supports, ≥ 20 % infill; every file in print/ is already oriented")])}
-<h2 style="margin-top:3mm">What it fixes (vs. the XRP)</h2>
-{facts(["Real tyres with 2 mm frame clearance, wheels screwed to the shaft, not press-fit",
-        "IMU directly over the axle and a rigid 4-screw board mount: no drift from flex",
-        "Li-ion pack with USB-C charging and reverse / over-voltage protection instead of AA cells",
-        "Motors held by snap hooks and stops, swappable in minutes; screws + inserts where students take things apart",
-        "Antenna left in the open at the top edge"])}</div>"""
-    doc.page("Robot", "RoboCore V2 robot", "chassis rev 5 (Fusion 360)", body,
-             "mech/robot/RoboCore_V2_Robot.f3d · renders by fusion/view.py · mech/robot/README.md")
+<h2>Key facts</h2>
+{table(["Item", "Value"], [
+ ("Size", "154 × 286 × 111 mm with the lift level; about 620 g"),
+ ("Frame", "open printed frame in navy PETG, Warren-truss side frames, rear box"),
+ ("Drive", "2 × DG01D-E motors with encoders; 56 mm wheels with TPU tyres, press-fit on the shafts"),
+ ("Running gear", "4 POM V-wheels (24 mm, 2 × 625ZZ each) on M5×25 axles in enclosed wheel wells"),
+ ("Lift", "parallel four-bar: yellow PETG arms and follower links, one MG90S, 683ZZ bearings at the pivots. Range −44° (jaws on the floor) to +40°; level = 0°"),
+ ("Gripper", "cream head, yellow geared jaws, a second MG90S"),
+ ("Board", "RoboCore V2 controller, low between the side frames, 4 × M2×6"),
+ ("Sensors", "HC-SR04 in a sonar housing at the front; 3-channel line sensor underneath, fitted from below"),
+ ("Power", "battery cradle for 3 × 18650 cells in parallel (1S), screwed on from below"),
+ ("Top", "cream upper bridge with carry handle; cream rear deck with 21 holes on an 8 mm Technic/M4 grid"),
+ ("Printing", "every part prints flat, with no supports"),
+ ("Balance", "centre of gravity 9.5 mm ahead of the drive axle and 31.2 mm above the ground")])}
+<h2 style="margin-top:3mm">Easy to take apart</h2>
+{facts(["The rear deck lifts straight off. So does the upper bridge, once the board is off.",
+        "The line sensor drops out downwards.",
+        "Take the cradle off and the cells drop out.",
+        "Take its axle out and a V-wheel lifts out.",
+        "With its wheel off, each motor slides out sideways.",
+        "All screws, nuts, inserts and bearings come from whole packs: 61 metal parts per robot."])}</div>"""
+    doc.page("Robot", "RoboCore robot", "V-wheel version with lift and gripper", body,
+             f"{RSRC} · {PSRC} · {REND}/full")
 
-    body = '<div class="grid" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)">' + "".join([
-        img(rb('robot_top'), '<b>Top</b>'), img(rb('robot_side'), '<b>Side</b> (arm raised)'), img(rb('robot_iso_front'), '<b>Front isometric</b>'),
-        img(rb('robot_iso_rear'), '<b>Rear isometric</b> — battery door, cable ports, ballast clips'), img(rb('robot_under_iso'), '<b>Underside</b> — open body, motors, line-sensor sled, casters'),
-        img(rb('robot_noarm_iso'), '<b>Without the arm</b> — the base robot')]) + "</div>"
-    doc.page("Robot", "Views", "rev 5", body, "mech/robot/renders/robot_*.png")
-
+    # 2. views at one scale
+    S = 0.4                                            # 1 : 2.5 on paper
+    def ortho(name, w_mm, h_mm, cap, dim_w="", dim_h=""):
+        """One orthographic view at scale S. The image is cropped to the robot's bounding box (w_mm × h_mm)."""
+        W, H = w_mm * S, h_mm * S
+        dv = f'<div class="dimv" style="height:{H:.2f}mm"><span>{dim_h}</span></div>' if dim_h else ""
+        dh = f'<div class="dimh" style="width:{W:.2f}mm"><span>{dim_w}</span></div>' if dim_w else ""
+        p = rb(name)
+        pic = f'<img src="file://{p.resolve()}" style="width:{W:.2f}mm;height:{H:.2f}mm">' if p.exists() else f'<div class="note">missing: {p.name}</div>'
+        return f'<div class="ov"><div class="ovr">{pic}{dv}</div>{dh}<div class="cap">{cap}</div></div>'
     body = f"""
+<div class="col" style="flex:0 0 192mm;gap:4mm">
+<div class="orow">{ortho('robot_left_box', 286, 111, '<b>Side</b> — lift level', '286 mm')}{ortho('robot_front_box', 154, 111, '<b>Front</b> — HC-SR04 in the sonar housing', '154 mm', '111 mm')}</div>
+<div class="orow">{ortho('robot_top_box', 286, 154, '<b>Top</b> — front to the right, like the side view', '', '154 mm')}{ortho('robot_back_box', 154, 111, '<b>Rear</b> — Warren band of triangular windows, carry handle')}</div>
+<div style="display:flex;gap:6mm;margin-top:auto;align-items:flex-end">
+<div style="flex:1">{table(["Item", "Size"], [
+ ("Robot, lift level", "154 wide × 286 long × 111 high (mm)"),
+ ("Drive wheels / V-wheels", "56 mm with TPU tyres / 24 mm POM"),
+ ("Rear deck", "68 × 41.8 × 4 mm, 21 holes Ø4.8 on an 8 mm grid"),
+ ("Line sensor", "TCRT sensors 3.2 mm above the ground"),
+ ("Centre of gravity", "9.5 mm ahead of the drive axle, 31.2 mm up")])}</div>
+<div class="note" style="flex:0 0 58mm">All four views are at <b>1 : 2.5</b> when printed at 100 %.<br><span class="sbar"><i></i><i></i><i></i><i></i><i></i></span> 0–50 mm<br>Each picture is cut to the robot's outline, so the dimension lines run edge to edge.</div></div></div>
+<div class="col" style="flex:1">{img(rb('robot_iso_fr'), '<b>Front right</b> — lift level')}{img(rb('robot_iso_rl'), '<b>Rear left</b> — lift raised; rear deck with the Technic grid')}</div>"""
+    doc.page("Robot", "Views", "1 : 2.5", body, f"{REND}/full (orthographic: front, back, left, top) · sizes from {RSRC}")
+
+    # 3. lift and gripper
+    body = f"""
+<div class="col" style="flex:1.4">{img(rb('robot-arm-motion'), '<b>Lift range</b> — level (0°) solid; jaws on the floor (−44°) and up (+40°) faded. The parallel links keep the gripper head level in every pose')}
+<div style="height:36mm;display:flex;gap:4mm">{img(rb('arm-44_left'), '<b>−44°</b> — jaws on the floor')}{img(rb('arm0_left'), '<b>0°</b> — level')}{img(rb('arm40_left'), '<b>+40°</b> — up')}</div>
+<div class="note">Set the firmware floor limit to about −44°. There, the lowest point of the gripper (the heads of the two lower jaw stubs) is 1.89 mm above the ground.</div></div>
 <div class="col" style="flex:1">
-<div style="flex:1.1;display:flex;min-height:0">{img(rb('arm_poses'), '<b>Arm poses</b> — on the floor, carrying, raised')}</div>
-<div style="flex:1;display:flex;gap:4mm;min-height:0">{img(rb('arm_closeup'), '<b>Shoulder</b> — MG90S servo, RoboCore gear badge, hex bolt head, truss windows, hydraulic cylinder')}{img(rb('arm_gripper_under'), '<b>Gripper</b> — SG90 servo, horn and screws under the wrist; gear-linked jaws with bucket teeth')}{img(rb('robot_arm_floor_side'), '<b>Reach</b> — arm lowered to the floor')}</div></div>"""
-    doc.page("Robot", "Arm module", "excavator-style", body, "mech/robot/renders/arm_*.png · joints: shoulder, two gear-linked jaws")
+<div style="height:62mm;display:flex">{img(rb('part_lift_iso_fl'), '<b>Lift and gripper</b> — arms, follower links, head, jaws and both MG90S servos')}</div>
+<h2 style="margin-top:1mm">Lift</h2>
+{table(["Item", "Value"], [
+ ("Linkage", "parallel four-bar: two yellow PETG arms and two follower links"),
+ ("Pivots", "P1 arm on the frame (servo axis), P2 link on the frame below P1, H1 arm to head, H2 link to head"),
+ ("Bearings", "683ZZ at P1 left, P2, H1 and H2 (7 pivots), each on an M3×14 with a nyloc"),
+ ("Servo", "MG90S at P1. Arm R presses onto the spline and takes the servo-bag M2.5×4 horn screw; its Ø9 boss turns in a Ø9.4 hole"),
+ ("Range", "−44° (jaws on the floor) to +40°; level = 0°")])}
+<h2 style="margin-top:2mm">Gripper</h2>
+{table(["Item", "Value"], [
+ ("Head", "cream PETG; the second MG90S drops in from above"),
+ ("Jaws", "yellow PETG gears (m1.25, 16 teeth). The servo turns jaw R, jaw R turns jaw L, so they move as mirror images"),
+ ("Bearings", "683ZZ: 2 in jaw L, 1 in jaw R, on M3×10 stubs"),
+ ("Setup", "servo at mid-travel (90°) with the pads 30 mm apart")])}
+<div class="note" style="margin-top:1mm">Tighten each pivot firmly while the spanner holds the nyloc. The arm or link must still swing freely.</div></div>"""
+    doc.page("Robot", "Lift and gripper", "parallel four-bar", body, f"{PSRC} · {RSRC} · {REND}/full/robot-arm-motion.png, lineart/final")
 
-    body = '<div class="grid" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)">' + "".join([
-        img(rb('chassis_wheel_side'), '<b>Wheel side</b> — hub, fender arch, engine louvres, RoboCore badge, Ø16 access hole for the wheel screw'),
-        img(rb('chassis_rear'), '<b>Rear</b> — hazard chevrons, tail lights, battery opening with snap flaps, cable ports'),
-        img(rb('chassis_deck'), '<b>Deck</b> — tread-plate walkways, board window, plug slots'),
-        img(rb('sonar_pod'), '<b>Sonar pod</b> — headlight-style, on the dock plate; the HC-SR04 snaps in from the back'),
-        img(rb('sonar_pod_rear'), '<b>Sonar pod, rear</b> — header up, Dupont plugs inside the pod'),
-        img(rb('bus_clip'), '<b>Bus clip</b> — tongue in the groove, thumb screw on the deck, M3 boss for accessories')]) + "</div>"
-    doc.page("Robot", "Chassis details", "rev 5", body, "mech/robot/renders/chassis_*.png, sonar_pod*.png, bus_clip.png")
-
+    # 4. frame and printed parts
+    parts_grid = "".join([
+ img(rb('part_frame_iso_fl'), '<b>Frame</b> — navy PETG, one piece: Warren-truss side frames, enclosed V-wheel wells, motor portals, rear box'),
+ img(rb('part_deck_iso_fl'), '<b>Rear deck</b> — 68 × 41.8 × 4 mm, 21 holes Ø4.8 on an 8 mm Technic/M4 grid; 4 × M3×10 into the frame ledges'),
+ img(rb('part_handle_iso_fl'), '<b>Upper bridge with carry handle</b> — 4 × M3×10 into the side frames; carries the board’s rear corners'),
+ img(rb('part_cradle_iso_fl'), '<b>Battery cradle</b> — 3 × 18650 in parallel (1S); 4 × M3×10 from below'),
+ img(rb('part_vwheel_iso_fl'), '<b>V-wheel</b> (bought) — POM, 24 mm, 2 × 625ZZ and a spacer; M5×25 axle, nut held in the frame'),
+ img(rb('part_wheel_iso_fl'), '<b>Drive wheel</b> — 56 mm with a TPU tyre, press-fit on the motor shaft')])
     body = f"""
-<div class="col" style="flex:1.5">{img(rb('bus_spec'), '<b>Expansion bus drawing</b> — groove, detents, hole row and front dock; origin at the floor point under the axle middle, x right, y forward, z up (mm)')}</div>
-<div class="col" style="flex:1"><h2>Attachment points</h2>{table(["Feature", "Value"], [
- ("Bus groove", "1.8 mm deep, back face z 46–49, flat top, 45° underside; every straight run and outside chamfer except the wheel sides"),
- ("Detents", "V-notches 1.4 × 0.7 mm every 8 mm along each run, plus one per chamfer: 54 in all"),
- ("Bus clip", "tongue in the groove + tab on the deck with an M3 insert and an M3 × 8 thumb screw; 10 × 10 mm boss with an M3 insert for the accessory"),
- ("Hole row", "Ø4.9 at z 42, 8 mm pitch, front-section sides only (10 holes); 6 mm wall so Technic pins grip"),
- ("Front dock", "2 × M3 inserts 54 mm apart at (±27, 53), z 52; carries the sonar bracket and the arm module"),
- ("Deck", "z 49.5–52, solid except: board window, USB relief, cable slots, encoder plug slots, rear cable ports, caster vents, wheel wells"),
- ("Ballast clips", "on the rear wall at x ±44, 3 × M8 nuts each; fit them whenever the arm is on"),
- ("Grid", "everything on an 8 mm (LEGO Technic) pitch")])}
-<div class="note" style="margin-top:3mm">Print the Rail_coupon first (40 mm of deck, wall and groove, about 20 min). If the clip is tight or loose, change CLIP_GAP (0.25 mm) in fusion/rc_params.py and re-export the clip.</div></div>"""
-    doc.page("Robot", "Expansion bus", "rev 5", body, "mech/robot/EXPANSION_BUS.md · renders/rev5/bus_spec.png (fusion/bus_drawing.py)")
+<div class="col" style="flex:1.05">{img(rb('kit-printed_iso_fl'), '<b>The printed parts</b>, put together')}
+<h2>Colours</h2>
+{table(["Part", "Colour"], [
+ ("Frame", "navy PETG"),
+ ("Lift arms, follower links, jaws", "yellow PETG"),
+ ("Gripper head, upper bridge with handle", "cream PETG"),
+ ("Rear deck", "cream"),
+ ("Drive wheel tyres", "TPU")])}
+<h2 style="margin-top:1mm">Printing</h2>
+{facts(["Every part prints flat, with no supports. The frame is one solid.",
+        "Drill the horizontal M5 axle bores to Ø5.3 after printing.",
+        "The heat-set insert pockets are drawn Ø3.9. Size them from the insert's datasheet before you print the frame.",
+        "If arm R's Ø9 boss binds in its Ø9.4 hole, open the hole with a 9.5 mm drill turned by hand."])}</div>
+<div class="col" style="flex:1.65"><div class="grid" style="grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr)">{parts_grid}</div></div>"""
+    doc.page("Robot", "Frame and parts", "line drawings", body, f"{RSRC} · {PSRC} · {REND}/full/kit-printed_iso_fl.png, lineart/final/part_*.png")
+
+    # 5. fasteners and assembly
+    body = f"""
+<div class="col big" style="flex:1.2">
+<h2>Metal parts per robot <span class="badge">whole packs only</span></h2>
+{table(["Part", "Qty", "Where"], [
+ ("ISO 7380 M3×10 button", "17", "3 jaw stubs, 4 bridge, 4 deck, 2 line sensor, 4 battery cradle"),
+ ("ISO 7380 M3×14 button", "7", "lift pivots"),
+ ("ISO 7380 M3×25 button", "4", "motors into the wall inserts"),
+ ("ISO 10511 M3 nyloc", "7", "lift pivots"),
+ ("M3 heat-set insert 4 × 5", "4", "motor wall pads"),
+ ("ISO 7045 M2×6 pan", "4", "controller board"),
+ ("683ZZ bearing 3 × 7 × 3", "10", "lift pivots and jaws"),
+ ("ISO 7380 M5×25 button", "4", "V-wheel axles"),
+ ("ISO 4032 M5 nut", "4", "V-wheel axles, held in the frame")], (1,))}
+<div class="note" style="margin-top:1.5mm"><b>61 parts</b>, plus 4 V-wheel sets (POM 24 mm, 2 × 625ZZ inside).<br><b>Not bought:</b> from each MG90S bag, 2 tab self-tappers 2.0 × 8 and 1 horn screw M2.5 × 4; 2 salvaged 2 mm self-tappers, about 6 mm long, for the gripper horn; the encoder magnets come inside the motors.</div>
+<h2 style="margin-top:2mm">Tools</h2>
+{facts(["2.0 mm hex key (M3 button heads); 3 mm hex key and 8 mm spanner (M5)",
+        "5.5 mm spanner (M3 nylocs); small Phillips PH0/PH1 (M2 and servo-bag screws)",
+        "Soldering iron with an insert tip; calipers; 2.0 mm drill (horn holes)",
+        "Servo tester or the controller, to set the servos to mid-travel"])}</div>
+<div class="col big" style="flex:1.15">
+<h2>Assembly order</h2>
+<ol class="steps">
+<li>Press the 4 heat-set inserts into the motor pads.</li>
+<li><b>V-wheels.</b> Put each front nut into its pocket from inside. Drop each rear nut in about 16 mm inboard and slide it along the floor channel into its tunnel. Push each M5×25 from outside through wall, collar, wheel, collar and rib into its nut.</li>
+<li><b>Upper bridge:</b> 4 × M3×10 from outside. The lower pair must go in before the motors.</li>
+<li><b>Motors</b> (wheels off): slide each one in, can first, through the side-frame portal. Fix it with 2 × M3×25 from the wheel side into the inserts.</li>
+<li><b>Battery cradle</b> with the cells: 4 × M3×10 from below.</li>
+<li><b>Line sensor</b> from below: 2 × M3×10 through its holes into the bosses.</li>
+<li><b>Controller board</b> onto the front wedges and the rear bridge tabs: 4 × M2×6.</li>
+<li><b>Rear deck:</b> 4 × M3×10 into the ledges.</li>
+<li><b>Drive wheels:</b> press them onto the motor shafts.</li>
+<li><b>Lift and gripper</b>, as on the right.</li>
+</ol>
+<div class="note" style="margin-top:2mm">Fit the lower bridge screws before the motors: afterwards the gearboxes sit in front of them, so taking the bridge off later means taking the motors out. The battery (from below) and the board (from above) come off with the bridge in place.</div></div>
+<div class="col big" style="flex:1.1">
+<div style="height:52mm;display:flex">{img(rb('robot_lineart_iso_fl'), '')}</div>
+<h2>Lift and gripper</h2>
+<ol class="steps" type="a">
+<li><b>Pivots:</b> 683ZZ in the arm or link, M3×14 from outside, nyloc inside.</li>
+<li><b>Test-fit arm R</b> in its Ø9.4 hole before the servo goes in.</li>
+<li><b>Lift servo:</b> lower it in held 3 to 3.5 mm left, then slide it right until the spline enters the hole. 2 servo-bag tab screws, snug only.</li>
+<li><b>Arm R:</b> servo at mid-travel (90°). Press the arm on about level, then fit the M2.5×4 horn screw.</li>
+<li><b>Jaws:</b> drill the horn holes to 2 mm at 9.0 and 13.0 mm from the centre and screw the horn to jaw R. Press the bearings into the jaws, mesh them as mirror images and fit the M3×10 stubs. Stop the lower two as soon as their heads touch.</li>
+<li><b>Gripper servo:</b> mid-travel (90°), pads 30 mm apart. Drop it in from above; 2 tab screws.</li>
+</ol>
+<div class="note" style="margin-top:2mm">After the first test runs, check the two lower jaw stubs. They point head down, so a loose one would drop out.</div></div>"""
+    doc.page("Robot", "Fasteners and assembly", "", body, f"{RSRC} (hardware, assembly order) · {PSRC} (metal parts per robot, lift and gripper steps, tools)")
 
     # ---------------------------------------------------------------- V1
     v1map = [("IO0", "VBAT_SENSE (÷2)"), ("IO1 / IO2", "PWM_A / DIR_A"), ("IO3 / IO4", "PWM_B / DIR_B"), ("IO5", "nFAULT (both drivers)"),
