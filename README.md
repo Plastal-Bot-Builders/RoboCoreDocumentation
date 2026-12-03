@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="design/event_branding/review/banner.png" alt="RoboCore Zambia: Build. Code. Create. The robot kit and coding app for young makers." width="100%">
+  <img src="design/event_branding/review/banner.png" alt="RoboCore Zambia: Robotics that Zambian classrooms can own. The robot kit and coding app for young makers." width="100%">
 </p>
 
 # RoboCore

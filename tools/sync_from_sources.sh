@@ -26,7 +26,11 @@ sync() {   # sync SRC/ DST/ [extra rsync args]
 for f in RoboCore_V2.kicad_pcb RoboCore_V2.kicad_pro RoboCore_V2.kicad_sch io.kicad_sch mcu.kicad_sch motors.kicad_sch power.kicad_sch fp-lib-table sym-lib-table; do
   sync $V2/$f hardware/controller_v2/
 done
-for d in fab lib tools technicalreference; do sync $V2/$d/ hardware/controller_v2/$d/; done
+# EO Robotics work (Obward arm encoder + joint driver) shares the V2 tools and footprint library: keep it out.
+# build_sensor.py and make_parts.py only gained EO entries since 2026-10; re-include them when RoboCore changes them.
+EO=(--exclude 'spec_joint*.py' --exclude spec_encoder.py --exclude build_sensor.py --exclude make_parts.py
+    --exclude 'SolderWire_*' --exclude 'TestPads_*')
+for d in fab lib tools technicalreference; do sync $V2/$d/ hardware/controller_v2/$d/ ${EO[@]}; done
 sync $V2/sensors/ hardware/sensors/
 # docs: specs, costing, component lists, errata, checks, photos, posters (PDF + README only), progress, hand-offs
 sync $V2/docs/ docs/ --exclude renders/ --exclude 'posters/src*/' --exclude posters/preview/ --exclude 'posters/*.html'
@@ -39,4 +43,24 @@ sync $RCP/RoboCore_Architecture/ software/architecture/
 # design: event branding (Figma plugin, scripts, review previews; not the 3D models, raw renders or elevation data)
 sync $RCP/RoboCore_Event_Branding/ design/event_branding/ --exclude 3d/renders_raw/ --exclude '3d/*.step' --exclude '3d/*.glb' \
   --exclude topo/dem/ --exclude assets/
-# not synced: community posts (Community_Updates_*), grant applications, pitch video
+# added 2026-12-03 (Fred: push the RoboCore project files that haven't been pushed yet)
+# firmware: V2 bring-up program (serial protocol in docs/RoboCore_V2_twin_protocol.md)
+sync $V2/firmware/ software/firmware/
+# mechanical: V3 flat-pack robot (generator, docs, laser-cut exports; not the per-stage STEP frames, logs or raw renders)
+sync $V2/mech/robot_v3/ mechanical/robot_v3/ --exclude renders/ --exclude '*.step' --exclude '*.jsonl'
+sync $V2/mech/sensor_housing/ mechanical/sensor_housing/
+# mechanical: wheel-leg / balance bot (RL lives in the RoboCoreAI repo; raw STL dumps and renders left out)
+sync $V2/mech/balance_bot/ mechanical/balance_bot/ --exclude rl/ --exclude renders/ --exclude fusion_wl/ --exclude fusion_wl2/
+# design: V3 render pipeline (tools, cards, box rev 2; not raw renders or mesh caches) and the social brand kit
+sync $RCP/RoboCore_V3_Renders/ design/v3_renders/ --exclude renders/ --exclude fusion_export/ --exclude '*.npz' --exclude '*.bin'
+sync $RCP/RoboCore_Social/brand_kit/ design/brand_kit/
+# docs: manuals (drafts + Figma plugin source), build/shopping lists, V3 metal parts, progress tracker
+sync $RCP/RoboCore_Docs/ docs/manuals/ --exclude figma-plugin/out/ --exclude assets/
+sync $RCP/RoboCore_Build_List/ docs/build_list/ --exclude pdf_build/ --exclude parts_pdf_build/
+sync $RCP/RoboCore_V3_Metal_Parts_and_Wheels/ docs/v3_metal_parts/
+sync $RCP/RoboCore_Progress/ docs/progress_tracker/
+# software: board twin (web page + firmware, not build output), RoboCore Play app concept
+sync $RCP/RoboCore_Board_Twin/ software/board_twin/ --exclude build/ --exclude .pio/
+sync $RCP/RoboCore_Play_App/ software/play_app/
+# not synced: community posts (Community_Updates_*), social posts, business cards, grant applications, crowdfunding
+# answers, pitch decks (MineTech), pitch and other videos, EO Robotics work
