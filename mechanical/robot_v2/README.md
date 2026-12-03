@@ -194,6 +194,29 @@ From the 14 October DFMA brief, reviewed in `docs/Review_DFMA_brief_2026-10-14.m
   1 mm proud instead of 3. An M3 × 8 still passes right through the nut.
 - **Battery holder to motor (5b):** nothing modelled; the 0.9 mm gap is open item 14.
 
+## Chassis, topology-optimized (2026-10-24)
+Fred asked for the same treatment on the chassis, deck and sides, while keeping his 40 hand features (wall sweeps and
+mirrors, the groove-band joins, the rear corners, the front side cuts). The chassis is never regenerated any more: its
+geometry was read from the **live Fusion body** by point-containment rasters (`scratchpad/q_chassis.py`, `q_walls.py`
+→ `topo/chassis_state.json`, `wall_rasters.json`, `motor_wall_rasters.json`) and the windows were cut on that body.
+- **Deck** (`topo/chassis_deck_topo.py`): a 2.5D voxel model of the 2.5 mm deck (1.25 mm voxels, through-windows only,
+  the deck is the bed face so any shape prints), the walls below as supports, loads only on material that always stays
+  (a 20 N hand on the board bosses and bands, 10 N lifting the rear, 10 N on the front wings). Keep-outs: 13 mm inside
+  the outline (bus-clip tabs and the groove band), 2.5 mm round every wall, 3 mm round every opening, the dock and nose
+  (y > 36), the board and line-sensor bosses. Result: **7 windows**, 13622 → 11666 mm² (−14 %, 6.2 g solid), deck
+  stiffness −3 %.
+- **Side walls** (`topo/panel2d.py`, `topo/chassis_walls_topo.py`): each wall as a 2D panel with the chassis print
+  rule (deck-down, so window roofs are 45° and point at the floor; bridges under 12 mm), the groove band z ≥ 42, the
+  floor edge, the junctions and anything beside the wall kept. In-plane loads: the deck pushing down and shearing along
+  the wall, a lift at the floor edge; the nose walls hang from the deck and take a skid hit. Cut on both sides:
+  **rear sides** with the louvre field flattened and replaced, 4 windows per wall (1365 → 929 mm², 1.7 g per wall);
+  **front sides** below the RoboCore badge, with the hole band kept, 4 windows per wall (0.9 g); **nose pocket walls**
+  2 windows with a diagonal strut (4.5 mm walls, 2.5 g each). Not touched: the motor inner walls (2 mm, hook tabs, wheel
+  loads), the rear wall (chevrons, logo, battery opening), the wheel-section skins (hubs, fenders, Fred's skin cut).
+- Together 11.7 cm³ of solid material, 195.0 → 183.3 cm³ (−6 %), chassis mass estimate 130.6 → 124.7 g; interference, overhang, balance and line-sensor checks unchanged. Polygons: `topo/chassis_deck_result.json`,
+  `topo/chassis_walls_result.json`; pictures `topo/chassis_deck_proposal.png`, `chassis_walls_proposal.png`,
+  `renders/rev6_topo/chassis_*.png`. To redo: re-raster the body, rerun the two scripts, cut with `scratchpad/b_chassis_cuts.py`.
+
 ## Fasteners, rev 6 (Task A, 2026-10-14): no heat-set inserts
 Community feedback (EO, alexchunlin on the Every Flavor Robotics Discord): heat-set inserts are too fiddly for a school.
 Rev 5 had 10 per robot. Rev 6 replaces every one of them, chosen per location:
@@ -363,7 +386,7 @@ There were no clashes in three poses: floor with the jaws closed, carry (+30°, 
 ## Printed parts (masses from the shell/infill model in checks.py)
 | Part | Qty | Material / colour (A) | Print orientation (as exported) | Mass |
 |---|---|---|---|---|
-| Chassis | 1 | PETG yellow (construction) or teal | **deck (top) down** | 133 g |
+| Chassis | 1 | PETG yellow (construction) or teal | **deck (top) down** | 125 g (131 g before the topology windows) |
 | Wheel | 2 | PETG dark teal | flat inner face down | 7.9 g each |
 | Tyre | 2 | TPU 95A black | flat | 4.6 g each |
 | Sonar bracket (pod) | 1 | PETG yellow | plate top face down (pod up) | 11.1 g |
