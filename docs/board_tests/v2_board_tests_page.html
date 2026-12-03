@@ -1,0 +1,491 @@
+<title>V2 Board Tests</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a bring-up traveller card. Solder-mask band on top, a result strip per board, then one section per kit of equipment; each test row carries one result cell per board. */
+:root {
+  --bg: #f3f5f1;
+  --panel: #ffffff;
+  --ink: #18201b;
+  --muted: #56635b;
+  --line: #d5dcd6;
+  --band: #174d36;
+  --band-ink: #eef4ec;
+  --band-muted: #a9c4b4;
+  --gold: #8f6a14;
+  --pass: #1b6e3f; --pass-bg: #dcf0e2;
+  --fail: #ad261d; --fail-bg: #f9e1de;
+  --skip: #4b5763; --skip-bg: #e3e8ec;
+  --focus: #2266cc;
+  --f-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111613; --panel: #19201c; --ink: #e4ebe6; --muted: #98a59d; --line: #2b352f;
+    --band: #1d5c41; --band-ink: #eef4ec; --band-muted: #9fc1ad; --gold: #d3aa4a;
+    --pass: #6fd29a; --pass-bg: #163424; --fail: #f2948b; --fail-bg: #3b1d1a; --skip: #b1bcc6; --skip-bg: #252c32;
+    --focus: #7fb0ff;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111613; --panel: #19201c; --ink: #e4ebe6; --muted: #98a59d; --line: #2b352f;
+  --band: #1d5c41; --band-ink: #eef4ec; --band-muted: #9fc1ad; --gold: #d3aa4a;
+  --pass: #6fd29a; --pass-bg: #163424; --fail: #f2948b; --fail-bg: #3b1d1a; --skip: #b1bcc6; --skip-bg: #252c32;
+  --focus: #7fb0ff;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+code, .mono { font-family: var(--f-mono); font-size: 0.86em; }
+code { background: var(--bg); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* header band, like the board's own silkscreen */
+.band { background: var(--band); color: var(--band-ink); }
+.band .wrap { padding-block: 28px 24px; display: grid; gap: 14px; }
+.silk { font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--band-muted); }
+h1 { font-family: var(--f-display); font-weight: 800; font-size: clamp(28px, 5vw, 40px); line-height: 1.05; margin: 0; text-wrap: balance; }
+.lede { margin: 0; max-width: 64ch; color: var(--band-ink); opacity: 0.92; }
+.boards { display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; }
+.boards b { font-family: var(--f-mono); font-weight: 600; }
+.boards span { color: var(--band-muted); }
+
+main .wrap { padding-block: 22px 56px; display: grid; gap: 22px; }
+
+.banner { border: 1px solid var(--line); border-left: 4px solid var(--gold); background: var(--panel); padding: 10px 14px; border-radius: 6px; }
+
+/* summary */
+.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+.sum { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 10px; }
+.sum-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.sum-head h2 { margin: 0; font-family: var(--f-display); font-size: 18px; }
+.sum-head .mono { color: var(--muted); }
+.bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--bg); border: 1px solid var(--line); }
+.bar i { display: block; height: 100%; }
+.bar .p { background: var(--pass); } .bar .f { background: var(--fail); } .bar .s { background: var(--skip); opacity: 0.6; }
+.counts { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.counts b { color: var(--ink); }
+
+/* tools row */
+.tools { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 12px; }
+.box { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+.box h2 { margin: 0; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+.cmd { display: flex; gap: 8px; align-items: stretch; min-width: 0; }
+.cmd pre { margin: 0; flex: 1; min-width: 0; overflow-x: auto; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-family: var(--f-mono); font-size: 12.5px; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.btn { border: 1px solid var(--line); background: var(--panel); border-radius: 6px; padding: 6px 12px; font-size: 13px; font-weight: 700; }
+.btn:hover { border-color: var(--muted); }
+.have { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.have label { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.small { font-size: 13px; color: var(--muted); margin: 0; }
+
+/* sections */
+.group { display: grid; gap: 10px; }
+.group-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+.group-head h2 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: 22px; display: flex; gap: 10px; align-items: baseline; }
+.group-head h2 .letter { font-family: var(--f-mono); font-size: 14px; color: var(--gold); }
+.group-head .prog { font-family: var(--f-mono); font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.needs { margin: 0; font-size: 14px; }
+.needs b { color: var(--gold); }
+.gnote { margin: 0; font-size: 14px; color: var(--muted); max-width: 80ch; }
+.hidden-note { background: var(--panel); border: 1px dashed var(--line); border-radius: 6px; padding: 8px 12px; font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; }
+
+.test { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px 18px; align-items: start; }
+.test-main { min-width: 0; display: grid; gap: 4px; }
+.test-head { display: flex; gap: 10px; align-items: baseline; }
+.tid { font-family: var(--f-mono); font-size: 12px; font-weight: 600; color: var(--gold); min-width: 2.6em; }
+.test h3 { margin: 0; font-size: 16px; font-weight: 700; }
+.test p { margin: 0; }
+.how { color: var(--ink); }
+.expect { color: var(--muted); font-size: 14px; }
+.expect .lbl { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 700; color: var(--ink); margin-right: 4px; }
+
+.cells { display: grid; grid-template-columns: repeat(2, 232px); gap: 10px; }
+.cell { display: grid; gap: 6px; border-left: 3px solid var(--line); padding-left: 10px; }
+.cell[data-s="pass"] { border-left-color: var(--pass); }
+.cell[data-s="fail"] { border-left-color: var(--fail); }
+.cell[data-s="skip"] { border-left-color: var(--skip); }
+.cell-label { font-family: var(--f-mono); font-size: 12px; font-weight: 600; color: var(--muted); }
+.seg { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { flex: 1; border: 0; background: transparent; padding: 5px 4px; font-size: 13px; font-weight: 700; color: var(--muted); }
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button:hover:not(:disabled) { color: var(--ink); background: var(--bg); }
+.seg button[aria-pressed="true"][data-s="pass"] { background: var(--pass-bg); color: var(--pass); }
+.seg button[aria-pressed="true"][data-s="fail"] { background: var(--fail-bg); color: var(--fail); }
+.seg button[aria-pressed="true"][data-s="skip"] { background: var(--skip-bg); color: var(--skip); }
+.seg button:disabled { cursor: default; }
+.note { width: 100%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 6px; padding: 5px 8px; font: inherit; font-size: 13px; }
+.note:disabled { opacity: 0.7; }
+
+@media (max-width: 820px) {
+  .test { grid-template-columns: minmax(0, 1fr); }
+  .cells { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tools { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+  .cells { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .seg button, .cell { transition: background-color 120ms, color 120ms, border-color 120ms; }
+}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <div class="silk">RoboCore V2 controller · PCBWay YU1827457 · arrived 6 Nov 2026</div>
+    <h1>V2 board tests</h1>
+    <p class="lede">Every test for the two prototype boards, grouped by what you need to do it. Start at the top and skip any section you don't have the equipment for yet. Mark each board Pass, Fail or Can't yet, and add the reading or what you saw.</p>
+    <div class="boards" id="boards">
+      <div><b>V2-01</b> <span id="mac-v2-01">the board tested on 6 Nov</span></div>
+      <div><b>V2-02</b> <span id="mac-v2-02">not checked yet</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="banner" id="banner" hidden></div>
+
+    <section class="summary" id="summary" aria-label="Progress per board"></section>
+
+    <section class="tools">
+      <div class="box">
+        <h2>Talking to the board</h2>
+        <p class="small">Commands in <code>this style</code> are typed into the test program's serial monitor. Open it in Terminal with the board on USB:</p>
+        <div class="cmd">
+          <pre id="monitor-cmd">arduino-cli monitor -p /dev/cu.usbmodem101 -c baudrate=115200</pre>
+          <button class="btn" id="copy-btn" type="button">Copy</button>
+        </div>
+        <p class="small">If the port name differs, run <code>ls /dev/cu.usbmodem*</code>. Press Ctrl-C to leave the monitor.</p>
+      </div>
+      <div class="box">
+        <h2>What I have</h2>
+        <p class="small">Untick what you don't have yet; those sections fold away.</p>
+        <div class="have" id="have"></div>
+      </div>
+    </section>
+
+    <div id="groups"></div>
+  </div>
+</main>
+
+<script>
+const BOARDS = [{ id: "v2-01", label: "V2-01" }, { id: "v2-02", label: "V2-02" }];
+
+const GROUPS = [
+  { id: "A", name: "Look before power", needs: "your eyes and a phone camera", kit: null },
+  { id: "B", name: "USB power", needs: "the Mac and a USB-C data cable", kit: null,
+    note: "Nothing plugged into the headers. Open the serial monitor (above) for the typed commands." },
+  { id: "C", name: "Battery", needs: "a charged 1S Li-ion cell with an XT30 plug", kit: "battery",
+    note: "Plug and unplug the battery only with the switch OFF. No inline fuse yet? Pass A3, B3 and B4 first, then for the first connection keep a hand on the plug and pull it if anything warms up." },
+  { id: "D", name: "Motors, servos and sensors", needs: "the battery, plus the motors, servos and sensors", kit: "parts",
+    note: "Battery fitted and USB plugged in for the commands. Plug each part in with the switch OFF, one at a time. Wheels off the table." },
+  { id: "E", name: "Multimeter readings", needs: "a multimeter (UniPod may lend one)", kit: "meter" },
+  { id: "F", name: "Bench power supply", needs: "a bench supply with a current limit, and an XT30 lead", kit: "bench",
+    note: "Gives the most protection while testing. Never set more than 4.2 V. With USB also plugged in, the board's charger pushes current into the supply, so set it to 4.2 V first (the charger's full voltage)." },
+];
+
+const KITS = [
+  { id: "battery", label: "Battery" },
+  { id: "parts", label: "Motors, servos, sensors" },
+  { id: "meter", label: "Multimeter" },
+  { id: "bench", label: "Bench power supply" },
+];
+
+// how: trusted HTML written here; expect: plain text
+const TESTS = [
+  ["A1", "A", "Label and photograph", "Write V2-01 on the board you've already tested (MAC ending 25:c4) and V2-02 on the other. Photograph both sides of each.", "Four clear photos saved."],
+  ["A2", "A", "Check the solder", "Zoom in with the phone camera on the small chips, the USB-C pins and the motor driver.", "No solder joining neighbouring pins; nothing missing, tilted or standing on end."],
+  ["A3", "A", "Check the battery switches", "Look closely at the three square black chips marked 7655 beside the battery plug.", "No solder bridges. Nothing protects the battery from a short here, so check before the first battery."],
+
+  ["B1", "B", "Blue USB light", "Switch OFF, plug USB into the Mac.", "Blue LED on. Red CHG and green FULL may stay off or flicker without a battery; that's normal."],
+  ["B2", "B", "Green 3.3 V light", "Slide the switch ON.", "Green LED on."],
+  ["B3", "B", "Red motor-power light", "Switch ON, still on USB only.", "Red MOT LED on: the 5.5 V motor supply starts. If it stays off, note it and look again on the battery."],
+  ["B4", "B", "Nothing gets hot", "After two minutes switched on, touch the chips near the USB-C and the battery plug with a fingertip.", "Cool or barely warm. Too hot to keep a finger on: unplug and note where."],
+  ["B5", "B", "The Mac sees the ESP32", "Claude reads the chip over USB, or a <code>/dev/cu.usbmodem…</code> port appears.", "ESP32-S3 found."],
+  ["B6", "B", "Chip and memory", "Claude runs the chip check (esptool).", "ESP32-S3, 8 MB flash, 2 MB PSRAM."],
+  ["B7", "B", "Self-test", "Upload the test program. It runs at start-up, or type <code>test</code>.", "9 passed, 0 failed."],
+  ["B8", "B", "RGB light colours", "Type <code>rgb</code>.", "Red, green, blue, white, then off, one second each."],
+  ["B9", "B", "Buzzer", "Type <code>buzz</code>.", "Three tones, then a rising sweep. Note which part was loudest."],
+  ["B10", "B", "USER and BOOT buttons", "Type <code>buttons</code>, then press each a few times.", "Both report PASS; the RGB light turns green for USER and blue for BOOT."],
+  ["B11", "B", "RESET button", "Press RESET.", "The board restarts: the RGB colour cycle and two beeps."],
+  ["B12", "B", "Motion sensor follows tilt", "Type <code>imu</code>, then stand the board on one edge, then another.", "Flat: Z about 1 g. On an edge: X or Y about ±1 g. The total stays near 1 g."],
+  ["B13", "B", "Power switch", "With USB plugged in, slide the switch OFF, then ON.", "OFF: green light off and the Mac loses the board. ON: it comes back with two beeps."],
+
+  ["C1", "C", "Connect the battery", "Switch OFF, USB unplugged, plug in the battery. Wait one minute.", "No lights, nothing warm."],
+  ["C2", "C", "Run on the battery", "Slide the switch ON.", "Green and red lights on, the RGB colour cycle and two beeps."],
+  ["C3", "C", "Battery reading", "Plug USB in as well, then type <code>bat</code>.", "3.0–4.2 V, in line with how charged the cell is."],
+  ["C4", "C", "Charging", "Battery and USB both plugged in.", "Red CHG light on while charging; green FULL when done (can take hours)."],
+  ["C5", "C", "USB out, keeps running", "Switch ON with the battery fitted, then unplug USB.", "No beeps: the board moved to the battery without restarting. Beeps mean it restarted."],
+  ["C6", "C", "Switch off on battery", "USB unplugged, slide the switch OFF.", "Every light off."],
+  ["C7", "C", "Half an hour on the battery", "Leave it switched on for 30 minutes with nothing plugged in.", "Nothing warm, and it's still running."],
+
+  ["D1", "D", "Motor 1 (J301)", "Plug a motor into J301, then type <code>motor 1</code>.", "Turns one way, then the other. The encoder counts change sign. No \"nFAULT went LOW\"."],
+  ["D2", "D", "Motor 2 (J302)", "Plug a motor into J302, then type <code>motor 2</code>.", "Turns one way, then the other. The encoder counts change sign. No \"nFAULT went LOW\"."],
+  ["D3", "D", "Encoders by hand", "Both motors in. Type <code>enc</code> and turn each wheel by hand.", "Each wheel's count goes up one way and down the other."],
+  ["D4", "D", "Servo 1 (J401)", "Brown wire to GND. Type <code>servo 1</code>.", "Centre, one side, the other side, centre."],
+  ["D5", "D", "Servo 2 (J402)", "Brown wire to GND. Type <code>servo 2</code>.", "Centre, one side, the other side, centre."],
+  ["D6", "D", "Servo 3 (J407)", "Brown wire to GND. Type <code>servo 3</code>.", "Centre, one side, the other side, centre."],
+  ["D7", "D", "Servo 4 (J408)", "Brown wire to GND. Type <code>servo 4</code>.", "Centre, one side, the other side, centre."],
+  ["D8", "D", "All four servos together", "All four plugged in. Type <code>servo all</code>.", "All move together, with no beeps. Beeps mean the board restarted under the load."],
+  ["D9", "D", "Ultrasonic sensor (J403)", "Wire 3V3, TRIG, ECHO and GND to match the silkscreen, and check twice before switching on. Type <code>us</code> facing a wall 20 cm away, then 50 cm.", "About 20 cm, then about 50 cm. Always \"no echo\": a 5 V-only HC-SR04 may not run at 3.3 V; try an HC-SR04P."],
+  ["D10", "D", "Line sensor (J404)", "First check the module's pins match J404: 3V3, GND, L, C, R. Then type <code>line</code> and slide white paper, then black tape, under it.", "L, C and R each change a lot between white and black."],
+  ["D11", "D", "Qwiic device (J201)", "If you have a Qwiic board, plug it in and type <code>scan</code>.", "Its address appears beside 0x6A (the IMU)."],
+  ["D12", "D", "Wrong plug in a motor socket", "Board unpowered: try a Qwiic (4-pin) plug in a motor (6-pin) socket. Don't force it hard.", "Note whether it goes in. If it does, that's errata E-013."],
+
+  ["E0", "E", "Short check (unpowered)", "Meter on Ω, nothing connected, switch ON. Black probe on the ultrasonic GND pin; red on its 3V3 pin, then servo 1's middle pin (5.5 V), then expansion B pin 13. Last, black on the XT30 − side and red on +.", "Every reading above about 100 Ω (it may climb slowly). Below 10 Ω is a short: don't power that board."],
+  ["E1", "E", "3.3 V rail", "Switch ON. Black probe on the ultrasonic header's GND pin, red on its 3V3 pin.", "3.25–3.40 V."],
+  ["E2", "E", "5.5 V motor rail", "On the battery or bench supply. Black probe on the ultrasonic GND pin, red on servo 1's middle pin.", "5.4–5.6 V."],
+  ["E3", "E", "System power", "On USB: expansion B pin 13 to pin 14.", "4.6–5.1 V."],
+  ["E4", "E", "Battery reading is right", "Meter across the battery plug; compare with <code>bat</code>.", "Within 0.1 V."],
+
+  ["F1", "F", "Current draw", "3.7 V with a 1 A limit into the XT30. Switch OFF, then ON.", "OFF: about 0.00 A. ON: about 50–150 mA."],
+  ["F2", "F", "Low and full cell", "Turn the supply down to 3.0 V, then up to 4.2 V.", "The lights stay on and the program keeps running."],
+  ["F3", "F", "Sensors on their own", "Power each sensor alone at 3.3 V: 50 mA limit for the ultrasonic, 100 mA for the line sensor.", "A few mA, steady, and nothing warm. (Powered from the board's 3.3 V, the Echo signal can't go above 3.3 V, so no level check is needed.)"],
+  ["F4", "F", "Servo plug turned round", "One servo, plug turned round, on 5.5 V limited to 0.5 A.", "Nothing heats, and the servo works again the right way round."],
+].map(([id, group, title, how, expect]) => ({ id, group, title, how, expect }));
+
+const STATUS = [["pass", "Pass"], ["fail", "Fail"], ["skip", "Can't yet"]];
+const results = {};          // "B8--v2-01" -> { status, note }
+let db = null;
+let writable = true;
+const writeChain = {};
+
+// ---------------------------------------------------------------- per-viewer kit choice
+
+function loadKits() {
+  try { return JSON.parse(localStorage.getItem("v2tests.kits") || "null") || {}; } catch { return {}; }
+}
+function saveKits(k) {
+  try { localStorage.setItem("v2tests.kits", JSON.stringify(k)); } catch {}
+}
+const kits = Object.assign({ battery: true, parts: true, meter: true, bench: true }, loadKits());
+
+// ---------------------------------------------------------------- build
+
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v;
+    else if (k === "html") n.innerHTML = v;
+    else if (k === "text") n.textContent = v;
+    else n.setAttribute(k, v);
+  }
+  for (const c of kids) if (c) n.append(c);
+  return n;
+}
+
+function buildHave() {
+  const box = document.getElementById("have");
+  for (const k of KITS) {
+    const cb = el("input", { type: "checkbox", id: "kit-" + k.id });
+    cb.checked = !!kits[k.id];
+    cb.addEventListener("change", () => { kits[k.id] = cb.checked; saveKits(kits); applyKits(); });
+    box.append(el("label", { for: "kit-" + k.id }, cb, document.createTextNode(k.label)));
+  }
+}
+
+function buildGroups() {
+  const root = document.getElementById("groups");
+  root.style.display = "grid";
+  root.style.gap = "28px";
+  for (const g of GROUPS) {
+    const tests = TESTS.filter(t => t.group === g.id);
+    const sec = el("section", { class: "group", id: "group-" + g.id, "aria-labelledby": "gh-" + g.id });
+    const head = el("div", { class: "group-head" },
+      el("h2", { id: "gh-" + g.id }, el("span", { class: "letter", text: g.id }), document.createTextNode(g.name)),
+      el("span", { class: "prog", id: "prog-" + g.id }));
+    sec.append(head, el("p", { class: "needs", html: "Needs <b>" + g.needs + "</b>" }));
+    if (g.note) sec.append(el("p", { class: "gnote", text: g.note }));
+
+    const hiddenNote = el("div", { class: "hidden-note", id: "hidden-" + g.id, hidden: "" },
+      el("span", { text: `Folded away: ${tests.length} tests that need ${g.needs}.` }));
+    const showBtn = el("button", { class: "btn", type: "button", text: "Show them" });
+    showBtn.addEventListener("click", () => { kits[g.kit] = true; saveKits(kits); document.getElementById("kit-" + g.kit).checked = true; applyKits(); });
+    hiddenNote.append(showBtn);
+    sec.append(hiddenNote);
+
+    const list = el("div", { id: "list-" + g.id, style: "display:grid;gap:8px" });
+    for (const t of tests) list.append(buildTest(t));
+    sec.append(list);
+    root.append(sec);
+  }
+}
+
+function buildTest(t) {
+  const main = el("div", { class: "test-main" },
+    el("div", { class: "test-head" }, el("span", { class: "tid", text: t.id }), el("h3", { text: t.title })),
+    el("p", { class: "how", html: t.how }),
+    el("p", { class: "expect" }, el("span", { class: "lbl", text: "Expect" }), document.createTextNode(t.expect)));
+  const cells = el("div", { class: "cells" });
+  for (const b of BOARDS) {
+    const key = t.id + "--" + b.id;
+    const seg = el("div", { class: "seg", role: "group", "aria-label": `${t.id} ${b.label} result` });
+    for (const [s, label] of STATUS) {
+      const btn = el("button", { type: "button", "data-s": s, "aria-pressed": "false", text: label });
+      btn.addEventListener("click", () => setStatus(key, s));
+      seg.append(btn);
+    }
+    const note = el("input", { class: "note", id: "note-" + key, type: "text", maxlength: "240",
+      placeholder: "Reading or what you saw", "aria-label": `${t.id} ${b.label} note` });
+    note.addEventListener("change", () => setNote(key, note.value.trim()));
+    cells.append(el("div", { class: "cell", id: "cell-" + key, "data-s": "" }, el("div", { class: "cell-label", text: b.label }), seg, note));
+  }
+  return el("article", { class: "test", id: "t-" + t.id }, main, cells);
+}
+
+// ---------------------------------------------------------------- render
+
+function renderCell(key) {
+  const cell = document.getElementById("cell-" + key);
+  if (!cell) return;
+  const r = results[key] || {};
+  cell.dataset.s = r.status || "";
+  for (const btn of cell.querySelectorAll("button")) {
+    btn.setAttribute("aria-pressed", String(btn.dataset.s === r.status));
+    btn.disabled = !writable;
+  }
+  const note = cell.querySelector(".note");
+  if (document.activeElement !== note) note.value = r.note || "";
+  note.disabled = !writable;
+}
+
+function renderAll() {
+  for (const t of TESTS) for (const b of BOARDS) renderCell(t.id + "--" + b.id);
+  renderSummary();
+}
+
+function tally(board, tests) {
+  const c = { pass: 0, fail: 0, skip: 0 };
+  for (const t of tests) { const s = (results[t.id + "--" + board] || {}).status; if (c[s] !== undefined) c[s]++; }
+  c.todo = tests.length - c.pass - c.fail - c.skip;
+  return c;
+}
+
+function renderSummary() {
+  const box = document.getElementById("summary");
+  box.replaceChildren();
+  const n = TESTS.length;
+  for (const b of BOARDS) {
+    const c = tally(b.id, TESTS);
+    const bar = el("div", { class: "bar", role: "img", "aria-label": `${c.pass} passed, ${c.fail} failed, ${c.skip} can't yet, ${c.todo} to do` });
+    for (const [cls, v] of [["p", c.pass], ["f", c.fail], ["s", c.skip]]) if (v) bar.append(el("i", { class: cls, style: `width:${(100 * v / n).toFixed(2)}%` }));
+    box.append(el("div", { class: "sum" },
+      el("div", { class: "sum-head" }, el("h2", { text: b.label }), el("span", { class: "mono", text: `${c.pass + c.fail} of ${n} done` })),
+      bar,
+      el("div", { class: "counts", html: `<span><b>${c.pass}</b> pass</span><span><b>${c.fail}</b> fail</span><span><b>${c.skip}</b> can't yet</span><span><b>${c.todo}</b> to do</span>` })));
+  }
+  for (const g of GROUPS) {
+    const tests = TESTS.filter(t => t.group === g.id);
+    document.getElementById("prog-" + g.id).textContent =
+      BOARDS.map(b => { const c = tally(b.id, tests); return `${b.label} ${c.pass + c.fail}/${tests.length}`; }).join(" · ");
+  }
+}
+
+function applyKits() {
+  for (const g of GROUPS) {
+    const show = !g.kit || kits[g.kit];
+    document.getElementById("list-" + g.id).hidden = !show;
+    document.getElementById("hidden-" + g.id).hidden = show;
+  }
+}
+
+function showBanner(text) {
+  const b = document.getElementById("banner");
+  b.textContent = text;
+  b.hidden = !text;
+}
+
+// ---------------------------------------------------------------- saving
+
+function setStatus(key, s) {
+  if (!writable) return;
+  const r = Object.assign({ status: "", note: "" }, results[key]);
+  r.status = r.status === s ? "" : s;   // a second click clears it
+  results[key] = r;
+  renderCell(key); renderSummary();
+  save(key);
+}
+
+function setNote(key, note) {
+  if (!writable) return;
+  const r = Object.assign({ status: "", note: "" }, results[key]);
+  if (r.note === note) return;
+  r.note = note;
+  results[key] = r;
+  save(key);
+}
+
+function save(key) {
+  if (!db) return;
+  const [test, board] = key.split("--");
+  const body = { test, board, status: results[key].status || "", note: results[key].note || "", updated: new Date().toISOString() };
+  writeChain[key] = (writeChain[key] || Promise.resolve())
+    .then(() => db.collection("results").doc(key).set(body))
+    .catch(e => {
+      if (e && e.code === "invalid_argument") { writable = false; renderAll(); showBanner("You can look at these results but not change them."); }
+      else if (e && e.code === "quota_exceeded") showBanner("The results store is full, so this change wasn't saved.");
+      else showBanner("That change didn't save. Check the connection and mark it again.");
+    });
+}
+
+// ---------------------------------------------------------------- start
+
+async function start() {
+  buildHave();
+  buildGroups();
+  applyKits();
+  renderAll();
+
+  document.getElementById("copy-btn").addEventListener("click", async () => {
+    const pre = document.getElementById("monitor-cmd");
+    const btn = document.getElementById("copy-btn");
+    try { await navigator.clipboard.writeText(pre.textContent); btn.textContent = "Copied"; }
+    catch { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); btn.textContent = "Selected"; }
+    setTimeout(() => (btn.textContent = "Copy"), 1600);
+  });
+
+  db = window.claude?.use ? await window.claude.use("db") : null;
+  if (!db) {
+    writable = false; renderAll();
+    showBanner("Results can't be saved in this view. Open the page signed in to claude.ai to record them.");
+    return;
+  }
+  const user = await window.claude.use("user");
+  const canWrite = user ? await user.can("data.write") : null;
+  if (canWrite === false) { writable = false; renderAll(); showBanner("You can look at these results but not change them."); }
+
+  let confirmed = false;
+  const timer = setTimeout(() => { if (!confirmed) showBanner("Saved results can't be reached yet. What you see may be out of date."); }, 10000);
+
+  db.collection("results").onSnapshot(snap => {
+    for (const ch of snap.docChanges()) {
+      const d = ch.doc.data() || {};
+      if (ch.type === "removed") delete results[ch.doc.id];
+      else results[ch.doc.id] = { status: d.status || "", note: d.note || "" };
+    }
+    if (!snap.metadata.fromCache && !confirmed) {
+      confirmed = true; clearTimeout(timer);
+      if (document.getElementById("banner").textContent.startsWith("Saved results")) showBanner("");
+    }
+    renderAll();
+  }, () => { clearTimeout(timer); showBanner("Saved results stopped updating. Reload the page to see the latest."); });
+
+  db.collection("boards").onSnapshot(snap => {
+    for (const d of snap.docs) {
+      const span = document.getElementById("mac-" + d.id);
+      const mac = (d.data() || {}).mac;
+      if (span && mac) span.textContent = "MAC " + mac;
+    }
+  }, () => {});
+}
+
+start();
+</script>
