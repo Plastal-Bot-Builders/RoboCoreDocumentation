@@ -46,6 +46,14 @@ Raster artwork lives in `assets/` and is served to the plugin by `test/server.py
 
 The front, side and top renders make up the **views strip**: the three views drawn at the same scale, with real dimensions (167 × 278 × 118 mm). On the pop-up stand it prints at actual size.
 
+### Topographic lines
+
+The contour lines on every piece trace the real Copperbelt, from Chingola to Ndola (75 km across). They come from 30 m satellite elevation data (Copernicus GLO-30), smoothed so the lines run long and calm. Every fifth line is a little bolder, as on a map.
+
+1. The elevation tiles are in `topo/dem/` (free from `copernicus-dem-30m.s3.amazonaws.com`).
+2. Make the lines: `uv run --no-project --python 3.12 --with numpy --with tifffile --with imagecodecs --with scikit-image --with scipy --with pillow --with svgelements python -I topo/copperbelt_contours.py topo/dem topo/samples copperbelt_flow`. `overview` maps the area, and `compare` sets samples beside each other. Places and settings are in `SAMPLES`.
+3. Copy the chosen SVG to `assets/contours_copperbelt.svg`, run `node figma-plugin/tools/gen_assets.js` and rebuild.
+
 ### Renders
 
 1. Export the robot from Fusion as STEP into `3d/`, then convert it to GLB: `uv run --offline --no-project --python 3.12 --with cadquery-ocp python -I step2glb.py in.step out.glb 0.03`. The box GLBs come from `RoboCore/mechanical/robot_v2/packaging/out/`.

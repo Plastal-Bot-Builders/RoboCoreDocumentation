@@ -23,7 +23,7 @@ function buildBrandKit(page) {
   const cover = frame({ name: 'Cover', w: 1920, h: 640, fill: 'yellow', radius: 24, clip: true, parent: root });
   contourLines(cover, 1920, 640, 'ochre', 0.3, 2);
   robocoreLogo({ w: 620, color: 'navy', parent: cover, x: 72, y: 72 });
-  taglineStack({ size: 96, parent: cover, x: 66, y: 300 });
+  taglineStack({ size: 96, lines: 3, parent: cover, x: 66, y: 300 });
   text('EVENT BRAND KIT · banners, pop-up stand, flyer, brochure', { kind: 'head', size: 22, ls: 6, color: 'navy', parent: cover, x: 72, y: 580 });
   const rp = frame({ name: 'Robot panel', w: 920, h: 560, fill: 'navy', radius: 28, clip: true, parent: cover, x: 960, y: 40 });
   fitImage(HERO, { maxW: 820, maxH: 520, parent: rp, x: 50, y: 20, center: true });
@@ -58,8 +58,8 @@ function buildBrandKit(page) {
   const ty = kitSection(root, 'Type', 'Barlow Condensed Bold, in capitals, for headlines (as on the box). Barlow for everything else. Both are free Google Fonts, so printers and volunteers can install them.');
   const tr = stack({ dir: 'H', gap: 48, parent: ty, name: 'Samples' });
   const t1 = stack({ gap: 8, w: 880, parent: tr });
-  stxt(t1, 'BUILD. CODE. CREATE.', { kind: 'display', size: 88, color: 'navy' });
-  stxt(t1, 'Barlow Condensed Bold · headlines · roll-up headline 120 mm or more, flyer 18 mm', { kind: 'body', size: 16, color: 'navy' });
+  stxt(t1, COPY.tagline.toUpperCase(), { kind: 'display', size: 88, lh: 0.92, color: 'navy' });
+  stxt(t1, 'Barlow Condensed Bold · headlines · roll-up headline 100 mm or more, flyer 14 mm or more', { kind: 'body', size: 16, color: 'navy' });
   const t2 = stack({ gap: 8, w: 880, parent: tr });
   stxt(t2, COPY.oneLiner, { kind: 'bodyS', size: 34, lh: 1.2, color: 'navy' });
   stxt(t2, COPY.what, { kind: 'body', size: 20, lh: 1.45, color: 'navy' });
@@ -75,7 +75,7 @@ function buildBrandKit(page) {
   qrTile({ size: 150, parent: e4, x: 318, y: 40 });
   text('QR: ' + COPY.web + '. Keep it 25 mm or larger in print, 150 mm on roll-ups.', { kind: 'body', size: 15, lh: 1.35, color: 'navy', w: 440, parent: e4, x: 32, y: 260 });
   // renders
-  const rn = kitSection(root, 'Renders', 'Orthographic studio renders of RoboCore V2 (Fusion v36) and its box, made in Blender (Cycles) with transparent backgrounds and a soft floor shadow, so they sit on yellow, navy or cream. Use the isometric view as the hero; front, side and top work as a technical strip with dimensions. Files: assets/renders/ (about 2,600 px on the long side).');
+  const rn = kitSection(root, 'Renders', 'Orthographic studio renders of the RoboCore robot (V3, Stage 18 V-wheel version, from Fusion) and its box, made in Blender (Cycles) with transparent backgrounds and a soft floor shadow, so they sit on yellow, navy or cream. Use the isometric view as the hero; front, side and top work as a technical strip with dimensions. Files: assets/renders/ (about 2,600 px on the long side).');
   const sets = [
     ['Robot', [['ISO · front left', HERO], ['ISO · front right', 'renders/robot_iso_fr.png'], ['ISO · rear right', 'renders/robot_iso_rr.png'], ['TOP', 'renders/robot_top.png']]],
     ['Robot', [['FRONT', 'renders/robot_front.png'], ['BACK', 'renders/robot_back.png'], ['LEFT', 'renders/robot_left.png'], ['RIGHT', 'renders/robot_right.png']]],
@@ -141,9 +141,9 @@ function buildBrandKit(page) {
     stxt(t, body, { kind: 'body', size: 17, lh: 1.4, color: 'navy' });
   }
   // messages
-  const ms = kitSection(root, 'Messages', 'Say it the same way everywhere. Honest framing: RoboCore is designed in Zambia (not “made in Zambia” yet), V2 is a prototype, and pilots come next.');
+  const ms = kitSection(root, 'Messages', 'Say it the same way everywhere. Honest framing: RoboCore is designed in Zambia (not “made in Zambia” yet), the robot is a prototype, and pilots come next.');
   const mrows = [
-    ['Tagline', 'BUILD. CODE. CREATE.'], ['One-liner', COPY.oneLiner], ['The idea', COPY.ideaHead + '  ' + COPY.problem + ' ' + COPY.answer],
+    ['Headline', COPY.tagline], ['Retired', 'Do not use “Build. Code. Create.” (retired on 25 November 2026: the XRP robot uses the same words).'], ['One-liner', COPY.oneLiner], ['The idea', COPY.ideaHead + '  ' + COPY.problem + ' ' + COPY.answer],
     ['Idea, short', COPY.ideaShort], ['How it teaches', COPY.struggle], ['Where it started', COPY.origin], ['What it is', COPY.what],
     ['Pillars', COPY.pillars.map(p => p[0] + ': ' + p[2]).join('  ')], ['At the stand', COPY.drive + '  ·  ' + COPY.stand],
     ['Impact', COPY.impact], ['Where we are', COPY.status], ['Support', COPY.support], ['Contact', COPY.web + '  ·  ' + COPY.linkedin],

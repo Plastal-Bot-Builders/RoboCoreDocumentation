@@ -17,7 +17,7 @@ OUT = ARGS[2] if len(ARGS) > 2 else '/tmp/rc_renders'
 PX = int(ARGS[3]) if len(ARGS) > 3 else 3000
 SAMPLES = int(ARGS[4]) if len(ARGS) > 4 else 192
 HERE = os.path.dirname(os.path.abspath(__file__))
-BOX = '/Users/fred/RoboCoreProjects/RoboCore/mechanical/robot_v2/packaging/out'
+BOX = os.environ.get('BOX_DIR', '/Users/fred/RoboCoreProjects/RoboCore/mechanical/robot_v2/packaging/out')   # V3 box: packaging/out_v3
 os.makedirs(OUT, exist_ok=True)
 
 # view = (camera azimuth from the subject's front, elevation). Front = -Y in Blender until checked (see FRONT_AZ).

@@ -32,14 +32,14 @@ function buildRollup(page, x, y) {
   const { f, X, Y, W } = A;
   contourLines(f, f.width, f.height, 'ochre', 0.28, mm(1.4));
   cx(robocoreLogo({ w: mm(640), color: 'navy', parent: f, y: Y(110) }), W);
-  const tg = taglineStack({ size: mm(150), parent: f, y: Y(335) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
+  const tg = taglineStack({ size: mm(110), lines: 4, parent: f, y: Y(335) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
   cx(text(COPY.oneLiner, { kind: 'bodyS', size: mm(34), lh: 1.15, color: 'navy', w: mm(760), align: 'CENTER', parent: f, y: Y(775) }), W);
   mustEnd(cx(text(COPY.ideaShort, { kind: 'bodyM', size: mm(25), lh: 1.3, color: 'navy', w: mm(740), align: 'CENTER', parent: f, y: Y(840), name: 'The idea' }), W), Y(965), 'Roll-up idea line');
   // robot on navy (the render's floor shadow is made for navy)
   const panel = frame({ name: 'Robot panel', w: mm(780), h: mm(600), fill: 'navy', radius: mm(46), clip: true, parent: f, x: X(35), y: Y(985) });
   contourLines(panel, panel.width, panel.height, 'cream', 0.08, mm(1.2));
   fitImage(HERO, { maxW: mm(720), maxH: mm(520), parent: panel, x: mm(30), y: mm(22), center: true });
-  text('RoboCore V2 · prototype', { kind: 'bodyS', size: mm(17), color: 'cream', colorOpacity: 0.8, parent: panel, x: mm(34), y: mm(548) });
+  text('RoboCore · prototype', { kind: 'bodyS', size: mm(17), color: 'cream', colorOpacity: 0.8, parent: panel, x: mm(34), y: mm(548) });
   COPY.features.forEach(([ic, label], i) => {
     const colX = X(35 + i * 260);
     const chip = iconChip(ic, { d: mm(78), fill: 'navy', color: 'yellow', parent: f, y: Y(1615) }); chip.x = colX + (mm(260) - chip.width) / 2;
@@ -64,7 +64,7 @@ function buildPopup(page, x, y) {
   contourLines(right, right.width, right.height, 'cream', 0.08, mm(1.8));
   // top zone (above the counter, 1,000 mm and up): logo, headline, robot
   robocoreLogo({ w: mm(900), color: 'navy', parent: f, x: X(300), y: Y(170) });
-  taglineStack({ size: mm(190), parent: f, x: X(292), y: Y(520) });
+  taglineStack({ size: mm(140), lines: 4, parent: f, x: X(292), y: Y(520) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(54), lh: 1.15, color: 'navy', w: mm(930), parent: f, x: X(300), y: Y(1080) });
   fitImage(HERO, { maxW: mm(1300), maxH: mm(860), parent: f, x: X(1400), y: Y(40), center: true });
   // the idea (text stays 300 mm in from the stand's ends: it wraps round them)
@@ -95,8 +95,7 @@ function buildBanner(page, x, y) {
   const { f, X, Y } = A;
   contourLines(f, f.width, f.height, 'cream', 0.08, mm(1.6));
   robocoreLogo({ w: mm(880), color: 'yellow', parent: f, x: X(95), y: Y(95) });
-  const t1 = text('BUILD. CODE.', { kind: 'display', size: mm(190), lh: 0.92, color: 'cream', parent: f, x: X(88), y: Y(420) });
-  text('CREATE.', { kind: 'display', size: mm(190), lh: 0.92, color: 'yellow', parent: f, x: X(88), y: Y(420) + t1.height });
+  taglineStack({ size: mm(132), lines: 3, colors: ['cream', 'cream', 'yellow'], parent: f, x: X(88), y: Y(420) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(44), color: 'cream', parent: f, x: X(95), y: Y(850) });
   fitImage(HERO, { maxW: mm(1100), maxH: mm(880), parent: f, x: X(1290), y: Y(60), center: true });
   qrTile({ size: mm(360), parent: f, x: X(2470), y: Y(110) });
@@ -113,7 +112,7 @@ function buildFlyer(page, x, y) {
   const { f, X, Y, W } = A;
   contourLines(f, f.width, f.height, 'ochre', 0.3, 0.6);
   cx(robocoreLogo({ w: mm(96), color: 'navy', parent: f, y: Y(12) }), W);
-  const tg = taglineStack({ size: mm(20), parent: f, y: Y(47) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
+  const tg = taglineStack({ size: mm(14.6), lines: 4, parent: f, y: Y(47) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
   cx(text(COPY.oneLiner, { kind: 'bodyS', size: mm(4.4), lh: 1.2, color: 'navy', w: mm(118), align: 'CENTER', parent: f, y: Y(112) }), W);
   const panel = frame({ name: 'Robot panel', w: f.width, h: f.height - Y(126), fill: 'navy', clip: true, parent: f, x: 0, y: Y(126) });
   contourLines(panel, panel.width, panel.height, 'cream', 0.08, 0.6);
@@ -187,7 +186,7 @@ function buildBrochure(page, x, y) {
   const fc = frame({ name: 'Front cover', w: mm(100) + mm(3), h: f.height, fill: 'yellow', clip: true, parent: f, x: X(197), y: 0 });
   contourLines(fc, fc.width, fc.height, 'ochre', 0.3, 0.6);
   robocoreLogo({ w: mm(80), color: 'navy', parent: f, x: X(207), y: Y(16) });
-  taglineStack({ size: mm(15.5), parent: f, x: X(206), y: Y(52) });
+  taglineStack({ size: mm(11.4), lines: 4, parent: f, x: X(206), y: Y(52) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(3.8), lh: 1.2, color: 'navy', w: mm(80), parent: f, x: X(207), y: Y(97) });
   const pn = frame({ name: 'Robot panel', w: mm(82), h: mm(70), fill: 'navy', radius: mm(5), clip: true, parent: f, x: X(206), y: Y(118) });
   fitImage(HERO, { maxW: mm(78), maxH: mm(64), parent: pn, x: mm(2), y: mm(3), center: true });

@@ -2,7 +2,7 @@
 // RoboCore event branding — base helpers.
 // Units: 1 px in this file = 1 pt (1/72 in), so a frame exported as PDF comes out
 // at its true print size. mm(x) converts millimetres to points.
-// Colours are the RoboCore V2 box: navy ink, RoboCore yellow, cream paper.
+// Colours are the RoboCore box: navy ink, RoboCore yellow, cream paper.
 // ============================================================================
 
 const MM = 72 / 25.4;

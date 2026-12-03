@@ -12,7 +12,7 @@ const IMG_SIZE = {"board_iso.png":[1764,1041],"chassis_iso.png":[1179,897],"hcsr
 // RoboCore event branding — base helpers.
 // Units: 1 px in this file = 1 pt (1/72 in), so a frame exported as PDF comes out
 // at its true print size. mm(x) converts millimetres to points.
-// Colours are the RoboCore V2 box: navy ink, RoboCore yellow, cream paper.
+// Colours are the RoboCore box: navy ink, RoboCore yellow, cream paper.
 // ============================================================================
 
 const MM = 72 / 25.4;
@@ -230,13 +230,17 @@ function contourLines(parent, w, h, color, opacity, weight) {
 // ---- copy (one place, so every piece says the same thing)
 // Framing: "designed in Zambia" (not made); the robot is a prototype, pilots come next.
 const COPY = {
-  tagline: ['BUILD.', 'CODE.', 'CREATE.'],
+  // Headline since 2026-11-25. "BUILD. CODE. CREATE." was retired: the XRP robot (SparkFun) uses the same words.
+  tagline: 'Robotics that Zambian classrooms can own.',
+  // the headline stacked: 3 lines on wide pieces (as on the social covers), 4 on tall narrow ones
+  taglineLines: { 3: ['ROBOTICS THAT', 'ZAMBIAN CLASSROOMS', 'CAN OWN.'], 4: ['ROBOTICS', 'THAT ZAMBIAN', 'CLASSROOMS', 'CAN OWN.'] },
   oneLiner: 'The robot kit and coding app for young makers.',
   designed: 'Designed in Zambia',
+  // pillar headings chosen by Fred 2026-11-25 (BUILD / CODE / CREATE spelled the retired line)
   pillars: [
-    ['BUILD', 'bot', 'Put together a real robot: motors, sensors, an arm and a smart controller.'],
-    ['CODE', 'blocks', 'Drag blocks or write Arduino C++ in the RoboCore IDE, right in your browser.'],
-    ['CREATE', 'zap', 'Make it drive, follow lines, dodge obstacles and play music.'],
+    ['ASSEMBLE', 'bot', 'Put together a real robot with your own hands: motors, sensors, a lift and a gripper.'],
+    ['PROGRAM', 'blocks', 'Snap blocks together in the RoboCore IDE, then see and write the real Arduino C++.'],
+    ['EXPLORE', 'zap', 'Drive, follow lines, sense walls and lift blocks. Four abilities, endless missions.'],
   ],
   features: [['bot', 'A real robot'], ['blocks', 'Blocks or C++'], ['globe', 'Designed in Zambia']],
   drive: 'COME AND DRIVE IT!',
@@ -263,7 +267,7 @@ const COPY = {
   ],
   make: [['activity', 'Line follower'], ['radio', 'Obstacle avoider'], ['lightbulb', 'Traffic light'], ['play', 'Music player'], ['bot', 'Pick-and-place arm'], ['sparkles', 'Your own idea']],
   impact: 'Our team has been part of initiatives that have reached more than 8,000 young people in Zambia.',
-  status: 'RoboCore V2 is our newest prototype. Pilots with schools and innovation hubs in Zambia come next.',
+  status: 'The RoboCore robot is our newest prototype. Pilots with schools and innovation hubs in Zambia come next.',
   support: 'Supported by Mukuba UniPod (UNDP) and the Copperbelt University.',
   about: 'Plastal-Bot Builders is a robotics education team from Zambia. We design hands-on kits and tools that help young people learn engineering by building real things.',
   // the idea behind RoboCore (facts as in the MIT Solve and timbuktoo applications; targets and plans stay future tense)
@@ -277,7 +281,7 @@ const COPY = {
   journey: [
     ['2021', 'Our first robot', 'Built from recycled plastic and parts from old DVD players and toy cars.'],
     ['2025', 'Version 1', 'A 3D-printed robot that balances itself on two wheels.'],
-    ['2026', 'RoboCore V2', 'Our own circuit board, and a classroom robot with a gripper arm.'],
+    ['2026', 'RoboCore V2 controller', 'Our own circuit board, and a classroom robot with a lift and a gripper.'],
     ['NEXT', 'Into classrooms', 'Test the prototype, then pilots with schools and innovation hubs.'],
   ],
   different: [
@@ -598,10 +602,10 @@ function timeline(steps, o) {
 // warn when a block runs past the line it must stay above (layout checks show up in the build report)
 function mustEnd(node, limit, what) { if (node.y + node.height > limit + 0.5) warn(what + ' runs ' + ((node.y + node.height - limit) / MM).toFixed(1) + ' mm too far'); }
 
-// the headline, one word per line
+// the headline, stacked in 3 or 4 lines (o.lines, default 3)
 function taglineStack(o) {
   const g = stack({ gap: 0, name: 'Tagline', parent: o.parent, x: o.x, y: o.y });
-  COPY.tagline.forEach((w, i) => text(w, { kind: 'display', size: o.size, lh: o.lh || 0.92, color: (o.colors || [])[i] || o.color || 'navy', parent: g }));
+  COPY.taglineLines[o.lines || 3].forEach((w, i) => text(w, { kind: 'display', size: o.size, lh: o.lh || 0.92, color: (o.colors || [])[i] || o.color || 'navy', parent: g }));
   return g;
 }
 // hidden guides: trim line and safe area (switch the layer on to check a layout)
@@ -616,7 +620,7 @@ function guides(art, o) {
 // ---- orthographic renders (Blender Cycles, 3d/render_views.py, Fusion v36): transparent PNGs with a soft floor shadow
 const HERO = 'renders/robot_iso_fl.png';
 const BOARD = 'renders/board_v2_iso.png';                   // KiCad 3D render of the V2 controller (kicad-cli pcb render)
-const ROBOT_MM = { w: 167, l: 278, h: 118 };                 // v36 bounding box, arm included
+const ROBOT_MM = { w: 154, l: 286, h: 111 };                 // V3 robot (Stage 18 V-wheel version), lift level, bounding box
 const RENDER_MARGIN = 1.08;                                    // renders frame the model's bounding box with 4 % each side
 const USED_IMAGES = ['robot_lineart.png', HERO, 'renders/robot_iso_fr.png', 'renders/robot_iso_rr.png', 'renders/robot_front.png', 'renders/robot_back.png',
   'renders/robot_left.png', 'renders/robot_right.png', 'renders/robot_top.png', 'renders/box_closed_iso_fl.png', 'renders/box_closed_iso_fr.png',
@@ -697,14 +701,14 @@ function buildRollup(page, x, y) {
   const { f, X, Y, W } = A;
   contourLines(f, f.width, f.height, 'ochre', 0.28, mm(1.4));
   cx(robocoreLogo({ w: mm(640), color: 'navy', parent: f, y: Y(110) }), W);
-  const tg = taglineStack({ size: mm(150), parent: f, y: Y(335) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
+  const tg = taglineStack({ size: mm(110), lines: 4, parent: f, y: Y(335) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
   cx(text(COPY.oneLiner, { kind: 'bodyS', size: mm(34), lh: 1.15, color: 'navy', w: mm(760), align: 'CENTER', parent: f, y: Y(775) }), W);
   mustEnd(cx(text(COPY.ideaShort, { kind: 'bodyM', size: mm(25), lh: 1.3, color: 'navy', w: mm(740), align: 'CENTER', parent: f, y: Y(840), name: 'The idea' }), W), Y(965), 'Roll-up idea line');
   // robot on navy (the render's floor shadow is made for navy)
   const panel = frame({ name: 'Robot panel', w: mm(780), h: mm(600), fill: 'navy', radius: mm(46), clip: true, parent: f, x: X(35), y: Y(985) });
   contourLines(panel, panel.width, panel.height, 'cream', 0.08, mm(1.2));
   fitImage(HERO, { maxW: mm(720), maxH: mm(520), parent: panel, x: mm(30), y: mm(22), center: true });
-  text('RoboCore V2 · prototype', { kind: 'bodyS', size: mm(17), color: 'cream', colorOpacity: 0.8, parent: panel, x: mm(34), y: mm(548) });
+  text('RoboCore · prototype', { kind: 'bodyS', size: mm(17), color: 'cream', colorOpacity: 0.8, parent: panel, x: mm(34), y: mm(548) });
   COPY.features.forEach(([ic, label], i) => {
     const colX = X(35 + i * 260);
     const chip = iconChip(ic, { d: mm(78), fill: 'navy', color: 'yellow', parent: f, y: Y(1615) }); chip.x = colX + (mm(260) - chip.width) / 2;
@@ -729,7 +733,7 @@ function buildPopup(page, x, y) {
   contourLines(right, right.width, right.height, 'cream', 0.08, mm(1.8));
   // top zone (above the counter, 1,000 mm and up): logo, headline, robot
   robocoreLogo({ w: mm(900), color: 'navy', parent: f, x: X(300), y: Y(170) });
-  taglineStack({ size: mm(190), parent: f, x: X(292), y: Y(520) });
+  taglineStack({ size: mm(140), lines: 4, parent: f, x: X(292), y: Y(520) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(54), lh: 1.15, color: 'navy', w: mm(930), parent: f, x: X(300), y: Y(1080) });
   fitImage(HERO, { maxW: mm(1300), maxH: mm(860), parent: f, x: X(1400), y: Y(40), center: true });
   // the idea (text stays 300 mm in from the stand's ends: it wraps round them)
@@ -760,8 +764,7 @@ function buildBanner(page, x, y) {
   const { f, X, Y } = A;
   contourLines(f, f.width, f.height, 'cream', 0.08, mm(1.6));
   robocoreLogo({ w: mm(880), color: 'yellow', parent: f, x: X(95), y: Y(95) });
-  const t1 = text('BUILD. CODE.', { kind: 'display', size: mm(190), lh: 0.92, color: 'cream', parent: f, x: X(88), y: Y(420) });
-  text('CREATE.', { kind: 'display', size: mm(190), lh: 0.92, color: 'yellow', parent: f, x: X(88), y: Y(420) + t1.height });
+  taglineStack({ size: mm(132), lines: 3, colors: ['cream', 'cream', 'yellow'], parent: f, x: X(88), y: Y(420) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(44), color: 'cream', parent: f, x: X(95), y: Y(850) });
   fitImage(HERO, { maxW: mm(1100), maxH: mm(880), parent: f, x: X(1290), y: Y(60), center: true });
   qrTile({ size: mm(360), parent: f, x: X(2470), y: Y(110) });
@@ -778,7 +781,7 @@ function buildFlyer(page, x, y) {
   const { f, X, Y, W } = A;
   contourLines(f, f.width, f.height, 'ochre', 0.3, 0.6);
   cx(robocoreLogo({ w: mm(96), color: 'navy', parent: f, y: Y(12) }), W);
-  const tg = taglineStack({ size: mm(20), parent: f, y: Y(47) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
+  const tg = taglineStack({ size: mm(14.6), lines: 4, parent: f, y: Y(47) }); tg.counterAxisAlignItems = 'CENTER'; cx(tg, W);
   cx(text(COPY.oneLiner, { kind: 'bodyS', size: mm(4.4), lh: 1.2, color: 'navy', w: mm(118), align: 'CENTER', parent: f, y: Y(112) }), W);
   const panel = frame({ name: 'Robot panel', w: f.width, h: f.height - Y(126), fill: 'navy', clip: true, parent: f, x: 0, y: Y(126) });
   contourLines(panel, panel.width, panel.height, 'cream', 0.08, 0.6);
@@ -852,7 +855,7 @@ function buildBrochure(page, x, y) {
   const fc = frame({ name: 'Front cover', w: mm(100) + mm(3), h: f.height, fill: 'yellow', clip: true, parent: f, x: X(197), y: 0 });
   contourLines(fc, fc.width, fc.height, 'ochre', 0.3, 0.6);
   robocoreLogo({ w: mm(80), color: 'navy', parent: f, x: X(207), y: Y(16) });
-  taglineStack({ size: mm(15.5), parent: f, x: X(206), y: Y(52) });
+  taglineStack({ size: mm(11.4), lines: 4, parent: f, x: X(206), y: Y(52) });
   text(COPY.oneLiner, { kind: 'bodyS', size: mm(3.8), lh: 1.2, color: 'navy', w: mm(80), parent: f, x: X(207), y: Y(97) });
   const pn = frame({ name: 'Robot panel', w: mm(82), h: mm(70), fill: 'navy', radius: mm(5), clip: true, parent: f, x: X(206), y: Y(118) });
   fitImage(HERO, { maxW: mm(78), maxH: mm(64), parent: pn, x: mm(2), y: mm(3), center: true });
@@ -934,7 +937,7 @@ function buildBrandKit(page) {
   const cover = frame({ name: 'Cover', w: 1920, h: 640, fill: 'yellow', radius: 24, clip: true, parent: root });
   contourLines(cover, 1920, 640, 'ochre', 0.3, 2);
   robocoreLogo({ w: 620, color: 'navy', parent: cover, x: 72, y: 72 });
-  taglineStack({ size: 96, parent: cover, x: 66, y: 300 });
+  taglineStack({ size: 96, lines: 3, parent: cover, x: 66, y: 300 });
   text('EVENT BRAND KIT · banners, pop-up stand, flyer, brochure', { kind: 'head', size: 22, ls: 6, color: 'navy', parent: cover, x: 72, y: 580 });
   const rp = frame({ name: 'Robot panel', w: 920, h: 560, fill: 'navy', radius: 28, clip: true, parent: cover, x: 960, y: 40 });
   fitImage(HERO, { maxW: 820, maxH: 520, parent: rp, x: 50, y: 20, center: true });
@@ -969,8 +972,8 @@ function buildBrandKit(page) {
   const ty = kitSection(root, 'Type', 'Barlow Condensed Bold, in capitals, for headlines (as on the box). Barlow for everything else. Both are free Google Fonts, so printers and volunteers can install them.');
   const tr = stack({ dir: 'H', gap: 48, parent: ty, name: 'Samples' });
   const t1 = stack({ gap: 8, w: 880, parent: tr });
-  stxt(t1, 'BUILD. CODE. CREATE.', { kind: 'display', size: 88, color: 'navy' });
-  stxt(t1, 'Barlow Condensed Bold · headlines · roll-up headline 120 mm or more, flyer 18 mm', { kind: 'body', size: 16, color: 'navy' });
+  stxt(t1, COPY.tagline.toUpperCase(), { kind: 'display', size: 88, lh: 0.92, color: 'navy' });
+  stxt(t1, 'Barlow Condensed Bold · headlines · roll-up headline 100 mm or more, flyer 14 mm or more', { kind: 'body', size: 16, color: 'navy' });
   const t2 = stack({ gap: 8, w: 880, parent: tr });
   stxt(t2, COPY.oneLiner, { kind: 'bodyS', size: 34, lh: 1.2, color: 'navy' });
   stxt(t2, COPY.what, { kind: 'body', size: 20, lh: 1.45, color: 'navy' });
@@ -986,7 +989,7 @@ function buildBrandKit(page) {
   qrTile({ size: 150, parent: e4, x: 318, y: 40 });
   text('QR: ' + COPY.web + '. Keep it 25 mm or larger in print, 150 mm on roll-ups.', { kind: 'body', size: 15, lh: 1.35, color: 'navy', w: 440, parent: e4, x: 32, y: 260 });
   // renders
-  const rn = kitSection(root, 'Renders', 'Orthographic studio renders of RoboCore V2 (Fusion v36) and its box, made in Blender (Cycles) with transparent backgrounds and a soft floor shadow, so they sit on yellow, navy or cream. Use the isometric view as the hero; front, side and top work as a technical strip with dimensions. Files: assets/renders/ (about 2,600 px on the long side).');
+  const rn = kitSection(root, 'Renders', 'Orthographic studio renders of the RoboCore robot (V3, Stage 18 V-wheel version, from Fusion) and its box, made in Blender (Cycles) with transparent backgrounds and a soft floor shadow, so they sit on yellow, navy or cream. Use the isometric view as the hero; front, side and top work as a technical strip with dimensions. Files: assets/renders/ (about 2,600 px on the long side).');
   const sets = [
     ['Robot', [['ISO · front left', HERO], ['ISO · front right', 'renders/robot_iso_fr.png'], ['ISO · rear right', 'renders/robot_iso_rr.png'], ['TOP', 'renders/robot_top.png']]],
     ['Robot', [['FRONT', 'renders/robot_front.png'], ['BACK', 'renders/robot_back.png'], ['LEFT', 'renders/robot_left.png'], ['RIGHT', 'renders/robot_right.png']]],
@@ -1052,9 +1055,9 @@ function buildBrandKit(page) {
     stxt(t, body, { kind: 'body', size: 17, lh: 1.4, color: 'navy' });
   }
   // messages
-  const ms = kitSection(root, 'Messages', 'Say it the same way everywhere. Honest framing: RoboCore is designed in Zambia (not “made in Zambia” yet), V2 is a prototype, and pilots come next.');
+  const ms = kitSection(root, 'Messages', 'Say it the same way everywhere. Honest framing: RoboCore is designed in Zambia (not “made in Zambia” yet), the robot is a prototype, and pilots come next.');
   const mrows = [
-    ['Tagline', 'BUILD. CODE. CREATE.'], ['One-liner', COPY.oneLiner], ['The idea', COPY.ideaHead + '  ' + COPY.problem + ' ' + COPY.answer],
+    ['Headline', COPY.tagline], ['Retired', 'Do not use “Build. Code. Create.” (retired on 25 November 2026: the XRP robot uses the same words).'], ['One-liner', COPY.oneLiner], ['The idea', COPY.ideaHead + '  ' + COPY.problem + ' ' + COPY.answer],
     ['Idea, short', COPY.ideaShort], ['How it teaches', COPY.struggle], ['Where it started', COPY.origin], ['What it is', COPY.what],
     ['Pillars', COPY.pillars.map(p => p[0] + ': ' + p[2]).join('  ')], ['At the stand', COPY.drive + '  ·  ' + COPY.stand],
     ['Impact', COPY.impact], ['Where we are', COPY.status], ['Support', COPY.support], ['Contact', COPY.web + '  ·  ' + COPY.linkedin],

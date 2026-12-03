@@ -6,13 +6,17 @@
 // ---- copy (one place, so every piece says the same thing)
 // Framing: "designed in Zambia" (not made); the robot is a prototype, pilots come next.
 const COPY = {
-  tagline: ['BUILD.', 'CODE.', 'CREATE.'],
+  // Headline since 2026-11-25. "BUILD. CODE. CREATE." was retired: the XRP robot (SparkFun) uses the same words.
+  tagline: 'Robotics that Zambian classrooms can own.',
+  // the headline stacked: 3 lines on wide pieces (as on the social covers), 4 on tall narrow ones
+  taglineLines: { 3: ['ROBOTICS THAT', 'ZAMBIAN CLASSROOMS', 'CAN OWN.'], 4: ['ROBOTICS', 'THAT ZAMBIAN', 'CLASSROOMS', 'CAN OWN.'] },
   oneLiner: 'The robot kit and coding app for young makers.',
   designed: 'Designed in Zambia',
+  // pillar headings chosen by Fred 2026-11-25 (BUILD / CODE / CREATE spelled the retired line)
   pillars: [
-    ['BUILD', 'bot', 'Put together a real robot: motors, sensors, an arm and a smart controller.'],
-    ['CODE', 'blocks', 'Drag blocks or write Arduino C++ in the RoboCore IDE, right in your browser.'],
-    ['CREATE', 'zap', 'Make it drive, follow lines, dodge obstacles and play music.'],
+    ['ASSEMBLE', 'bot', 'Put together a real robot with your own hands: motors, sensors, a lift and a gripper.'],
+    ['PROGRAM', 'blocks', 'Snap blocks together in the RoboCore IDE, then see and write the real Arduino C++.'],
+    ['EXPLORE', 'zap', 'Drive, follow lines, sense walls and lift blocks. Four abilities, endless missions.'],
   ],
   features: [['bot', 'A real robot'], ['blocks', 'Blocks or C++'], ['globe', 'Designed in Zambia']],
   drive: 'COME AND DRIVE IT!',
@@ -39,7 +43,7 @@ const COPY = {
   ],
   make: [['activity', 'Line follower'], ['radio', 'Obstacle avoider'], ['lightbulb', 'Traffic light'], ['play', 'Music player'], ['bot', 'Pick-and-place arm'], ['sparkles', 'Your own idea']],
   impact: 'Our team has been part of initiatives that have reached more than 8,000 young people in Zambia.',
-  status: 'RoboCore V2 is our newest prototype. Pilots with schools and innovation hubs in Zambia come next.',
+  status: 'The RoboCore robot is our newest prototype. Pilots with schools and innovation hubs in Zambia come next.',
   support: 'Supported by Mukuba UniPod (UNDP) and the Copperbelt University.',
   about: 'Plastal-Bot Builders is a robotics education team from Zambia. We design hands-on kits and tools that help young people learn engineering by building real things.',
   // the idea behind RoboCore (facts as in the MIT Solve and timbuktoo applications; targets and plans stay future tense)
@@ -53,7 +57,7 @@ const COPY = {
   journey: [
     ['2021', 'Our first robot', 'Built from recycled plastic and parts from old DVD players and toy cars.'],
     ['2025', 'Version 1', 'A 3D-printed robot that balances itself on two wheels.'],
-    ['2026', 'RoboCore V2', 'Our own circuit board, and a classroom robot with a gripper arm.'],
+    ['2026', 'RoboCore V2 controller', 'Our own circuit board, and a classroom robot with a lift and a gripper.'],
     ['NEXT', 'Into classrooms', 'Test the prototype, then pilots with schools and innovation hubs.'],
   ],
   different: [
@@ -374,10 +378,10 @@ function timeline(steps, o) {
 // warn when a block runs past the line it must stay above (layout checks show up in the build report)
 function mustEnd(node, limit, what) { if (node.y + node.height > limit + 0.5) warn(what + ' runs ' + ((node.y + node.height - limit) / MM).toFixed(1) + ' mm too far'); }
 
-// the headline, one word per line
+// the headline, stacked in 3 or 4 lines (o.lines, default 3)
 function taglineStack(o) {
   const g = stack({ gap: 0, name: 'Tagline', parent: o.parent, x: o.x, y: o.y });
-  COPY.tagline.forEach((w, i) => text(w, { kind: 'display', size: o.size, lh: o.lh || 0.92, color: (o.colors || [])[i] || o.color || 'navy', parent: g }));
+  COPY.taglineLines[o.lines || 3].forEach((w, i) => text(w, { kind: 'display', size: o.size, lh: o.lh || 0.92, color: (o.colors || [])[i] || o.color || 'navy', parent: g }));
   return g;
 }
 // hidden guides: trim line and safe area (switch the layer on to check a layout)
@@ -392,7 +396,7 @@ function guides(art, o) {
 // ---- orthographic renders (Blender Cycles, 3d/render_views.py, Fusion v36): transparent PNGs with a soft floor shadow
 const HERO = 'renders/robot_iso_fl.png';
 const BOARD = 'renders/board_v2_iso.png';                   // KiCad 3D render of the V2 controller (kicad-cli pcb render)
-const ROBOT_MM = { w: 167, l: 278, h: 118 };                 // v36 bounding box, arm included
+const ROBOT_MM = { w: 154, l: 286, h: 111 };                 // V3 robot (Stage 18 V-wheel version), lift level, bounding box
 const RENDER_MARGIN = 1.08;                                    // renders frame the model's bounding box with 4 % each side
 const USED_IMAGES = ['robot_lineart.png', HERO, 'renders/robot_iso_fr.png', 'renders/robot_iso_rr.png', 'renders/robot_front.png', 'renders/robot_back.png',
   'renders/robot_left.png', 'renders/robot_right.png', 'renders/robot_top.png', 'renders/box_closed_iso_fl.png', 'renders/box_closed_iso_fr.png',

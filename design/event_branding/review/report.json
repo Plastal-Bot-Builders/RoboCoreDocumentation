@@ -3,17 +3,17 @@
   "warnings": [],
   "counts": {
     "variables": 16,
-    "images": 15,
+    "images": 16,
     "artboards": 7
   },
   "timings": {
-    "kit": 5851,
-    "rollup": 6128,
-    "popup": 6440,
-    "banner": 6608,
-    "flyer": 7008,
-    "brochure": 7923,
-    "total": 18307
+    "kit": 7791,
+    "rollup": 8238,
+    "popup": 8845,
+    "banner": 9100,
+    "flyer": 9700,
+    "brochure": 10812,
+    "total": 23282
   },
   "fonts": {
     "display": {
