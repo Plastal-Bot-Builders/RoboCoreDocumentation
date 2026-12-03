@@ -1,0 +1,381 @@
+{
+ "printer": "Bambu Lab A1 mini (180 x 180), 0.4 nozzle",
+ "parts": [
+  {
+   "key": "body",
+   "label": "Body frame (RoboCore bays)",
+   "file": "stl/RoboCore_WheelLeg_r3_01_Body_frame_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "standing on its floor, open top up (as designed: walls upright, bays and the servo windows bridge)",
+   "support": "none",
+   "size_mm": [
+    105.0,
+    85.4,
+    65.0
+   ],
+   "volume_cm3": 100.93,
+   "solid_mass_g": 128.2,
+   "watertight": true
+  },
+  {
+   "key": "tail",
+   "label": "Tail skid",
+   "file": "stl/RoboCore_WheelLeg_r3_02_Tail_skid_FIXED_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "lying on its side (profile flat on the bed): load runs along the layers, window and tip print vertical",
+   "support": "none",
+   "size_mm": [
+    28.5,
+    21.8,
+    28.0
+   ],
+   "volume_cm3": 7.56,
+   "solid_mass_g": 9.6,
+   "watertight": true
+  },
+  {
+   "key": "deck",
+   "label": "Deck",
+   "file": "stl/RoboCore_WheelLeg_r3_03_Deck_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "flat, underside down",
+   "support": "none",
+   "size_mm": [
+    105.0,
+    70.5,
+    8.0
+   ],
+   "volume_cm3": 21.68,
+   "solid_mass_g": 27.5,
+   "watertight": true
+  },
+  {
+   "key": "tray",
+   "label": "Battery tray",
+   "file": "stl/RoboCore_WheelLeg_r3_04_Battery_tray_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "flat, underside down",
+   "support": "none",
+   "size_mm": [
+    90.4,
+    61.9,
+    8.0
+   ],
+   "volume_cm3": 16.8,
+   "solid_mass_g": 21.3,
+   "watertight": true
+  },
+  {
+   "key": "crank",
+   "label": "Crank with horn disc",
+   "file": "stl/RoboCore_WheelLeg_r3_07_Crank_PETG_x2.stl",
+   "qty": 2,
+   "material": "PETG",
+   "orientation": "flat, inner face (horn recess) down; the filleted outer face and the 4.6 mm standoff on top",
+   "support": "none",
+   "size_mm": [
+    60.6,
+    21.0,
+    7.5
+   ],
+   "volume_cm3": 3.96,
+   "solid_mass_g": 5.0,
+   "watertight": true
+  },
+  {
+   "key": "rocker",
+   "label": "Rocker",
+   "file": "stl/RoboCore_WheelLeg_r3_08_Rocker_PETG_x2.stl",
+   "qty": 2,
+   "material": "PETG",
+   "orientation": "flat, inner face down; the filleted outer face and the standoff on top",
+   "support": "none",
+   "size_mm": [
+    56.2,
+    12.0,
+    7.5
+   ],
+   "volume_cm3": 2.52,
+   "solid_mass_g": 3.2,
+   "watertight": true
+  },
+  {
+   "key": "leg_r",
+   "label": "Leg plate R (with motor box)",
+   "file": "stl/RoboCore_WheelLeg_r3_05_Leg_plate_R_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "flat on its inner face (knee bosses with the 1 mm bearing lips on the bed), motor box up",
+   "support": "none",
+   "size_mm": [
+    100.1,
+    52.2,
+    29.4
+   ],
+   "volume_cm3": 15.45,
+   "solid_mass_g": 19.6,
+   "watertight": true
+  },
+  {
+   "key": "leg_l",
+   "label": "Leg plate L (with motor box)",
+   "file": "stl/RoboCore_WheelLeg_r3_06_Leg_plate_L_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "orientation": "flat on its inner face (mirror of R)",
+   "support": "none",
+   "size_mm": [
+    100.1,
+    52.2,
+    29.4
+   ],
+   "volume_cm3": 15.45,
+   "solid_mass_g": 19.6,
+   "watertight": true
+  },
+  {
+   "key": "wheel",
+   "label": "Wheel 80",
+   "file": "stl/RoboCore_WheelLeg_r3_09_Wheel_80_PETG_x2.stl",
+   "qty": 2,
+   "material": "PETG",
+   "orientation": "outer face down (rim on the bed); the web and hub sit 1.1-2.2 mm up: support from the build plate",
+   "support": "build plate only (a 1.1-2.2 mm pad under the web and hub; pulls out from below)",
+   "size_mm": [
+    69.0,
+    69.0,
+    11.7
+   ],
+   "volume_cm3": 17.51,
+   "solid_mass_g": 22.2,
+   "watertight": true
+  },
+  {
+   "key": "tyre",
+   "label": "Tyre 80 treaded",
+   "file": "stl/RoboCore_WheelLeg_r3_10_Tyre_80_TPU_x2.stl",
+   "qty": 2,
+   "material": "TPU",
+   "orientation": "flat",
+   "support": "none",
+   "size_mm": [
+    80.0,
+    80.0,
+    8.5
+   ],
+   "volume_cm3": 14.6,
+   "solid_mass_g": 17.7,
+   "watertight": true
+  },
+  {
+   "key": "fit_bearing",
+   "file": "stl/RoboCore_WheelLeg_r3_00_Fit_test_683ZZ_pockets_6.9_7.0_7.1_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "size_mm": [
+    44.0,
+    14.0,
+    4.0
+   ],
+   "volume_cm3": 2.05,
+   "watertight": true
+  },
+  {
+   "key": "fit_insert",
+   "file": "stl/RoboCore_WheelLeg_r3_00_Fit_test_M3_insert_holes_3.9_4.0_4.1_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "size_mm": [
+    40.0,
+    12.0,
+    7.0
+   ],
+   "volume_cm3": 3.15,
+   "watertight": true
+  },
+  {
+   "key": "fit_hub",
+   "file": "stl/RoboCore_WheelLeg_r3_00_Fit_test_wheel_hub_D_bore_PETG_x1.stl",
+   "qty": 1,
+   "material": "PETG",
+   "size_mm": [
+    14.0,
+    14.0,
+    11.7
+   ],
+   "volume_cm3": 1.62,
+   "watertight": true
+  }
+ ],
+ "plates": [
+  {
+   "plate": "0",
+   "name": "Fit_test_print_first",
+   "file": "plates/Plate_0_Fit_test_print_first.3mf",
+   "material": "PETG",
+   "parts": [
+    "fit_bearing",
+    "fit_insert",
+    "fit_hub"
+   ],
+   "extent_mm": [
+    110.0,
+    14.0,
+    11.7
+   ],
+   "height_mm": 11.7,
+   "solid_mass_g": 8.7,
+   "sliced": "sliced/Plate_0_Fit_test_print_first_A1mini.gcode.3mf",
+   "print_time_min": 23,
+   "filament_g": 6.6,
+   "filament": "Generic PETG @BBL A1M",
+   "settings": {
+    "curr_bed_type": "Textured PEI Plate",
+    "sparse_infill_pattern": "gyroid",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "4",
+    "wall_loops": "3",
+    "sparse_infill_density": "30%",
+    "layer_height": "0.20 mm",
+    "nozzle": "0.4 mm"
+   }
+  },
+  {
+   "plate": "1",
+   "name": "Body",
+   "file": "plates/Plate_1_Body.3mf",
+   "material": "PETG",
+   "parts": [
+    "body",
+    "deck",
+    "tail"
+   ],
+   "extent_mm": [
+    139.5,
+    161.9,
+    65.0
+   ],
+   "height_mm": 65.0,
+   "solid_mass_g": 165.3,
+   "sliced": "sliced/Plate_1_Body_A1mini.gcode.3mf",
+   "print_time_min": 298,
+   "filament_g": 117.5,
+   "filament": "Generic PETG @BBL A1M",
+   "settings": {
+    "curr_bed_type": "Textured PEI Plate",
+    "sparse_infill_pattern": "gyroid",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "4",
+    "wall_loops": "3",
+    "sparse_infill_density": "20%",
+    "layer_height": "0.20 mm",
+    "nozzle": "0.4 mm"
+   }
+  },
+  {
+   "plate": "2",
+   "name": "Legs",
+   "file": "plates/Plate_2_Legs.3mf",
+   "material": "PETG",
+   "parts": [
+    "leg_r",
+    "leg_l",
+    "crank",
+    "crank",
+    "rocker",
+    "rocker"
+   ],
+   "extent_mm": [
+    158.3,
+    118.8,
+    29.4
+   ],
+   "height_mm": 29.4,
+   "solid_mass_g": 55.7,
+   "sliced": "sliced/Plate_2_Legs_A1mini.gcode.3mf",
+   "print_time_min": 141,
+   "filament_g": 47.9,
+   "filament": "Generic PETG @BBL A1M",
+   "settings": {
+    "curr_bed_type": "Textured PEI Plate",
+    "sparse_infill_pattern": "gyroid",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "4",
+    "wall_loops": "4",
+    "sparse_infill_density": "40%",
+    "layer_height": "0.20 mm",
+    "nozzle": "0.4 mm"
+   }
+  },
+  {
+   "plate": "3",
+   "name": "Wheels_and_tray_support_from_plate",
+   "file": "plates/Plate_3_Wheels_and_tray_support_from_plate.3mf",
+   "material": "PETG",
+   "parts": [
+    "wheel",
+    "wheel",
+    "tray"
+   ],
+   "extent_mm": [
+    165.4,
+    136.9,
+    11.7
+   ],
+   "height_mm": 11.7,
+   "solid_mass_g": 65.8,
+   "sliced": "sliced/Plate_3_Wheels_and_tray_support_from_plate_A1mini.gcode.3mf",
+   "print_time_min": 137,
+   "filament_g": 54.1,
+   "filament": "Generic PETG @BBL A1M",
+   "settings": {
+    "curr_bed_type": "Textured PEI Plate",
+    "sparse_infill_pattern": "gyroid",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "4",
+    "wall_loops": "4",
+    "sparse_infill_density": "30%",
+    "enable_support": "1",
+    "support_type": "normal(auto)",
+    "support_on_build_plate_only": "1",
+    "layer_height": "0.20 mm",
+    "nozzle": "0.4 mm"
+   }
+  },
+  {
+   "plate": "4",
+   "name": "Tyres_TPU",
+   "file": "plates/Plate_4_Tyres_TPU.3mf",
+   "material": "TPU",
+   "parts": [
+    "tyre",
+    "tyre"
+   ],
+   "extent_mm": [
+    165.9,
+    80.0,
+    8.5
+   ],
+   "height_mm": 8.5,
+   "solid_mass_g": 35.3,
+   "sliced": "sliced/Plate_4_Tyres_TPU_A1mini.gcode.3mf",
+   "print_time_min": 105,
+   "filament_g": 22.3,
+   "filament": "Generic TPU @BBL A1M",
+   "settings": {
+    "curr_bed_type": "Textured PEI Plate",
+    "sparse_infill_pattern": "gyroid",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "4",
+    "wall_loops": "3",
+    "sparse_infill_density": "20%",
+    "layer_height": "0.20 mm",
+    "nozzle": "0.4 mm"
+   }
+  }
+ ]
+}

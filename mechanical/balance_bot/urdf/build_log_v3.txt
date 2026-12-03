@@ -1,0 +1,64 @@
+link frames (CAD mm): {'base_link': [0.0, 0.0, 66.0], 'crank_r': [43.42, 9.0, 66.0], 'rocker_r': [44.58, 9.0, 44.0], 'shin_r': [51.38, -36.0, 66.0], 'wheel_r': [81.8, -6.0, -8.0], 'crank_l': [-43.42, 9.0, 66.0], 'rocker_l': [-44.58, 9.0, 44.0], 'shin_l': [-51.38, -36.0, 66.0], 'wheel_l': [-81.8, -6.0, -8.0]}
+base_link 200 bodies  m 0.3451 kg  com_u [-0.00066, 1e-05, 0.01435] m  principal [0.000274684, 0.000375755, 0.000392243]  valid True
+crank_r     7 bodies  m 0.0060 kg  com_u [-0.01818, -0.00134, 0.0] m  principal [1.1e-07, 1.98e-06, 2.028e-06]  valid True
+rocker_r    4 bodies  m 0.0034 kg  com_u [-0.02597, -0.00061, 0.0] m  principal [4.2e-08, 1.267e-06, 1.269e-06]  valid True
+shin_r     12 bodies  m 0.0475 kg  com_u [0.02767, -0.01283, -0.04806] m  principal [8.59e-06, 2.8315e-05, 3.1188e-05]  valid True
+wheel_r     2 bodies  m 0.0310 kg  com_u [0.0, -0.00384, -0.0] m  principal [1.6177e-05, 1.6177e-05, 3.1965e-05]  valid True
+crank_l     7 bodies  m 0.0060 kg  com_u [-0.01818, 0.00134, -0.0] m  principal [1.1e-07, 1.98e-06, 2.028e-06]  valid True
+rocker_l    4 bodies  m 0.0034 kg  com_u [-0.02597, 0.00061, -0.0] m  principal [4.2e-08, 1.267e-06, 1.269e-06]  valid True
+shin_l     12 bodies  m 0.0475 kg  com_u [0.02764, 0.01283, -0.04806] m  principal [8.583e-06, 2.8322e-05, 3.1173e-05]  valid True
+wheel_l     2 bodies  m 0.0310 kg  com_u [-0.0, 0.00384, -0.0] m  principal [1.6177e-05, 1.6177e-05, 3.1965e-05]  valid True
+total mass 0.5210 kg (Fusion 0.5210)
+  mesh base_link 8 parts, 121993 -> 60000 faces
+  mesh crank_r   2 parts, 7508 -> 4000 faces
+  mesh rocker_r  2 parts, 9702 -> 3000 faces
+  mesh shin_r    4 parts, 30580 -> 12000 faces
+  mesh wheel_r   2 parts, 4952 -> 4952 faces
+  mesh crank_l   2 parts, 7508 -> 4000 faces
+  mesh rocker_l  2 parts, 9702 -> 3000 faces
+  mesh shin_l    4 parts, 30458 -> 12000 faces
+  mesh wheel_l   2 parts, 4952 -> 4952 faces
+wrote robocore_wheel_leg_v3/robocore_wheel_leg_v3.urdf
+URDF import: 4 equality constraints from the mimic tags
+wrote robocore_wheel_leg_v3/robocore_wheel_leg_v3_scene.xml | nq 15 nv 14 nu 4 neq 4 nbody 10
+  mujoco base_link mass 0.3451 (urdf 0.3451)
+  mujoco crank_r   mass 0.0060 (urdf 0.0060)
+  mujoco rocker_r  mass 0.0034 (urdf 0.0034)
+  mujoco shin_r    mass 0.0475 (urdf 0.0475)
+  mujoco wheel_r   mass 0.0310 (urdf 0.0310)
+  mujoco crank_l   mass 0.0060 (urdf 0.0060)
+  mujoco rocker_l  mass 0.0034 (urdf 0.0034)
+  mujoco shin_l    mass 0.0475 (urdf 0.0475)
+  mujoco wheel_l   mass 0.0310 (urdf 0.0310)
+balance pitch by leg angle (deg -> body pitch deg, + = nose down): {-40: 5.3, -30: 1.4, -20: -1.1, 0: -2.5, 20: -0.8, 40: 2.9}
+park settle (legs -40 deg, motors off, 4 s): body pitch -24.2 deg (- = nose up), base height 78.8 mm, speed 7.9e-09
+keyframes: ['stand', 'mid', 'high', 'low', 'park']
+  kinematics -40 deg: shin moved fwd +10.53 up +28.93 mm (CAD +10.53 +28.93), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics -20 deg: shin moved fwd +2.71 up +15.39 mm (CAD +2.71 +15.39), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +0 deg: shin moved fwd -0.00 up -0.00 mm (CAD +0.00 -0.00), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +20 deg: shin moved fwd +2.71 up -15.39 mm (CAD +2.71 -15.39), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +40 deg: shin moved fwd +10.53 up -28.93 mm (CAD +10.53 -28.93), shin tilt 0.000 deg, loop gap 0.000 mm
+kinematics: parallelogram reproduced by the mimic joints, worst loop gap 0.000 mm
+planar model at hip +20 deg: body 0.4589 kg, CoM 86.4 mm above the axle and +1.2 mm ahead of it, I_b 0.000903 kg m2, fall time constant 105 ms, K [-0.5, -2.3055, -0.6137, -0.2515]
+planar model at hip +0 deg: body 0.4589 kg, CoM 74.5 mm above the axle and +3.3 mm ahead of it, I_b 0.000743 kg m2, fall time constant 102 ms, K [-0.5, -2.2619, -0.6244, -0.2405]
+planar model at hip -40 deg: body 0.4589 kg, CoM 52.1 mm above the axle and -4.9 mm ahead of it, I_b 0.000529 kg m2, fall time constant 99 ms, K [-0.5, -2.1658, -0.6587, -0.2213]
+balance at the standing pose (hip +20 deg) from 0.03 rad tilt, 5 s: fell False, max lean 0.030 rad, max duty 0.31, max hip servo 0.093 N m (limit 0.20), parallelogram constraint error 2.3e-03 rad
+push 0.5 N for 0.1 s at the standing pose: fell False, max lean 0.033 rad, max duty 0.32, max hip servo 0.093 N m
+push 1.0 N for 0.1 s at the standing pose: fell False, max lean 0.064 rad, max duty 0.63, max hip servo 0.093 N m
+push 1.5 N for 0.1 s at the standing pose: fell False, max lean 0.096 rad, max duty 0.94, max hip servo 0.093 N m
+push 2.0 N for 0.1 s at the standing pose: fell False, max lean 0.128 rad, max duty 1.00, max hip servo 0.093 N m
+push 2.5 N for 0.1 s at the standing pose: fell False, max lean 0.173 rad, max duty 1.00, max hip servo 0.093 N m
+height change while balancing, 2 s ramps (hips +20 -> -40 -> +40 deg): fell False, base height 84.6..141.6 mm, max body pitch 6.5 deg, max lean 0.034 rad, max hip servo 0.093 N m, max duty 0.31
+height change while balancing, 3 s ramps (about 20 mm/s): fell False, base height 84.7..141.6 mm, max body pitch 6.4 deg, max lean 0.030 rad, max hip servo 0.093 N m, max duty 0.31
+holding the body at hip +40 deg while balancing: base height 141.6 mm, body pitch +2.6 deg (CoM over the axle), skid tip 84.1 mm above the floor, max hip servo 0.077 N m (limit 0.20), fell False
+holding the body at hip +20 deg while balancing: base height 127.6 mm, body pitch -1.0 deg (CoM over the axle), skid tip 66.7 mm above the floor, max hip servo 0.093 N m (limit 0.20), fell False
+holding the body at hip +0 deg while balancing: base height 112.2 mm, body pitch -2.4 deg (CoM over the axle), skid tip 49.9 mm above the floor, max hip servo 0.100 N m (limit 0.20), fell False
+holding the body at hip -20 deg while balancing: base height 96.9 mm, body pitch -0.6 deg (CoM over the axle), skid tip 36.3 mm above the floor, max hip servo 0.093 N m (limit 0.20), fell False
+holding the body at hip -30 deg while balancing: base height 90.0 mm, body pitch +2.1 deg (CoM over the axle), skid tip 32.0 mm above the floor, max hip servo 0.083 N m (limit 0.20), fell False
+holding the body at hip -40 deg while balancing: base height 84.7 mm, body pitch +5.5 deg (CoM over the axle), skid tip 30.2 mm above the floor, max hip servo 0.013 N m (limit 0.20), fell False
+park (balance down to -40 deg, motors off) 3 s: base height 78.8 mm, pitch -24.2 deg (- = nose up; tail tip touches near -24.5 in the park study), still moving 5.8e-09
+passive 3 s: base height 52.4 mm, finite True
+wheels jammed at full duty, hip +40 deg: hip servo 0.061 N m holding -> 0.005 N m with the wheels pushing (limit 0.20), leg moved 0.1 deg
+wheels jammed at full duty, hip +0 deg: hip servo 0.078 N m holding -> 0.093 N m with the wheels pushing (limit 0.20), leg moved -1.8 deg
+scene loads standalone: nq 15 nu 4 neq 4 nsensor 11
+snapshots: ['sim_stand.png', 'sim_mid.png', 'sim_low.png', 'sim_high.png', 'sim_stand_side.png', 'sim_low_side.png']

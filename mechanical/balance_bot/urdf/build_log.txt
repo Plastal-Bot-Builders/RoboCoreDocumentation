@@ -1,0 +1,33 @@
+link frames (CAD mm): {'base_link': [0.0, 0.0, 80.0], 'leg_r': [42.35, -0.0, 80.0], 'leg_l': [-42.35, 0.0, 80.0], 'wheel_r': [78.525, 0.0, 40.0], 'wheel_l': [-78.525, 0.0, 40.0]}
+base_link 209 bodies  m 0.3107 kg  com_u [-0.00047, 2e-05, 0.01797] m  I diag [0.00022642, 0.0002526, 0.00028122] kg m2  principal [0.00022619, 0.00025275, 0.00028131]  valid True
+leg_r      14 bodies  m 0.0530 kg  com_u [1e-05, -0.01251, -0.01203] m  I diag [2.907e-05, 2.5e-05, 1.097e-05] kg m2  principal [1.073e-05, 2.524e-05, 2.907e-05]  valid True
+leg_l      14 bodies  m 0.0530 kg  com_u [-1e-05, 0.01251, -0.01203] m  I diag [2.907e-05, 2.5e-05, 1.097e-05] kg m2  principal [1.073e-05, 2.524e-05, 2.907e-05]  valid True
+wheel_r     2 bodies  m 0.0271 kg  com_u [-0.0, -0.00284, 0.0] m  I diag [1.53e-05, 3.021e-05, 1.53e-05] kg m2  principal [1.53e-05, 1.53e-05, 3.021e-05]  valid True
+wheel_l     2 bodies  m 0.0271 kg  com_u [-0.0, 0.00284, 0.0] m  I diag [1.53e-05, 3.021e-05, 1.53e-05] kg m2  principal [1.53e-05, 1.53e-05, 3.021e-05]  valid True
+total mass 0.4710 kg (Fusion 0.4710)
+  mesh base_link 7 parts, 121111 -> 60000 faces, 2929 kB
+  mesh leg_r     3 parts, 14030 -> 14030 faces, 685 kB
+  mesh leg_l     3 parts, 14030 -> 14030 faces, 685 kB
+  mesh wheel_r   2 parts, 3200 -> 3200 faces, 156 kB
+  mesh wheel_l   2 parts, 3200 -> 3200 faces, 156 kB
+wrote robocore_wheel_leg/robocore_wheel_leg.urdf
+wrote robocore_wheel_leg/robocore_wheel_leg_scene.xml | nq 11 nv 10 nu 4 nbody 6 ngeom 16
+  mujoco base_link mass 0.3107 (urdf 0.3107)  inertia [0.00028131, 0.00025276, 0.00022619]
+  mujoco leg_r     mass 0.0530 (urdf 0.0530)  inertia [2.907e-05, 2.524e-05, 1.073e-05]
+  mujoco leg_l     mass 0.0530 (urdf 0.0530)  inertia [2.907e-05, 2.524e-05, 1.073e-05]
+  mujoco wheel_r   mass 0.0271 (urdf 0.0271)  inertia [3.021e-05, 1.53e-05, 1.53e-05]
+  mujoco wheel_l   mass 0.0271 (urdf 0.0271)  inertia [3.021e-05, 1.53e-05, 1.53e-05]
+equilibrium base pitch 0.0069 rad (0.40 deg), base z 0.0802 m
+pendulum model: body 0.4167 kg, CG 50.3 mm above the axle, I_b 0.000374 kg m2, wheels 0.0543 kg, I_w 6.04e-05, armature 0.0006; open-loop poles [0j, 0j, (10.17+0j), (-10.17+0j)]
+fall time constant 98 ms; LQR gain on [x, pitch, vx, pitch rate] (total wheel torque): [-0.5, -2.1384, -0.6664, -0.2164]
+LQR balance, 0.03 rad initial tilt, 5 s: fell False, max |pitch| 0.030 rad, max wheel torque 0.032 N m, end x -0.008 m, end pitch 0.0003
+LQR balance + 0.5 N push for 0.1 s at t=1 s: fell False, max |pitch| 0.038 rad, max wheel torque 0.032 N m (duty 0.31), max hip servo torque 0.001 N m (limit 0.20), end x -0.009 m
+LQR balance + 1.0 N push for 0.1 s at t=1 s: fell False, max |pitch| 0.074 rad, max wheel torque 0.033 N m (duty 0.60), max hip servo torque 0.003 N m (limit 0.20), end x -0.010 m
+LQR balance + 1.5 N push for 0.1 s at t=1 s: fell False, max |pitch| 0.111 rad, max wheel torque 0.048 N m (duty 0.90), max hip servo torque 0.004 N m (limit 0.20), end x -0.011 m
+LQR balance + 2.0 N push for 0.1 s at t=1 s: fell False, max |pitch| 0.148 rad, max wheel torque 0.064 N m (duty 1.00), max hip servo torque 0.006 N m (limit 0.20), end x -0.012 m
+passive 3 s: base z 0.046 m, pitch 1.57 rad, finite True
+sit command (hips -1.38 rad, no wheel torque) 4 s: base z 0.047 m, pitch -0.000 rad, hips [np.float64(-1.381), np.float64(-1.381)]
+jammed wheels at full duty, friction 0.6: max hip servo torque 0.200 N m (limit 0.20), leg pushed 3.6 deg, wheel slip speed 9.5 rad/s
+jammed wheels at full duty, friction 1.0: max hip servo torque 0.200 N m (limit 0.20), leg pushed 4.0 deg, wheel slip speed 6.2 rad/s
+scene loads standalone: nq 11 nu 4 nsensor 11
+snapshots: ['sim_stance.png', 'sim_sit.png', 'sim_stance_side.png', 'sim_lean_legs_back.png']

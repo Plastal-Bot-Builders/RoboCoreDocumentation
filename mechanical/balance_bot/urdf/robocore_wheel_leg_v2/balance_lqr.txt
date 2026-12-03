@@ -1,0 +1,6 @@
+Reference balance controller for v2 (LQR on the planar wheeled-inverted-pendulum model at the standing pose, hip +40 deg)
+state  = [x (m, wheel travel = 0.040 * (base pitch + mean wheel angle)), lean (rad, angle of the centre of mass over the axle,
+          + = forward; works at any leg height), vx (m/s), base pitch rate (rad/s)]
+torque = -K . state  (N m, total for both wheels; half to each wheel, + = drive forward)
+duty   = (torque_per_wheel + 0.0078 * wheel_speed_rad_s) / 0.14   (back-EMF compensation; MJCF wheel actuators take duty -1..1)
+K      = [-0.5, -2.17366, -0.65856, -0.22254]

@@ -1,0 +1,5 @@
+Reference balance controller (LQR on the planar wheeled-inverted-pendulum model of this URDF)
+state  = [x (m, wheel centre forward), pitch (rad, + = leaning forward, from the balance point 0.0069 rad), vx (m/s), pitch rate (rad/s)]
+torque = -K . state  (N m, total for both wheels; half to each wheel, + = drive forward)
+duty   = (torque_per_wheel + 0.0078 * wheel_speed_rad_s) / 0.14   (back-EMF compensation; MJCF wheel actuators take duty -1..1)
+K      = [-0.5, -2.1384, -0.66642, -0.2164]
