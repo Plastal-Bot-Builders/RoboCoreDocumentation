@@ -1,0 +1,63 @@
+features 101
+wedge R volume 591.3 mm3 bbox [27.6, 34.25, 23.5, 32.5, 29.5, 44.0]
+wedge L volume 591.3 mm3 bbox [-34.25, -27.6, 23.5, 32.5, 29.5, 44.0]
+part motor R                bbox x 31.61..68.06 y -63.93..16.02 z 20.00..45.00
+part motor L                bbox x -68.06..-31.61 y -63.93..16.02 z 20.00..45.00
+part cradle                 bbox x -29.00..29.00 y -63.00..28.70 z 11.00..33.00
+part cells                  bbox x -28.80..28.80 y -50.50..15.28 z 15.70..33.70
+part PCB (-8)               bbox x -34.00..35.48 y -30.00..30.00 z 39.50..56.30
+part line sensor (+4.05)    bbox x -30.00..30.00 y 29.10..53.10 z 7.46..20.46
+part V-wheel front R        bbox x 41.80..52.03 y 59.50..83.50 z 4.50..28.50
+part M5x25 front R          bbox x 32.03..59.78 y 66.75..76.25 z 11.75..21.25
+part nut front R            bbox x 34.20..38.90 y 67.50..75.50 z 11.88..21.12
+part V-wheel front L        bbox x -52.03..-41.80 y 59.50..83.50 z 4.50..28.50
+part M5x25 front L          bbox x -59.78..-32.03 y 66.75..76.25 z 11.75..21.25
+part nut front L            bbox x -38.90..-34.20 y 67.50..75.50 z 11.88..21.12
+part V-wheel rear R         bbox x 48.27..58.50 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear R           bbox x 38.55..66.30 y -80.25..-70.75 z 12.25..21.75
+part nut rear R             bbox x 40.67..45.37 y -79.50..-71.50 z 12.38..21.62
+part V-wheel rear L         bbox x -58.50..-48.27 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear L           bbox x -66.30..-38.55 y -80.25..-70.75 z 12.25..21.75
+part nut rear L             bbox x -45.37..-40.67 y -79.50..-71.50 z 12.38..21.62
+--- join tools vs parts (overlap mm3; expected 0)
+  CLASH join front rib swept +4.5 R                             x M5x25 front R          133.518
+  CLASH join front rib swept +4.5 R                             x nut front R            165.784
+  CLASH join front rib swept +4.5 L                             x M5x25 front L          133.518
+  CLASH join front rib swept +4.5 L                             x nut front L            165.784
+  CLASH join front wall swept +4.5, 4 mm thick R                x M5x25 front R          78.540
+  CLASH join front wall swept +4.5, 4 mm thick L                x M5x25 front L          78.540
+  CLASH join rear rib swept +4.5 R                              x M5x25 rear R           133.518
+  CLASH join rear rib swept +4.5 R                              x nut rear R             165.784
+  CLASH join rear rib swept +4.5 L                              x M5x25 rear L           133.518
+  CLASH join rear rib swept +4.5 L                              x nut rear L             165.784
+  CLASH join rear wall swept +4.5, 4 mm thick, facet run out R  x M5x25 rear R           79.522
+  CLASH join rear wall swept +4.5, 4 mm thick, facet run out L  x M5x25 rear L           79.522
+  CLASH join new collar front 0 R                               x M5x25 front R          19.635
+  CLASH join new collar front 0 L                               x M5x25 front L          19.635
+  CLASH join new collar front 1 R                               x M5x25 front R          19.635
+  CLASH join new collar front 1 L                               x M5x25 front L          19.635
+  CLASH join new collar rear 0 R                                x M5x25 rear R           19.635
+  CLASH join new collar rear 0 L                                x M5x25 rear L           19.635
+  CLASH join new collar rear 1 R                                x M5x25 rear R           19.635
+  CLASH join new collar rear 1 L                                x M5x25 rear L           19.635
+  CLASH join rear corner fill side frame to rib R               x M5x25 rear R           37.491
+  CLASH join rear corner fill side frame to rib L               x M5x25 rear L           37.491
+join clashes 22
+--- Stage 17 frame vs moved parts (where the frame must change)
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s18/s18_precheck.py", line 128, in <module>
+    inter = frc.intersect(p)
+            ^^^^^^^^^^^^^^^^
+  File "/Users/fred/.cache/uv/archive-v0/UbNQvktinoYTo1VN/lib/python3.12/site-packages/cadquery/occ_impl/shapes.py", line 4937, in intersect
+    return tcast(Compound, self._bool_op(self, toIntersect, intersect_op))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/fred/.cache/uv/archive-v0/UbNQvktinoYTo1VN/lib/python3.12/site-packages/cadquery/occ_impl/shapes.py", line 1412, in _bool_op
+    return Shape.cast(op.Shape())
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/fred/.cache/uv/archive-v0/UbNQvktinoYTo1VN/lib/python3.12/site-packages/cadquery/occ_impl/shapes.py", line 477, in cast
+    t = shapetype(obj)
+        ^^^^^^^^^^^^^^
+  File "/Users/fred/.cache/uv/archive-v0/UbNQvktinoYTo1VN/lib/python3.12/site-packages/cadquery/occ_impl/shapes.py", line 399, in shapetype
+    raise ValueError("Null TopoDS_Shape object")
+ValueError: Null TopoDS_Shape object
+EXIT 1

@@ -1,0 +1,9 @@
+L y -33.0: thread ring r1.25..1.5 over the 6.0 mm pad (|x| 34.0..28.0) in material 12.959 of 12.959 mm3 = 100 %
+L y -25.1: thread ring r1.25..1.5 over the 6.0 mm pad (|x| 34.0..28.0) in material 9.688 of 12.959 mm3 = 75 %
+L after a d2.5 re-drill on (y -25.1, z 44.5) |x| 34.1 -> 27.5: removed 3.769 mm3; core r1.2 x bridge 0.0000 mm3; shank x bridge 9.69 mm3 = 4.5 mm by the pc_check formula
+R y -33.0: thread ring r1.25..1.5 over the 6.0 mm pad (|x| 34.0..28.0) in material 12.959 of 12.959 mm3 = 100 %
+R y -25.1: thread ring r1.25..1.5 over the 6.0 mm pad (|x| 34.0..28.0) in material 9.688 of 12.959 mm3 = 75 %
+R after a d2.5 re-drill on (y -25.1, z 44.5) |x| 34.1 -> 27.5: removed 3.769 mm3; core r1.2 x bridge 0.0000 mm3; shank x bridge 9.69 mm3 = 4.5 mm by the pc_check formula
+tray material in the strip |x| 28..34, y -24..-23, z 41..48 (L): 0.0000 mm3
+tray material in the strip |x| 28..34, y -24..-23, z 41..48 (R): 0.0000 mm3
+done

@@ -1,0 +1,11 @@
+A: overlap 14.4 mm3, Ultrasonic housing(Mirror) volume 105467.0 -> 105452.7 mm3 (bodies 1)
+B: overlap 17.1 mm3, Stage 11 Upper bridge + carry  volume 12133.6 -> 12116.6 mm3 (bodies 1)
+C: overlap 24.2 mm3, Ultrasonic housing(Mirror) volume 105452.7 -> 105428.4 mm3 (bodies 1)
+D: overlap 9.5 mm3, Ultrasonic housing(Mirror) volume 105428.4 -> 105419.0 mm3 (bodies 1)
+timeline 2967
+--- pass 2
+A: 7 pieces, overlap 53.6 mm3, Ultrasonic housing(Mirror) volume 105419.0 -> 105365.4 mm3 (bodies 1)
+B: 16 pieces, overlap 92.1 mm3, Stage 11 Upper bridge + carry  volume 12116.6 -> 12024.4 mm3 (bodies 1)
+C: 10 pieces, overlap 42.6 mm3, Ultrasonic housing(Mirror) volume 105365.4 -> 105322.8 mm3 (bodies 1)
+D: 69 pieces, overlap 116.4 mm3, Ultrasonic housing(Mirror) volume 105322.8 -> 105209.2 mm3 (bodies 1)
+timeline 2971

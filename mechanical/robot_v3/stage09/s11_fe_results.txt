@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/s11_fe.py", line 5, in <module>
+    d = json.load(open('s11_voxels.json')); xs, ys, zs = d['xs'], d['ys'], d['zs']; h = d['h']
+                  ~~~~^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 's11_voxels.json'

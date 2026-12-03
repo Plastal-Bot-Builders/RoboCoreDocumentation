@@ -1,0 +1,17 @@
+== bc_19e tray: 1 vals 1 solids, import 3.1 s, json vol 105665.569
+  full: vol 105663.432 faces 5839 valid True bbox x -72.47..72.47 y -84.00..86.00 z 10.50..85.50
+  crop (Common with box): 1.3 s, vol 4611.455, solids 1, faces 78, valid True, bbox x -16.00..27.50 y 40.40..76.40 z 64.00..85.50
+  face subset: 73 faces
+== bc_19d tray: 1 vals 1 solids, import 3.1 s, json vol 105691.426
+  full: vol 105689.288 faces 5838 valid True bbox x -72.47..72.47 y -84.00..86.00 z 10.50..85.50
+  crop (Common with box): 1.4 s, vol 4637.311, solids 1, faces 77, valid True, bbox x -16.00..27.50 y 40.40..76.40 z 64.00..85.50
+  face subset: 72 faces
+== s18_19e frame18: 1 vals 1 solids, import 4.1 s, json vol 128693.769
+  full: vol 128693.777 faces 7777 valid True bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+  crop (Common with box): 1.7 s, vol 4611.456, solids 1, faces 78, valid True, bbox x -16.00..27.50 y 40.40..76.40 z 64.00..85.50
+  face subset: 73 faces
+== s18_19d frame18: 1 vals 1 solids, import 4.1 s, json vol 128719.625
+  full: vol 128719.633 faces 7776 valid True bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+  crop (Common with box): 1.7 s, vol 4637.312, solids 1, faces 77, valid True, bbox x -16.00..27.50 y 40.40..76.40 z 64.00..85.50
+  face subset: 72 faces
+done

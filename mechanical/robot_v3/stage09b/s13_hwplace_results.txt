@@ -1,0 +1,23 @@
+Heat-set insert M3 4.0x5.0 (STEP; front : 0 instances for 4 placements
+Screw ISO 7380 M3x8 button (STEP; floor : 0 instances for 4 placements
+Screw ISO 7045 M2x6 pan (STEP; controlle: 0 instances for 2 placements
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at (  17.0, -78.5): tray d0.00 i0.00, saddle d0.00 i12.57, cradle d13.27 i0.00
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at ( -17.0, -78.5): tray d0.00 i0.00, saddle d0.00 i12.57, cradle d13.27 i0.00
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at (  10.0, -57.5): tray d0.00 i8.64, saddle d14.25 i0.00, cradle d0.00 i12.57
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at ( -10.0, -57.5): tray d0.00 i8.64, saddle d14.25 i0.00, cradle d0.00 i12.57
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at (  10.0,  22.5): tray d0.00 i8.64, saddle d93.31 i0.00, cradle d0.00 i12.57
+   Screw ISO 7380 M3x10 button  z   9.0.. 20.5 at ( -10.0,  22.5): tray d0.00 i8.64, saddle d93.31 i0.00, cradle d0.00 i12.57
+   Screw ISO 7045 M2x4 pan      z  49.5.. 55.1 at ( -30.9, -26.8): tray d0.00 i2.05, PCB d0.00 i0.24
+   Screw ISO 7045 M2x4 pan      z  49.5.. 55.1 at (  30.9, -26.9): tray d0.00 i2.07, PCB d0.00 i0.31
+   Screw ISO 7045 M2x8 pan      z   8.9.. 18.5 at (  25.5,  40.1): tray d0.00 i3.48, LS PCB d0.00 i0.00
+   Screw ISO 7045 M2x8 pan      z   8.9.. 18.5 at ( -25.5,  40.1): tray d0.00 i3.48, LS PCB d0.00 i0.00
+   Screw ISO 7045 M3x16 pan     z   3.1.. 21.5 at (   7.5,  73.0): bridge d0.20 i0.00, saddle d143.88 i0.00, caster F d0.00 i0.00, caster R d144.50 i0.00
+   Screw ISO 7045 M3x16 pan     z   3.1.. 21.5 at (  -7.5,  73.0): bridge d0.20 i0.00, saddle d143.88 i0.00, caster F d0.00 i0.00, caster R d144.50 i0.00
+   Screw ISO 7045 M3x16 pan     z   2.6.. 21.0 at (   7.5, -82.5): bridge d142.96 i0.00, saddle d0.20 i0.00, caster F d144.50 i0.00, caster R d0.00 i0.00
+   Screw ISO 7045 M3x16 pan     z   2.6.. 21.0 at (  -7.5, -82.5): bridge d142.96 i0.00, saddle d0.20 i0.00, caster F d144.50 i0.00, caster R d0.00 i0.00
+   Nut ISO 4032 M3              z  18.4.. 20.8 at (   7.5,  73.0): bridge d0.00 i1.13, saddle d143.75 i0.00
+   Nut ISO 4032 M3              z  18.4.. 20.8 at (  -7.5,  73.0): bridge d0.00 i1.13, saddle d143.75 i0.00
+   Nut ISO 4032 M3              z  18.4.. 20.8 at (   7.5, -82.5): bridge d142.75 i0.00, saddle d0.00 i1.13
+   Nut ISO 4032 M3              z  18.4.. 20.8 at (  -7.5, -82.5): bridge d142.75 i0.00, saddle d0.00 i1.13
+lowest hardware point z 2.6 (Screw ISO 7045 M3x16 pan (STEP); tyre contact plane z 0
+done; timeline 1904; modified False; 29 s

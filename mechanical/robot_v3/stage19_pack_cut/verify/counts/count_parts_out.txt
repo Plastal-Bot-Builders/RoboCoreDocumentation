@@ -1,0 +1,273 @@
+occurrences in dump: 263 | not visible: 0
+distinct first path segments -> path rule:
+   74  RoboCore V3 – Stage 18 iteration (V-wheel version):1                        -> s18
+   70  RoboCore V3 lift robot - V-wheel version (Stage 15):1                       -> s17
+   47  (root-level hardware)                                                       -> orig
+   34  Stage 10 Lift + gripper (tray copy):1                                       -> bc
+   24  Stage 12 Running gear + sensors (tray copy):1                               -> bc
+   12  Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1          -> bc
+    1  DG01D-E motor with encoder:1                                                -> orig
+    1  DG01D-E motor with encoder:2                                                -> orig
+paths that do not re-join exactly after splitting: []
+
+rule disagreements (x rule vs path rule): 0
+items more than 70 mm from their robot centre in x: 0
+max |dx| per robot: {'orig': 59.4, 'bc': 59.4, 's17': 62.1, 's18': 63.5}
+occurrences with origin at world (0,0,0) (built-in-place bodies, position unknown from the dump): [(2, 'Screws M2x4 (gripper horn)', 'orig'), (3, 'Screws M2x5 (boom to horn)', 'orig'), (4, 'Screw M2x8 (shoulder horn centre)', 'orig'), (5, 'Screws M2x8 (wrist servo tabs)', 'orig'), (6, 'Screws M2x8 (shoulder servo tabs)', 'orig'), (7, 'Screw M3x8 (idle jaw pivot)', 'orig'), (8, 'Dowel ISO 2338 5 m6 x 10 (steel; pressed in t', 'orig')]
+mirrored (det<0) occurrences: []
+unmapped names: ['Screw M2x8 (shoulder horn centre)', 'Screw M3x8 (idle jaw pivot)', 'Screws M2x4 (gripper horn)', 'Screws M2x5 (boom to horn)', 'Screws M2x8 (shoulder servo tabs)', 'Screws M2x8 (wrist servo tabs)']
+
+coincident duplicates (same item, same robot, centre within 0.5 mm):
+  total 0
+
+==============================================================================================================
+ROBOT bc  robot coords = world mm + (225.6, 0.0, 0.0)
+
+683ZZ bearing 3x7x3                                             10   [buy]
+   10 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=STEP; Stage 13 pivots
+        robot (-29.0, 123.7, 89.0)     head toward -x   [#63 ots):3]
+        robot (-29.0, 64.0, 77.0)      head toward -x   [#75 ts):10]
+        robot (-29.0, 64.9, 59.0)      head toward -x   [#61 ots):1]
+        robot (-29.0, 122.8, 107.0)    head toward -x   [#62 ots):2]
+        robot (-10.0, 141.8, 108.1)    head up (inserted from above)   [#68 ots):8]
+        robot (-10.0, 141.8, 86.8)     head up (inserted from above)   [#67 ots):7]
+        robot (10.0, 141.8, 86.8)      head up (inserted from above)   [#69 ots):9]
+        robot (29.0, 64.9, 59.0)       head toward +x   [#64 ots):4]
+        robot (29.0, 122.8, 107.0)     head toward +x   [#65 ots):5]
+        robot (29.0, 123.7, 89.0)      head toward +x   [#66 ots):6]
+
+ISO 10511 M3 nyloc nut                                           7   [buy]
+   7 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=STEP; Stage 10 pivots
+        robot (-23.6, 122.8, 107.0)    head toward +x   [#58 ots):6]
+        robot (-23.6, 123.7, 89.0)     head toward +x   [#52 ots):3]
+        robot (-23.5, 64.0, 77.0)      head toward +x   [#77 ots):8]
+        robot (-23.5, 64.9, 59.0)      head toward +x   [#50 ots):2]
+        robot (23.5, 64.9, 59.0)       head toward -x   [#54 ots):4]
+        robot (23.6, 122.8, 107.0)     head toward -x   [#59 ots):7]
+        robot (23.6, 123.7, 89.0)      head toward -x   [#56 ots):5]
+
+ISO 7045 M2x6 pan                                                4   [buy]
+   4 x  sub=Stage 11 Back: battery, controller PCB, upper br | note=STEP; servo tabs into the plate inserts
+        robot (-31.0, -26.8, 53.5)     head up (inserted from above)   [#94 ts):12]
+        robot (-30.5, 26.6, 53.5)      head up (inserted from above)   [#87 rts):5]
+        robot (30.6, 26.2, 53.5)       head up (inserted from above)   [#88 rts):6]
+        robot (30.8, -26.9, 53.5)      head up (inserted from above)   [#93 ts):11]
+
+ISO 7380 M3x10 button                                           19   [buy]
+   3 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=STEP; Stage 11: upper bridge to side frames
+        robot (-10.0, 141.8, 84.8)     head down (inserted from below)   [#78 es):10]
+        robot (-10.0, 141.8, 117.5)    head up (inserted from above)   [#80 es):12]
+        robot (10.0, 141.8, 84.8)      head down (inserted from below)   [#79 es):11]
+   4 x  sub=Stage 11 Back: battery, controller PCB, upper br | note=STEP; thread-forming, floor to rear saddle / battery cradle, from belo
+        robot (-10.0, -57.5, 10.5)     head down (inserted from below)   [#84 low):8]
+        robot (-10.0, 22.5, 10.5)      head down (inserted from below)   [#86 ow):10]
+        robot (10.0, -57.5, 10.5)      head down (inserted from below)   [#83 low):7]
+        robot (10.0, 22.5, 10.5)       head down (inserted from below)   [#85 low):9]
+   4 x  sub=Stage 11 Back: battery, controller PCB, upper br | note=STEP; Stage 11: upper bridge to side frames
+        robot (-37.8, -33.0, 44.5)     head toward -x   [#89 mes):2]
+        robot (-37.8, -25.1, 44.5)     head toward -x   [#90 mes):3]
+        robot (37.8, -33.0, 44.5)      head toward +x   [#91 mes):4]
+        robot (37.8, -25.1, 44.5)      head toward +x   [#92 mes):5]
+   8 x  sub=Stage 12 Running gear + sensors (tray copy):1 | note=STEP; thread-forming, floor to rear saddle / battery cradle, from belo
+        robot (-44.0, 67.0, 10.5)      head down (inserted from below)   [#117 ow):29]
+        robot (-44.0, 79.0, 10.5)      head down (inserted from below)   [#118 ow):30]
+        robot (-25.8, 40.1, 10.5)      head down (inserted from below)   [#114 ow):26]
+        robot (-17.0, -78.5, 10.5)     head down (inserted from below)   [#102 ow):12]
+        robot (17.0, -78.5, 10.5)      head down (inserted from below)   [#97 ow):11]
+        robot (25.8, 40.1, 10.5)       head down (inserted from below)   [#113 ow):25]
+        robot (44.0, 67.0, 10.5)       head down (inserted from below)   [#115 ow):27]
+        robot (44.0, 79.0, 10.5)       head down (inserted from below)   [#116 ow):28]
+
+ISO 7380 M3x14 button                                            7   [buy]
+   7 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=STEP; Stage 10: lift pivots P2 / H1 left / H2
+        robot (-32.0, 64.0, 77.0)      head toward -x   [#76  H2):8]
+        robot (-32.0, 64.9, 59.0)      head toward -x   [#49  H2):2]
+        robot (-32.0, 122.8, 107.0)    head toward -x   [#57  H2):6]
+        robot (-32.0, 123.7, 89.0)     head toward -x   [#51  H2):3]
+        robot (32.0, 122.8, 107.0)     head toward +x   [#60  H2):7]
+        robot (32.0, 123.7, 89.0)      head toward +x   [#55  H2):5]
+        robot (32.0, 64.9, 59.0)       head toward +x   [#53  H2):4]
+
+ISO 7380 M3x25 button                                            4   [buy]
+   4 x  sub=Stage 12 Running gear + sensors (tray copy):1 | note=STEP; motor gearbox to wall inserts, from the wheel side
+        robot (-59.4, -20.0, 19.1)     head toward -x   [#107 ide):7]
+        robot (-59.4, -20.0, 36.9)     head toward -x   [#108 ide):8]
+        robot (59.4, -20.0, 19.1)      head toward +x   [#105 ide):5]
+        robot (59.4, -20.0, 36.9)      head toward +x   [#106 ide):6]
+
+M3 heat-set insert 4x5                                           8   [buy]
+   8 x  sub=Stage 12 Running gear + sensors (tray copy):1 | note=STEP; bridge pads
+        robot (-44.0, 67.0, 14.5)      head down (inserted from below)   [#111 ds):19]
+        robot (-44.0, 79.0, 14.5)      head down (inserted from below)   [#112 ds):20]
+        robot (-40.4, -20.0, 19.1)     head toward -x   [#100 ds):15]
+        robot (-40.4, -20.0, 36.9)     head toward -x   [#101 ds):16]
+        robot (40.4, -20.0, 19.1)      head toward +x   [#98 ds):13]
+        robot (40.4, -20.0, 36.9)      head toward +x   [#99 ds):14]
+        robot (44.0, 67.0, 14.5)       head down (inserted from below)   [#109 ds):17]
+        robot (44.0, 79.0, 14.5)       head down (inserted from below)   [#110 ds):18]
+
+steel ball 12.7 (1/2 in)                                         2   [buy]
+   2 x  sub=Stage 12 Running gear + sensors (tray copy):1 | note=1/2 inch, STEP; snaps into the caster sockets
+        robot (0.0, -82.5, 0.5)        head up (inserted from above)   [#104 ets):4]
+        robot (0.0, 73.0, 0.0)         head up (inserted from above)   [#103 ets):3]
+
+MG90S bag: horn screw PM2.5x4                                    1   [bag]
+   1 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=comes with the servo; Pack cut: lift arm R onto the spline
+        robot (27.4, 64.0, 77.0)       head toward +x   [#71 ine):1]
+
+MG90S bag: tab self-tapper PWA2.0x8                              4   [bag]
+   4 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=comes with the servo; Pack cut: servo tabs
+        robot (10.0, 133.3, 126.7)     head up (inserted from above)   [#73 abs):3]
+        robot (10.0, 161.1, 126.7)     head up (inserted from above)   [#74 abs):4]
+        robot (12.0, 44.7, 77.0)       head toward -x   [#70 abs):1]
+        robot (12.0, 72.5, 77.0)       head toward -x   [#72 abs):2]
+
+salvaged 2 mm self-tapper (not bought; M2x6 pan model)           2   [salvaged]
+   2 x  sub=Stage 10 Lift + gripper (tray copy):1 | note=ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R
+        robot (15.7, 148.8, 112.6)     head up (inserted from above)   [#81 w R):1]
+        robot (18.2, 151.9, 112.6)     head up (inserted from above)   [#82 w R):2]
+
+encoder magnet (inside DG01D-E motor)                            2   [inside]
+   2 x  sub=Stage 12 Running gear + sensors (tray copy):1 | note=
+        robot (-49.1, -7.5, 28.0)      head toward +x   [#95 gnet:1]
+        robot (49.1, -7.5, 28.0)       head toward -x   [#96 gnet:1]
+
+==============================================================================================================
+ROBOT s18  robot coords = world mm + (676.8, 0.0, 4.5)
+
+683ZZ bearing 3x7x3                                             10   [buy]
+   10 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=STEP; Stage 13 pivots
+        robot (-29.0, 64.0, 77.0)      head toward -x   [#216 ts):10]
+        robot (-29.0, 64.9, 59.0)      head toward -x   [#202 ots):1]
+        robot (-29.0, 122.8, 107.0)    head toward -x   [#203 ots):2]
+        robot (-29.0, 123.7, 89.0)     head toward -x   [#204 ots):3]
+        robot (-10.0, 141.8, 86.8)     head up (inserted from above)   [#208 ots):7]
+        robot (-10.0, 141.8, 108.1)    head up (inserted from above)   [#209 ots):8]
+        robot (10.0, 141.8, 86.8)      head up (inserted from above)   [#210 ots):9]
+        robot (29.0, 64.9, 59.0)       head toward +x   [#205 ots):4]
+        robot (29.0, 122.8, 107.0)     head toward +x   [#206 ots):5]
+        robot (29.0, 123.7, 89.0)      head toward +x   [#207 ots):6]
+
+ISO 10511 M3 nyloc nut                                           7   [buy]
+   7 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=STEP; Stage 10 pivots
+        robot (-23.6, 122.8, 107.0)    head toward +x   [#199 ots):6]
+        robot (-23.6, 123.7, 89.0)     head toward +x   [#193 ots):3]
+        robot (-23.5, 64.0, 77.0)      head toward +x   [#218 ots):8]
+        robot (-23.5, 64.9, 59.0)      head toward +x   [#191 ots):2]
+        robot (23.5, 64.9, 59.0)       head toward -x   [#195 ots):4]
+        robot (23.6, 122.8, 107.0)     head toward -x   [#200 ots):7]
+        robot (23.6, 123.7, 89.0)      head toward -x   [#197 ots):5]
+
+ISO 4032 M5 hex nut                                              4   [buy]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=V-wheel axle, captive in the frame rib
+        robot (-40.7, -75.5, 17.0)     head toward -x   [#247 rib):8]
+        robot (-34.2, 71.5, 16.5)      head toward -x   [#246 rib):7]
+        robot (34.2, 71.5, 16.5)       head toward +x   [#244 rib):5]
+        robot (40.7, -75.5, 17.0)      head toward +x   [#245 rib):6]
+
+ISO 7045 M2x6 pan                                                4   [buy]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=STEP; servo tabs into the plate inserts
+        robot (-31.0, -26.8, 45.5)     head up (inserted from above)   [#262 ts):10]
+        robot (-30.5, 26.6, 45.5)      head up (inserted from above)   [#224 rts):7]
+        robot (30.6, 26.2, 45.5)       head up (inserted from above)   [#225 rts):8]
+        robot (30.8, -26.9, 45.5)      head up (inserted from above)   [#261 rts):9]
+
+ISO 7380 M3x10 button                                           17   [buy]
+   3 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=STEP; Stage 11: upper bridge to side frames
+        robot (-10.0, 141.8, 84.8)     head down (inserted from below)   [#219 es):10]
+        robot (-10.0, 141.8, 117.5)    head up (inserted from above)   [#221 es):12]
+        robot (10.0, 141.8, 84.8)      head down (inserted from below)   [#220 es):11]
+   10 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=STEP; thread-forming, floor to rear saddle / battery cradle, from belo
+        robot (-31.8, -69.1, 40.2)     head up (inserted from above)   [#258 ow):22]
+        robot (-31.8, -47.6, 40.2)     head up (inserted from above)   [#257 ow):21]
+        robot (-25.8, 40.1, 14.8)      head down (inserted from below)   [#260 ow):24]
+        robot (-10.0, -57.5, 10.5)     head down (inserted from below)   [#227 ow):16]
+        robot (-10.0, 22.5, 10.5)      head down (inserted from below)   [#229 ow):18]
+        robot (10.0, -57.5, 10.5)      head down (inserted from below)   [#226 ow):15]
+        robot (10.0, 22.5, 10.5)       head down (inserted from below)   [#228 ow):17]
+        robot (25.8, 40.1, 14.8)       head down (inserted from below)   [#259 ow):23]
+        robot (31.8, -69.1, 40.2)      head up (inserted from above)   [#256 ow):20]
+        robot (31.8, -47.6, 40.2)      head up (inserted from above)   [#255 ow):19]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=STEP; Stage 11: upper bridge to side frames
+        robot (-37.8, -33.0, 38.5)     head toward -x   [#254 mes):9]
+        robot (-37.8, -33.0, 44.5)     head toward -x   [#252 mes):7]
+        robot (37.8, -33.0, 38.5)      head toward +x   [#253 mes):8]
+        robot (37.8, -33.0, 44.5)      head toward +x   [#251 mes):6]
+
+ISO 7380 M3x14 button                                            7   [buy]
+   7 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=STEP; Stage 10: lift pivots P2 / H1 left / H2
+        robot (-32.0, 64.0, 77.0)      head toward -x   [#217  H2):8]
+        robot (-32.0, 64.9, 59.0)      head toward -x   [#190  H2):2]
+        robot (-32.0, 122.8, 107.0)    head toward -x   [#198  H2):6]
+        robot (-32.0, 123.7, 89.0)     head toward -x   [#192  H2):3]
+        robot (32.0, 122.8, 107.0)     head toward +x   [#201  H2):7]
+        robot (32.0, 123.7, 89.0)      head toward +x   [#196  H2):5]
+        robot (32.0, 64.9, 59.0)       head toward +x   [#194  H2):4]
+
+ISO 7380 M3x25 button                                            4   [buy]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=STEP; motor gearbox to wall inserts, from the wheel side
+        robot (-59.4, -20.0, 23.6)     head toward -x   [#238 de):15]
+        robot (-59.4, -20.0, 41.4)     head toward -x   [#239 de):16]
+        robot (59.4, -20.0, 23.6)      head toward +x   [#236 de):13]
+        robot (59.4, -20.0, 41.4)      head toward +x   [#237 de):14]
+
+ISO 7380 M5x25 button                                            4   [buy]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=Stage 18 V-wheel axle, head on the 4 mm outer wall
+        robot (-63.5, -75.5, 17.0)     head toward -x   [#250 all):4]
+        robot (-57.0, 71.5, 16.5)      head toward -x   [#249 all):3]
+        robot (57.0, 71.5, 16.5)       head toward +x   [#189 all):1]
+        robot (63.5, -75.5, 17.0)      head toward +x   [#248 all):2]
+
+M3 heat-set insert 4x5                                           4   [buy]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=STEP; bridge pads
+        robot (-40.5, -20.0, 23.6)     head toward -x   [#234 ds):31]
+        robot (-40.5, -20.0, 41.4)     head toward -x   [#235 ds):32]
+        robot (40.4, -20.0, 23.6)      head toward +x   [#232 ds):29]
+        robot (40.4, -20.0, 41.4)      head toward +x   [#233 ds):30]
+
+MG90S bag: horn screw PM2.5x4                                    1   [bag]
+   1 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=comes with the servo; Pack cut: lift arm R onto the spline
+        robot (27.4, 64.0, 77.0)       head toward +x   [#212 ine):1]
+
+MG90S bag: tab self-tapper PWA2.0x8                              4   [bag]
+   4 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=comes with the servo; Pack cut: servo tabs
+        robot (10.0, 133.3, 126.7)     head up (inserted from above)   [#214 abs):3]
+        robot (10.0, 161.1, 126.7)     head up (inserted from above)   [#215 abs):4]
+        robot (12.0, 44.7, 77.0)       head toward -x   [#211 abs):1]
+        robot (12.0, 72.5, 77.0)       head toward -x   [#213 abs):2]
+
+salvaged 2 mm self-tapper (not bought; M2x6 pan model)           2   [salvaged]
+   2 x  sub=Stage 10 Lift + gripper (tray copy):3 | note=ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R
+        robot (15.7, 148.8, 112.6)     head up (inserted from above)   [#222 w R):1]
+        robot (18.2, 151.9, 112.6)     head up (inserted from above)   [#223 w R):2]
+
+V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)             4   [assembly]
+   4 x  sub=RoboCore V3 – Stage 18 iteration (V-wheel versio | note=bought
+        robot (-48.3, -75.5, 17.0)     head toward -x   [#243 ght):8]
+        robot (-41.8, 71.5, 16.5)      head toward -x   [#242 ght):7]
+        robot (41.8, 71.5, 16.5)       head toward +x   [#240 ght):5]
+        robot (48.3, -75.5, 17.0)      head toward +x   [#241 ght):6]
+
+encoder magnet (inside DG01D-E motor)                            2   [inside]
+   1 x  sub=DG01D-E motor with encoder:7 | note=
+        robot (-49.1, -7.5, 32.5)      head toward +x   [#230 gnet:1]
+   1 x  sub=DG01D-E motor with encoder:8 | note=
+        robot (49.1, -7.5, 32.5)       head toward -x   [#231 gnet:1]
+
+==============================================================================================================
+forbidden in bc  : 0 Counter()
+forbidden in s18 : 0 Counter()
+forbidden in s17 : 2 Counter({'M2x8': 2})
+forbidden in orig: 20 Counter({'M2x8': 5, 'M3x8': 5, 'M2x4': 3, 'MR85ZZ': 3, 'dowel': 2, 'M2x10': 2})
+
+==============================================================================================================
+bc   mine  12 items /  70 parts | pc_counts  12 items /  70 parts | mismatches: none
+s18  mine  14 items /  74 parts | pc_counts  14 items /  74 parts | mismatches: none
+s17  mine  15 items /  70 parts | pc_counts  15 items /  70 parts | mismatches: none
+orig mine  19 items /  49 parts | pc_counts  19 items /  49 parts | mismatches: [('Screw M2x8', 1, 0), ('Screw M3x8', 1, 0), ('Screws M2x4', 1, 0), ('Screws M2x5', 1, 0), ('Screws M2x8', 2, 0), ('UNMAPPED: Screw M2x8', 0, 1), ('UNMAPPED: Screw M3x8', 0, 1), ('UNMAPPED: Screws M2x4', 0, 1), ('UNMAPPED: Screws M2x5', 0, 1), ('UNMAPPED: Screws M2x8', 0, 2)]
+
+==============================================================================================================
+bc: dump 70, check input 68, dump items NOT in the check input: 2 Counter({'encoder magnet (inside DG01D-E motor)': 2}); check items not in dump: 0
+s18: dump 74, check input 34, dump items NOT in the check input: 40 Counter({'ISO 7380 M3x10 button': 14, 'ISO 7380 M5x25 button': 4, 'ISO 7045 M2x6 pan': 4, 'M3 heat-set insert 4x5': 4, 'ISO 7380 M3x25 button': 4, 'V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)': 4, 'ISO 4032 M5 hex nut': 4, 'encoder magnet (inside DG01D-E motor)': 2}); check items not in dump: 0
+
+written /Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage19_pack_cut/verify/counts/counts_result.json

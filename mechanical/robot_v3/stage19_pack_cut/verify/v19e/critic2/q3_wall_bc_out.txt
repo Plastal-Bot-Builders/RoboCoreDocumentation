@@ -1,0 +1,65 @@
+================ bc tray before (19d) crop vol 4593.673  [0 s]
+  A. rays: x | open at pilot wall? ring r0.86..1.05 all material? | min wall from pilot (deg) | from thread major | wall toward -y (180) | +-15 | +-30 | +-45 deg
+  x  14.80 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  15.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  16.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  17.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  18.30 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  18.65 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.3235 2.3235
+  x  18.72 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  18.80 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  19.20 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  19.60 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  20.00 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  20.40 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  20.80 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  x  21.05 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.8141 2.8231
+  B. pilot faces found: 2; candidate faces near the post: 16
+   axis x 15.00..18.60: nearest faces:
+      d 0.8860 -> wall from pilot 0.0360, from thread major -0.1140 | plane n (-1.000 -0.000 -0.000) | at (14.750 72.464 76.151) | face x 14.750..14.750 y 56.300..76.400 z 62.030..85.500
+      d 0.8860 -> wall from pilot 0.0360, from thread major -0.1140 | plane n (-1.000 0.000 -0.000) | at (14.750 72.590 77.845) | face x 14.750..14.750 y 71.650..72.590 z 76.151..77.850
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.600 70.500 76.997) | face x 18.600..21.200 y 69.600..70.500 z 73.700..80.300
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.600 70.500 76.997) | face x 18.600..18.600 y 70.310..70.500 z 75.440..78.560
+   axis x 18.60..18.70: nearest faces:
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.600 70.500 76.997) | face x 18.600..21.200 y 69.600..70.500 z 73.700..80.300
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.600 70.500 76.997) | face x 18.600..18.600 y 70.310..70.500 z 75.440..78.560
+      d 2.2440 -> wall from pilot 1.3940, from thread major 1.2440 | plane n (0.000 -1.000 -0.000) | at (18.600 70.310 76.996) | face x 14.750..18.700 y 70.310..70.310 z 70.700..85.500
+      d 2.5000 -> wall from pilot 1.6500, from thread major 1.5000 | plane n (1.000 -0.000 0.000) | at (21.200 72.554 76.996) | face x 21.200..21.200 y 69.600..75.800 z 70.800..85.500
+   axis x 18.70..21.00: nearest faces:
+      d 0.2000 -> wall from pilot -0.6500, from thread major -0.8000 | plane n (1.000 -0.000 0.000) | at (21.200 72.554 76.996) | face x 21.200..21.200 y 69.600..75.800 z 70.800..85.500
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.700 70.500 76.997) | face x 18.600..21.200 y 69.600..70.500 z 73.700..80.300
+      d 2.0564 -> wall from pilot 1.2064, from thread major 1.0564 | plane n (1.000 -0.000 0.000) | at (18.600 70.500 76.997) | face x 18.600..18.600 y 70.310..70.500 z 75.440..78.560
+      d 2.2462 -> wall from pilot 1.3962, from thread major 1.2462 | plane n (0.000 -1.000 -0.000) | at (18.600 70.310 76.996) | face x 14.750..18.700 y 70.310..70.310 z 70.700..85.500
+================ bc tray after (19e) crop vol 4567.817  [6 s]
+  A. rays: x | open at pilot wall? ring r0.86..1.05 all material? | min wall from pilot (deg) | from thread major | wall toward -y (180) | +-15 | +-30 | +-45 deg
+  x  14.80 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  15.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  16.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  17.50 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  18.30 | pilot open True | ring solid True | min 1.3938 at 180.0 | major 1.2438 | 180: 1.3938 | 165/195: 1.4731 1.4731 | 150/210: 1.7411 1.7411 | 135/225: 2.3235 2.3235
+  x  18.65 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.3009 1.3016 | 150/210: 1.6622 1.6645 | 135/225: 2.3235 2.3235
+  x  18.72 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  18.80 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  19.20 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  19.60 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  20.00 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  20.40 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  20.80 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  x  21.05 | pilot open True | ring solid True | min 1.2040 at 180.0 | major 1.0540 | 180: 1.2040 | 165/195: 1.2766 1.2766 | 150/210: 1.5219 1.5219 | 135/225: 2.0548 2.0548
+  B. pilot faces found: 2; candidate faces near the post: 16
+   axis x 15.00..18.60: nearest faces:
+      d 0.8860 -> wall from pilot 0.0360, from thread major -0.1140 | plane n (-1.000 -0.000 -0.000) | at (14.750 72.464 76.151) | face x 14.750..14.750 y 56.300..76.400 z 62.030..85.500
+      d 0.8860 -> wall from pilot 0.0360, from thread major -0.1140 | plane n (-1.000 0.000 -0.000) | at (14.750 72.590 77.845) | face x 14.750..14.750 y 71.650..72.590 z 76.151..77.850
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.600 70.500 76.997) | face x 18.600..18.700 y 70.310..70.500 z 75.440..78.560
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.600 70.500 76.997) | face x 18.600..18.600 y 70.310..70.500 z 75.440..78.560
+   axis x 18.60..18.70: nearest faces:
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.700 70.500 76.996) | face x 18.700..18.700 y 69.500..70.500 z 68.250..77.000
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (-0.000 -1.000 -0.000) | at (18.700 70.500 76.996) | face x 18.700..21.200 y 70.500..70.500 z 68.250..85.500
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.700 70.500 76.997) | face x 18.600..18.700 y 70.310..70.500 z 75.440..78.560
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.600 70.500 76.997) | face x 18.600..18.600 y 70.310..70.500 z 75.440..78.560
+   axis x 18.70..21.00: nearest faces:
+      d 0.2000 -> wall from pilot -0.6500, from thread major -0.8000 | plane n (1.000 -0.000 0.000) | at (21.200 72.554 76.996) | face x 21.200..21.200 y 70.500..75.800 z 70.800..85.500
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (1.000 -0.000 0.000) | at (18.700 70.500 76.996) | face x 18.700..18.700 y 69.500..70.500 z 68.250..77.000
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | plane n (-0.000 -1.000 -0.000) | at (18.700 70.500 76.996) | face x 18.700..21.200 y 70.500..70.500 z 68.250..85.500
+      d 2.0540 -> wall from pilot 1.2040, from thread major 1.0540 | cyl r 6.500 loc (21.300 64.000 77.000) | at (18.700 70.500 76.997) | face x 18.600..18.700 y 70.310..70.500 z 75.440..78.560
+done 14 s

@@ -1,0 +1,18 @@
+Z1 handle, rear face                        54.0 x 13.0 mm  centre [0.0, -35.5, 41.5]       n[0.0, -1.0, 0.0]       sight-blocked clear
+Z2 handle, front face                       54.0 x  6.0 mm  centre [0.0, -31.5, 45.0]       n[0.0, 1.0, 0.0]        sight-blocked clear
+Z3 sonar brow (sloped, above the eyes)      52.8 x  7.8 mm  centre [-0.12, 79.25, 47.99]    n[0.0, 0.825, 0.565]    sight-blocked clear
+Z4 sonar front face                          4.0 x 14.0 mm  centre [0.14, 82.53, 33.87]     n[0.0, 1.0, 0.0]        sight-blocked clear
+Z5 battery cradle, rear wall                54.0 x 17.0 mm  centre [0.0, -63.0, 24.0]       n[0.0, -1.0, 0.0]       sight-blocked {'Ultrasonic housing(Mirror)': '4/36'}
+Z6 front bumper strip                       74.0 x  2.5 mm  centre [0.0, 82.0, 18.25]       n[0.0, 1.0, 0.0]        sight-blocked clear
+Z7 frame underside (print-bed face)        120.5 x 13.0 mm  centre [-1.22, -66.5, 10.5]     n[0.0, -0.0, -1.0]      sight-blocked clear
+Z8L head front cheek, left                   1.8 x 39.2 mm  centre [-25.72, 145.0, 73.62]   n[0.0, 1.0, -0.0]       sight-blocked clear
+Z8R head front cheek, right                  2.5 x 39.2 mm  centre [25.49, 145.0, 73.62]    n[0.0, 1.0, -0.0]       sight-blocked clear
+Z9L jaw L outer face                         5.0 x 26.0 mm  centre [-21.0, 161.5, 67.0]     n[-1.0, 0.0, -0.0]      sight-blocked clear
+Z9R jaw R outer face                         5.0 x 26.0 mm  centre [21.0, 161.5, 67.0]      n[1.0, -0.0, 0.0]       sight-blocked clear
+Z10 rear saddle, rear face                  17.0 x  8.5 mm  centre [0.0, -91.5, 19.75]      n[0.0, -1.0, 0.0]       sight-blocked clear
+Z11L upright, outer face left               15.0 x  3.0 mm  centre [-27.5, 51.36, 42.0]     n[-1.0, 0.0, -0.0]      sight-blocked clear
+Z11R upright, outer face right              15.0 x  3.0 mm  centre [27.5, 51.36, 42.0]      n[1.0, -0.0, 0.0]       sight-blocked clear
+Z12 front tower, rear slope                 40.0 x 14.0 mm  centre [-6.5, 42.6, 58.04]      n[-0.0, -0.805, 0.593]  sight-blocked clear
+Z13 wheel hub, outer face (shared part)     18.2 x  1.8 mm  centre [66.6, 0.15, 18.49]      n[1.0, 0.0, 0.0]        sight-blocked clear
+Z14L head side plate, left                  11.0 x 12.0 mm  centre [-27.6, 131.5, 68.0]     n[-1.0, 0.0, -0.0]      sight-blocked {'Stage 10 Lift link L': '1/36', 'Stage 10 Lift arm L': '1/36', 'Bearing 683ZZ 3x7x3': '2/36'}
+Z15 handle grip, top                        42.0 x  3.0 mm  centre [0.0, -34.0, 82.0]       n[0.0, 0.0, 1.0]        sight-blocked clear

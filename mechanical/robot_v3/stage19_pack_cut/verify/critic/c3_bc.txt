@@ -1,0 +1,61 @@
+ring check: inner vol 20.24, outer vol 35.93, bearing vol 60.95
+
+683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)   [bearing moves with: frame]
+   7380 M3x14 button @(-32.0,64.9,59.0)             grp frame inner 0.000  outer 0.106  (OD band radial 0.502)
+   tray                                             grp frame inner 0.000  outer 0.412  (OD band radial 0.640)
+   link_L                                           grp link  inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)   [bearing moves with: head]
+   7380 M3x14 button @(-32.0,122.8,107.0)           grp head  inner 0.000  outer 0.106  (OD band radial 0.502)
+   head                                             grp head  inner 0.000  outer 0.412  (OD band radial 0.640)
+   arm_L                                            grp arm   inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)   [bearing moves with: head]
+   7380 M3x14 button @(-32.0,123.7,89.0)            grp head  inner 0.000  outer 0.106  (OD band radial 0.502)
+   head                                             grp head  inner 0.000  outer 0.412  (OD band radial 0.640)
+   link_L                                           grp link  inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(29.0,64.9,59.0)   [bearing moves with: frame]
+   tray                                             grp frame inner 0.000  outer 0.412  (OD band radial 0.640)
+   7380 M3x14 button @(32.0,64.9,59.0)              grp frame inner 0.000  outer 0.106  (OD band radial 0.502)
+   link_R                                           grp link  inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(29.0,122.8,107.0)   [bearing moves with: head]
+   7380 M3x14 button @(32.0,122.8,107.0)            grp head  inner 0.000  outer 0.106  (OD band radial 0.502)
+   head                                             grp head  inner 0.000  outer 0.412  (OD band radial 0.640)
+   arm_R                                            grp arm   inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(29.0,123.7,89.0)   [bearing moves with: head]
+   7380 M3x14 button @(32.0,123.7,89.0)             grp head  inner 0.000  outer 0.106  (OD band radial 0.502)
+   head                                             grp head  inner 0.000  outer 0.412  (OD band radial 0.640)
+   link_R                                           grp link  inner 0.707  outer 0.000  (OD band radial 0.050)
+
+683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)   [bearing moves with: head]
+   7380 M3x10 button @(-10.0,141.8,84.8)            grp head  inner 0.000  outer 1.380  (OD band radial 1.400)
+   jaw_L                                            grp jawL  inner 0.141  outer 0.000  (OD band radial 0.050)
+   head                                             grp head  inner 0.050  outer 0.300  (OD band radial 0.680)
+
+683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)   [bearing moves with: head]
+   7380 M3x10 button @(-10.0,141.8,117.5)           grp head  inner 0.000  outer 1.345  (OD band radial 1.365)
+   jaw_L                                            grp jawL  inner 0.141  outer 0.000  (OD band radial 0.050)
+   head                                             grp head  inner 0.050  outer 0.296  (OD band radial 0.680)
+
+683ZZ bearing 3x7x3 @(10.0,141.8,86.8)   [bearing moves with: head]
+   7380 M3x10 button @(10.0,141.8,84.8)             grp head  inner 0.000  outer 1.380  (OD band radial 1.400)
+   jaw_R                                            grp jawR  inner 0.224  outer 0.000  (OD band radial 0.050)
+   head                                             grp head  inner 0.050  outer 0.300  (OD band radial 0.680)
+
+683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)   [bearing moves with: frame]
+   7380 M3x14 button @(-32.0,64.0,77.0)             grp frame inner 0.000  outer 0.106  (OD band radial 0.502)
+   arm_L                                            grp arm   inner 0.707  outer 0.000  (OD band radial 0.050)
+   tray                                             grp frame inner 0.000  outer 0.412  (OD band radial 0.640)
+
+--- M3x14 tip vs nyloc far face (axis protrusion, mm)
+  7380 M3x14 button @(-32.0,64.9,59.0)     nut 10511 M3 nyloc nut @(-23.5,64. spans 8.50..12.50 from the head seat; tip at 14.00 -> protrudes 1.50 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(-32.0,123.7,89.0)    nut 10511 M3 nyloc nut @(-23.6,123 spans 8.40..12.40 from the head seat; tip at 14.00 -> protrudes 1.60 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(32.0,64.9,59.0)      nut 10511 M3 nyloc nut @(23.5,64.9 spans 8.50..12.50 from the head seat; tip at 14.00 -> protrudes 1.50 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(32.0,123.7,89.0)     nut 10511 M3 nyloc nut @(23.6,123. spans 8.40..12.40 from the head seat; tip at 14.00 -> protrudes 1.60 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(-32.0,122.8,107.0)   nut 10511 M3 nyloc nut @(-23.6,122 spans 8.40..12.40 from the head seat; tip at 14.00 -> protrudes 1.60 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(32.0,122.8,107.0)    nut 10511 M3 nyloc nut @(23.6,122. spans 8.40..12.40 from the head seat; tip at 14.00 -> protrudes 1.60 (nylon ring is the last 1.0 mm)
+  7380 M3x14 button @(-32.0,64.0,77.0)     nut 10511 M3 nyloc nut @(-23.5,64. spans 8.50..12.50 from the head seat; tip at 14.00 -> protrudes 1.50 (nylon ring is the last 1.0 mm)
+done

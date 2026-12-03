@@ -1,0 +1,13 @@
+ISO 7045 M2x6 model: bbox r 2.000 z -6.000..1.600, vol 35.28, centroid z -1.253
+   z +0.50 eq r 2.000
+   z +0.05 eq r 2.000
+   z -0.05 eq r 1.000
+   z -1.00 eq r 1.000
+   z -3.00 eq r 1.000
+   z -5.50 eq r 1.000
+  before M2x6 @(12.0000, 44.5000, 77.0000) axis (-1, 0, 0) vs servo_lift: head 0.249 mm3, shank 0.116 mm3
+  before M2x6 @(12.0000, 72.5000, 77.0000) axis (-1, 0, 0) vs servo_lift: head 0.253 mm3, shank 0.290 mm3
+  before M2x6 @(10.0000, 133.2653, 126.7000) axis (0, 0, 1) vs servo_grip: head 0.203 mm3, shank 0.291 mm3
+  before M2x6 @(10.0000, 161.2653, 126.7000) axis (0, 0, 1) vs servo_grip: head 0.200 mm3, shank 0.117 mm3
+  before M2x6 @(10.0000, 133.2653, 126.4972) axis (0, 0, 1) vs servo_grip: head 1.877 mm3, shank 0.269 mm3
+  before M2x6 @(10.0000, 161.2653, 126.4972) axis (0, 0, 1) vs servo_grip: head 1.847 mm3, shank 0.108 mm3

@@ -1,0 +1,27 @@
+plan 15 items
+set 30 context positions; pending True
+snapshot Position52
+brg      | bc (-29.0, 64.0, 77.0) rel-err 0.000 | s17 (-29.0, 64.0, 77.0) rel-err 0.000 | s18 (-29.0, 64.0, 77.0) rel-err 0.000
+m314     | bc (-32.0, 64.0, 77.0) rel-err 0.000 | s17 (-32.0, 64.0, 77.0) rel-err 0.000 | s18 (-32.0, 64.0, 77.0) rel-err 0.000
+nyl      | bc (-23.5, 64.0, 77.0) rel-err 0.000 | s17 (-23.5, 64.0, 77.0) rel-err 0.000 | s18 (-23.5, 64.0, 77.0) rel-err 0.000
+stubLlo  | bc (-10.0, 141.77, 84.84) rel-err 0.000 | s17 (-10.0, 137.97, 18.28) rel-err 0.000 | s18 (-10.0, 141.77, 84.84) rel-err 0.000
+stubR    | bc (10.0, 141.77, 84.84) rel-err 0.000 | s17 (10.0, 137.97, 18.28) rel-err 0.000 | s18 (10.0, 141.77, 84.84) rel-err 0.000
+stubLup  | bc (-10.0, 141.8, 117.5) rel-err 0.000 | s17 (-10.0, 138.01, 50.93) rel-err 0.000 | s18 (-10.0, 141.8, 117.5) rel-err 0.000
+horn     | bc (27.4, 64.0, 77.0) rel-err 0.000 | s17 (27.4, 64.0, 77.0) rel-err 0.000 | s18 (27.4, 64.0, 77.0) rel-err 0.000
+tabLf    | bc (12.0, 44.7, 77.0) rel-err 0.000 | s17 (12.0, 44.7, 77.0) rel-err 0.000 | s18 (12.0, 44.7, 77.0) rel-err 0.000
+tabLr    | bc (12.0, 72.5, 77.0) rel-err 0.000 | s17 (12.0, 72.5, 77.0) rel-err 0.000 | s18 (12.0, 72.5, 77.0) rel-err 0.000
+tabGf    | bc (10.0, 133.3, 126.7) rel-err 0.000 | s17 (10.0, 129.51, 60.13) rel-err 0.000 | s18 (10.0, 133.3, 126.7) rel-err 0.000
+tabGr    | bc (10.0, 161.1, 126.7) rel-err 0.000 | s17 (10.0, 157.31, 60.13) rel-err 0.000 | s18 (10.0, 161.1, 126.7) rel-err 0.000
+hs1      | bc (15.66, 148.76, 112.64) rel-err 0.000 | s17 (15.66, 144.97, 46.07) rel-err 0.000 | s18 (15.66, 148.76, 112.64) rel-err 0.000
+hs2      | bc (18.18, 151.87, 112.64) rel-err 0.000 | s17 (18.18, 148.08, 46.07) rel-err 0.000 | s18 (18.18, 151.87, 112.64) rel-err 0.000
+pcb1     | bc (30.85, -26.95, 53.5) rel-err 0.000 | s17 (30.85, -26.95, 53.5) rel-err 0.000
+pcb2     | bc (-30.95, -26.8, 53.5) rel-err 0.000 | s17 (-30.95, -26.8, 53.5) rel-err 0.000
+worst relative error 0.0000 (mm / rotation cell)
+  3513 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3514 Position48 health 1 Can’t resolve some component positions because there are con
+  3515 Position49 health 1 Can’t resolve some component positions because there are con
+  3516 Group53 health 5 
+  3517 CopyPaste Screw 2 mm self-tapper, salvaged (ISO 70 health 0 
+  3518 Position52 health 1 Can’t resolve some component positions because there are con
+pending False
+DONE

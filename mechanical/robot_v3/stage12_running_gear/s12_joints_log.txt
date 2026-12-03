@@ -1,0 +1,21 @@
+made RG Stage 12 chassis (tray copy, Stage 11 back, motors, casters, sensors, all their hardware) 28 members
+made RG Stage 12 wheel left (wheel + tyre) ['Wheel (3):3', 'Tyre (2):3']
+made RG Stage 12 wheel right (wheel + tyre) ['Wheel (3):4', 'Tyre (2):4']
+joint Stage 12 wheel revolute left (about the motor shaft) face r 25.00
+joint Stage 12 wheel revolute right (about the motor shaft) face r 25.00
+joint Stage 12 caster ball front (ball joint in the bridge socket) ball r 6.35
+joint Stage 12 caster ball rear (ball joint in the saddle socket) ball r 6.35
+left: wheel c (-69.6, 0.0, 28.0) -> (-69.6, -0.0, 28.0) -> (-69.6, -0.0, 28.0) | tyre c (-68.6, -0.0, 28.0) -> (-68.6, -0.0, 28.0) | joint z (0.0, 1.0, 0.0)
+right: wheel c (69.6, 0.0, 28.0) -> (69.6, -0.0, 28.0) -> (69.6, -0.0, 28.0) | tyre c (68.6, -0.0, 28.0) -> (68.6, -0.0, 28.0) | joint z (0.0, 1.0, 0.0)
+Stage 12 caster ball front (ball joint in the bridge socket) present 0
+Stage 12 caster ball rear (ball joint in the saddle socket) present 0
+rigid groups: [('RG Stage 12 chassis (tray copy, Stage 11', 256)]
+--- redo after Fusion restart
+made RG Stage 12 chassis (tray copy, Stage 11 back, motors, casters, sensors, all their hardware) 28 members
+made RG Stage 12 wheel left (wheel + tyre) ['Wheel (3):3', 'Tyre (2):3']
+made RG Stage 12 wheel right (wheel + tyre) ['Wheel (3):4', 'Tyre (2):4']
+joint Stage 12 wheel revolute left (about the motor shaft) face r 25.00
+joint Stage 12 wheel revolute right (about the motor shaft) face r 25.00
+joint Stage 12 caster ball front (ball joint in the bridge socket) ball r 6.35
+joint Stage 12 caster ball rear (ball joint in the saddle socket) ball r 6.35
+timeline now 2719

@@ -1,0 +1,101 @@
+pose: lift 27.08 deg (H1 122.77 107.04, H2 123.67 89.04, head dy -7.23), jaw R -0.00 deg
+horn_shoulder at -87.4 118.7 126.7 -> jawR
+check hardware 34 (groups Counter({'head': 20, 'frame': 12, 'jawR': 2}))
+  7380 M3x14 button @(-32.0,64.9,59.0)                       frame  Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(-23.5,64.9,59.0)                      frame  Nut_ISO10511_M3_nyloc.step
+  7380 M3x14 button @(-32.0,123.7,89.0)                      head   Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(-23.6,123.7,89.0)                     head   Nut_ISO10511_M3_nyloc.step
+  7380 M3x14 button @(32.0,64.9,59.0)                        frame  Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(23.5,64.9,59.0)                       frame  Nut_ISO10511_M3_nyloc.step
+  7380 M3x14 button @(32.0,123.7,89.0)                       head   Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(23.6,123.7,89.0)                      head   Nut_ISO10511_M3_nyloc.step
+  7380 M3x14 button @(-32.0,122.8,107.0)                     head   Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(-23.6,122.8,107.0)                    head   Nut_ISO10511_M3_nyloc.step
+  10511 M3 nyloc nut @(23.6,122.8,107.0)                     head   Nut_ISO10511_M3_nyloc.step
+  7380 M3x14 button @(32.0,122.8,107.0)                      head   Screw_ISO7380_M3x14_button.step
+  683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)                     frame  Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)                   head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)                    head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(29.0,64.9,59.0)                      frame  Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(29.0,122.8,107.0)                    head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(29.0,123.7,89.0)                     head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)                    head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)                   head   Bearing_683ZZ_3x7x3.step
+  683ZZ bearing 3x7x3 @(10.0,141.8,86.8)                     head   Bearing_683ZZ_3x7x3.step
+  MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)          frame  Screw_MG90S_kit_tab_PWA2.0x8_selftap.step
+  MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)              frame  Screw_MG90S_kit_horn_PM2.5x4_pan.step
+  MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)          frame  Screw_MG90S_kit_tab_PWA2.0x8_selftap.step
+  MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7)        head   Screw_MG90S_kit_tab_PWA2.0x8_selftap.step
+  MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7)        head   Screw_MG90S_kit_tab_PWA2.0x8_selftap.step
+  683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)                     frame  Bearing_683ZZ_3x7x3.step
+  7380 M3x14 button @(-32.0,64.0,77.0)                       frame  Screw_ISO7380_M3x14_button.step
+  10511 M3 nyloc nut @(-23.5,64.0,77.0)                      frame  Nut_ISO10511_M3_nyloc.step
+  7380 M3x10 button @(-10.0,141.8,83.8)                      head   Screw_ISO7380_M3x10_button.step
+  7380 M3x10 button @(10.0,141.8,83.8)                       head   Screw_ISO7380_M3x10_button.step
+  7380 M3x10 button @(-10.0,141.8,117.5)                     head   Screw_ISO7380_M3x10_button.step
+  2 mm self-tapper, salvaged (not bought) @(15.7,148.8,112.6 jawR   Screw_ISO7045_M2x6_pan.step
+  2 mm self-tapper, salvaged (not bought) @(18.2,151.9,112.6 jawR   Screw_ISO7045_M2x6_pan.step
+--- original (x 0): 49 metal parts
+     2  ISO 2338 dowel 5x10
+     2  ISO 7045 M2x10 pan
+     1  ISO 7045 M2x20 pan
+     2  ISO 7045 M2x4 pan
+     4  ISO 7045 M2x6 pan
+     2  ISO 7045 M2x8 pan
+     6  ISO 7380 M3x10 button
+     4  ISO 7380 M3x25 button
+     4  ISO 7380 M3x8 button
+     2  M2 heat-set insert
+     8  M3 heat-set insert 4x5
+     2  MR85ZZ bearing 5x8x2.5
+     2  Magnet
+     1  Screw M2x8
+     1  Screw M3x8
+     1  Screws M2x4
+     1  Screws M2x5
+     2  Screws M2x8
+     2  steel ball 12.7
+--- ball-caster lift: 70 metal parts
+     2  2 mm self-tapper, salvaged (not bought)
+    10  683ZZ bearing 3x7x3
+     7  ISO 10511 M3 nyloc nut
+     4  ISO 7045 M2x6 pan
+    19  ISO 7380 M3x10 button
+     7  ISO 7380 M3x14 button
+     4  ISO 7380 M3x25 button
+     8  M3 heat-set insert 4x5
+     1  MG90S kit horn screw M2.5x4 (servo bag)
+     4  MG90S kit tab self-tapper 2.0x8 (servo bag)
+     2  Magnet
+     2  steel ball 12.7
+--- Stage 15/17 V-wheel: 70 metal parts
+     2  2 mm self-tapper, salvaged (not bought)
+    10  683ZZ bearing 3x7x3
+     7  ISO 10511 M3 nyloc nut
+     4  ISO 4032 M5 hex nut
+     4  ISO 7045 M2x6 pan
+     2  ISO 7045 M2x8 pan
+    11  ISO 7380 M3x10 button
+     7  ISO 7380 M3x14 button
+     4  ISO 7380 M3x25 button
+     4  ISO 7380 M5x20 button
+     4  M3 heat-set insert 4x5
+     1  MG90S kit horn screw M2.5x4 (servo bag)
+     4  MG90S kit tab self-tapper 2.0x8 (servo bag)
+     2  Magnet
+     4  V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)
+--- Stage 18 iteration: 74 metal parts
+     2  2 mm self-tapper, salvaged (not bought)
+    10  683ZZ bearing 3x7x3
+     7  ISO 10511 M3 nyloc nut
+     4  ISO 4032 M5 hex nut
+     4  ISO 7045 M2x6 pan
+    17  ISO 7380 M3x10 button
+     7  ISO 7380 M3x14 button
+     4  ISO 7380 M3x25 button
+     4  ISO 7380 M5x25 button
+     4  M3 heat-set insert 4x5
+     1  MG90S kit horn screw M2.5x4 (servo bag)
+     4  MG90S kit tab self-tapper 2.0x8 (servo bag)
+     2  Magnet
+     4  V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)

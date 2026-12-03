@@ -1,0 +1,13 @@
+{
+ "_note": "Stage 20 protection-board holder on the OUTER face of the battery cradle rear end plate (robot y -63.0). Robot mm (x right, y forward, z up). Joined to the shared component 'Stage 11 Battery cradle (tray copy, PETG)' = ball-caster robot, Stage 18 iteration and the frozen Stage 17 at once. Board = PLACEHOLDER 40 x 8 x 1.0 (hardware/step/Protection_board_1S_DW01_4x8205A_PLACEHOLDER.step), component side toward the cradle, tabs and P pads facing out. Print base-down (z up): everything grows from the 45 deg gusset.",
+ "board": {"L": 40.0, "H": 8.0, "T": 1.0, "origin": [0.0, -65.5, 25.0], "x_axis": [1, 0, 0], "y_axis": [0, 0, -1], "z_axis": [0, 1, 0]},
+ "features": [
+  {"name": "Stage 20 holder: bottom channel on a 45 deg gusset (board rests on z 21.0)", "plane": "YZ", "a": -22.0, "b": 22.0,
+   "loops": [{"pts": [[-62.7, 15.2], [-67.3, 19.8], [-67.3, 22.2], [-65.8, 22.2], [-65.8, 21.0], [-64.5, 21.0], [-64.5, 21.6], [-62.7, 21.6]]}]},
+  {"name": "Stage 20 holder: side guides (PCB-plane slot y -64.5..-65.8, open at the top and outer ends for the tabs)", "plane": "XY", "a": 20.5, "b": 29.0,
+   "loops": [{"pts": [[18.8, -62.7], [22.0, -62.7], [22.0, -64.5], [18.8, -64.5]]},
+             {"pts": [[18.8, -65.8], [22.0, -65.8], [22.0, -67.3], [18.8, -67.3]]},
+             {"pts": [[-22.0, -62.7], [-18.8, -62.7], [-18.8, -64.5], [-22.0, -64.5]]},
+             {"pts": [[-22.0, -65.8], [-18.8, -65.8], [-18.8, -67.3], [-22.0, -67.3]]}]}
+ ]
+}

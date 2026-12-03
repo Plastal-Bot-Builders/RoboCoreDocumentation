@@ -1,0 +1,27 @@
+Section,Item,Spec / what to search for,Per robot,For 2 robots,Where it goes,Note
+Bearings & metal,683ZZ ball bearing,"3 x 7 x 3 mm shielded, carbon steel",10,20,"Lift pivots P1 left, P2/H1/H2 both sides (7), jaw L (2), jaw R (1)",Pack of 50 (K150); Stage 13 + Stage 19
+Bearings & metal,Steel ball,"1/2 in (12.7 mm) chrome steel, not 12 mm",2,4,Front and rear caster sockets,Not quoted yet; a worn 6210 bearing holds 10
+M3 screws,M3 x 10 button head,ISO 7380 hex socket (5.7 mm head),19,38,"Jaw stubs (3), upper bridge to side frames (4), battery cradle (4), rear caster saddle (2), line sensor (2), front caster bridge into inserts (4)",Pack of 500 (about K205)
+M3 screws,M3 x 14 button head,ISO 7380-1 hex socket (no flange),7,14,"Lift pivots P1 left, P2/H1/H2 both sides",Pack of 500 (about K216); head clamps the 683ZZ inner ring
+M3 screws,M3 x 25 button head,ISO 7380 hex socket,4,8,Motor gearboxes to the wall inserts,Pack of 500 (about K245); the motors come with no screws
+M3 nuts,M3 nyloc nut,ISO 10511,7,14,On the 7 pivot screws,Pack of 500 (K180)
+Inserts,M3 heat-set insert,"M3 x 5 x 4 (4.0 x 5.0 mm); size the holes from the datasheet",8,16,"Motor wall pads (4), front caster bridge (4)",Pack of 200 (K150)
+M2 screws,M2 x 6 pan head,"ISO 7045, or salvaged M2 x 5-6",4,8,Controller board corners,Salvage from old devices; fallback pack of 1000 (K300)
+Servo bag (not bought),Servo tab self-tapper,2.0 x 8 mm,4,8,"Lift servo tabs (2), gripper servo tabs (2)",2 in each MG90S bag
+Servo bag (not bought),Servo horn screw,M2.5 x 4 pan head,1,2,Lift arm R onto the lift-servo spline,From the lift servo's bag; the gripper servo's is a spare
+Salvaged (not bought),Small self-tapper,"about 2 x 6 mm, no longer than 7 mm",2,4,Gripper horn to jaw R,Drill the horn holes to 2 mm; M2 x 6 fits the same holes
+Electronics,Micro servo MG90S (metal gear),with horn kit,2,4,"Lift (1), gripper (1)",One horn from the kit goes on jaw R
+Electronics,Gearmotor with encoder (XRP / DG01D-E),SparkFun ROB-24053 (pair),1 pair,2 pairs,Drive wheels,No screws or wheels included; the printed wheels press onto the double-D shaft
+Electronics,RoboCore V2 controller board,PCBWay order YU1827457,1,2,Upper deck,Already ordered (2 boards shipped 29 Oct)
+Electronics,Ultrasonic sensor 3.3 V,HC-SR04P or RCWL-1601,1,2,Sonar housing,
+Electronics,RoboCore 3-channel line sensor,"custom PCB, 3 x TCRT5000, JST-SH 5-pin",1,2,Under the floor,NOT ordered yet (dropped from the PCBWay order) - order it or buy a 3-ch TCRT5000 module and recheck the mount
+Battery,18650 Li-ion cell,"branded (Samsung, LG, Molicel, EVE)",3,6,Printed battery cradle,Buy regionally (air-shipping limits); cells in parallel for the board charger
+Battery,18650 contacts,"3 spring + 3 flat, or salvage from one 3 x 18650 parallel holder",1 set,2 sets,Slots in the cradle end plates,Not modelled
+Battery,XT30 battery lead,"female, 10-15 cm, 16 AWG",1,2,Battery to board,Not modelled
+Cables,Motor encoder cable,"6-pin, 120 mm",2,4,Motors to board,2 come with each SparkFun motor pair; check they fit the board
+Cables,Ultrasonic cable,"4 x Dupont F-F (or 4-pin cable)",4,8,HC-SR04 to board,Not modelled
+Cables,Line sensor cable,"JST-SH 5-pin, 10-15 cm",1,2,Line sensor to board,Not modelled
+Cables,Servo extension (optional),15 cm,1,2,Gripper servo lead along the lift,Only if the 25 cm lead is too tight
+Cables,Cable ties,2.5 mm small,10,20,Tidy servo/motor leads,
+Tools / one-off,M3 heat-set insert tip,for your soldering iron,0,1,,One-off
+Tools / one-off,CA glue (thin),,0,1,Only if a printed bearing pocket comes out loose,One-off

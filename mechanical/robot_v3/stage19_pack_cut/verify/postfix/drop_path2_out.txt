@@ -1,0 +1,14 @@
+strip grid: 26531 points inside the frame (each 0.001 mm3)
+   inside x 18.70..21.10 y 69.50..70.50 z 68.00..85.40
+servo boss at x 19.0: max y 70.00
+dz   0.0: min dist 0.046 at servo (-1.85, 55.49, 70.80) frame (-1.85, 55.49, 70.75)
+dz   1.0: min dist 0.052 at servo (18.70, 69.55, 80.28) frame (18.70, 69.60, 80.30)
+dz   2.0: min dist 0.000 at servo (19.47, 69.98, 79.55) frame (19.47, 69.98, 79.55)
+dz   3.0: min dist 0.000 at servo (19.47, 69.99, 79.53) frame (19.47, 69.99, 79.53)
+dz   4.0: min dist 0.000 at servo (19.47, 69.88, 79.77) frame (19.47, 69.88, 79.77)
+dz   6.0: min dist 0.000 at servo (19.47, 69.60, 85.16) frame (19.47, 69.60, 85.16)
+dz   8.0: min dist 0.000 at servo (19.47, 69.98, 85.50) frame (19.47, 69.98, 85.50)
+dz  10.0: min dist 0.000 at servo (19.47, 69.60, 84.83) frame (19.47, 69.60, 84.83)
+dz  12.0: min dist 0.598 at servo (18.70, 69.09, 85.82) frame (18.70, 69.60, 85.50)
+
+[exited with code 0]

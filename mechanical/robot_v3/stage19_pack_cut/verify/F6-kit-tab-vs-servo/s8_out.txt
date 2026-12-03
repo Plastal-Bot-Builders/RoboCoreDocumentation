@@ -1,0 +1,11 @@
+tab around hole y 44.5541 (tab end side -y):
+   slot/side face z 70.8959  y 42.554..46.554
+   slot/side face z 76.3959  y 42.554..43.754
+   slot/side face z 77.5959  y 42.554..43.754
+   slot/side face z 83.0959  y 42.554..46.554
+tab around hole y 72.5541 (tab end side +y):
+   slot/side face z 70.8959  y 70.554..74.554
+   slot/side face z 83.0959  y 70.554..74.554
+   slot/side face z 77.5959  y 73.354..74.554
+   slot/side face z 76.3959  y 73.354..74.554
+done

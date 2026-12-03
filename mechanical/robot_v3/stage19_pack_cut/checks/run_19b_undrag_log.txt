@@ -1,0 +1,35 @@
+delete group 3522 RG Stage 19 jaw R horn screws (salvaged 2 mm self-: True
+delete group 3518 RG Stage 19 arm R kit horn screw: True
+delete group 3517 RG Stage 19 P1 left 683ZZ (arm L): True
+delete group 3516 RG Stage 19 head hardware (3 x M3x10 jaw stubs, gr: True
+delete 3518 Position51: True
+Stage 10 Gripper head (PETG):1 bc  x -29.0..29.0 y 116.8..164.8 z 83.0..124.0
+Stage 10 Gripper head (PETG):1 s17 x -29.0..29.0 y 113.0..161.0 z 16.5..57.5
+Stage 10 Gripper head (PETG):1 s18 x -29.0..29.0 y 116.8..164.8 z 83.0..124.0
+Stage 10 Jaw R (PETG; gear m1. bc  x -1.3..21.2 y 130.5..187.8 z 83.0..111.1
+Stage 10 Jaw R (PETG; gear m1. s17 x -1.2..21.2 y 126.7..184.0 z 16.5..44.6
+Stage 10 Jaw R (PETG; gear m1. s18 x -1.2..21.2 y 130.5..187.8 z 83.0..111.1
+Stage 10 Lift arm L (driven, P bc  x -32.0..-28.0 y 56.6..130.2 z 69.6..114.4
+Stage 10 Lift arm L (driven, P s17 x -32.0..-28.0 y 56.4..126.6 z 32.9..84.6
+Stage 10 Lift arm L (driven, P s18 x -32.0..-28.0 y 56.6..130.2 z 69.6..114.4
+Stage 10 Lift link L (follower bc  x -32.0..-28.0 y 57.5..131.1 z 51.6..96.4
+Stage 10 Lift link L (follower s17 x -32.0..-28.0 y 57.3..127.5 z 14.9..66.6
+Stage 10 Lift link L (follower s18 x -32.0..-28.0 y 57.5..131.1 z 51.6..96.4
+MG90S:4                        bc  x 3.8..16.2 y 131.1..163.4 z 112.5..145.0
+MG90S:4                        s17 x 3.8..16.2 y 127.3..159.6 z 46.0..78.5
+MG90S:4                        s18 x 3.8..16.2 y 131.1..163.4 z 112.5..145.0
+Bearing 683ZZ 3x7x3 (STEP; Sta bc  x -32.0..-29.0 y 60.2..69.6 z 54.3..63.7
+Bearing 683ZZ 3x7x3 (STEP; Sta s17 x -32.0..-29.0 y 60.0..69.8 z 54.1..63.9
+Bearing 683ZZ 3x7x3 (STEP; Sta s18 x -32.0..-29.0 y 60.2..69.6 z 54.3..63.7
+  3508 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3509 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3510 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3511 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3512 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3513 CopyPaste Screw ISO 7380 M3x10 button (STEP; threa health 0 
+  3514 Position48 health 1 Can’t resolve some component positions because there are con
+  3515 Position49 health 1 Can’t resolve some component positions because there are con
+  3516 Group53 health 5 
+  3517 CopyPaste Screw 2 mm self-tapper, salvaged (ISO 70 health 0 
+timeline 3518 marker 3518 pending False
+DONE

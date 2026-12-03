@@ -1,0 +1,38 @@
+P1 left upright: MR85ZZ pocket and d5.3 bore filled -> 1 body, 216.4 mm3 (profile 54.1 mm2)
+P1 left upright: d5.0 boss to the 683ZZ inner ring (x -29.0) -> 1 body, 31.4 mm3 (profile 19.6 mm2)
+lift servo post front extended to x 21.2 -> 1 body, 259.2 mm3 (profile 39.9 mm2)
+lift servo post front: old pilot filled -> 1 body, 12.3 mm3 (profile 3.1 mm2)
+lift servo post rear extended to x 21.2 -> 1 body, 247.2 mm3 (profile 39.9 mm2)
+lift servo post rear: old pilot filled -> 1 body, 12.3 mm3 (profile 3.1 mm2)
+line sensor post: old d1.7 pilot at +25.5 filled -> 1 body, 17.3 mm3 (profile 3.1 mm2)
+line sensor post: old d1.7 pilot at -25.5 filled -> 1 body, 17.3 mm3 (profile 3.1 mm2)
+tray/join: bodies now 9; timeline 3482
+Stage 19a tray copy: P1 left MR85ZZ pocket filled + d5 boss, lift servo posts extended, old pilots filled: 8 tools, Ultrasonic housing(Mirror) 105209.2 -> 105943.8 mm3, bodies 1
+timeline 3483
+P1 left upright: d3.4 for the M3x14 (nyloc inside) -> 1 body, 51.8 mm3 (profile 9.1 mm2)
+lift servo post front: d1.7 pilot 6.4 deep on the tab hole -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+lift servo post rear: d1.7 pilot 6.4 deep on the tab hole -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+line sensor: floor hole at +25.8 opened to d3.4 (clearance) -> 1 body, 23.2 mm3 (profile 9.1 mm2)
+line sensor post: d2.5 pilot at +25.8 to z 21.1 (6.0 thread) -> 1 body, 32.4 mm3 (profile 4.9 mm2)
+line sensor: floor hole at -25.8 opened to d3.4 (clearance) -> 1 body, 23.2 mm3 (profile 9.1 mm2)
+line sensor post: d2.5 pilot at -25.8 to z 21.1 (6.0 thread) -> 1 body, 32.4 mm3 (profile 4.9 mm2)
+battery cradle screw clearance d3.4 through the floor (+10, -57.5) -> 1 body, 38.1 mm3 (profile 9.1 mm2)
+battery cradle screw clearance d3.4 through the floor (+10, 22.5) -> 1 body, 38.1 mm3 (profile 9.1 mm2)
+battery cradle screw clearance d3.4 through the floor (-10, -57.5) -> 1 body, 38.1 mm3 (profile 9.1 mm2)
+battery cradle screw clearance d3.4 through the floor (-10, 22.5) -> 1 body, 38.1 mm3 (profile 9.1 mm2)
+tray/cut: bodies now 12; timeline 3505
+Stage 19a tray copy: P1 left d3.4 (M3x14 + nyloc), servo tab pilots d1.7 6 deep, line sensor M3x10 at xr 25.8, cradle screw clearance d3.4: 11 tools, Ultrasonic housing(Mirror) 105943.8 -> 105713.7 mm3, bodies 1
+timeline 3506
+caster bridge: d3.4 through the cap above the insert (+44, 67) for the M3x10 tip -> 1 body, 11.8 mm3 (profile 9.1 mm2)
+caster bridge: d3.4 through the cap above the insert (+44, 79) for the M3x10 tip -> 1 body, 11.8 mm3 (profile 9.1 mm2)
+caster bridge: d3.4 through the cap above the insert (-44, 67) for the M3x10 tip -> 1 body, 11.8 mm3 (profile 9.1 mm2)
+caster bridge: d3.4 through the cap above the insert (-44, 79) for the M3x10 tip -> 1 body, 11.8 mm3 (profile 9.1 mm2)
+caster_bridge/cut: bodies now 5; timeline 3514
+Stage 19a front caster bridge: d3.4 through the cap above each insert (M3x10 tips): 4 tools, Stage 12 Front caster bridge ( 8599.2 -> 8562.9 mm3, bodies 1
+timeline 3515
+upper bridge pad: d2.2 tip room under the PCB rear tab (+30.85, -26.95) -> 1 body, 5.7 mm3 (profile 3.8 mm2)
+upper bridge pad: d2.2 tip room under the PCB rear tab (-30.95, -26.80) -> 1 body, 5.7 mm3 (profile 3.8 mm2)
+upper_bridge/cut: bodies now 3; timeline 3519
+Stage 19a upper bridge: d2.2 tip room under the PCB rear tabs (M2x6): 2 tools, Stage 11 Upper bridge + carry  12024.4 -> 12013.8 mm3, bodies 1
+timeline 3520
+timeline 3520, unhealthy []

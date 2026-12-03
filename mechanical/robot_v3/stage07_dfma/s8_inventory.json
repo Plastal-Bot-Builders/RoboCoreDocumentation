@@ -1,0 +1,132 @@
+{
+ "Tray": {
+  "volume": 82.6858816429987,
+  "box": [
+   144.9,
+   170.0,
+   74.5
+  ],
+  "faces": 531,
+  "bed_area": 10235.69268065633,
+  "overhang_area": 810.1201288566383,
+  "bridge_area": 1456.8874774793098,
+  "orientation": "floor down"
+ },
+ "Battery cradle": {
+  "volume": 15.634273019695721,
+  "box": [
+   58.0,
+   91.7,
+   22.0
+  ],
+  "faces": 231,
+  "bed_area": 2088.7999999999993,
+  "overhang_area": 0.0,
+  "bridge_area": 1118.5050459150634,
+  "orientation": "base plate down"
+ },
+ "Upper bridge": {
+  "volume": 3.378937468480502,
+  "box": [
+   68.0,
+   12.0,
+   15.0
+  ],
+  "faces": 32,
+  "bed_area": 267.3143505756655,
+  "overhang_area": 0.0,
+  "bridge_area": 264.4571837571456,
+  "orientation": "bar bottom down"
+ },
+ "Front caster bridge": {
+  "volume": 7.1312040688673175,
+  "box": [
+   98.0,
+   20.0,
+   6.5
+  ],
+  "faces": 52,
+  "bed_area": 1393.7226385781796,
+  "overhang_area": 0.0,
+  "bridge_area": 38.11592520016376,
+  "orientation": "flat top down"
+ },
+ "Rear caster saddle": {
+  "volume": 2.636442860647231,
+  "box": [
+   43.0,
+   18.0,
+   6.5
+  ],
+  "faces": 38,
+  "bed_area": 501.7256692620876,
+  "overhang_area": 0.0,
+  "bridge_area": 38.11592520016366,
+  "orientation": "flat top down"
+ },
+ "Servo bridge": {
+  "volume": 5.485647413816606,
+  "box": [
+   47.0,
+   36.0,
+   26.5
+  ],
+  "faces": 48,
+  "bed_area": 471.42951456310726,
+  "overhang_area": 54.630324912085214,
+  "bridge_area": 68.00000000000001,
+  "orientation": "flat bottom down"
+ },
+ "Ultrasonic housing": {
+  "volume": 3.493276323960576,
+  "box": [
+   55.0,
+   7.3,
+   30.5
+  ],
+  "faces": 71,
+  "bed_area": 580.1693323759957,
+  "overhang_area": 98.23007977238632,
+  "bridge_area": 189.3642449700639,
+  "orientation": "front face down"
+ },
+ "Arm": {
+  "volume": 10.789299110276808,
+  "box": [
+   44.0,
+   96.3,
+   32.5
+  ],
+  "faces": 237,
+  "bed_area": 18.3250975440787,
+  "overhang_area": 167.7790021759726,
+  "bridge_area": 1961.7946720308073,
+  "orientation": "on its side (V2 orientation to confirm)"
+ },
+ "Jaw L": {
+  "volume": 1.0605779311359573,
+  "box": [
+   16.7,
+   40.3,
+   12.6
+  ],
+  "faces": 111,
+  "bed_area": 0.0,
+  "overhang_area": 26.07158632070164,
+  "bridge_area": 249.726972873309,
+  "orientation": "flat"
+ },
+ "Jaw R": {
+  "volume": 1.374465758163215,
+  "box": [
+   16.5,
+   41.4,
+   12.9
+  ],
+  "faces": 105,
+  "bed_area": 0.0,
+  "overhang_area": 25.630278534770802,
+  "bridge_area": 303.4601534921351,
+  "orientation": "flat"
+ }
+}

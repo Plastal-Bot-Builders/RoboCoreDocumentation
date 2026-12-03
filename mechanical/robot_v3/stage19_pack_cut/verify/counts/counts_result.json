@@ -1,0 +1,234 @@
+{
+ "counts": {
+  "orig": {
+   "encoder magnet (inside DG01D-E motor)": 2,
+   "UNMAPPED: Screws M2x4": 1,
+   "UNMAPPED: Screws M2x5": 1,
+   "UNMAPPED: Screw M2x8": 1,
+   "UNMAPPED: Screws M2x8": 2,
+   "UNMAPPED: Screw M3x8": 1,
+   "ISO 2338 dowel 5x10": 2,
+   "MR85ZZ bearing 5x8x2.5": 2,
+   "ISO 7045 M2x20 pan": 1,
+   "ISO 7045 M2x6 pan": 4,
+   "ISO 7045 M2x10 pan": 2,
+   "M2 heat-set insert 3.2x3": 2,
+   "ISO 7380 M3x10 button": 6,
+   "ISO 7045 M2x4 pan": 2,
+   "ISO 7045 M2x8 pan": 2,
+   "M3 heat-set insert 4x5": 8,
+   "ISO 7380 M3x8 button": 4,
+   "steel ball 12.7 (1/2 in)": 2,
+   "ISO 7380 M3x25 button": 4
+  },
+  "bc": {
+   "ISO 7380 M3x14 button": 7,
+   "ISO 10511 M3 nyloc nut": 7,
+   "683ZZ bearing 3x7x3": 10,
+   "MG90S bag: tab self-tapper PWA2.0x8": 4,
+   "MG90S bag: horn screw PM2.5x4": 1,
+   "ISO 7380 M3x10 button": 19,
+   "salvaged 2 mm self-tapper (not bought; M2x6 pan model)": 2,
+   "ISO 7045 M2x6 pan": 4,
+   "encoder magnet (inside DG01D-E motor)": 2,
+   "M3 heat-set insert 4x5": 8,
+   "steel ball 12.7 (1/2 in)": 2,
+   "ISO 7380 M3x25 button": 4
+  },
+  "s17": {
+   "ISO 7380 M3x14 button": 7,
+   "ISO 10511 M3 nyloc nut": 7,
+   "683ZZ bearing 3x7x3": 10,
+   "MG90S bag: tab self-tapper PWA2.0x8": 4,
+   "MG90S bag: horn screw PM2.5x4": 1,
+   "ISO 7380 M3x10 button": 11,
+   "salvaged 2 mm self-tapper (not bought; M2x6 pan model)": 2,
+   "ISO 7045 M2x6 pan": 4,
+   "encoder magnet (inside DG01D-E motor)": 2,
+   "ISO 7045 M2x8 pan": 2,
+   "M3 heat-set insert 4x5": 4,
+   "ISO 7380 M3x25 button": 4,
+   "V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)": 4,
+   "ISO 7380 M5x20 button": 4,
+   "ISO 4032 M5 hex nut": 4
+  },
+  "s18": {
+   "ISO 7380 M5x25 button": 4,
+   "ISO 7380 M3x14 button": 7,
+   "ISO 10511 M3 nyloc nut": 7,
+   "683ZZ bearing 3x7x3": 10,
+   "MG90S bag: tab self-tapper PWA2.0x8": 4,
+   "MG90S bag: horn screw PM2.5x4": 1,
+   "ISO 7380 M3x10 button": 17,
+   "salvaged 2 mm self-tapper (not bought; M2x6 pan model)": 2,
+   "ISO 7045 M2x6 pan": 4,
+   "encoder magnet (inside DG01D-E motor)": 2,
+   "M3 heat-set insert 4x5": 4,
+   "ISO 7380 M3x25 button": 4,
+   "V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)": 4,
+   "ISO 4032 M5 hex nut": 4
+  }
+ },
+ "categories": {
+  "encoder magnet (inside DG01D-E motor)": "inside",
+  "UNMAPPED: Screws M2x4": "buy",
+  "UNMAPPED: Screws M2x5": "buy",
+  "UNMAPPED: Screw M2x8": "buy",
+  "UNMAPPED: Screws M2x8": "buy",
+  "UNMAPPED: Screw M3x8": "buy",
+  "ISO 2338 dowel 5x10": "buy",
+  "MR85ZZ bearing 5x8x2.5": "buy",
+  "ISO 7045 M2x20 pan": "buy",
+  "ISO 7045 M2x6 pan": "buy",
+  "ISO 7045 M2x10 pan": "buy",
+  "M2 heat-set insert 3.2x3": "buy",
+  "ISO 7380 M3x10 button": "buy",
+  "ISO 7045 M2x4 pan": "buy",
+  "ISO 7045 M2x8 pan": "buy",
+  "M3 heat-set insert 4x5": "buy",
+  "ISO 7380 M3x8 button": "buy",
+  "steel ball 12.7 (1/2 in)": "buy",
+  "ISO 7380 M3x25 button": "buy",
+  "ISO 7380 M3x14 button": "buy",
+  "ISO 10511 M3 nyloc nut": "buy",
+  "683ZZ bearing 3x7x3": "buy",
+  "MG90S bag: tab self-tapper PWA2.0x8": "bag",
+  "MG90S bag: horn screw PM2.5x4": "bag",
+  "salvaged 2 mm self-tapper (not bought; M2x6 pan model)": "salvaged",
+  "V-slot wheel POM 24 with 2 x 625ZZ (bought assembly)": "assembly",
+  "ISO 7380 M5x20 button": "buy",
+  "ISO 4032 M5 hex nut": "buy",
+  "ISO 7380 M5x25 button": "buy"
+ },
+ "disagreements": [],
+ "forbidden": {
+  "bc": [],
+  "s18": [],
+  "s17": [
+   [
+    "M2x8",
+    167,
+    "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below"
+   ],
+   [
+    "M2x8",
+    172,
+    "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below"
+   ]
+  ],
+  "orig": [
+   [
+    "M2x4",
+    2,
+    "Screws M2x4 (gripper horn)"
+   ],
+   [
+    "M2x8",
+    4,
+    "Screw M2x8 (shoulder horn centre)"
+   ],
+   [
+    "M2x8",
+    5,
+    "Screws M2x8 (wrist servo tabs)"
+   ],
+   [
+    "M2x8",
+    6,
+    "Screws M2x8 (shoulder servo tabs)"
+   ],
+   [
+    "M3x8",
+    7,
+    "Screw M3x8 (idle jaw pivot)"
+   ],
+   [
+    "MR85ZZ",
+    8,
+    "Dowel ISO 2338 5 m6 x 10 (steel; pressed in the arm left cheek, runs i"
+   ],
+   [
+    "dowel",
+    8,
+    "Dowel ISO 2338 5 m6 x 10 (steel; pressed in the arm left cheek, runs i"
+   ],
+   [
+    "MR85ZZ",
+    9,
+    "Bearing MR85ZZ 5x8x2.5 (STEP)"
+   ],
+   [
+    "dowel",
+    10,
+    "Dowel ISO 2338 5 m6 x 10 (STEP; pressed in the arm left cheek)"
+   ],
+   [
+    "M2x10",
+    13,
+    "Screw ISO 7045 M2x10 pan (STEP; housing ears, thread-forming)"
+   ],
+   [
+    "MR85ZZ",
+    15,
+    "Bearing MR85ZZ 5x8x2.5 (STEP)"
+   ],
+   [
+    "M2x10",
+    17,
+    "Screw ISO 7045 M2x10 pan (STEP; housing ears, thread-forming)"
+   ],
+   [
+    "M2x4",
+    20,
+    "Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-formin"
+   ],
+   [
+    "M2x8",
+    21,
+    "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below"
+   ],
+   [
+    "M3x8",
+    26,
+    "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)"
+   ],
+   [
+    "M3x8",
+    27,
+    "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)"
+   ],
+   [
+    "M3x8",
+    28,
+    "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)"
+   ],
+   [
+    "M3x8",
+    29,
+    "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)"
+   ],
+   [
+    "M2x4",
+    37,
+    "Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-formin"
+   ],
+   [
+    "M2x8",
+    38,
+    "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below"
+   ]
+  ]
+ },
+ "discrepancies": [
+  "orig: Screw M2x8 pc_counts 1 vs independent 0",
+  "orig: Screw M3x8 pc_counts 1 vs independent 0",
+  "orig: Screws M2x4 pc_counts 1 vs independent 0",
+  "orig: Screws M2x5 pc_counts 1 vs independent 0",
+  "orig: Screws M2x8 pc_counts 2 vs independent 0",
+  "orig: UNMAPPED: Screw M2x8 pc_counts 0 vs independent 1",
+  "orig: UNMAPPED: Screw M3x8 pc_counts 0 vs independent 1",
+  "orig: UNMAPPED: Screws M2x4 pc_counts 0 vs independent 1",
+  "orig: UNMAPPED: Screws M2x5 pc_counts 0 vs independent 1",
+  "orig: UNMAPPED: Screws M2x8 pc_counts 0 vs independent 2"
+ ]
+}

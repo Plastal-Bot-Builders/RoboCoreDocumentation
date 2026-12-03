@@ -1,0 +1,78 @@
+--- step_instances
+version RoboCore V3 lift robot - V-wheel version (Stage 15):1 with 31 instances; timeline 3003
+--- step_verify_instances
+MISPLACED Ultrasonic housing(Mirror):2                       off by (451.20, -0.00, 0.00) mm
+MISPLACED Stage 11 Back: battery, controller PCB, upper brid off by (225.60, 0.00, 0.00) mm
+MISPLACED DG01D-E motor with encoder:5                       off by (225.60, 0.00, 225.60) mm
+MISPLACED DG01D-E motor with encoder:6                       off by (225.60, 0.00, 225.60) mm
+MISPLACED Wheel (3):5                                        off by (225.60, -225.60, 0.00) mm
+MISPLACED Wheel (3):6                                        off by (225.60, -225.60, 0.00) mm
+MISPLACED Tyre (2):5                                         off by (225.60, -225.60, 0.00) mm
+MISPLACED Tyre (2):6                                         off by (225.60, -225.60, 0.00) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):21  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):22  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):23  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):24  off by (225.60, 0.00, 225.60) mm
+MISPLACED Screw ISO 7380 M3x25 button (STEP; motor gearbox t off by (225.60, 0.00, 225.60) mm
+MISPLACED Screw ISO 7380 M3x25 button (STEP; motor gearbox t off by (225.60, 0.00, 225.60) mm
+MISPLACED Screw ISO 7380 M3x25 button (STEP; motor gearbox t off by (225.60, 0.00, 225.60) mm
+MISPLACED Screw ISO 7380 M3x25 button (STEP; motor gearbox t off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):25  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):26  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):27  off by (225.60, 0.00, 225.60) mm
+MISPLACED Heat-set insert M3 4.0x5.0 (STEP; bridge pads):28  off by (225.60, 0.00, 225.60) mm
+MISPLACED RoboCore_LineSensor:3                              off by (225.60, 41.10, 10.50) mm
+MISPLACED HCSR04 Ultrasonic Sensor:3                         off by (225.60, -21.32, -81.29) mm
+checked 31 instances, misplaced 22
+--- step_fix_instances
+re-set 31 instance transforms
+--- step_verify_instances
+checked 31 instances, misplaced 0
+--- step_import_parts
+imported front_bracket_R as Stage 15 Front wheel bracket R (PETG):1
+imported front_bracket_L as Stage 15 Front wheel bracket L (PETG):1
+imported rear_beam as Stage 15 Rear wheel beam (PETG):1
+imported vwheel_24_625zz as V-slot wheel POM 24 mm with 2 x 625ZZ (bought):1
+imported screw_ISO7380_M5x20 as Screw ISO 7380 M5x20 button (Stage 15 wheel axle, head inboard):1
+imported washer_DIN125_M5 as Washer DIN 125 M5 (Stage 15 wheel):1
+imported nut_ISO4032_M5 as Nut ISO 4032 M5 (Stage 15, captive in the bracket):1
+timeline 3011
+--- step_create_hw
+hardware occurrences: 16
+--- step_place_all
+placed 3 printed parts + 16 hardware
+--- step_check
+Stage 15 Front wheel bracket R (PE xr 38.0..73.5 y 63.0..83.0 z 6.00..29.00 | Heat-set insert M3 4.0x5.0 gap 0.00; Nut ISO 4032 M5 (Stage 15, gap 0.05; Screw ISO 7380 M5x20 butto gap 0.15; Ultrasonic housing(Mirror) gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Stage 15 Front wheel bracket L (PE xr -73.5..-38.0 y 63.0..83.0 z 6.00..29.00 | Heat-set insert M3 4.0x5.0 gap 0.00; Nut ISO 4032 M5 (Stage 15, gap 0.05; Screw ISO 7380 M5x20 butto gap 0.15; Ultrasonic housing(Mirror) gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Stage 15 Rear wheel beam (PETG):1  xr -79.5..79.5 y -88.0..-70.0 z 6.50..29.50 | Nut ISO 4032 M5 (Stage 15, gap 0.05; Screw ISO 7380 M3x10 butto OVERLAP 12.57; Screw ISO 7380 M5x20 butto gap 0.15; Ultrasonic housing(Mirror) gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr 56.3..66.5 y 61.0..85.0 z -0.00..24.00 | clear
+V-slot wheel POM 24 mm with 2 x 62 xr 56.3..61.3 y 65.0..81.0 z 4.00..20.00 | Screw ISO 7380 M5x20 butto gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr 61.5..66.5 y 65.0..81.0 z 4.00..20.00 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Front wheel brack gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr 61.3..61.5 y 69.0..77.0 z 8.00..16.00 | Screw ISO 7380 M5x20 butto gap 0.00
+Screw ISO 7380 M5x20 button (Stage xr 52.5..75.3 y 68.3..77.8 z 7.25..16.75 | Nut ISO 4032 M5 (Stage 15, gap 0.00; Stage 15 Front wheel brack gap 0.15; V-slot wheel POM 24 mm wit gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+Washer DIN 125 M5 (Stage 15 wheel) xr 55.3..56.3 y 68.0..78.0 z 7.00..17.00 | Screw ISO 7380 M5x20 butto gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Nut ISO 4032 M5 (Stage 15, captive xr 68.8..73.5 y 68.4..77.6 z 8.00..16.00 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Front wheel brack gap 0.05
+V-slot wheel POM 24 mm with 2 x 62 xr 62.3..72.5 y -92.0..-68.0 z 0.50..24.50 | Ultrasonic housing(Mirror) gap 0.27
+V-slot wheel POM 24 mm with 2 x 62 xr 62.3..67.3 y -88.0..-72.0 z 4.50..20.50 | Screw ISO 7380 M5x20 butto gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr 67.5..72.5 y -88.0..-72.0 z 4.50..20.50 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Rear wheel beam ( gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr 67.3..67.5 y -84.0..-76.0 z 8.50..16.50 | Screw ISO 7380 M5x20 butto gap 0.00
+Washer DIN 125 M5 (Stage 15 wheel) xr 61.3..62.3 y -85.0..-75.0 z 7.50..17.50 | Screw ISO 7380 M5x20 butto gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Screw ISO 7380 M5x20 button (Stage xr 58.5..81.3 y -84.8..-75.2 z 7.75..17.25 | Nut ISO 4032 M5 (Stage 15, gap 0.00; Stage 15 Rear wheel beam ( gap 0.15; V-slot wheel POM 24 mm wit gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+Nut ISO 4032 M5 (Stage 15, captive xr 74.8..79.5 y -84.6..-75.4 z 8.50..16.50 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Rear wheel beam ( gap 0.05
+V-slot wheel POM 24 mm with 2 x 62 xr -66.5..-56.3 y 61.0..85.0 z -0.00..24.00 | clear
+V-slot wheel POM 24 mm with 2 x 62 xr -61.3..-56.3 y 65.0..81.0 z 4.00..20.00 | Screw ISO 7380 M5x20 butto gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr -66.5..-61.5 y 65.0..81.0 z 4.00..20.00 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Front wheel brack gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr -61.5..-61.3 y 69.0..77.0 z 8.00..16.00 | Screw ISO 7380 M5x20 butto gap 0.00
+Washer DIN 125 M5 (Stage 15 wheel) xr -56.3..-55.3 y 68.0..78.0 z 7.00..17.00 | Screw ISO 7380 M5x20 butto gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Screw ISO 7380 M5x20 button (Stage xr -75.3..-52.5 y 68.3..77.8 z 7.25..16.75 | Nut ISO 4032 M5 (Stage 15, gap 0.00; Stage 15 Front wheel brack gap 0.15; V-slot wheel POM 24 mm wit gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+Nut ISO 4032 M5 (Stage 15, captive xr -73.5..-68.8 y 68.4..77.6 z 8.00..16.00 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Front wheel brack gap 0.05
+V-slot wheel POM 24 mm with 2 x 62 xr -72.5..-62.3 y -92.0..-68.0 z 0.50..24.50 | Ultrasonic housing(Mirror) gap 0.27
+V-slot wheel POM 24 mm with 2 x 62 xr -67.3..-62.3 y -88.0..-72.0 z 4.50..20.50 | Screw ISO 7380 M5x20 butto gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr -72.5..-67.5 y -88.0..-72.0 z 4.50..20.50 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Rear wheel beam ( gap 0.00
+V-slot wheel POM 24 mm with 2 x 62 xr -67.5..-67.3 y -84.0..-76.0 z 8.50..16.50 | Screw ISO 7380 M5x20 butto gap 0.00
+Washer DIN 125 M5 (Stage 15 wheel) xr -62.3..-61.3 y -85.0..-75.0 z 7.50..17.50 | Screw ISO 7380 M5x20 butto gap 0.00; V-slot wheel POM 24 mm wit gap 0.00
+Screw ISO 7380 M5x20 button (Stage xr -81.3..-58.5 y -84.8..-75.2 z 7.75..17.25 | Nut ISO 4032 M5 (Stage 15, gap 0.00; Stage 15 Rear wheel beam ( gap 0.15; V-slot wheel POM 24 mm wit gap 0.00; Washer DIN 125 M5 (Stage 1 gap 0.00
+Nut ISO 4032 M5 (Stage 15, captive xr -79.5..-74.8 y -84.6..-75.4 z 8.50..16.50 | Screw ISO 7380 M5x20 butto gap 0.00; Stage 15 Rear wheel beam ( gap 0.05
+--- step_group_save
+grounded tray + lift instances; rigid group 49 members
+saved True, timeline 3027

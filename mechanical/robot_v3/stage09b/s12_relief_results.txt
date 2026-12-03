@@ -1,0 +1,5 @@
+bridge occurrence translation (0.00, 0.00, 0.00)
+overlaps before: [(0.908, (2.75, 4.47, 47.2, 47.26, 70.9, 80.5))]
+bridge 11.804 -> 11.799 cm3; overlaps after: []
+bridge <-> servo case now 0.081 at (2.8, 74.0, 77.6) (0.08 = the flange on the plate, by design)
+bridge STL re-exported; timeline 1995; modified False

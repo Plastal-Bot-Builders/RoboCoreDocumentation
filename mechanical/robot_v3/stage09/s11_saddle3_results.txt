@@ -1,0 +1,19 @@
+last items: Plane14, REF placeholder M2x10 pan he, REF placeholder M2x10 pan he, Plane14, Plane15, Plane16
+removed 2 saddle features; timeline 1722
+bridge volume after removal 5.438
+bridge bodies 1, volume 6.607 cm3
+   bridge <-> servo axe:1: 3.856 at (6.8, 70.3, 77.0)
+   bridge <-> servo base001:1: 0.081 at (2.8, 74.5, 77.6)
+   bridge <-> servo etiquette:1: 0.196 at (-6.4, 53.1, 70.6)
+   bridge <-> servo Tube:1: 15.481 at (2.8, 70.3, 77.0)
+   bridge <-> servo Cylindre:1: 15.881 at (2.8, 70.3, 77.0)
+   bridge <-> servo Tube001:1: 15.481 at (2.8, 70.3, 75.8)
+   bridge <-> servo Tube002:1: 15.481 at (2.8, 70.3, 78.2)
+   bridge <-> servo etiquette001: 6.714 at (2.8, 70.3, 80.5)
+   bridge <-> servo Cylindre001:: 15.881 at (2.8, 70.3, 78.2)
+   bridge <-> servo Cylindre002:: 15.881 at (2.8, 70.3, 75.8)
+   case lifted +3 mm: to bridge 0.08, to tray 5.17
+   case lifted +8 mm: to bridge 0.08, to tray 5.17
+   case lifted +15 mm: to bridge 5.40, to tray 5.25
+bridge/case interference: 0.000 mm3
+timeline 1731, modified False

@@ -1,0 +1,13 @@
+s18 frame18 zone around y 44.7: 1 solids, vol 301.452, bbox x 14.75..21.20 y 40.70..47.00 z 73.00..81.00
+   fresh ring r0.85..1.0 x 12..20: 0.000 mm3 (= 0.00 mm of full ring), fresh r1.0 cylinder: 0.000 mm3
+   probes at r 0.93 (x 15..21 x 4 angles): 1111111111111111111111111111
+s18 frame18 zone around y 72.5: 1 solids, vol 302.271, bbox x 14.75..21.20 y 69.60..76.40 z 73.00..81.00
+   fresh ring r0.85..1.0 x 12..20: 0.000 mm3 (= 0.00 mm of full ring), fresh r1.0 cylinder: 4.577 mm3
+   probes at r 0.93 (x 15..21 x 4 angles): 1111111111111111111111111111
+bc tray zone around y 44.7: 1 solids, vol 301.452, bbox x 14.75..21.20 y 40.70..47.00 z 73.00..81.00
+   fresh ring r0.85..1.0 x 12..20: 4.533 mm3 (= 5.20 mm of full ring), fresh r1.0 cylinder: 4.533 mm3
+   probes at r 0.93 (x 15..21 x 4 angles): 1111111111111111111111111111
+bc tray zone around y 72.5: 1 solids, vol 302.271, bbox x 14.75..21.20 y 69.60..76.40 z 73.00..81.00
+   fresh ring r0.85..1.0 x 12..20: 4.577 mm3 (= 5.25 mm of full ring), fresh r1.0 cylinder: 4.577 mm3
+   probes at r 0.93 (x 15..21 x 4 angles): 1111111111111111111111111111
+done

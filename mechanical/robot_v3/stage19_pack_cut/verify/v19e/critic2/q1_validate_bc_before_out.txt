@@ -1,0 +1,5 @@
+bc before tray: whole vol 105689.288 x -72.472..72.472 y -84.000..86.000 z 10.500..85.500  [7 s]
+crop servo: vol 4593.673 solids 1 x -10.130..24.070 y 40.400..76.400 z 62.030..85.500
+  region post       (14.0, 22.5, 67.0, 77.0, 66.0, 86.5): 250 pts, whole IN 113, ON 0, mismatches 0  [5 s]
+  region strip+0.3  (18.4, 21.6, 69.2, 70.8, 67.9, 85.9): 250 pts, whole IN 112, ON 0, mismatches 0  [5 s]
+done 17 s

@@ -1,0 +1,13 @@
+rigid group in Stage 10 Lift + gripper (tray copy): RG Stage 19 jaw R horn screws (2 mm self-tappers, M2x6 model) -> 3 members, holds ['EP; Stage 10: horn screws, servo tabs):4', 'EP; Stage 10: horn screws, servo tabs):5']
+   members: ['Stage 10 Jaw R (PETG; gear m1.', 'Screw ISO 7045 M2x6 pan (STEP;', 'Screw ISO 7045 M2x6 pan (STEP;']
+rigid group in RoboCore V3 Robot: RG Stage 10 chassis (tray copy, lift servo, left bearing, tab + P2 screws) -> 19 members, holds ['EP; Stage 10: horn screws, servo tabs):4', 'EP; Stage 10: horn screws, servo tabs):5']
+   members: ['Ultrasonic housing(Mirror):1', 'Stage 10 Lift servo cradle (me', 'MG90S:3', 'axe:1', 'base001:1', 'etiquette:1', 'Tube:1', 'Cylindre:1', 'Tube001:1', 'Tube002:1', 'etiquette001:1', 'Cylindre001:1', 'Cylindre002:1', 'Screw ISO 7045 M2x6 pan (STEP;', 'Screw ISO 7045 M2x6 pan (STEP;', 'Screw ISO 7380 M3x14 button (S', 'Nut ISO 10511 M3 nyloc (STEP; ', 'Screw ISO 7380 M3x14 button (S', 'Nut ISO 10511 M3 nyloc (STEP; ']
+delete rigid group RG Stage 19 jaw R horn screws (2 mm self-tappers, M2x6 model): True
+delete :5: True (children 47 -> 46)
+delete :4: True (children 46 -> 45)
+FAILED Traceback (most recent call last):
+  File "<string>", line 74, in run
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b43a07003c01dd54425db484d23b1c5e6248a21d/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 58328, in addExistingComponent
+    return _fusion.Occurrences_addExistingComponent(self, component, transform)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : invalid argument component

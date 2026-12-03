@@ -1,0 +1,13 @@
+bc   tray          19d: BRepCheck valid True, shells 3, faces 5838, free edges 0  [check 6 s, total 14 s]
+bc   tray          19e: BRepCheck valid True, shells 3, faces 5839, free edges 0  [check 7 s, total 30 s]
+s18  frame18       19d: BRepCheck valid True, shells 5, faces 7776, free edges 0  [check 10 s, total 54 s]
+s18  frame18       19e: BRepCheck valid True, shells 5, faces 7777, free edges 0  [check 8 s, total 78 s]
+bc   upper_bridge  19d: BRepCheck valid True, shells 1, faces 1356, free edges 0  [check 1 s, total 81 s]
+bc   upper_bridge  19e: BRepCheck valid True, shells 1, faces 1364, free edges 0  [check 1 s, total 84 s]
+bc   tray     crop servo 19d: BRepCheck valid True; mesh triangles 1572, edges not shared by exactly 2 triangles 0
+bc   tray     crop servo 19e: BRepCheck valid True; mesh triangles 1548, edges not shared by exactly 2 triangles 0
+s18  frame18  crop servo 19d: BRepCheck valid True; mesh triangles 1576, edges not shared by exactly 2 triangles 0
+s18  frame18  crop servo 19e: BRepCheck valid True; mesh triangles 1552, edges not shared by exactly 2 triangles 0
+bc   upper_bridge 19d: mesh triangles 6786, edges not shared by exactly 2 triangles 0
+bc   upper_bridge 19e: mesh triangles 6986, edges not shared by exactly 2 triangles 0
+done 88 s

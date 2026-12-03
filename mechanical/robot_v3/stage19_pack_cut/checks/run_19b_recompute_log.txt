@@ -1,0 +1,32 @@
+timeline 3519 marker 3519
+roll before 2331 Stage 10 jaw gears 1:1 (m1.25 z16 pair)
+marker 2331
+moved to end: marker 3519 count 3519
+items 2300..3518: 25 warnings/errors, healthy Position items 0
+  2331 Stage 10 jaw gears 1:1 (m1.25 z16 pair) state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2505 Position21 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2619 Position22 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2620 Position23 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2798 Position29 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2799 Position30 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2829 Position31 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2926 Position32 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2927 Position33 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2928 Position34 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2938 Position35 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2968 Position36 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2982 Position37 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  2985 Position38 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3006 Position39 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3034 Position40 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3082 Position41 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3087 Position42 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3262 Position43 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3264 Position44 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3332 Position46 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3354 Position47 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3514 Position48 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3515 Position49 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+  3518 Position52 state 1 | Can’t resolve some component positions because there are conflicts with assembly relations
+pending False modified True
+DONE

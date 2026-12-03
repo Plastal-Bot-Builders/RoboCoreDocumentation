@@ -1,0 +1,53 @@
+loaded 7 s
+--- driver / hex-key envelope r 1.6 along each screw axis (free mm from the head top; first hits)
+  7380 M3x14 button @(-32.0,64.9,59.0)                 tool from -x: free >= 70 mm
+  7380 M3x14 button @(-32.0,123.7,89.0)                tool from -x: free >= 70 mm
+  7380 M3x14 button @(32.0,64.9,59.0)                  tool from +x: free >= 70 mm
+  7380 M3x14 button @(32.0,123.7,89.0)                 tool from +x: free >= 70 mm
+  7380 M3x14 button @(-32.0,122.8,107.0)               tool from -x: free >= 70 mm
+  7380 M3x14 button @(32.0,122.8,107.0)                tool from +x: free >= 70 mm
+  MG90S kit tab self-tapper 2.0x8 @(12.0,44.7,77.0)    tool from -x: free >= 70 mm
+  MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)        tool from +x: free >= 70 mm
+  MG90S kit tab self-tapper 2.0x8 @(12.0,72.5,77.0)    tool from -x: 11.3 mm -> servo_lift, 34.0 mm -> tray
+  MG90S kit tab self-tapper 2.0x8 @(10.0,133.3,126.7)  tool from +z: 11.3 mm -> servo_grip
+  MG90S kit tab self-tapper 2.0x8 @(10.0,161.1,126.7)  tool from +z: free >= 70 mm
+  7380 M3x14 button @(-32.0,64.0,77.0)                 tool from -x: free >= 70 mm
+  7380 M3x10 button @(-10.0,141.8,84.8)                tool from -z: free >= 70 mm
+  7380 M3x10 button @(10.0,141.8,84.8)                 tool from -z: free >= 70 mm
+  7380 M3x10 button @(-10.0,141.8,117.5)               tool from +z: free >= 70 mm
+  2 mm self-tapper, salvaged (not bought) @(15.7,148.8 tool from +z: 6.8 mm -> head, 7.9 mm -> servo_grip
+  2 mm self-tapper, salvaged (not bought) @(18.2,151.9 tool from +z: 6.8 mm -> head
+  7380 M3x10 button @(10.0,-57.5,10.5)                 tool from -z: free >= 70 mm
+  7380 M3x10 button @(-10.0,-57.5,10.5)                tool from -z: free >= 70 mm
+  7380 M3x10 button @(10.0,22.5,10.5)                  tool from -z: free >= 70 mm
+  7380 M3x10 button @(-10.0,22.5,10.5)                 tool from -z: free >= 70 mm
+  7045 M2x6 pan @(-30.5,26.6,53.5)                     tool from +z: free >= 70 mm
+  7045 M2x6 pan @(30.6,26.2,53.5)                      tool from +z: free >= 70 mm
+  7380 M3x10 button @(-37.8,-33.0,44.5)                tool from -x: free >= 70 mm
+  7380 M3x10 button @(-37.8,-25.1,44.5)                tool from -x: free >= 70 mm
+  7380 M3x10 button @(37.8,-33.0,44.5)                 tool from +x: free >= 70 mm
+  7380 M3x10 button @(37.8,-25.1,44.5)                 tool from +x: free >= 70 mm
+  7045 M2x6 pan @(30.8,-26.9,53.5)                     tool from +z: free >= 70 mm
+  7045 M2x6 pan @(-31.0,-26.8,53.5)                    tool from +z: free >= 70 mm
+  7380 M3x10 button @(17.0,-78.5,10.5)                 tool from -z: free >= 70 mm
+  7380 M3x10 button @(-17.0,-78.5,10.5)                tool from -z: free >= 70 mm
+  7380 M3x25 button @(59.4,-20.0,19.1)                 tool from +x: free >= 70 mm
+  7380 M3x25 button @(59.4,-20.0,36.9)                 tool from +x: free >= 70 mm
+  7380 M3x25 button @(-59.4,-20.0,19.1)                tool from -x: free >= 70 mm
+  7380 M3x25 button @(-59.4,-20.0,36.9)                tool from -x: free >= 70 mm
+  7380 M3x10 button @(25.8,40.1,10.5)                  tool from -z: free >= 70 mm
+  7380 M3x10 button @(-25.8,40.1,10.5)                 tool from -z: free >= 70 mm
+  7380 M3x10 button @(44.0,67.0,10.5)                  tool from -z: free >= 70 mm
+  7380 M3x10 button @(44.0,79.0,10.5)                  tool from -z: free >= 70 mm
+  7380 M3x10 button @(-44.0,67.0,10.5)                 tool from -z: free >= 70 mm
+  7380 M3x10 button @(-44.0,79.0,10.5)                 tool from -z: free >= 70 mm
+  (45 s)
+--- nyloc wrench room (5.5 A/F open-end head 12 x 3 mm, slab just off the seat), free directions every 30 deg
+  10511 M3 nyloc nut @(-23.5,64.9,59.0)        free at [270, 300, 330]; blocked: 0->10511 M3 nyloc nut @, 30->tray, 60->tray, 90->tray, 120->tray, 150->tray, 180->tray, 210->tray, 240->tray
+  10511 M3 nyloc nut @(-23.6,123.7,89.0)       free at [60, 90, 120]; blocked: 0->head, 30->10511 M3 nyloc nut @, 150->head, 180->head, 210->head, 240->head, 270->head, 300->head, 330->head
+  10511 M3 nyloc nut @(23.5,64.9,59.0)         free at [270]; blocked: 0->tray, 30->tray, 60->tray, 90->tray, 120->tray, 150->tray, 180->tray, 210->tray, 240->tray, 300->tray, 330->tray
+  10511 M3 nyloc nut @(23.6,123.7,89.0)        free at [60, 90, 120]; blocked: 0->head, 30->10511 M3 nyloc nut @, 150->head, 180->head, 210->head, 240->head, 270->head, 300->head, 330->head
+  10511 M3 nyloc nut @(-23.6,122.8,107.0)      free at [30, 60, 90, 120, 150]; blocked: 0->head, 180->10511 M3 nyloc nut @, 210->head, 240->jaw_L, 270->jaw_L, 300->head, 330->head
+  10511 M3 nyloc nut @(23.6,122.8,107.0)       free at [30, 60, 90, 120, 150]; blocked: 0->head, 180->10511 M3 nyloc nut @, 210->head, 240->jaw_R, 270->jaw_R, 300->head, 330->head
+  10511 M3 nyloc nut @(-23.5,64.0,77.0)        free at [0, 30, 60, 90, 240, 270, 300, 330]; blocked: 120->tray, 150->tray, 180->tray, 210->tray
+done 132 s

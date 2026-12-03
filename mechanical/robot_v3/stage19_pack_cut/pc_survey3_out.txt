@@ -1,0 +1,7 @@
+tray_copy          vol  105207.1  bbox xr -72.47..72.47 y -84.00..86.00 z 10.50..85.50
+upper_bridge_bc    vol   12024.4  bbox xr -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+head               vol   13240.9  bbox xr -29.00..29.00 y 116.77..164.77 z 83.04..124.04
+caster_bridge_bc   vol    8599.2  bbox xr -49.00..49.00 y 63.00..83.00 z 3.70..20.50
+plot saved
+done
+EXIT 0

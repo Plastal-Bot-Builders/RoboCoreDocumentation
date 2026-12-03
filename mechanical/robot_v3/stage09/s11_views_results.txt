@@ -1,0 +1,3 @@
+placeholder bodies merged: 4; now 6 bodies: ['REF placeholder M2x10 pan head', 'REF placeholder M2x10 pan head', 'REF placeholder M3x8 button he', 'REF placeholder M3x8 button he', 'REF placeholder M3x8 button he', 'REF placeholder M3x8 button he']
+hidden for views: 0 sketches, 1 planes
+views saved; final revision saved; timeline 1784; modified False

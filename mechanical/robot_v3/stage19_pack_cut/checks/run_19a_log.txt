@@ -1,0 +1,29 @@
+Stage 19a arm L: 683ZZ pocket d7.1 x 3.0 + d5.6 web at P1 (replaces the MR85ZZ + dowel): 2 tools, Stage 10 Lift arm L (driven, P 1760.2 -> 1692.2 mm3, bodies 1
+timeline 3432
+arm R: d5.2 counterbore for the kit M2.5x4 pan head (face x 27.4) -> 1 body, 101.9 mm3 (profile 21.2 mm2)
+arm R: d2.8 clearance through the 1.0 web -> 1 body, 7.4 mm3 (profile 6.2 mm2)
+arm_R/cut: bodies now 3; timeline 3436
+Stage 19a arm R: d5.2 counterbore + d2.8 for the MG90S kit M2.5x4 horn screw (about 3 mm in the spline): 2 tools, Stage 10 Lift arm R (driven, P 2099.4 -> 2016.8 mm3, bodies 1
+timeline 3437
+jaw R horn screw pilot opened d1.5 -> d1.7 (15.66, 148.76) -> 1 body, 14.3 mm3 (profile 2.3 mm2)
+jaw R horn screw pilot opened d1.5 -> d1.7 (18.18, 151.87) -> 1 body, 14.3 mm3 (profile 2.3 mm2)
+jaw_R/cut: bodies now 3; timeline 3441
+Stage 19a jaw R: horn screw pilots d1.5 -> d1.7 (salvaged 2 mm self-tappers): 2 tools, Stage 10 Jaw R (PETG; gear m1. 7285.5 -> 7278.8 mm3, bodies 1
+timeline 3442
+jaw L lower stub: d3.3 hole in the bottom plate and seat filled -> 1 body, 19.1 mm3 (profile 9.6 mm2)
+jaw R stub: d3.3 hole in the bottom plate and seat filled -> 1 body, 19.1 mm3 (profile 9.6 mm2)
+jaw L upper stub: M3 nut pocket and d3.3 bore filled -> 1 body, 444.2 mm3 (profile 35.3 mm2)
+gripper servo tab front: boss under the top plate (pilot 6 deep) -> 1 body, 60.7 mm3 (profile 18.4 mm2)
+gripper servo tab rear: boss under the top plate (pilot 6 deep) -> 1 body, 61.7 mm3 (profile 18.7 mm2)
+head/join: bodies now 6; timeline 3452
+Stage 19a head: jaw stub holes and the jaw L nut pocket filled, gripper servo tab bosses: 5 tools, Stage 10 Gripper head (PETG) 13240.9 -> 13549.0 mm3, bodies 1
+timeline 3453
+jaw L lower stub: d2.5 pilot through the plate (head stays in the d6.2 counterbore) -> 1 body, 10.8 mm3 (profile 4.9 mm2)
+jaw R stub: d2.5 pilot through the plate (head stays in the d6.2 counterbore) -> 1 body, 10.8 mm3 (profile 4.9 mm2)
+jaw L upper stub: d6.2 counterbore from the top to z 117.5 -> 1 body, 202.3 mm3 (profile 30.2 mm2)
+jaw L upper stub: d2.5 pilot in the tube (6 mm thread) -> 1 body, 31.9 mm3 (profile 4.9 mm2)
+gripper servo tab front: d1.7 pilot to z 117.9 -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+gripper servo tab rear: d1.7 pilot to z 117.9 -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+head/cut: bodies now 7; timeline 3465
+Stage 19a head: d2.5 pilots for three M3x10 jaw stubs (jaw L top counterbore), d1.7 gripper tab pilots 6 deep: 6 tools, Stage 10 Gripper head (PETG) 13549.0 -> 13286.4 mm3, bodies 1
+timeline 3466

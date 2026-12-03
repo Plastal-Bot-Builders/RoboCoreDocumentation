@@ -1,0 +1,5078 @@
+[
+{
+"name": "cut1 old collar front 0 R",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+12.0
+],
+"r": 3.9
+}
+],
+"a": 40.75,
+"b": 41.85,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar front 0 L",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+12.0
+],
+"r": 3.9
+}
+],
+"a": -41.85,
+"b": -40.75,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar front 1 R",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+12.0
+],
+"r": 3.9
+}
+],
+"a": 51.98,
+"b": 53.08,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar front 1 L",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+12.0
+],
+"r": 3.9
+}
+],
+"a": -53.08,
+"b": -51.98,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar rear 0 R",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+12.5
+],
+"r": 3.9
+}
+],
+"a": 47.22,
+"b": 48.32,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar rear 0 L",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+12.5
+],
+"r": 3.9
+}
+],
+"a": -48.32,
+"b": -47.22,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar rear 1 R",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+12.5
+],
+"r": 3.9
+}
+],
+"a": 58.45,
+"b": 59.55,
+"comp": "frame"
+},
+{
+"name": "cut1 old collar rear 1 L",
+"group": "cut1",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+12.5
+],
+"r": 3.9
+}
+],
+"a": -59.55,
+"b": -58.45,
+"comp": "frame"
+},
+{
+"name": "cut1 old board tab front R",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+27.4,
+17.9
+],
+[
+34.2,
+17.9
+],
+[
+34.2,
+31.1
+],
+[
+27.4,
+31.1
+]
+]
+}
+],
+"a": 45.9,
+"b": 52.1,
+"comp": "frame"
+},
+{
+"name": "cut1 old board tab front L",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-27.4,
+31.1
+],
+[
+-34.2,
+31.1
+],
+[
+-34.2,
+17.9
+],
+[
+-27.4,
+17.9
+]
+]
+}
+],
+"a": 45.9,
+"b": 52.1,
+"comp": "frame"
+},
+{
+"name": "cut1 old board tab rear R",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+27.4,
+-31.4
+],
+[
+34.2,
+-31.4
+],
+[
+34.2,
+-22.2
+],
+[
+27.4,
+-22.2
+]
+]
+}
+],
+"a": 48.9,
+"b": 52.1,
+"comp": "frame"
+},
+{
+"name": "cut1 old board tab rear L",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-27.4,
+-22.2
+],
+[
+-34.2,
+-22.2
+],
+[
+-34.2,
+-31.4
+],
+[
+-27.4,
+-31.4
+]
+]
+}
+],
+"a": 48.9,
+"b": 52.1,
+"comp": "frame"
+},
+{
+"name": "cut1 old rear band wall",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-34.1,
+-84.05
+],
+[
+34.1,
+-84.05
+],
+[
+34.1,
+-81.45
+],
+[
+-34.1,
+-81.45
+]
+]
+}
+],
+"a": 14.5,
+"b": 24.6,
+"comp": "frame"
+},
+{
+"name": "cut1 switch notch (right side frame)",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+34.1,
+-23.0
+],
+[
+37.8,
+-23.0
+],
+[
+37.8,
+-11.9
+],
+[
+34.1,
+-11.9
+]
+]
+}
+],
+"a": 44.0,
+"b": 52.1,
+"comp": "frame"
+},
+{
+"name": "cut1 upright post notch for the line sensor PCB R",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+23.0,
+28.7
+],
+[
+30.5,
+28.7
+],
+[
+30.5,
+53.6
+],
+[
+23.0,
+53.6
+]
+]
+}
+],
+"a": 14.52,
+"b": 16.3,
+"comp": "frame"
+},
+{
+"name": "cut1 upright post notch for the line sensor PCB L",
+"group": "cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-23.0,
+53.6
+],
+[
+-30.5,
+53.6
+],
+[
+-30.5,
+28.7
+],
+[
+-23.0,
+28.7
+]
+]
+}
+],
+"a": 14.52,
+"b": 16.3,
+"comp": "frame"
+},
+{
+"name": "join front rib swept +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+56.2,
+10.5
+],
+[
+56.2,
+29.0
+],
+[
+64.15,
+29.0
+],
+[
+68.9,
+31.74
+],
+[
+74.1,
+31.74
+],
+[
+83.4,
+26.37
+],
+[
+86.0,
+21.87
+],
+[
+86.0,
+10.5
+]
+]
+}
+],
+"a": 34.0,
+"b": 40.8,
+"comp": "frame"
+},
+{
+"name": "join front rib swept +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+56.2,
+10.5
+],
+[
+56.2,
+29.0
+],
+[
+64.15,
+29.0
+],
+[
+68.9,
+31.74
+],
+[
+74.1,
+31.74
+],
+[
+83.4,
+26.37
+],
+[
+86.0,
+21.87
+],
+[
+86.0,
+10.5
+]
+]
+}
+],
+"a": -40.8,
+"b": -34.0,
+"comp": "frame"
+},
+{
+"name": "join front wall swept +4.5, 4 mm thick R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+55.0,
+10.5
+],
+[
+55.0,
+29.0
+],
+[
+64.15,
+29.0
+],
+[
+68.9,
+31.74
+],
+[
+74.1,
+31.74
+],
+[
+83.4,
+26.37
+],
+[
+86.0,
+21.87
+],
+[
+86.0,
+10.5
+]
+]
+}
+],
+"a": 53.03,
+"b": 57.03,
+"comp": "frame"
+},
+{
+"name": "join front wall swept +4.5, 4 mm thick L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+55.0,
+10.5
+],
+[
+55.0,
+29.0
+],
+[
+64.15,
+29.0
+],
+[
+68.9,
+31.74
+],
+[
+74.1,
+31.74
+],
+[
+83.4,
+26.37
+],
+[
+86.0,
+21.87
+],
+[
+86.0,
+10.5
+]
+]
+}
+],
+"a": -57.03,
+"b": -53.03,
+"comp": "frame"
+},
+{
+"name": "join front well back wall +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+56.2,
+24.4
+],
+[
+58.45,
+24.4
+],
+[
+58.45,
+29.0
+],
+[
+56.2,
+29.0
+]
+]
+}
+],
+"a": 40.7,
+"b": 53.1,
+"comp": "frame"
+},
+{
+"name": "join front well back wall +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+56.2,
+24.4
+],
+[
+58.45,
+24.4
+],
+[
+58.45,
+29.0
+],
+[
+56.2,
+29.0
+]
+]
+}
+],
+"a": -53.1,
+"b": -40.7,
+"comp": "frame"
+},
+{
+"name": "join front well end wall +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+84.55,
+10.5
+],
+[
+86.0,
+10.5
+],
+[
+86.0,
+21.87
+],
+[
+84.55,
+24.38
+]
+]
+}
+],
+"a": 40.7,
+"b": 53.1,
+"comp": "frame"
+},
+{
+"name": "join front well end wall +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+84.55,
+10.5
+],
+[
+86.0,
+10.5
+],
+[
+86.0,
+21.87
+],
+[
+84.55,
+24.38
+]
+]
+}
+],
+"a": -53.1,
+"b": -40.7,
+"comp": "frame"
+},
+{
+"name": "join rear rib swept +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-90.8,
+21.83
+],
+[
+-87.34,
+27.83
+],
+[
+-78.96,
+32.67
+],
+[
+-72.06,
+32.62
+],
+[
+-65.0,
+28.4
+],
+[
+-65.0,
+10.5
+]
+]
+}
+],
+"a": 40.47,
+"b": 47.27,
+"comp": "frame"
+},
+{
+"name": "join rear rib swept +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-90.8,
+21.83
+],
+[
+-87.34,
+27.83
+],
+[
+-78.96,
+32.67
+],
+[
+-72.06,
+32.62
+],
+[
+-65.0,
+28.4
+],
+[
+-65.0,
+10.5
+]
+]
+}
+],
+"a": -47.27,
+"b": -40.47,
+"comp": "frame"
+},
+{
+"name": "join rear wall swept +4.5, 4 mm thick, facet run out R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-90.8,
+21.83
+],
+[
+-87.34,
+27.83
+],
+[
+-78.96,
+32.67
+],
+[
+-72.04,
+32.67
+],
+[
+-57.91,
+24.5
+],
+[
+-57.91,
+10.5
+]
+]
+}
+],
+"a": 59.5,
+"b": 63.55,
+"comp": "frame"
+},
+{
+"name": "join rear wall swept +4.5, 4 mm thick, facet run out L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-90.8,
+21.83
+],
+[
+-87.34,
+27.83
+],
+[
+-78.96,
+32.67
+],
+[
+-72.04,
+32.67
+],
+[
+-57.91,
+24.5
+],
+[
+-57.91,
+10.5
+]
+]
+}
+],
+"a": -63.55,
+"b": -59.5,
+"comp": "frame"
+},
+{
+"name": "join rear well end wall +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-88.55,
+10.5
+],
+[
+-88.55,
+25.73
+],
+[
+-90.8,
+21.83
+]
+]
+}
+],
+"a": 47.17,
+"b": 59.6,
+"comp": "frame"
+},
+{
+"name": "join rear well end wall +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-90.8,
+10.5
+],
+[
+-88.55,
+10.5
+],
+[
+-88.55,
+25.73
+],
+[
+-90.8,
+21.83
+]
+]
+}
+],
+"a": -59.6,
+"b": -47.17,
+"comp": "frame"
+},
+{
+"name": "join new collar front 0 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 3.75
+}
+],
+"a": 40.8,
+"b": 41.8,
+"comp": "frame"
+},
+{
+"name": "join new collar front 0 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 3.75
+}
+],
+"a": -41.8,
+"b": -40.8,
+"comp": "frame"
+},
+{
+"name": "join new collar front 1 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 3.75
+}
+],
+"a": 52.03,
+"b": 53.03,
+"comp": "frame"
+},
+{
+"name": "join new collar front 1 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 3.75
+}
+],
+"a": -53.03,
+"b": -52.03,
+"comp": "frame"
+},
+{
+"name": "join new collar rear 0 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 3.75
+}
+],
+"a": 47.27,
+"b": 48.27,
+"comp": "frame"
+},
+{
+"name": "join new collar rear 0 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 3.75
+}
+],
+"a": -48.27,
+"b": -47.27,
+"comp": "frame"
+},
+{
+"name": "join new collar rear 1 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 3.75
+}
+],
+"a": 58.5,
+"b": 59.5,
+"comp": "frame"
+},
+{
+"name": "join new collar rear 1 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 3.75
+}
+],
+"a": -59.5,
+"b": -58.5,
+"comp": "frame"
+},
+{
+"name": "join motor pad +4.5 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-27.0,
+40.4
+],
+[
+-13.0,
+40.4
+],
+[
+-13.0,
+45.0
+],
+[
+-27.0,
+45.0
+]
+]
+}
+],
+"a": 37.75,
+"b": 40.45,
+"comp": "frame"
+},
+{
+"name": "join motor pad +4.5 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-27.0,
+40.4
+],
+[
+-13.0,
+40.4
+],
+[
+-13.0,
+45.0
+],
+[
+-27.0,
+45.0
+]
+]
+}
+],
+"a": -40.45,
+"b": -37.75,
+"comp": "frame"
+},
+{
+"name": "join fill old insert pocket + nut trap z19.1 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+19.1
+],
+"r": 3.35
+}
+],
+"a": 34.15,
+"b": 40.45,
+"comp": "frame"
+},
+{
+"name": "join fill old insert pocket + nut trap z19.1 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+19.1
+],
+"r": 3.35
+}
+],
+"a": -40.45,
+"b": -34.15,
+"comp": "frame"
+},
+{
+"name": "join fill old insert pocket + nut trap z36.9 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+36.9
+],
+"r": 3.35
+}
+],
+"a": 34.15,
+"b": 40.45,
+"comp": "frame"
+},
+{
+"name": "join fill old insert pocket + nut trap z36.9 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+36.9
+],
+"r": 3.35
+}
+],
+"a": -40.45,
+"b": -34.15,
+"comp": "frame"
+},
+{
+"name": "join fill old bridge screw hole y-25.1 R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-25.1,
+44.5
+],
+"r": 1.8
+}
+],
+"a": 34.15,
+"b": 37.85,
+"comp": "frame"
+},
+{
+"name": "join fill old bridge screw hole y-25.1 L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-25.1,
+44.5
+],
+"r": 1.8
+}
+],
+"a": -37.85,
+"b": -34.15,
+"comp": "frame"
+},
+{
+"name": "join line sensor recess filled (opening kept)",
+"group": "join",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-30.3,
+28.45
+],
+[
+30.3,
+28.45
+],
+[
+30.3,
+53.55
+],
+[
+-30.3,
+53.55
+]
+]
+},
+{
+"pts": [
+[
+-23.15,
+42.38
+],
+[
+-23.5,
+42.74
+],
+[
+-23.5,
+53.0
+],
+[
+23.5,
+53.0
+],
+[
+23.5,
+42.03
+],
+[
+23.27,
+41.71
+],
+[
+23.08,
+41.36
+],
+[
+22.94,
+41.0
+],
+[
+22.84,
+40.61
+],
+[
+22.8,
+40.22
+],
+[
+22.81,
+39.83
+],
+[
+22.87,
+39.44
+],
+[
+22.98,
+39.06
+],
+[
+23.14,
+38.7
+],
+[
+23.35,
+38.37
+],
+[
+23.6,
+38.06
+],
+[
+23.88,
+37.79
+],
+[
+24.2,
+37.56
+],
+[
+24.55,
+37.37
+],
+[
+24.92,
+37.23
+],
+[
+25.3,
+37.14
+],
+[
+25.3,
+29.5
+],
+[
+-25.3,
+29.5
+],
+[
+-25.3,
+36.64
+],
+[
+-24.81,
+36.74
+],
+[
+-24.35,
+36.92
+],
+[
+-23.91,
+37.16
+],
+[
+-23.51,
+37.45
+],
+[
+-23.16,
+37.81
+],
+[
+-22.86,
+38.2
+],
+[
+-22.62,
+38.64
+],
+[
+-22.44,
+39.11
+],
+[
+-22.34,
+39.6
+],
+[
+-22.3,
+40.09
+],
+[
+-22.34,
+40.59
+],
+[
+-22.44,
+41.08
+],
+[
+-22.61,
+41.55
+],
+[
+-22.85,
+41.98
+]
+]
+}
+],
+"a": 10.5,
+"b": 12.05,
+"comp": "frame"
+},
+{
+"name": "wedge PCB front corner A R",
+"group": "wedgeA",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+23.5,
+44.0
+],
+[
+32.5,
+44.0
+],
+[
+32.5,
+29.5
+],
+[
+23.5,
+38.5
+]
+]
+}
+],
+"a": 27.6,
+"b": 34.25,
+"comp": "frame"
+},
+{
+"name": "wedge PCB front corner A L",
+"group": "wedgeA",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+23.5,
+44.0
+],
+[
+32.5,
+44.0
+],
+[
+32.5,
+29.5
+],
+[
+23.5,
+38.5
+]
+]
+}
+],
+"a": -34.25,
+"b": -27.6,
+"comp": "frame"
+},
+{
+"name": "wedge PCB front corner B R",
+"group": "wedgeB",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+27.6,
+44.0
+],
+[
+34.25,
+44.0
+],
+[
+34.25,
+26.4
+],
+[
+27.6,
+33.0
+]
+]
+}
+],
+"a": 23.5,
+"b": 32.5,
+"comp": "frame"
+},
+{
+"name": "wedge PCB front corner B L",
+"group": "wedgeB",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-27.6,
+33.0
+],
+[
+-34.25,
+26.4
+],
+[
+-34.25,
+44.0
+],
+[
+-27.6,
+44.0
+]
+]
+}
+],
+"a": 23.5,
+"b": 32.5,
+"comp": "frame"
+},
+{
+"name": "join rear box side frame (motor portal + 45 deg end) R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-84.0,
+10.5
+],
+[
+-50.0,
+10.5
+],
+[
+-50.0,
+23.4
+],
+[
+-64.5,
+23.4
+],
+[
+-64.5,
+41.6
+],
+[
+-50.0,
+41.6
+],
+[
+-50.0,
+46.0
+],
+[
+-44.0,
+52.0
+],
+[
+-74.0,
+52.0
+],
+[
+-84.0,
+42.0
+]
+]
+},
+{
+"pts": [
+[
+-68.5,
+46.0
+],
+[
+-74.34,
+46.0
+],
+[
+-80.2,
+40.14
+],
+[
+-80.2,
+27.0
+]
+]
+}
+],
+"a": 34.2,
+"b": 37.8,
+"comp": "frame"
+},
+{
+"name": "join rear box side frame (motor portal + 45 deg end) L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-84.0,
+10.5
+],
+[
+-50.0,
+10.5
+],
+[
+-50.0,
+23.4
+],
+[
+-64.5,
+23.4
+],
+[
+-64.5,
+41.6
+],
+[
+-50.0,
+41.6
+],
+[
+-50.0,
+46.0
+],
+[
+-44.0,
+52.0
+],
+[
+-74.0,
+52.0
+],
+[
+-84.0,
+42.0
+]
+]
+},
+{
+"pts": [
+[
+-68.5,
+46.0
+],
+[
+-74.34,
+46.0
+],
+[
+-80.2,
+40.14
+],
+[
+-80.2,
+27.0
+]
+]
+}
+],
+"a": -37.8,
+"b": -34.2,
+"comp": "frame"
+},
+{
+"name": "join rear corner fill side frame to rib R",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-84.0,
+10.5
+],
+[
+-65.3,
+10.5
+],
+[
+-65.3,
+23.4
+],
+[
+-84.0,
+23.4
+]
+]
+}
+],
+"a": 37.75,
+"b": 40.52,
+"comp": "frame"
+},
+{
+"name": "join rear corner fill side frame to rib L",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-84.0,
+10.5
+],
+[
+-65.3,
+10.5
+],
+[
+-65.3,
+23.4
+],
+[
+-84.0,
+23.4
+]
+]
+}
+],
+"a": -40.52,
+"b": -37.75,
+"comp": "frame"
+},
+{
+"name": "join rear face (Warren band, lockup band)",
+"group": "join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-40.47,
+10.5
+],
+[
+40.47,
+10.5
+],
+[
+40.47,
+28.0
+],
+[
+37.8,
+30.67
+],
+[
+37.8,
+42.0
+],
+[
+-37.8,
+42.0
+],
+[
+-37.8,
+30.67
+],
+[
+-40.47,
+28.0
+]
+]
+},
+{
+"pts": [
+[
+29.0,
+29.5
+],
+[
+29.3827,
+29.4239
+],
+[
+29.7071,
+29.2071
+],
+[
+29.9239,
+28.8827
+],
+[
+30.0,
+28.5
+],
+[
+29.9952,
+21.1964
+],
+[
+29.9247,
+20.9132
+],
+[
+29.7103,
+20.5899
+],
+[
+29.3889,
+20.3726
+],
+[
+29.009,
+20.2939
+],
+[
+28.5391,
+20.4064
+],
+[
+28.1768,
+20.7261
+],
+[
+23.207,
+27.9323
+],
+[
+23.0303,
+28.4893
+],
+[
+23.1033,
+28.8753
+],
+[
+23.2534,
+29.1297
+],
+[
+23.5559,
+29.3803
+],
+[
+23.8338,
+29.4805
+]
+]
+},
+{
+"pts": [
+[
+15.9698,
+29.5
+],
+[
+16.4441,
+29.3803
+],
+[
+16.8551,
+28.9649
+],
+[
+16.9697,
+28.4893
+],
+[
+16.845,
+28.0163
+],
+[
+10.8232,
+19.2761
+],
+[
+10.5482,
+19.0075
+],
+[
+10.0966,
+18.8485
+],
+[
+9.5351,
+18.9585
+],
+[
+9.1768,
+19.2761
+],
+[
+3.207,
+27.9323
+],
+[
+3.0362,
+28.3907
+],
+[
+3.0708,
+28.782
+],
+[
+3.2534,
+29.1297
+],
+[
+3.5559,
+29.3803
+],
+[
+3.9315,
+29.4951
+]
+]
+},
+{
+"pts": [
+[
+-4.0302,
+29.5
+],
+[
+-3.5559,
+29.3803
+],
+[
+-3.1951,
+29.05
+],
+[
+-3.0341,
+28.588
+],
+[
+-3.155,
+28.0163
+],
+[
+-9.1768,
+19.2761
+],
+[
+-9.4518,
+19.0075
+],
+[
+-9.9034,
+18.8485
+],
+[
+-10.4649,
+18.9585
+],
+[
+-10.8232,
+19.2761
+],
+[
+-16.793,
+27.9323
+],
+[
+-16.9638,
+28.3907
+],
+[
+-16.9292,
+28.782
+],
+[
+-16.7466,
+29.1297
+],
+[
+-16.4441,
+29.3803
+],
+[
+-16.0685,
+29.4951
+]
+]
+},
+{
+"pts": [
+[
+-30.0,
+28.5
+],
+[
+-29.9239,
+28.8827
+],
+[
+-29.7071,
+29.2071
+],
+[
+-29.3827,
+29.4239
+],
+[
+-29.0,
+29.5
+],
+[
+-23.9315,
+29.4951
+],
+[
+-23.3922,
+29.27
+],
+[
+-23.1951,
+29.05
+],
+[
+-23.0477,
+28.6859
+],
+[
+-23.0519,
+28.2931
+],
+[
+-23.207,
+27.9323
+],
+[
+-28.1768,
+20.7261
+],
+[
+-28.4548,
+20.4555
+],
+[
+-28.8149,
+20.3111
+],
+[
+-29.2973,
+20.339
+],
+[
+-29.6383,
+20.5241
+],
+[
+-29.8833,
+20.8249
+],
+[
+-29.9952,
+21.1964
+]
+]
+},
+{
+"pts": [
+[
+-25.9698,
+15.0
+],
+[
+-26.4441,
+15.1197
+],
+[
+-26.8049,
+15.45
+],
+[
+-26.9697,
+16.0107
+],
+[
+-26.845,
+16.4837
+],
+[
+-20.8232,
+25.2239
+],
+[
+-20.5482,
+25.4925
+],
+[
+-20.0966,
+25.6515
+],
+[
+-19.5351,
+25.5415
+],
+[
+-19.1768,
+25.2239
+],
+[
+-13.207,
+16.5677
+],
+[
+-13.0362,
+16.1093
+],
+[
+-13.0708,
+15.718
+],
+[
+-13.2534,
+15.3703
+],
+[
+-13.5559,
+15.1197
+],
+[
+-13.9315,
+15.0049
+]
+]
+},
+{
+"pts": [
+[
+-5.9698,
+15.0
+],
+[
+-6.4441,
+15.1197
+],
+[
+-6.8049,
+15.45
+],
+[
+-6.9659,
+15.912
+],
+[
+-6.845,
+16.4837
+],
+[
+-0.8232,
+25.2239
+],
+[
+-0.4649,
+25.5415
+],
+[
+-0.0966,
+25.6515
+],
+[
+0.4649,
+25.5415
+],
+[
+0.8232,
+25.2239
+],
+[
+6.793,
+16.5677
+],
+[
+6.9638,
+16.1093
+],
+[
+6.9292,
+15.718
+],
+[
+6.7466,
+15.3703
+],
+[
+6.4441,
+15.1197
+],
+[
+6.0685,
+15.0049
+]
+]
+},
+{
+"pts": [
+[
+14.0302,
+15.0
+],
+[
+13.5559,
+15.1197
+],
+[
+13.1951,
+15.45
+],
+[
+13.0341,
+15.912
+],
+[
+13.155,
+16.4837
+],
+[
+19.1768,
+25.2239
+],
+[
+19.4518,
+25.4925
+],
+[
+19.9034,
+25.6515
+],
+[
+20.4649,
+25.5415
+],
+[
+20.8232,
+25.2239
+],
+[
+26.793,
+16.5677
+],
+[
+26.9638,
+16.1093
+],
+[
+26.9292,
+15.718
+],
+[
+26.7466,
+15.3703
+],
+[
+26.4441,
+15.1197
+],
+[
+26.0685,
+15.0049
+]
+]
+}
+],
+"a": -87.0,
+"b": -84.0,
+"comp": "frame"
+},
+{
+"name": "join deck ledge front R",
+"group": "join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+29.3,
+38.0
+],
+[
+34.25,
+38.0
+],
+[
+34.25,
+29.05
+],
+[
+29.3,
+34.0
+]
+]
+}
+],
+"a": -50.0,
+"b": -45.2,
+"comp": "frame"
+},
+{
+"name": "join deck ledge front L",
+"group": "join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+34.0
+],
+[
+-34.25,
+29.05
+],
+[
+-34.25,
+38.0
+],
+[
+-29.3,
+38.0
+]
+]
+}
+],
+"a": -50.0,
+"b": -45.2,
+"comp": "frame"
+},
+{
+"name": "join deck ledge rear R",
+"group": "join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+29.3,
+38.0
+],
+[
+34.25,
+38.0
+],
+[
+34.25,
+29.05
+],
+[
+29.3,
+34.0
+]
+]
+}
+],
+"a": -73.2,
+"b": -65.0,
+"comp": "frame"
+},
+{
+"name": "join deck ledge rear L",
+"group": "join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+34.0
+],
+[
+-34.25,
+29.05
+],
+[
+-34.25,
+38.0
+],
+[
+-29.3,
+38.0
+]
+]
+}
+],
+"a": -73.2,
+"b": -65.0,
+"comp": "frame"
+},
+{
+"name": "join deck ledge on the rear face",
+"group": "join",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-84.05,
+38.0
+],
+[
+-81.0,
+38.0
+],
+[
+-81.0,
+34.0
+],
+[
+-84.05,
+30.95
+]
+]
+}
+],
+"a": -34.25,
+"b": 34.25,
+"comp": "frame"
+},
+{
+"name": "cut2 front bore R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 2.65
+}
+],
+"a": 33.9,
+"b": 57.2,
+"comp": "frame"
+},
+{
+"name": "cut2 front bore L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+71.5,
+16.5
+],
+"r": 2.65
+}
+],
+"a": -57.2,
+"b": -33.9,
+"comp": "frame"
+},
+{
+"name": "cut2 rear bore R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 2.65
+}
+],
+"a": 40.3,
+"b": 63.7,
+"comp": "frame"
+},
+{
+"name": "cut2 rear bore L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-75.5,
+17.0
+],
+"r": 2.65
+}
+],
+"a": -63.7,
+"b": -40.3,
+"comp": "frame"
+},
+{
+"name": "cut2 front nut pocket (from inside, corners up/down) R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+71.5,
+21.1765
+],
+[
+67.45,
+18.8383
+],
+[
+67.45,
+14.1617
+],
+[
+71.5,
+11.8235
+],
+[
+75.55,
+14.1617
+],
+[
+75.55,
+18.8383
+]
+]
+}
+],
+"a": 33.9,
+"b": 38.9,
+"comp": "frame"
+},
+{
+"name": "cut2 front nut pocket (from inside, corners up/down) L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+71.5,
+21.1765
+],
+[
+67.45,
+18.8383
+],
+[
+67.45,
+14.1617
+],
+[
+71.5,
+11.8235
+],
+[
+75.55,
+14.1617
+],
+[
+75.55,
+18.8383
+]
+]
+}
+],
+"a": -38.9,
+"b": -33.9,
+"comp": "frame"
+},
+{
+"name": "cut2 rear nut tunnel (from inside the rear box) R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-75.5,
+21.6765
+],
+[
+-79.55,
+19.3383
+],
+[
+-79.55,
+14.6617
+],
+[
+-75.5,
+12.3235
+],
+[
+-71.45,
+14.6617
+],
+[
+-71.45,
+19.3383
+]
+]
+}
+],
+"a": 34.1,
+"b": 45.37,
+"comp": "frame"
+},
+{
+"name": "cut2 rear nut tunnel (from inside the rear box) L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-75.5,
+21.6765
+],
+[
+-79.55,
+19.3383
+],
+[
+-79.55,
+14.6617
+],
+[
+-75.5,
+12.3235
+],
+[
+-71.45,
+14.6617
+],
+[
+-71.45,
+19.3383
+]
+]
+}
+],
+"a": -45.37,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut2 motor insert pocket z23.6 R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+23.6
+],
+"r": 1.95
+}
+],
+"a": 35.35,
+"b": 40.5,
+"comp": "frame"
+},
+{
+"name": "cut2 motor insert pocket z23.6 L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+23.6
+],
+"r": 1.95
+}
+],
+"a": -40.5,
+"b": -35.35,
+"comp": "frame"
+},
+{
+"name": "cut2 motor screw clearance z23.6 R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+23.6
+],
+"r": 1.6
+}
+],
+"a": 34.1,
+"b": 35.4,
+"comp": "frame"
+},
+{
+"name": "cut2 motor screw clearance z23.6 L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+23.6
+],
+"r": 1.6
+}
+],
+"a": -35.4,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut2 motor insert pocket z41.4 R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+41.4
+],
+"r": 1.95
+}
+],
+"a": 35.35,
+"b": 40.5,
+"comp": "frame"
+},
+{
+"name": "cut2 motor insert pocket z41.4 L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+41.4
+],
+"r": 1.95
+}
+],
+"a": -40.5,
+"b": -35.35,
+"comp": "frame"
+},
+{
+"name": "cut2 motor screw clearance z41.4 R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+41.4
+],
+"r": 1.6
+}
+],
+"a": 34.1,
+"b": 35.4,
+"comp": "frame"
+},
+{
+"name": "cut2 motor screw clearance z41.4 L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-20.0,
+41.4
+],
+"r": 1.6
+}
+],
+"a": -35.4,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut2 bridge lower screw hole R",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.7
+}
+],
+"a": 34.1,
+"b": 37.9,
+"comp": "frame"
+},
+{
+"name": "cut2 bridge lower screw hole L",
+"group": "cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.7
+}
+],
+"a": -37.9,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut2 line sensor screw clearance in the floor R",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 1.2
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut2 line sensor screw clearance in the floor L",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 1.2
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut2 line sensor pilot in the post R",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 0.85
+}
+],
+"a": 16.2,
+"b": 21.0,
+"comp": "frame"
+},
+{
+"name": "cut2 line sensor pilot in the post L",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 0.85
+}
+],
+"a": 16.2,
+"b": 21.0,
+"comp": "frame"
+},
+{
+"name": "cut2 PCB front pilot R",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+30.6,
+26.25
+],
+"r": 0.85
+}
+],
+"a": 38.0,
+"b": 44.1,
+"comp": "frame"
+},
+{
+"name": "cut2 PCB front pilot L",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-30.5,
+26.65
+],
+"r": 0.85
+}
+],
+"a": 38.0,
+"b": 44.1,
+"comp": "frame"
+},
+{
+"name": "cut2 deck screw pilot y-47.6 R",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 1.25
+}
+],
+"a": 32.0,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut2 deck screw pilot y-47.6 L",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 1.25
+}
+],
+"a": 32.0,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut2 deck screw pilot y-69.1 R",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 1.25
+}
+],
+"a": 32.0,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut2 deck screw pilot y-69.1 L",
+"group": "cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 1.25
+}
+],
+"a": 32.0,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut3 floor opening to the line sensor PCB outline (insert from below)",
+"group": "cut3",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-30.3,
+28.85
+],
+[
+30.3,
+28.85
+],
+[
+30.3,
+53.35
+],
+[
+-30.3,
+53.35
+]
+]
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut3 line sensor pilot deepened R",
+"group": "cut3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 0.85
+}
+],
+"a": 20.9,
+"b": 25.6,
+"comp": "frame"
+},
+{
+"name": "cut3 line sensor pilot deepened L",
+"group": "cut3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 0.85
+}
+],
+"a": 20.9,
+"b": 25.6,
+"comp": "frame"
+},
+{
+"name": "cut4 motor path: arch foot lowered to z 19.5, facet run-out removed R",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+59.4,
+-65.65
+],
+[
+64.7,
+-65.65
+],
+[
+64.7,
+-32.0
+],
+[
+59.4,
+-32.0
+]
+]
+}
+],
+"a": 19.5,
+"b": 33.0,
+"comp": "frame"
+},
+{
+"name": "cut4 motor path: arch foot lowered to z 19.5, facet run-out removed L",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-59.4,
+-32.0
+],
+[
+-64.7,
+-32.0
+],
+[
+-64.7,
+-65.65
+],
+[
+-59.4,
+-65.65
+]
+]
+}
+],
+"a": 19.5,
+"b": 33.0,
+"comp": "frame"
+},
+{
+"name": "cut4 motor path: thickening slab beyond the pod R",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+62.1,
+-65.65
+],
+[
+63.6,
+-65.65
+],
+[
+63.6,
+-57.8
+],
+[
+62.1,
+-57.8
+]
+]
+}
+],
+"a": 10.4,
+"b": 19.6,
+"comp": "frame"
+},
+{
+"name": "cut4 motor path: thickening slab beyond the pod L",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-62.1,
+-57.8
+],
+[
+-63.6,
+-57.8
+],
+[
+-63.6,
+-65.65
+],
+[
+-62.1,
+-65.65
+]
+]
+}
+],
+"a": 10.4,
+"b": 19.6,
+"comp": "frame"
+},
+{
+"name": "cut4 rear nut approach channel in the floor R",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+21.5,
+-79.65
+],
+[
+34.25,
+-79.65
+],
+[
+34.25,
+-71.35
+],
+[
+21.5,
+-71.35
+]
+]
+}
+],
+"a": 12.25,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut4 rear nut approach channel in the floor L",
+"group": "cut4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-21.5,
+-71.35
+],
+[
+-34.25,
+-71.35
+],
+[
+-34.25,
+-79.65
+],
+[
+-21.5,
+-79.65
+]
+]
+}
+],
+"a": 12.25,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "join2 deck ledge deepened front (M3x10) R",
+"group": "join2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+29.3,
+38.0
+],
+[
+34.25,
+38.0
+],
+[
+34.25,
+25.05
+],
+[
+29.3,
+30.0
+]
+]
+}
+],
+"a": -50.0,
+"b": -45.2,
+"comp": "frame"
+},
+{
+"name": "join2 deck ledge deepened front (M3x10) L",
+"group": "join2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+30.0
+],
+[
+-34.25,
+25.05
+],
+[
+-34.25,
+38.0
+],
+[
+-29.3,
+38.0
+]
+]
+}
+],
+"a": -50.0,
+"b": -45.2,
+"comp": "frame"
+},
+{
+"name": "join2 deck ledge deepened rear (M3x10) R",
+"group": "join2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+29.3,
+38.0
+],
+[
+34.25,
+38.0
+],
+[
+34.25,
+25.05
+],
+[
+29.3,
+30.0
+]
+]
+}
+],
+"a": -73.2,
+"b": -65.0,
+"comp": "frame"
+},
+{
+"name": "join2 deck ledge deepened rear (M3x10) L",
+"group": "join2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+30.0
+],
+[
+-34.25,
+25.05
+],
+[
+-34.25,
+38.0
+],
+[
+-29.3,
+38.0
+]
+]
+}
+],
+"a": -73.2,
+"b": -65.0,
+"comp": "frame"
+},
+{
+"name": "join2 line sensor boss (M3x10) R",
+"group": "join2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 3.0
+}
+],
+"a": 16.3,
+"b": 25.5,
+"comp": "frame"
+},
+{
+"name": "join2 line sensor boss (M3x10) L",
+"group": "join2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 3.0
+}
+],
+"a": 16.3,
+"b": 25.5,
+"comp": "frame"
+},
+{
+"name": "cut5 deck pilot y-47.6 deepened (M3x10) R",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 1.25
+}
+],
+"a": 29.7,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut5 deck pilot y-47.6 deepened (M3x10) L",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 1.25
+}
+],
+"a": 29.7,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut5 deck pilot y-69.1 deepened (M3x10) R",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 1.25
+}
+],
+"a": 29.7,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut5 deck pilot y-69.1 deepened (M3x10) L",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 1.25
+}
+],
+"a": 29.7,
+"b": 38.1,
+"comp": "frame"
+},
+{
+"name": "cut5 line sensor pilot 2.5 (M3x10) R",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 16.2,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "cut5 line sensor pilot 2.5 (M3x10) L",
+"group": "cut5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 16.2,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "cut6 deck screw head relief y-47.6 R",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.3,
+"comp": "frame"
+},
+{
+"name": "cut6 deck screw head relief y-47.6 L",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.3,
+"comp": "frame"
+},
+{
+"name": "cut6 deck screw head relief y-69.1 R",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.3,
+"comp": "frame"
+},
+{
+"name": "cut6 deck screw head relief y-69.1 L",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.3,
+"comp": "frame"
+},
+{
+"name": "cut6 line sensor post notch widened R",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+21.5,
+28.7
+],
+[
+30.5,
+28.7
+],
+[
+30.5,
+53.6
+],
+[
+21.5,
+53.6
+]
+]
+}
+],
+"a": 14.4,
+"b": 16.3,
+"comp": "frame"
+},
+{
+"name": "cut6 line sensor post notch widened L",
+"group": "cut6",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-21.5,
+53.6
+],
+[
+-30.5,
+53.6
+],
+[
+-30.5,
+28.7
+],
+[
+-21.5,
+28.7
+]
+]
+}
+],
+"a": 14.4,
+"b": 16.3,
+"comp": "frame"
+},
+{
+"name": "join3 line sensor pilot at 25.5 filled R",
+"group": "join3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 1.3
+}
+],
+"a": 16.3,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "join3 line sensor pilot at 25.5 filled L",
+"group": "join3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 1.3
+}
+],
+"a": 16.3,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "join3 line sensor boss at 25.8 R",
+"group": "join3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.8,
+40.1
+],
+"r": 3.0
+}
+],
+"a": 16.3,
+"b": 25.5,
+"comp": "frame"
+},
+{
+"name": "join3 line sensor boss at 25.8 L",
+"group": "join3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.8,
+40.1
+],
+"r": 3.0
+}
+],
+"a": 16.3,
+"b": 25.5,
+"comp": "frame"
+},
+{
+"name": "cut7 line sensor pilot 2.5 at 25.8 R",
+"group": "cut7",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.8,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 16.2,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "cut7 line sensor pilot 2.5 at 25.8 L",
+"group": "cut7",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.8,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 16.2,
+"b": 25.3,
+"comp": "frame"
+},
+{
+"name": "cut8 motor path: outer foot behind the drive wheel lowered to z 19.5 R",
+"group": "cut8",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+64.6,
+-35.6
+],
+[
+73.0,
+-35.6
+],
+[
+73.0,
+-31.9
+],
+[
+64.6,
+-31.9
+]
+]
+}
+],
+"a": 19.5,
+"b": 33.0,
+"comp": "frame"
+},
+{
+"name": "cut8 motor path: outer foot behind the drive wheel lowered to z 19.5 L",
+"group": "cut8",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-64.6,
+-31.9
+],
+[
+-73.0,
+-31.9
+],
+[
+-73.0,
+-35.6
+],
+[
+-64.6,
+-35.6
+]
+]
+}
+],
+"a": 19.5,
+"b": 33.0,
+"comp": "frame"
+},
+{
+"name": "cut9 deck screw head relief deepened y-47.6 R",
+"group": "cut9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 3.1
+}
+],
+"a": 39.5,
+"b": 40.3,
+"comp": "frame"
+},
+{
+"name": "cut9 deck screw head relief deepened y-47.6 L",
+"group": "cut9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 3.1
+}
+],
+"a": 39.5,
+"b": 40.3,
+"comp": "frame"
+},
+{
+"name": "cut9 deck screw head relief deepened y-69.1 R",
+"group": "cut9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 39.5,
+"b": 40.3,
+"comp": "frame"
+},
+{
+"name": "cut9 deck screw head relief deepened y-69.1 L",
+"group": "cut9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 39.5,
+"b": 40.3,
+"comp": "frame"
+},
+{
+"name": "join4 motor insert roof R (switch notch floor to z 45 over the insert)",
+"group": "join4",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+35.6,
+-22.2
+],
+[
+37.8,
+-22.2
+],
+[
+37.8,
+-17.8
+],
+[
+35.6,
+-17.8
+]
+]
+}
+],
+"a": 43.95,
+"b": 45.0,
+"comp": "frame"
+},
+{
+"name": "join4 bridge lower screw pad d8 (side frame) R",
+"group": "join4",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 4.0
+}
+],
+"a": 34.2,
+"b": 37.8,
+"comp": "frame"
+},
+{
+"name": "join4 bridge lower screw pad d8 (side frame) L",
+"group": "join4",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 4.0
+}
+],
+"a": -37.8,
+"b": -34.2,
+"comp": "frame"
+},
+{
+"name": "cut10 bridge lower screw hole re-cut d3.4 R",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.7
+}
+],
+"a": 34.1,
+"b": 37.9,
+"comp": "frame"
+},
+{
+"name": "cut10 bridge lower screw hole re-cut d3.4 L",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.7
+}
+],
+"a": -37.9,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut10 cradle screw clearance d3.4 through the floor (+10, -57.5)",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+-57.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut10 cradle screw clearance d3.4 through the floor (+10, 22.5)",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+22.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut10 cradle screw clearance d3.4 through the floor (-10, -57.5)",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+-57.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "cut10 cradle screw clearance d3.4 through the floor (-10, 22.5)",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+22.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6,
+"comp": "frame"
+},
+{
+"name": "join5 line sensor seat bridge rib R",
+"group": "join5",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+25.0,
+28.0
+],
+[
+29.3,
+28.0
+],
+[
+29.3,
+37.6
+],
+[
+25.0,
+37.6
+]
+]
+}
+],
+"a": 16.3,
+"b": 17.8,
+"comp": "frame"
+},
+{
+"name": "join5 line sensor seat bridge riser R",
+"group": "join5",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+25.0,
+28.0
+],
+[
+29.3,
+28.0
+],
+[
+29.3,
+28.8
+],
+[
+25.0,
+28.8
+]
+]
+}
+],
+"a": 14.4,
+"b": 16.4,
+"comp": "frame"
+},
+{
+"name": "join5 line sensor seat bridge rib L",
+"group": "join5",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+28.0
+],
+[
+-22.3,
+28.0
+],
+[
+-22.3,
+37.1
+],
+[
+-29.3,
+37.1
+]
+]
+}
+],
+"a": 16.3,
+"b": 17.8,
+"comp": "frame"
+},
+{
+"name": "join5 line sensor seat bridge riser L",
+"group": "join5",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-29.3,
+28.0
+],
+[
+-22.3,
+28.0
+],
+[
+-22.3,
+28.8
+],
+[
+-29.3,
+28.8
+]
+]
+}
+],
+"a": 14.4,
+"b": 16.4,
+"comp": "frame"
+},
+{
+"name": "join5 switch notch: web under the top chord (R side frame)",
+"group": "join5",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-11.9,
+25.0
+],
+[
+-10.4,
+25.0
+],
+[
+-10.4,
+46.5
+],
+[
+-11.9,
+46.5
+]
+]
+}
+],
+"a": 34.2,
+"b": 37.8,
+"comp": "frame"
+},
+{
+"name": "cut10 front nut pocket 8.4 AF R",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+71.5,
+21.3497
+],
+[
+67.3,
+18.9249
+],
+[
+67.3,
+14.0751
+],
+[
+71.5,
+11.6503
+],
+[
+75.7,
+14.0751
+],
+[
+75.7,
+18.9249
+]
+]
+}
+],
+"a": 33.9,
+"b": 38.9,
+"comp": "frame"
+},
+{
+"name": "cut10 front nut pocket 8.4 AF L",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+71.5,
+21.3497
+],
+[
+67.3,
+18.9249
+],
+[
+67.3,
+14.0751
+],
+[
+71.5,
+11.6503
+],
+[
+75.7,
+14.0751
+],
+[
+75.7,
+18.9249
+]
+]
+}
+],
+"a": -38.9,
+"b": -33.9,
+"comp": "frame"
+},
+{
+"name": "cut10 rear nut tunnel 8.4 AF R",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-75.5,
+21.8497
+],
+[
+-79.7,
+19.4249
+],
+[
+-79.7,
+14.5751
+],
+[
+-75.5,
+12.1503
+],
+[
+-71.3,
+14.5751
+],
+[
+-71.3,
+19.4249
+]
+]
+}
+],
+"a": 34.1,
+"b": 45.37,
+"comp": "frame"
+},
+{
+"name": "cut10 rear nut tunnel 8.4 AF L",
+"group": "cut10",
+"plane": "YZ",
+"loops": [
+{
+"pts": [
+[
+-75.5,
+21.8497
+],
+[
+-79.7,
+19.4249
+],
+[
+-79.7,
+14.5751
+],
+[
+-75.5,
+12.1503
+],
+[
+-71.3,
+14.5751
+],
+[
+-71.3,
+19.4249
+]
+]
+}
+],
+"a": -45.37,
+"b": -34.1,
+"comp": "frame"
+},
+{
+"name": "cut10 floor opening end sliver y 28.30..28.86",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-30.3,
+28.3
+],
+[
+30.3,
+28.3
+],
+[
+30.3,
+28.86
+],
+[
+-30.3,
+28.86
+]
+]
+}
+],
+"a": 10.4,
+"b": 12.15,
+"comp": "frame"
+},
+{
+"name": "cut10 floor opening end sliver y 53.34..53.90",
+"group": "cut10",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-30.3,
+53.34
+],
+[
+30.3,
+53.34
+],
+[
+30.3,
+53.9
+],
+[
+-30.3,
+53.9
+]
+]
+}
+],
+"a": 10.4,
+"b": 12.15,
+"comp": "frame"
+},
+{
+"name": "bridge join: fill the old lockup on the rear face",
+"group": "bridge_join",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-27.6,
+34.4
+],
+[
+27.6,
+34.4
+],
+[
+27.6,
+48.6
+],
+[
+-27.6,
+48.6
+]
+]
+}
+],
+"a": -35.5,
+"b": -34.9,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: pads above the bar under the PCB R",
+"group": "bridge_cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+26.9,
+-30.4
+],
+[
+34.1,
+-30.4
+],
+[
+34.1,
+-23.9
+],
+[
+26.9,
+-23.9
+]
+]
+}
+],
+"a": 41.0,
+"b": 49.5,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: pads above the bar under the PCB L",
+"group": "bridge_cut1",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-26.9,
+-23.9
+],
+[
+-34.1,
+-23.9
+],
+[
+-34.1,
+-30.4
+],
+[
+-26.9,
+-30.4
+]
+]
+}
+],
+"a": 41.0,
+"b": 49.5,
+"comp": "bridge"
+},
+{
+"name": "bridge join: rear PCB tab R",
+"group": "bridge_join2",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+28.4,
+-29.6
+],
+[
+33.4,
+-29.6
+],
+[
+33.4,
+-24.2
+],
+[
+28.4,
+-24.2
+]
+]
+}
+],
+"a": 40.9,
+"b": 44.0,
+"comp": "bridge"
+},
+{
+"name": "bridge join: rear PCB tab L",
+"group": "bridge_join2",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-33.5,
+-29.6
+],
+[
+-28.6,
+-29.6
+],
+[
+-28.6,
+-24.2
+],
+[
+-33.5,
+-24.2
+]
+]
+}
+],
+"a": 40.9,
+"b": 44.0,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: handle opening down to z 41 (USB-C, XT30 lead)",
+"group": "bridge_cut2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+-19.0,
+41.0
+],
+[
+19.0,
+41.0
+],
+[
+22.0,
+44.0
+],
+[
+22.0,
+52.0
+],
+[
+-22.0,
+52.0
+],
+[
+-22.0,
+44.0
+]
+]
+}
+],
+"a": -39.1,
+"b": -28.0,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: rear PCB pilot R",
+"group": "bridge_cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+30.85,
+-26.95
+],
+"r": 0.85
+}
+],
+"a": 40.4,
+"b": 44.1,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: rear PCB pilot L",
+"group": "bridge_cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-30.95,
+-26.8
+],
+"r": 0.85
+}
+],
+"a": 40.4,
+"b": 44.1,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: lower screw pilot R",
+"group": "bridge_cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.25
+}
+],
+"a": 24.0,
+"b": 34.15,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: lower screw pilot L",
+"group": "bridge_cut2",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-33.0,
+38.5
+],
+"r": 1.25
+}
+],
+"a": -34.15,
+"b": -24.0,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: rear PCB pilot R deepened (M2x6)",
+"group": "bridge_cut3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+30.85,
+-26.95
+],
+"r": 0.85
+}
+],
+"a": 38.9,
+"b": 44.1,
+"comp": "bridge"
+},
+{
+"name": "bridge cut: rear PCB pilot L deepened (M2x6)",
+"group": "bridge_cut3",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-30.95,
+-26.8
+],
+"r": 0.85
+}
+],
+"a": 38.9,
+"b": 44.1,
+"comp": "bridge"
+},
+{
+"name": "deck plate (Technic/M4 grid 8 mm, 4 mm thick)",
+"group": "deck_body",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-34.0,
+-42.0
+],
+[
+-17.0,
+-42.0
+],
+[
+-17.0,
+-48.0
+],
+[
+-5.5,
+-48.0
+],
+[
+-5.5,
+-42.0
+],
+[
+34.0,
+-42.0
+],
+[
+34.0,
+-50.3
+],
+[
+23.5,
+-50.3
+],
+[
+23.5,
+-64.7
+],
+[
+34.0,
+-64.7
+],
+[
+34.0,
+-83.8
+],
+[
+-34.0,
+-83.8
+],
+[
+-34.0,
+-64.7
+],
+[
+-23.5,
+-64.7
+],
+[
+-23.5,
+-50.3
+],
+[
+-34.0,
+-50.3
+]
+]
+},
+{
+"c": [
+-20.0,
+-46.0
+],
+"r": 2.4
+},
+{
+"c": [
+-20.0,
+-54.0
+],
+"r": 2.4
+},
+{
+"c": [
+-20.0,
+-62.0
+],
+"r": 2.4
+},
+{
+"c": [
+-20.0,
+-70.0
+],
+"r": 2.4
+},
+{
+"c": [
+-20.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+-12.0,
+-54.0
+],
+"r": 2.4
+},
+{
+"c": [
+-12.0,
+-62.0
+],
+"r": 2.4
+},
+{
+"c": [
+-12.0,
+-70.0
+],
+"r": 2.4
+},
+{
+"c": [
+-12.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+12.0,
+-46.0
+],
+"r": 2.4
+},
+{
+"c": [
+12.0,
+-54.0
+],
+"r": 2.4
+},
+{
+"c": [
+12.0,
+-62.0
+],
+"r": 2.4
+},
+{
+"c": [
+12.0,
+-70.0
+],
+"r": 2.4
+},
+{
+"c": [
+12.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+20.0,
+-46.0
+],
+"r": 2.4
+},
+{
+"c": [
+20.0,
+-54.0
+],
+"r": 2.4
+},
+{
+"c": [
+20.0,
+-62.0
+],
+"r": 2.4
+},
+{
+"c": [
+20.0,
+-70.0
+],
+"r": 2.4
+},
+{
+"c": [
+20.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+-28.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+28.0,
+-78.0
+],
+"r": 2.4
+},
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 1.7
+},
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 1.7
+},
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 1.7
+},
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 1.7
+}
+],
+"a": 38.0,
+"b": 42.0,
+"comp": "deck"
+},
+{
+"name": "deck counterbores M3 button",
+"group": "deck_cut",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-47.6
+],
+"r": 3.1
+},
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 3.1
+},
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 3.1
+},
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck counterbore 2 (x -31.75 y -47.6)",
+"group": "deck_cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-47.6
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck counterbore 3 (x 31.75 y -69.1)",
+"group": "deck_cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck counterbore 4 (x -31.75 y -69.1)",
+"group": "deck_cut2",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-31.75,
+-69.1
+],
+"r": 3.1
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck seat front L (as Fred front R)",
+"group": "deck_cut3",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-34.5,
+-50.8
+],
+[
+-28.65,
+-50.8
+],
+[
+-28.65,
+-44.5
+],
+[
+-34.5,
+-44.5
+]
+]
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck seat rear R (as Fred front R)",
+"group": "deck_cut3",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+28.65,
+-72.2
+],
+[
+34.5,
+-72.2
+],
+[
+34.5,
+-64.2
+],
+[
+28.65,
+-64.2
+]
+]
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+},
+{
+"name": "deck seat rear L (as Fred front R)",
+"group": "deck_cut3",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+-34.5,
+-72.2
+],
+[
+-28.65,
+-72.2
+],
+[
+-28.65,
+-64.2
+],
+[
+-34.5,
+-64.2
+]
+]
+}
+],
+"a": 40.2,
+"b": 42.1,
+"comp": "deck"
+}
+]

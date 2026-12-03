@@ -1,0 +1,12 @@
+Lift link L: 1910.6 -> 1692.2 mm3
+Lift link R: 1910.6 -> 1692.2 mm3
+Lift arm L: 1869.4 -> 1760.2 mm3
+Lift arm R: 2208.6 -> 2099.4 mm3
+head bosses L ok
+head bosses R ok
+jaw L: 7579.8 -> 7271.9 mm3
+jaw R: 7354.4 -> 7285.5 mm3
+head seats/fill: 13232.8 -> 13240.9 mm3, bodies 1
+tray P2 boss L: upright face x -27.50, tray 105435.4 -> 105451.2 mm3
+tray P2 boss R: upright face x 27.50, tray 105451.2 -> 105467.0 mm3
+timeline 2939

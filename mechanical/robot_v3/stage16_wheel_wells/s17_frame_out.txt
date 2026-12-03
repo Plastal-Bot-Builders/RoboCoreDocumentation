@@ -1,0 +1,6 @@
+D tool: lockup 38.9 wide; lines 63.4 / 57.5 wide
+volumes mm3: start 105207, after fills 107181 (+1974), after fenders 116318 (+9137), after D 116192 (-125.6)
+new frame bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50, solids 1
+after wells 112077, after windows 106452, solids 1
+volumes mm3: Stage 16 116192, wells opened 112077 (-4115), windows 106452 (-5625), struts 108984 (+2532); total -7208
+bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50, solids 1

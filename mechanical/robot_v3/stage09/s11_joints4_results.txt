@@ -1,0 +1,7 @@
+as grouped now: arm ymax 153.3 -> 156.6 (jaw R zmin at 20 deg 42.6)
+arm ungrouped (arm alone on the joint): arm ymax 153.3 -> 156.6 (jaw R zmin at 20 deg 42.6)
+arm group (top-level members only): arm ymax 153.3 -> 156.6 (jaw R zmin at 20 deg 42.6)
+arm group + chassis group (top-level members only): arm ymax 153.3 -> 156.6 (jaw R zmin at 20 deg 42.6)
+positive rotationValue = nose down; limits set -95..+50
+saved; timeline 1760
+rigid groups 6, asBuilt 5, modified False

@@ -1,0 +1,7 @@
+exported RoboCore_V2_Tray.stl (557 kB)
+exported Servo_bridge.stl (65 kB)
+exported Shoulder_sleeve_R_printed.stl (89 kB)
+exported Arm_V3copy_relief.stl (177 kB)
+exported Battery_cradle.stl (113 kB)
+exported Ultrasonic_housing.stl (114 kB)
+views + final save done; timeline 1975; modified False

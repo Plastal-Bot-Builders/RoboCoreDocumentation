@@ -1,0 +1,19 @@
+timeline 3523 marker 3523
+FAILED Traceback (most recent call last):
+  File "<string>", line 64, in run
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b43a07003c01dd54425db484d23b1c5e6248a21d/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 68656, in setOccurrences
+    return _fusion.RigidGroup_setOccurrences(self, occurrences, includeChildren)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : Cannot be edited before rolling back
+
+moved to end: marker 3523 count 3523
+RG Stage 19 chassis hardware (P1 left M3x14 + nyloc, lift servo kit tab screws): 5 members
+  2319 RG Stage 10 chassis (tray copy, lift servo, left bearing, ta health 1
+  2320 RG Stage 10 arms (lift arms L+R, dowel, M2x10, washer) health 1
+  2322 RG Stage 10 head (gripper head, gripper servo, H1/H2 + axle  health 1
+  2323 RG Stage 10 jawR (jaw R, pad, gripper horn + screws) health 1
+  2688 RG Stage 12 chassis (tray copy, Stage 11 back, motors, caste health 1
+  2988 RG Stage 17 V-wheel version (skeleton frame, back, running g health 1
+  3090 RG Stage 18 iteration (frame, bridge, back, running gear, wh health 1
+pending False; modified True; timeline 3524 marker 3524
+DONE

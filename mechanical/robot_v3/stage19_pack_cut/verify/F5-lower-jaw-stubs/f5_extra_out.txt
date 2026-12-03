@@ -1,0 +1,14 @@
+M3x8 native bbox z -8.000..1.515
+stub L: head d5.7 band vs counterbore wall: radial gap 0.250 mm
+   old M3x8 at the same seat: tip z 92.844; shank x head(before) 0.0000 mm3 (min dist 0.150); x jaw L before 0.0000 (dist 0.700)
+   fix counterbore depth 0.00: seat z 83.044, thread 3.746 mm, head bottom z 81.529 (proud 1.515 below 83.044); screw vs L over jaw -20..+15 deg: min 0.700 mm
+   fix counterbore depth 0.60: seat z 83.644, thread 3.146 mm, head bottom z 82.129 (proud 0.915 below 83.044); screw vs L over jaw -20..+15 deg: min 0.700 mm
+   fix counterbore depth 0.75: seat z 83.794, thread 2.996 mm, head bottom z 82.279 (proud 0.765 below 83.044); screw vs L over jaw -20..+15 deg: min 0.700 mm
+   fix counterbore depth 0.90: seat z 83.944, thread 2.846 mm, head bottom z 82.429 (proud 0.615 below 83.044); screw vs L over jaw -20..+15 deg: min 0.700 mm
+stub R: head d5.7 band vs counterbore wall: radial gap 0.250 mm
+   old M3x8 at the same seat: tip z 92.844; shank x head(before) 0.0000 mm3 (min dist 0.150); x jaw R before 0.0000 (dist 0.800)
+   fix counterbore depth 0.00: seat z 83.044, thread 3.746 mm, head bottom z 81.529 (proud 1.515 below 83.044); screw vs R over jaw -20..+15 deg: min 0.800 mm
+   fix counterbore depth 0.60: seat z 83.644, thread 3.146 mm, head bottom z 82.129 (proud 0.915 below 83.044); screw vs R over jaw -20..+15 deg: min 0.800 mm
+   fix counterbore depth 0.75: seat z 83.794, thread 2.996 mm, head bottom z 82.279 (proud 0.765 below 83.044); screw vs R over jaw -20..+15 deg: min 0.800 mm
+   fix counterbore depth 0.90: seat z 83.944, thread 2.846 mm, head bottom z 82.429 (proud 0.615 below 83.044); screw vs R over jaw -20..+15 deg: min 0.800 mm
+done

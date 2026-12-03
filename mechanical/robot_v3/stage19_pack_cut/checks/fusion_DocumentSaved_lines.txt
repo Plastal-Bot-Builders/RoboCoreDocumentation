@@ -1,0 +1,33 @@
+# Fusion application logs (local time CAT): Stage 19 saves, their Data Panel versions and uploads.
+# AppLogFile20261103T094252.log (until the restart on 4 Nov) and AppLogFile20261104T105443.log (after it).
+# Per save: DocumentSaved, the upload start with its queued file, the new version number, and 'Upload successful'.
+# Before 19a: the 3 Nov 19:26 save (Stage 18, version 151) retried its upload from 20:05 to 21:27 (queued file c6433a46), so 19a uploaded right after it.
+## Stage 18 saves of 3 Nov (AppLogFile20261103T094252.log): versions 149 to 151
+20261103T103608 I 11863264 New file versionUri: ?version=149, title: RoboCore V3 Robot
+20261103T175007 D 11863265 [CFS] Upload successful: fb822ed2-85c5-457b-ac1b-b8e1ef7170ea.f3d
+20261103T175016 I 11863265 New file versionUri: ?version=150, title: RoboCore V3 Robot
+20261103T180427 D 11863265 [CFS] Upload successful: ce56fc3d-a9d7-4434-b30d-759a375be407.f3d
+20261103T192639 I 11863264 New file versionUri: ?version=151, title: RoboCore V3 Robot
+## AppLogFile20261103T094252.log
+20261103T201628 I 11863354 [pim.core] DocumentSaved: document has been saved successfully
+20261103T212713 D 11863265 [CFS] Upload successful: c6433a46-f21f-4aca-92b4-68c139f2d4b1.f3d
+20261103T212717 I 11863265 [CFSUploader] Starting upload. Original File: _RoboCore V3 Robot, Queued File: 2cdb68da-41b0-4edf-89e5-0ed6ced56f83.f3d
+20261103T212721 I 11863265 New file versionUri: ?version=152, title: RoboCore V3 Robot
+20261103T212944 D 11863265 [CFS] Upload successful: 2cdb68da-41b0-4edf-89e5-0ed6ced56f83.f3d
+20261104T024823 I 11863265 [CFSUploader] Starting upload. Original File: _RoboCore V3 Robot, Queued File: 5988eec6-5d9e-49d8-b5a8-8daa1ffe805e.f3d
+20261104T024826 I 11863265 New file versionUri: ?version=153, title: RoboCore V3 Robot
+20261104T024829 I 11863354 [pim.core] DocumentSaved: document has been saved successfully
+20261104T024949 D 11863265 [CFS] Upload successful: 5988eec6-5d9e-49d8-b5a8-8daa1ffe805e.f3d
+20261104T025439 I 11863264 [CFSUploader] Starting upload. Original File: _RoboCore V3 Robot, Queued File: 4cc4983f-f5c3-45fd-8b80-fd35113a004c.f3d
+20261104T025440 I 11863264 New file versionUri: ?version=154, title: RoboCore V3 Robot
+20261104T025442 I 11863354 [pim.core] DocumentSaved: document has been saved successfully
+20261104T025651 D 11863264 [CFS] Upload successful: 4cc4983f-f5c3-45fd-8b80-fd35113a004c.f3d
+20261104T045914 I 11863264 [CFSUploader] Starting upload. Original File: _RoboCore V3 Robot, Queued File: b986239c-42e3-4c81-a3b8-dc660a343fe1.f3d
+20261104T045918 I 11863264 New file versionUri: ?version=155, title: RoboCore V3 Robot
+20261104T045919 I 11863354 [pim.core] DocumentSaved: document has been saved successfully
+20261104T050339 D 11863264 [CFS] Upload successful: b986239c-42e3-4c81-a3b8-dc660a343fe1.f3d
+## AppLogFile20261104T105443.log
+20261104T132318 I 13602336 [CFSUploader] Starting upload. Original File: _RoboCore V3 Robot, Queued File: 46df78e3-b2a4-416c-8956-cea4feda2d76.f3d
+20261104T132321 I 13603008 [pim.core] DocumentSaved: document has been saved successfully
+20261104T132325 I 13602336 New file versionUri: ?version=156, title: RoboCore V3 Robot
+20261104T134618 D 13602336 [CFS] Upload successful: 46df78e3-b2a4-416c-8956-cea4feda2d76.f3d

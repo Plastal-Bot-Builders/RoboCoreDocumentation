@@ -1,0 +1,9 @@
+   1971 RigidGroup       RoboCore V3 Robot    RG chassis (grounded: tray, bridges, housing, sensors,  
+   1987 Sketch           Battery cradle       Stage 09b cut: right motor encoder JST plug + wire clea 
+   1988 ExtrudeFeature   Battery cradle       Stage 09b cut: right motor encoder JST plug + wire clea world faces x 24.0..28.0 y -61.0..-53.5 z 19.5..33.0
+   1990 Sketch           Battery cradle       Stage 09b cut: left motor encoder JST plug + wire clear 
+   1991 ExtrudeFeature   Battery cradle       Stage 09b cut: left motor encoder JST plug + wire clear world faces x -28.0..-24.0 y -61.0..-53.5 z 19.5..33.0
+cradle volume before 26.490; candidate orphan cuts: 0
+cradle volume after 26.490 (expect 26.612)
+probes: rail (28.5,-46,19) False, block front corner (27.5,-50.5,25) False, plug zone (27.5,-57,25) False, block rear (26,-62,25) True
+saved; timeline 1992; modified False

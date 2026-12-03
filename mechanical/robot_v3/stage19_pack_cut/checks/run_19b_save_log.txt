@@ -1,0 +1,27 @@
+Bearing 683ZZ                                (-29.00, 64.00, 77.00): nearest 0.000
+Screw ISO 7380 M3x14                         (-32.00, 64.00, 77.00): nearest 0.000
+Nut ISO 10511                                (-23.50, 64.00, 77.00): nearest 0.000
+Screw ISO 7380 M3x10 button (STEP; Stage 11  (-10.00, 141.77, 84.84): nearest 0.006
+Screw ISO 7380 M3x10 button (STEP; Stage 11  (10.00, 141.77, 84.84): nearest 0.006
+Screw ISO 7380 M3x10 button (STEP; Stage 11  (-10.00, 141.80, 117.50): nearest 0.000
+Screw MG90S kit horn                         (27.40, 64.00, 77.00): nearest 0.000
+Screw MG90S kit tab                          (12.00, 44.70, 77.00): nearest 0.000
+Screw MG90S kit tab                          (12.00, 72.50, 77.00): nearest 0.000
+Screw MG90S kit tab                          (10.00, 133.30, 126.70): nearest 0.000
+Screw MG90S kit tab                          (10.00, 161.10, 126.70): nearest 0.000
+Screw 2 mm self-tapper                       (15.66, 148.76, 112.64): nearest 0.000
+Screw 2 mm self-tapper                       (18.18, 151.87, 112.64): nearest 0.000
+Stage 10 Jaw R         t (-0.00 -7.23 30.04) rot_x -0.00 deg
+Stage 10 Jaw L         t (-0.00 -7.23 30.04) rot_x -0.00 deg
+Stage 10 Gripper head  t (-0.00 -7.23 30.04) rot_x -0.00 deg
+Stage 10 Lift arm L    t (-0.00 42.07 -20.69) rot_x 27.08 deg
+Stage 10 Lift link L   t (-0.00 33.97 -23.08) rot_x 27.08 deg
+Stage 11 Back: battery (30.85, -26.95, 53.50): nearest 0.000
+Stage 11 Back: battery (-30.95, -26.80, 53.50): nearest 0.000
+Stage 12 Running gear  (25.80, 40.10, 10.50): nearest 0.000
+Stage 12 Running gear  (-25.80, 40.10, 10.50): nearest 0.000
+Stage 12 Running gear  (44.00, 67.00, 10.50): nearest 0.000
+Stage 12 Running gear  (-44.00, 79.00, 10.50): nearest 0.000
+timeline 3524 marker 3524 pending False; tail warnings [(3514, 'Position48', 1), (3515, 'Position49', 1), (3521, 'Position51', 1)]; position misses 0
+NOT SAVED
+DONE

@@ -1,0 +1,43 @@
+== bc_19d servo_lift: 16 solids (3.3 s); robot translation -12.300 58.710 74.550
+  solid  0 spline    vol   235.938 faces  127 x 11.969..26.366 y 61.554..66.454 z 74.546..79.446 valid True
+  solid  1 case      vol  7116.643 faces  379 x -6.334..22.173 y 42.400..74.708 z 70.792..83.200 valid True
+  solid  2 label_bot vol    35.729 faces  473 x -1.245..8.759 y 48.611..68.615 z 70.793..71.398 valid True
+  solid  3 label_bot vol     0.035 faces    7 x 6.251..6.982 y 53.904..54.417 z 70.793..71.398 valid True
+  solid  4 label_bot vol     0.201 faces   11 x 5.782..6.993 y 58.091..59.116 z 70.796..71.396 valid True
+  solid  5 label_bot vol     0.073 faces   10 x 6.475..6.971 y 62.921..63.717 z 70.796..71.396 valid True
+  solid  6 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 76.396..77.596 valid True
+  solid  7 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 76.796..77.196 valid True
+  solid  8 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 75.196..76.396 valid True
+  solid  9 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 77.596..78.796 valid True
+  solid 10 label_top vol    35.729 faces  473 x -1.247..8.761 y 48.591..68.600 z 82.592..83.201 valid True
+  solid 11 label_top vol     0.035 faces    7 x 6.231..6.957 y 62.793..63.302 z 82.596..83.196 valid True
+  solid 12 label_top vol     0.201 faces   11 x 5.759..6.970 y 58.092..59.117 z 82.596..83.196 valid True
+  solid 13 label_top vol     0.073 faces   10 x 6.451..6.950 y 53.489..54.288 z 82.594..83.197 valid True
+  solid 14 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 77.996..78.396 valid True
+  solid 15 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 75.596..75.996 valid True
+  total vol 7435.213 bbox x -6.335..26.370 y 42.400..74.708 z 70.791..83.201
+== bc_19d tray: read+xf 8.9 s, vol 105689.288 (json 105691.426), faces 5838, x -72.482..72.482 y -84.010..86.010 z 9.476..85.510, valid True
+  crop (-16.0, 34.0, 34.0, 83.0, 62.0, 90.0): done True, 3.6 s, solids 1, vol 5773.273, faces 91, x -16.000..27.500 y 40.400..76.400 z 62.000..85.500, valid True
+  face subset (no boolean): 85 faces
+== s18_19d servo_lift: 16 solids (3.1 s); robot translation -12.300 58.710 74.550
+  solid  0 spline    vol   235.938 faces  127 x 11.969..26.366 y 61.554..66.454 z 74.546..79.446 valid True
+  solid  1 case      vol  7116.643 faces  379 x -6.334..22.173 y 42.400..74.708 z 70.792..83.200 valid True
+  solid  2 label_bot vol    35.729 faces  473 x -1.245..8.759 y 48.611..68.615 z 70.793..71.398 valid True
+  solid  3 label_bot vol     0.035 faces    7 x 6.251..6.982 y 53.904..54.417 z 70.793..71.398 valid True
+  solid  4 label_bot vol     0.201 faces   11 x 5.782..6.993 y 58.091..59.116 z 70.796..71.396 valid True
+  solid  5 label_bot vol     0.073 faces   10 x 6.475..6.971 y 62.921..63.717 z 70.796..71.396 valid True
+  solid  6 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 76.396..77.596 valid True
+  solid  7 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 76.796..77.196 valid True
+  solid  8 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 75.196..76.396 valid True
+  solid  9 cable     vol     3.016 faces    4 x -1.931..-0.731 y 69.404..72.404 z 77.596..78.796 valid True
+  solid 10 label_top vol    35.729 faces  473 x -1.247..8.761 y 48.591..68.600 z 82.592..83.201 valid True
+  solid 11 label_top vol     0.035 faces    7 x 6.231..6.957 y 62.793..63.302 z 82.596..83.196 valid True
+  solid 12 label_top vol     0.201 faces   11 x 5.759..6.970 y 58.092..59.117 z 82.596..83.196 valid True
+  solid 13 label_top vol     0.073 faces   10 x 6.451..6.950 y 53.489..54.288 z 82.594..83.197 valid True
+  solid 14 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 77.996..78.396 valid True
+  solid 15 cable     vol     0.503 faces    3 x -1.531..-1.131 y 69.404..73.404 z 75.596..75.996 valid True
+  total vol 7435.213 bbox x -6.335..26.370 y 42.400..74.708 z 70.791..83.201
+== s18_19d frame18: read+xf 11.7 s, vol 128719.633 (json 128719.625), faces 7776, x -72.474..72.474 y -90.803..86.003 z 10.493..85.503, valid True
+  crop (-16.0, 34.0, 34.0, 83.0, 62.0, 90.0): done True, 5.0 s, solids 1, vol 5773.273, faces 91, x -16.000..27.500 y 40.400..76.400 z 62.000..85.500, valid True
+  face subset (no boolean): 85 faces
+done

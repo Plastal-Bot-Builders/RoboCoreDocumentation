@@ -1,0 +1,38 @@
+Heat-set insert M3 4.0x5.0 (STEP; front caster b: 4 instances
+Screw ISO 7380 M3x8 button (STEP; floor to caste: 4 instances
+Screw ISO 7380 M3x10 button (STEP; thread-formin: 6 instances
+Screw ISO 7045 M2x6 pan (STEP; controller PCB fr: 2 instances
+Screw ISO 7045 M2x4 pan (STEP; controller PCB re: 2 instances
+Screw ISO 7045 M2x8 pan (STEP; line sensor to fl: 2 instances
+Screw ISO 7045 M3x16 pan (STEP; PROVISIONAL cast: 4 instances
+Nut ISO 4032 M3 (STEP; PROVISIONAL caster screws: 4 instances
+RG chassis rebuilt: 282 occurrences
+   Heat-set insert M3 4.0x5.0 (ST z  14.5.. 19.5 at (  44.0,  67.0): 
+   Heat-set insert M3 4.0x5.0 (ST z  14.5.. 19.5 at (  44.0,  79.0): 
+   Heat-set insert M3 4.0x5.0 (ST z  14.5.. 19.5 at ( -44.0,  67.0): 
+   Heat-set insert M3 4.0x5.0 (ST z  14.5.. 19.5 at ( -44.0,  79.0): 
+   Screw ISO 7380 M3x8 button (ST z   9.0.. 18.5 at (  44.0,  67.0): 
+   Screw ISO 7380 M3x8 button (ST z   9.0.. 18.5 at (  44.0,  79.0): 
+   Screw ISO 7380 M3x8 button (ST z   9.0.. 18.5 at ( -44.0,  67.0): 
+   Screw ISO 7380 M3x8 button (ST z   9.0.. 18.5 at ( -44.0,  79.0): 
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at (   0.0,   0.0): tray d17.09 i0.00, saddle d72.36 i0.00, cradle d10.66 i0.00
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at ( -34.0,   0.0): tray d8.98 i0.00, saddle d74.06 i0.00, cradle d10.27 i0.00
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at (  -7.0, -21.0): tray d21.94 i0.00, saddle d52.06 i0.00, cradle d9.49 i0.00
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at ( -27.0, -21.0): tray d9.09 i0.00, saddle d52.86 i0.00, cradle d9.48 i0.00
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at (  -7.0,-101.0): tray d18.54 i0.00, saddle d16.69 i0.00, cradle d37.89 i0.00
+   Screw ISO 7380 M3x10 button (S z -10.0..  1.5 at ( -27.0,-101.0): tray d17.71 i0.00, saddle d21.31 i0.00, cradle d37.89 i0.00
+   Screw ISO 7045 M2x6 pan (STEP; z  47.5.. 55.1 at ( -30.5,  26.6): 
+   Screw ISO 7045 M2x6 pan (STEP; z  47.5.. 55.1 at (  30.6,  26.2): 
+   Screw ISO 7045 M2x4 pan (STEP; z  -4.0..  1.6 at (   0.0,   0.0): tray d17.37 i0.00, PCB d50.40 i0.00
+   Screw ISO 7045 M2x4 pan (STEP; z  -4.0..  1.6 at (  61.8,  -0.1): tray d8.90 i0.00, PCB d57.26 i0.00
+   Screw ISO 7045 M2x8 pan (STEP; z  -8.0..  1.6 at (   0.0,   0.0): tray d17.37 i0.00, LS PCB d28.72 i0.00
+   Screw ISO 7045 M2x8 pan (STEP; z  -8.0..  1.6 at ( -51.0,   0.0): tray d8.90 i0.00, LS PCB d35.20 i0.00
+   Screw ISO 7045 M3x16 pan (STEP z -16.0..  2.4 at (   0.0,   0.0): front bridge d61.86 i0.00, rear saddle d71.99 i0.00, caster F d62.14 i0.00, caster R d71.59 i0.00
+   Screw ISO 7045 M3x16 pan (STEP z -16.0..  2.4 at ( -15.0,   0.0): front bridge d61.86 i0.00, rear saddle d72.03 i0.00, caster F d62.26 i0.00, caster R d71.70 i0.00
+   Screw ISO 7045 M3x16 pan (STEP z -15.5..  2.9 at (   0.0, 155.5): front bridge d71.99 i0.00, rear saddle d226.44 i0.00, caster F d71.59 i0.00, caster R d227.02 i0.00
+   Screw ISO 7045 M3x16 pan (STEP z -15.5..  2.9 at ( -15.0, 155.5): front bridge d71.99 i0.00, rear saddle d226.46 i0.00, caster F d71.70 i0.00, caster R d227.06 i0.00
+   Nut ISO 4032 M3 (STEP; PROVISI z  18.4.. 20.8 at (   7.5,  73.0): front bridge d0.00 i1.13, rear saddle d143.75 i0.00
+   Nut ISO 4032 M3 (STEP; PROVISI z  36.8.. 39.2 at (   0.0, 146.0): front bridge d63.29 i0.00, rear saddle d217.34 i0.00
+   Nut ISO 4032 M3 (STEP; PROVISI z  36.8.. 39.2 at (  15.0,  -9.5): front bridge d71.55 i0.00, rear saddle d63.33 i0.00
+   Nut ISO 4032 M3 (STEP; PROVISI z  36.8.. 39.2 at (   0.0,  -9.5): front bridge d71.55 i0.00, rear saddle d63.29 i0.00
+done; timeline 1903; 132 s

@@ -1,0 +1,1390 @@
+bc_19e: 1529 servo faces, 92 crop faces
+== bc_19e pose dx -2.70 dz 0.00: 582 face pairs tested (16 s); pairs under 0.6 mm:
+   0.0459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.0459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.0882  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.0882  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.0962  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.0962  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.0962  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.1380  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                                   | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1459  case plane z=70.8959 n-z                                   | plane x=-9.0000 n-x
+   0.1459  case plane z=70.8959 n-z                                   | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.1459  case plane y=48.4541 n+y                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                                    | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                                    | plane z=70.7500 n+z
+   0.1459  label_bot plane z=70.8959 n-z                              | plane y=56.3000 n+y
+   0.1459  label_bot plane z=70.8959 n-z                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=47.6000 n-y
+   0.1491  case plane x=-6.3306 n-x                                   | plane z=70.7500 n+z
+   0.1491  case plane x=-6.3306 n-x                                   | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1491  case plane x=-6.3306 n-x                                   | plane x=-9.0000 n-x
+   0.1491  case plane x=-6.3306 n-x                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.2452  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.2452  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+   0.2459  label_bot plane z=70.9959 n+z                              | plane y=56.3000 n+y
+   0.2459  label_bot plane z=70.9959 n+z                              | plane z=70.7500 n+z
+   0.2787  label_bot plane y=56.0251 n+y                              | plane y=56.3000 n+y
+   0.2787  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane y=56.3000 n+y
+   0.2918  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane y=56.3000 n+y
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3048  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane y=56.3000 n+y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3242  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane y=56.3000 n+y
+   0.3459  case plane y=53.0896 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                                  | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                                   | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                                   | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                                    | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                                   | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                                    | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                                   | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                                   | plane y=47.6000 n-y
+   0.4219  case plane y=47.2041 n-y                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane z=70.7500 n+z
+   0.4417  label_bot plane y=56.7393 n-y                              | plane y=56.3000 n+y
+   0.4417  label_bot plane y=56.7393 n-y                              | plane z=70.7500 n+z
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane z=70.7500 n+z
+   0.4418  case plane y=56.0251 n+y                                   | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane z=70.7500 n+z
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5459  case plane z=71.2959 n-z                                   | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                                   | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                                   | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                                   | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -1.00 dz 0.00: 631 face pairs tested (28 s); pairs under 0.6 mm:
+   0.0459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.0459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.0882  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.0882  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.0962  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.0962  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.0962  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.1380  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                                   | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                                   | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane z=70.7500 n+z
+   0.1459  case plane y=48.4541 n+y                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                                    | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                                    | plane z=70.7500 n+z
+   0.1459  label_bot plane z=70.8959 n-z                              | plane y=56.3000 n+y
+   0.1459  label_bot plane z=70.8959 n-z                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-6.3306 n-x                                   | plane y=47.6000 n-y
+   0.1459  case plane x=16.4694 n+x                                   | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                                   | plane y=47.6000 n-y
+   0.1959  case plane y=69.9041 n+y                                   | plane z=70.7000 n+z
+   0.1959  case plane y=69.9041 n+y                                   | plane x=14.7500 n-x
+   0.1959  case plane z=70.8959 n-z                                   | plane z=70.7000 n+z
+   0.1959  case plane z=70.8959 n-z                                   | plane x=14.7500 n-x
+   0.1959  case plane x=16.4694 n+x                                   | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                                   | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                                   | plane x=14.7500 n-x
+   0.2452  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.2452  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+   0.2459  label_bot plane z=70.9959 n+z                              | plane y=56.3000 n+y
+   0.2459  label_bot plane z=70.9959 n+z                              | plane z=70.7500 n+z
+   0.2787  label_bot plane y=56.0251 n+y                              | plane y=56.3000 n+y
+   0.2787  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane y=56.3000 n+y
+   0.2918  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane y=56.3000 n+y
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3048  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane y=56.3000 n+y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case plane x=16.4694 n-x                                   | plane y=70.3100 n-y
+   0.3242  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane y=56.3000 n+y
+   0.3459  case plane y=53.0896 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                                  | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                                   | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                                   | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                                    | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                                   | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                                    | plane y=56.3000 n+y
+   0.4059  case plane y=69.9041 n+y                                   | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                                   | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                                   | plane y=70.3100 n-y
+   0.4059  case plane z=70.8959 n-z                                   | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                                   | plane x=14.7500 n-x
+   0.4215  case plane y=56.5408 n+y                                   | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                                   | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                                   | plane y=47.6000 n-y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane z=70.7500 n+z
+   0.4417  label_bot plane y=56.7393 n-y                              | plane y=56.3000 n+y
+   0.4417  label_bot plane y=56.7393 n-y                              | plane z=70.7500 n+z
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane z=70.7500 n+z
+   0.4418  case plane y=56.0251 n+y                                   | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane z=70.7500 n+z
+   0.4941  case plane y=47.2041 n-y                                   | plane y=46.7100 n+y
+   0.4941  case plane z=70.8959 n-z                                   | plane y=46.7100 n+y
+   0.4941  case plane z=83.0959 n+z                                   | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                                   | plane y=46.7100 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=21.2000 n+x
+   0.4968  case plane x=22.1694 n+x                                   | plane x=21.2000 n+x
+   0.5459  case plane z=71.2959 n-z                                   | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                                   | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                                   | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                                   | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx +0.00 dz 0.00: 675 face pairs tested (32 s); pairs under 0.6 mm:
+   0.0459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.0459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.0806  case plane x=14.6694 n+x                                   | plane y=70.3100 n-y
+   0.0806  case plane x=14.6694 n+x                                   | plane x=14.7500 n-x
+   0.0806  case plane z=70.8959 n-z                                   | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                                   | plane x=14.7500 n-x
+   0.0806  case plane z=83.0959 n+z                                   | plane y=70.3100 n-y
+   0.0806  case plane z=83.0959 n+z                                   | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                                   | plane y=46.7100 n+y
+   0.0806  case plane z=70.8959 n-z                                   | plane y=46.7100 n+y
+   0.0806  case plane z=83.0959 n+z                                   | plane y=46.7100 n+y
+   0.0806  case plane z=77.5959 n-z                                   | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole)   | plane x=14.7500 n-x
+   0.0806  case plane y=74.7041 n+y                                   | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                                   | plane x=14.7500 n-x
+   0.0806  case plane y=42.4041 n-y                                   | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole)   | plane x=14.7500 n-x
+   0.0882  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.0882  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.0962  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.0962  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.0962  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.1380  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                                   | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                                   | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane z=70.7500 n+z
+   0.1459  case plane y=48.4541 n+y                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                                    | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                                    | plane z=70.7500 n+z
+   0.1459  label_bot plane z=70.8959 n-z                              | plane y=56.3000 n+y
+   0.1459  label_bot plane z=70.8959 n-z                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-6.3306 n-x                                   | plane y=47.6000 n-y
+   0.1459  case plane x=16.4694 n+x                                   | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                                   | plane y=47.6000 n-y
+   0.1702  case plane x=14.6694 n+x                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole)   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case plane z=77.5959 n-z                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole)   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1702  case plane x=14.6694 n+x                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1703  case plane z=76.3959 n+z                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1703  case plane z=77.5959 n-z                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1704  case plane z=76.3959 n+z                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1959  case plane y=69.9041 n+y                                   | plane z=70.7000 n+z
+   0.1959  case plane y=69.9041 n+y                                   | plane x=14.7500 n-x
+   0.1959  case plane z=70.8959 n-z                                   | plane z=70.7000 n+z
+   0.1959  case plane x=16.4694 n+x                                   | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                                   | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                                   | plane x=14.7500 n-x
+   0.2118  case plane x=14.6694 n+x                                   | plane z=70.7000 n+z
+   0.2452  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.2452  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+   0.2459  label_bot plane z=70.9959 n+z                              | plane y=56.3000 n+y
+   0.2459  label_bot plane z=70.9959 n+z                              | plane z=70.7500 n+z
+   0.2787  label_bot plane y=56.0251 n+y                              | plane y=56.3000 n+y
+   0.2787  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane y=56.3000 n+y
+   0.2918  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane y=56.3000 n+y
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3048  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane y=56.3000 n+y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case plane x=16.4694 n-x                                   | plane y=70.3100 n-y
+   0.3242  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane y=56.3000 n+y
+   0.3459  case plane y=53.0896 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                                  | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                                   | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                                   | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                                    | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                                   | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                                    | plane y=56.3000 n+y
+   0.4059  case plane y=69.9041 n+y                                   | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                                   | plane y=70.3100 n-y
+   0.4215  case plane y=56.5408 n+y                                   | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                                   | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                                   | plane y=47.6000 n-y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane z=70.7500 n+z
+   0.4417  label_bot plane y=56.7393 n-y                              | plane y=56.3000 n+y
+   0.4417  label_bot plane y=56.7393 n-y                              | plane z=70.7500 n+z
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane z=70.7500 n+z
+   0.4418  case plane y=56.0251 n+y                                   | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane z=70.7500 n+z
+   0.4941  case plane y=47.2041 n-y                                   | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                                   | plane y=46.7100 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=21.2000 n+x
+   0.5459  case plane z=71.2959 n-z                                   | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                                   | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                                   | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                                   | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -1.00 dz 0.50: 522 face pairs tested (19 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3059  case plane x=16.4694 n-x                                   | plane y=70.3100 n-y
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4059  case plane y=69.9041 n+y                                   | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                                   | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                                   | plane y=70.3100 n-y
+   0.4059  case plane z=70.8959 n-z                                   | plane y=70.3100 n-y
+   0.4059  case plane y=69.9041 n+y                                   | plane x=14.7500 n-x
+   0.4059  case plane z=83.0959 n+z                                   | plane x=14.7500 n-x
+   0.4059  case plane z=70.8959 n-z                                   | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                                   | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                                   | plane y=46.7100 n+y
+   0.4941  case plane z=70.8959 n-z                                   | plane y=46.7100 n+y
+   0.4941  case plane z=83.0959 n+z                                   | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                                   | plane y=46.7100 n+y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=21.2000 n+x
+   0.4968  case plane x=22.1694 n+x                                   | plane x=21.2000 n+x
+   0.5459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.5459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.5459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.5487  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.5487  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.5511  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.5511  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.5524  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.5524  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.5524  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.5612  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.5967  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.5967  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+== bc_19e pose dx +0.00 dz 0.50: 573 face pairs tested (22 s); pairs under 0.6 mm:
+   0.0806  case plane x=14.6694 n+x                                   | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.0806  case plane x=14.6694 n+x                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole)   | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole)   | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                                   | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                                   | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                                   | plane x=14.7500 n-x
+   0.0806  case plane z=83.0959 n+z                                   | plane y=70.3100 n-y
+   0.0806  case plane z=83.0959 n+z                                   | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                                   | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.0806  case plane x=14.6694 n+x                                   | plane y=46.7100 n+y
+   0.0806  case plane z=70.8959 n-z                                   | plane y=46.7100 n+y
+   0.0806  case plane z=83.0959 n+z                                   | plane y=46.7100 n+y
+   0.0806  case plane z=77.5959 n-z                                   | plane x=14.7500 n-x
+   0.0806  case plane y=74.7041 n+y                                   | plane x=14.7500 n-x
+   0.0806  case plane y=42.4041 n-y                                   | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole)   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole)   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3059  case plane x=16.4694 n-x                                   | plane y=70.3100 n-y
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4059  case plane y=69.9041 n+y                                   | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                                   | plane y=70.3100 n-y
+   0.4059  case plane y=69.9041 n+y                                   | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                                   | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                                   | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                                   | plane y=46.7100 n+y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=21.2000 n+x
+   0.5163  case plane z=77.5959 n-z                                   | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.5165  case plane z=77.5959 n-z                                   | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.5459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.5459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.5459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.5459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.5459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.5459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.5459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.5459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.5459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.5487  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.5487  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.5511  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.5511  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.5524  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.5524  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.5524  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.5612  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.5967  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.5967  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+== bc_19e pose dx -2.70 dz 0.30: 557 face pairs tested (12 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.3459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.3459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.3459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.3459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.3459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.3459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.3459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.3459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.3459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.3459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.3459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.3459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.3459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.3459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.3459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.3459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.3504  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.3504  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.3540  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.3540  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.3561  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.3561  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.3561  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.3696  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.4215  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.4215  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+   0.4314  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.4314  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4418  label_bot plane y=56.0251 n+y                              | plane y=56.3000 n+y
+   0.4418  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane y=56.3000 n+y
+   0.4459  case plane z=70.8959 n-z                                   | plane y=56.3000 n+y
+   0.4459  case plane z=70.8959 n-z                                   | plane z=70.7500 n+z
+   0.4459  case plane z=70.8959 n-z                                   | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.4459  case plane z=70.8959 n-z                                   | plane x=-9.0000 n-x
+   0.4459  case plane z=70.8959 n-z                                   | plane y=47.6000 n-y
+   0.4459  case plane z=70.8959 n-z                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4459  case plane y=48.4541 n+y                                   | plane z=70.7500 n+z
+   0.4459  case plane x=-1.3306 n+x                                   | plane z=70.7500 n+z
+   0.4459  case plane x=8.8694 n-x                                    | plane y=56.3000 n+y
+   0.4459  case plane x=8.8694 n-x                                    | plane z=70.7500 n+z
+   0.4459  label_bot plane z=70.8959 n-z                              | plane y=56.3000 n+y
+   0.4459  label_bot plane z=70.8959 n-z                              | plane z=70.7500 n+z
+   0.4459  case plane x=16.4694 n+x                                   | plane y=56.3000 n+y
+   0.4459  case plane x=16.4694 n+x                                   | plane z=70.7500 n+z
+   0.4459  case plane x=-1.3306 n+x                                   | plane y=56.3000 n+y
+   0.4459  case plane x=16.4694 n+x                                   | plane y=47.6000 n-y
+   0.4470  case plane x=-6.3306 n-x                                   | plane z=70.7500 n+z
+   0.4470  case plane x=-6.3306 n-x                                   | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.4470  case plane x=-6.3306 n-x                                   | plane x=-9.0000 n-x
+   0.4470  case plane x=-6.3306 n-x                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4502  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane y=56.3000 n+y
+   0.4587  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane y=56.3000 n+y
+   0.4718  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane y=56.3000 n+y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5459  label_bot plane z=70.9959 n+z                              | plane y=56.3000 n+y
+   0.5459  label_bot plane z=70.9959 n+z                              | plane z=70.7500 n+z
+   0.5592  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane y=56.3000 n+y
+   0.5592  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane z=70.7500 n+z
+   0.5592  label_bot plane y=56.7393 n-y                              | plane y=56.3000 n+y
+   0.5592  label_bot plane y=56.7393 n-y                              | plane z=70.7500 n+z
+   0.5592  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane y=56.3000 n+y
+   0.5592  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane z=70.7500 n+z
+   0.5731  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane y=56.3000 n+y
+   0.5731  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane z=70.7500 n+z
+   0.5959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=70.7000 n+z
+   0.5963  case plane y=47.2041 n-y                                   | plane z=70.7500 n+z
+   0.5963  case plane y=47.2041 n-y                                   | plane y=47.6000 n-y
+   0.5963  case plane x=11.9694 n-x                                   | plane z=70.7500 n+z
+   0.5963  case plane x=11.9694 n-x                                   | plane y=47.6000 n-y
+   0.5963  case plane x=14.6694 n+x                                   | plane z=70.7500 n+z
+   0.5963  case plane x=14.6694 n+x                                   | plane y=47.6000 n-y
+   0.5963  case plane y=47.2041 n-y                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+== bc_19e pose dx -2.70 dz 2.30: 255 face pairs tested (7 s); pairs under 0.6 mm:
+   0.0306  spline plane n(-0.000 -0.998 0.070) through (26.169 63.379 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.998 0.070) through (26.169 63.379 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.0306  spline plane x=26.1694 n+x                                 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.927 0.375) through (26.169 64.004 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.927 0.375) through (26.169 64.004 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane n(-0.000 -0.927 0.375) through (26.169 64.220 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.927 0.375) through (26.169 64.220 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane n(0.000 0.998 0.070) through (26.169 64.670 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.998 0.070) through (26.169 64.670 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0308  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0436  spline plane n(-0.000 -0.766 0.643) through (26.169 65.040 | plane x=23.5000 n-x
+   0.0436  spline plane n(-0.000 -0.766 0.643) through (26.169 65.040 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0447  spline plane n(0.000 0.766 0.643) through (26.169 63.338 7 | plane x=23.5000 n-x
+   0.0447  spline plane n(0.000 0.766 0.643) through (26.169 63.338 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.1538  spline plane n(0.000 0.970 -0.241) through (26.169 65.270  | plane x=23.5000 n-x
+   0.1538  spline plane n(0.000 0.970 -0.241) through (26.169 65.270  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.1562  spline plane n(-0.000 -0.970 -0.241) through (26.169 62.59 | plane x=23.5000 n-x
+   0.1562  spline plane n(-0.000 -0.970 -0.241) through (26.169 62.59 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2236  spline plane n(-0.000 -0.529 0.848) through (26.169 65.759 | plane x=23.5000 n-x
+   0.2236  spline plane n(-0.000 -0.529 0.848) through (26.169 65.759 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2264  spline plane n(0.000 0.529 0.848) through (26.169 62.738 7 | plane x=23.5000 n-x
+   0.2264  spline plane n(0.000 0.529 0.848) through (26.169 62.738 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.3487  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3487  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.4192  spline plane n(0.000 0.848 -0.529) through (26.169 65.747  | plane x=23.5000 n-x
+   0.4192  spline plane n(0.000 0.848 -0.529) through (26.169 65.747  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4228  spline plane n(-0.000 -0.848 -0.529) through (26.169 61.95 | plane x=23.5000 n-x
+   0.4228  spline plane n(-0.000 -0.848 -0.529) through (26.169 61.95 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5230  spline plane n(-0.000 -0.241 0.970) through (26.169 66.306 | plane x=23.5000 n-x
+   0.5230  spline plane n(-0.000 -0.241 0.970) through (26.169 66.306 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.5271  spline plane n(-0.000 0.241 0.970) through (26.169 62.262  | plane x=23.5000 n-x
+   0.5271  spline plane n(-0.000 0.241 0.970) through (26.169 62.262  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+== bc_19e pose dx -2.70 dz 5.00: 228 face pairs tested (4 s); pairs under 0.6 mm:
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.375 -0.927) through (26.169 61.31 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.375 0.927) through (26.169 61.850 | plane x=23.5000 n-x
+   0.0306  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.070 0.998) through (26.169 61.956 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.643 -0.766) through (26.169 61.51 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | plane x=23.5000 n-x
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane x=26.1694 n+x                                 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane n(-0.000 0.241 0.970) through (26.169 62.262  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.848 -0.529) through (26.169 61.95 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.529 0.848) through (26.169 62.738 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.970 -0.241) through (26.169 62.59 | plane x=23.5000 n-x
+   0.0306  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.0306  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline bspl                                                | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.766 0.643) through (26.169 63.338 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.998 0.070) through (26.169 63.379 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.927 0.375) through (26.169 64.004 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.927 0.375) through (26.169 64.220 | plane x=23.5000 n-x
+   0.0306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.998 0.070) through (26.169 64.670 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.766 0.643) through (26.169 65.040 | plane x=23.5000 n-x
+   0.0306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0306  spline plane n(-0.000 -0.529 0.848) through (26.169 65.759 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.970 -0.241) through (26.169 65.270  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.241 0.970) through (26.169 66.306 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.848 -0.529) through (26.169 65.747  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 0.070 0.998) through (26.169 66.628  | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.643 -0.766) through (26.169 66.053  | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.375 -0.927) through (26.169 66.158  | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.375 0.927) through (26.169 66.692 7 | plane x=23.5000 n-x
+   0.0328  spline bspl                                                | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0355  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0377  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0938  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.0971  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5098  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | plane x=23.5000 n-x
+   0.5098  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.5138  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | plane x=23.5000 n-x
+   0.5138  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.5568  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5568  spline plane n(-0.000 -0.927 0.375) through (26.169 64.220 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5568  spline plane x=26.1694 n+x                                 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5569  spline plane n(0.000 0.927 0.375) through (26.169 64.004 7 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5822  spline plane n(0.000 0.848 0.529) through (26.169 66.052 7 | plane x=23.5000 n-x
+   0.5822  spline plane n(0.000 0.848 0.529) through (26.169 66.052 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.5857  spline plane n(-0.000 -0.848 0.529) through (26.169 62.262 | plane x=23.5000 n-x
+   0.5857  spline plane n(-0.000 -0.848 0.529) through (26.169 62.262 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+== bc_19e pose dx -2.70 dz 8.50: 125 face pairs tested (2 s); pairs under 0.6 mm:
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | plane x=23.5000 n-x
+   0.0306  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane x=26.1694 n+x                                 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.848 0.529) through (26.169 62.262 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.529 -0.848) through (26.169 62.249  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.970 0.241) through (26.169 62.738 | plane x=23.5000 n-x
+   0.0306  spline bspl                                                | plane x=23.5000 n-x
+   0.0306  spline bspl                                                | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane n(0.000 0.766 -0.643) through (26.169 62.968  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.998 -0.070) through (26.169 63.33 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.927 -0.375) through (26.169 63.788  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.927 -0.375) through (26.169 64.00 | plane x=23.5000 n-x
+   0.0306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.998 -0.070) through (26.169 64.629  | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.766 -0.643) through (26.169 64.67 | plane x=23.5000 n-x
+   0.0306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane n(0.000 0.970 0.241) through (26.169 65.409 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.529 -0.848) through (26.169 65.27 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.848 0.529) through (26.169 66.052 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0468  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0977  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | plane x=23.5000 n-x
+   0.0977  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0997  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | plane x=23.5000 n-x
+   0.0997  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.1019  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.1019  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=85.5000 n+z
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane z=85.5000 n+z
+   0.5584  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5606  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5630  spline plane n(0.000 0.848 0.529) through (26.169 66.052 7 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5649  spline plane n(-0.000 -0.848 0.529) through (26.169 62.262 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+== bc_19e pose dx -2.70 dz 10.40: 49 face pairs tested (1 s); pairs under 0.6 mm:
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.0306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.0306  spline plane x=26.1694 n+x                                 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane n(0.000 0.927 -0.375) through (26.169 63.788  | plane x=23.5000 n-x
+   0.0306  spline plane n(0.000 0.927 -0.375) through (26.169 63.788  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0306  spline plane n(-0.000 -0.927 -0.375) through (26.169 64.00 | plane x=23.5000 n-x
+   0.0306  spline plane n(-0.000 -0.927 -0.375) through (26.169 64.00 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0649  spline plane n(-0.000 -0.998 -0.070) through (26.169 63.33 | plane x=23.5000 n-x
+   0.0649  spline plane n(-0.000 -0.998 -0.070) through (26.169 63.33 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.0655  spline plane n(0.000 0.998 -0.070) through (26.169 64.629  | plane x=23.5000 n-x
+   0.0655  spline plane n(0.000 0.998 -0.070) through (26.169 64.629  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.1543  spline plane n(0.000 0.766 -0.643) through (26.169 62.968  | plane x=23.5000 n-x
+   0.1543  spline plane n(0.000 0.766 -0.643) through (26.169 62.968  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.1552  spline plane n(-0.000 -0.766 -0.643) through (26.169 64.67 | plane x=23.5000 n-x
+   0.1552  spline plane n(-0.000 -0.766 -0.643) through (26.169 64.67 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.4540  spline plane n(-0.000 -0.970 0.241) through (26.169 62.738 | plane x=23.5000 n-x
+   0.4540  spline plane n(-0.000 -0.970 0.241) through (26.169 62.738 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.4553  spline plane n(0.000 0.970 0.241) through (26.169 65.409 7 | plane x=23.5000 n-x
+   0.4553  spline plane n(0.000 0.970 0.241) through (26.169 65.409 7 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=85.5000 n+z
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+== bc_19e pose dx -2.70 dz 11.00: 27 face pairs tested (1 s); pairs under 0.6 mm:
+   0.5504  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.5504  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5504  spline plane n(0.000 0.927 -0.375) through (26.169 63.788  | plane x=23.5000 n-x
+   0.5504  spline plane n(0.000 0.927 -0.375) through (26.169 63.788  | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5504  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.5504  spline plane x=26.1694 n+x                                 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5505  spline plane n(-0.000 -0.927 -0.375) through (26.169 64.00 | plane x=23.5000 n-x
+   0.5505  spline plane n(-0.000 -0.927 -0.375) through (26.169 64.00 | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+== bc_19e pose dx -2.70 dz 12.00: 9 face pairs tested (1 s); pairs under 0.6 mm:
+== bc_19e pose dx -3.50 dz 5.00: 49 face pairs tested (2 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.3059  case plane x=22.1694 n+x                                   | plane y=70.3100 n-y
+   0.3074  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3074  case plane x=22.1694 n+x                                   | plane x=18.7000 n+x
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4968  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+== bc_19e pose dx -3.50 dz 0.00: 379 face pairs tested (4 s); pairs under 0.6 mm:
+   0.0459  label_bot plane z=70.7959 n-z                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.0896 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.6373 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2881 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.1373 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.0251 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.0337 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2240 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=56.2154 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.379 -0.925 -0.000) through (7.137 54. | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.359 0.934 0.000) through (5.637 53.47 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.341 -0.940 -0.000) through (6.092 53.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.0916 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.359 0.933 0.000) through (5.637 54.651 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=51.6633 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.9602 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.1575 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.3560 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.8522 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane z=70.7959 n-z                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=8.7574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=48.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-1.2426 n-x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane y=56.3000 n+y
+   0.0459  label_bot plane x=-0.0426 n+x                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.4127 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=50.6127 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.3574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=5.3574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=5.3574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.1574 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=2.1574 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.1574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.1574 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=4.5587 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.450 -0.893 0.000) through (3.997 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.468 0.884 -0.000) through (4.006 54.8 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.5266 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=2.9694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=55.2217 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.468 -0.884 0.000) through (3.635 54.86 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.455 0.890 -0.000) through (3.644 53.89 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.5516 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.2467 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot bspl                                             | plane y=56.3000 n+y
+   0.0459  label_bot plane x=1.4461 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.6877 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=0.7694 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.4822 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.4461 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=0.7694 n+x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane y=56.1699 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.7042 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.518 -0.856 0.000) through (1.374 53.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(-0.536 0.844 -0.000) through (1.379 53.6 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=54.1447 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=53.9295 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.537 -0.844 0.000) through (1.161 53.68 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.523 0.852 -0.000) through (1.166 52.99 | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.7506 n-y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane y=52.5353 n+y                              | plane z=70.7500 n+z
+   0.0459  label_bot plane x=1.5738 n+x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.353 0.936 0.000) through (6.253 54.415 | plane z=70.7500 n+z
+   0.0459  label_bot plane n(0.351 -0.937 -0.000) through (6.693 54.0 | plane z=70.7500 n+z
+   0.0459  label_bot plane x=6.2532 n-x                               | plane z=70.7500 n+z
+   0.0459  label_bot plane x=7.5574 n-x                               | plane y=56.3000 n+y
+   0.0459  label_bot plane x=7.3574 n+x                               | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane y=56.3000 n+y
+   0.0722  label_bot plane y=56.3558 n-y                              | plane z=70.7500 n+z
+   0.0882  label_bot plane y=56.3753 n-y                              | plane y=56.3000 n+y
+   0.0882  label_bot plane y=56.3753 n-y                              | plane z=70.7500 n+z
+   0.0962  label_bot plane x=5.6373 n+x                               | plane y=56.3000 n+y
+   0.0962  label_bot plane y=56.2154 n-y                              | plane y=56.3000 n+y
+   0.0962  label_bot plane x=7.1373 n-x                               | plane y=56.3000 n+y
+   0.1380  label_bot plane y=56.1699 n+y                              | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                                   | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                                   | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1459  case plane z=70.8959 n-z                                   | plane x=-9.0000 n-x
+   0.1459  case plane z=70.8959 n-z                                   | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.1459  case plane y=48.4541 n+y                                   | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                                    | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                                    | plane z=70.7500 n+z
+   0.1459  label_bot plane z=70.8959 n-z                              | plane y=56.3000 n+y
+   0.1459  label_bot plane z=70.8959 n-z                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                                   | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                                   | plane y=47.6000 n-y
+   0.2452  label_bot plane y=56.5408 n+y                              | plane y=56.3000 n+y
+   0.2452  label_bot plane y=56.5408 n+y                              | plane z=70.7500 n+z
+   0.2459  label_bot plane z=70.9959 n+z                              | plane y=56.3000 n+y
+   0.2459  label_bot plane z=70.9959 n+z                              | plane z=70.7500 n+z
+   0.2787  label_bot plane y=56.0251 n+y                              | plane y=56.3000 n+y
+   0.2787  label_bot plane n(-0.556 -0.831 -0.000) through (7.137 55. | plane y=56.3000 n+y
+   0.2918  label_bot plane n(0.556 0.831 0.000) through (5.637 56.012 | plane y=56.3000 n+y
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.6000 n+x
+   0.3039  case plane x=22.1694 n+x                                   | plane z=70.7000 n+z
+   0.3039  case plane x=22.1694 n+x                                   | plane x=18.6000 n+x
+   0.3048  label_bot plane n(-0.997 -0.081 -0.000) through (1.009 55. | plane y=56.3000 n+y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3137  case plane x=22.1694 n+x                                   | plane y=70.3100 n-y
+   0.3242  label_bot plane n(0.997 -0.081 0.000) through (1.237 55.87 | plane y=56.3000 n+y
+   0.3459  case plane y=53.0896 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                                  | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                                    | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                                    | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                                   | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                                   | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                                   | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                                   | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                                    | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                                   | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                                    | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                                   | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                                   | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                                   | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                                   | plane y=47.6000 n-y
+   0.4219  case plane y=47.2041 n-y                                   | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(-0.708 0.707 0.000) through (6.393 56.73 | plane z=70.7500 n+z
+   0.4417  label_bot plane y=56.7393 n-y                              | plane y=56.3000 n+y
+   0.4417  label_bot plane y=56.7393 n-y                              | plane z=70.7500 n+z
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane y=56.3000 n+y
+   0.4417  label_bot plane n(0.716 -0.698 -0.000) through (6.396 56.9 | plane z=70.7500 n+z
+   0.4418  case plane y=56.0251 n+y                                   | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane y=56.3000 n+y
+   0.4593  label_bot plane n(0.571 -0.821 0.000) through (1.371 56.79 | plane z=70.7500 n+z
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case plane x=22.1694 n+x                                   | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4960  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.4960  case plane x=22.1694 n+x                                   | plane x=18.7000 n+x
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4968  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5015  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7500 n+x
+   0.5015  case plane x=22.1694 n+x                                   | plane x=18.7500 n+x
+   0.5459  case plane z=71.2959 n-z                                   | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                                   | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                                   | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                                   | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -2.90 dz 5.00: 228 face pairs tested (3 s); pairs under 0.6 mm:
+   0.2306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.375 -0.927) through (26.169 61.31 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.375 0.927) through (26.169 61.850 | plane x=23.5000 n-x
+   0.2306  spline plane x=26.1694 n+x                                 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.070 0.998) through (26.169 61.956 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.643 -0.766) through (26.169 61.51 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | plane x=23.5000 n-x
+   0.2306  spline cyl r2.4500 axis x at (y 64.0041, z 76.9959)        | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2306  spline plane x=26.1694 n+x                                 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2306  spline plane n(-0.000 0.241 0.970) through (26.169 62.262  | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.848 -0.529) through (26.169 61.95 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.529 0.848) through (26.169 62.738 7 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.970 -0.241) through (26.169 62.59 | plane x=23.5000 n-x
+   0.2306  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.2306  spline cyl r1.2600 axis x at (y 64.0041, z 76.9959) (hole) | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2306  spline bspl                                                | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.766 0.643) through (26.169 63.338 7 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.998 0.070) through (26.169 63.379 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.927 0.375) through (26.169 64.004 7 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.927 0.375) through (26.169 64.220 | plane x=23.5000 n-x
+   0.2306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.998 0.070) through (26.169 64.670 7 | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.766 0.643) through (26.169 65.040 | plane x=23.5000 n-x
+   0.2306  spline cyl r1.0350 axis x at (y 64.0041, z 76.9959) (hole) | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2306  spline plane n(-0.000 -0.529 0.848) through (26.169 65.759 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.970 -0.241) through (26.169 65.270  | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 -0.241 0.970) through (26.169 66.306 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.848 -0.529) through (26.169 65.747  | plane x=23.5000 n-x
+   0.2306  spline plane n(-0.000 0.070 0.998) through (26.169 66.628  | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.643 -0.766) through (26.169 66.053  | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.375 -0.927) through (26.169 66.158  | plane x=23.5000 n-x
+   0.2306  spline plane n(0.000 0.375 0.927) through (26.169 66.692 7 | plane x=23.5000 n-x
+   0.2313  spline plane n(-0.000 -0.643 0.766) through (26.169 61.956 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2317  spline plane n(0.000 0.643 0.766) through (26.169 66.494 7 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2325  spline bspl                                                | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2471  spline plane n(0.000 -0.070 -0.998) through (26.169 61.381 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.2484  spline plane n(0.000 0.070 -0.998) through (26.169 66.053  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane x=14.7500 n-x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)          | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                                   | plane y=70.5000 n-y
+   0.5587  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | plane x=23.5000 n-x
+   0.5587  spline plane n(0.000 -0.241 -0.970) through (26.169 65.747 | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.5623  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | plane x=23.5000 n-x
+   0.5623  spline plane n(0.000 0.241 -0.970) through (26.169 61.702  | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+done

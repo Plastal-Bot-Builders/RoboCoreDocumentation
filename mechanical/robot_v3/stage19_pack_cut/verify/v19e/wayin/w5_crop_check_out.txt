@@ -1,0 +1,16 @@
+bc_19e: 1500 points in x -9.6..26.7 y 41.9..75.2 z 70..86: agree 1500, disagree 0, IN frame 127  (546 s)
+  pose dx +0.00 dz 0.00: distance to full frame 0.0459 (85 s), to crop 0.0459
+  pose dx -2.70 dz 5.00: distance to full frame 0.0306 (84 s), to crop 0.0306
+  pose dx -2.70 dz 0.00: distance to full frame 0.0459 (78 s), to crop 0.0459
+bc_19d: 1500 points in x -9.6..26.7 y 41.9..75.2 z 70..86: agree 1500, disagree 0, IN frame 128  (477 s)
+  pose dx +0.00 dz 0.00: distance to full frame 0.0459 (74 s), to crop 0.0459
+  pose dx -2.70 dz 5.00: distance to full frame 0.0000 (79 s), to crop 0.0000
+  pose dx -2.70 dz 0.00: distance to full frame 0.0459 (74 s), to crop 0.0459
+s18_19e: 1500 points in x -9.6..26.7 y 41.9..75.2 z 70..86: agree 1500, disagree 0, IN frame 127  (472 s)
+  pose dx +0.00 dz 0.00: distance to full frame 0.0459 (65 s), to crop 0.0459
+  pose dx -2.70 dz 5.00: distance to full frame 0.0306 (69 s), to crop 0.0306
+  pose dx -2.70 dz 0.00: distance to full frame 0.0459 (70 s), to crop 0.0459
+s18_19d: 1500 points in x -9.6..26.7 y 41.9..75.2 z 70..86: agree 1500, disagree 0, IN frame 128  (793 s)
+  pose dx +0.00 dz 0.00: distance to full frame 0.0459 (151 s), to crop 0.0459
+  pose dx -2.70 dz 5.00: distance to full frame 0.0000 (140 s), to crop 0.0000
+  pose dx -2.70 dz 0.00: distance to full frame 0.0459 (161 s), to crop 0.0459

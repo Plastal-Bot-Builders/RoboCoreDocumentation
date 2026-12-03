@@ -1,0 +1,14 @@
+found 4 screws, 8 motor inserts
+   right screw x 34.4..60.9 z 19.1: gearbox d 0.00 i 0.62 (hole clearance), wheel d 1.48, tray d 0.50 i 0.00, insert i 10.80
+   right screw x 34.4..60.9 z 36.9: gearbox d 0.00 i 0.62 (hole clearance), wheel d 1.48, tray d 0.50 i 0.00, insert i 10.80
+   right insert x 35.5..40.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.22
+   right insert x 35.5..40.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.22
+   right insert x 40.5..45.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.00
+   right insert x 40.5..45.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.00
+   left screw x -60.9..-34.4 z 19.1: gearbox d 0.00 i 0.62 (hole clearance), wheel d 1.48, tray d 0.50 i 0.00, insert i 10.80
+   left screw x -60.9..-34.4 z 36.9: gearbox d 0.00 i 0.62 (hole clearance), wheel d 1.48, tray d 0.50 i 0.00, insert i 10.80
+   left insert x -40.5..-35.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.22
+   left insert x -40.5..-35.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.22
+   left insert x -45.5..-40.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.00
+   left insert x -45.5..-40.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.00
+timeline 2005; modified False

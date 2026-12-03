@@ -1,0 +1,16 @@
+case y-span at (x-10, z77): (47.25, 69.9); at (x-10, z72): (47.25, 69.9); at (x-16, z72): (47.25, 69.9)
+case z-span at (x-10, y58): (71.1, 82.85); (x-16, y50): (70.9, 83.05); (x-4, y50): (71.1, 82.85)
+case x-span at (y58, z72): (-18.3, 4.45); (y50, z72): (-18.3, 4.45); (y50, z80): (-18.3, 4.45)
+bridge cross bar: z-span at (x-10, y50): (54.05, 62.95); y-span at (x-10, z60): (46.05, 53.95); x-span at (y50, z60): (-23.45, 23.45)
+saddle: pad x -18.00..-2.00 y 46.0..54.0 z 62.85..70.90; lip y 45.55..47.05 to z 74.10; end stop x -20.00..-18.50
+bridge bodies 1, volume 5.438 -> 6.638 cm3
+bridge <-> servo case: 0.000 at (0.0, 0.0, 0.0)
+bridge <-> Screws M2x8 (shoulder se: 0.000 at (0.0, 0.0, 0.0)
+bridge <-> Arm: 3.412 at (-18.9, 54.0, 74.1)
+bridge <-> Tray: 0.000 at (-23.5, 53.2, 56.9)
+bridge <-> Shoulder horn: 5.562 at (6.8, 70.3, 77.0)
+FAILED:
+Traceback (most recent call last):
+  File "<string>", line 85, in run
+AttributeError: 'BRepBody' object has no attribute 'transform'
+

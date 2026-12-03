@@ -1,0 +1,45 @@
+timeline 1502, housing 3.506 cm3 (1 bodies), tray 82.577, sensor visible True
+sensor: can front y 84.9 (target 86.0), PCB bottom z 23.5 (target 23.5), PCB x extent at z 33: -22.0..22.0
+   eye at (-13, 33.5): opening clear r8 True, wall solid r10.2 True, can inside the eye True
+   eye at (13, 33.5): opening clear r8 True, wall solid r10.2 True, can inside the eye True
+   housing <-> sensor min distance 0.00 (PCB in its pocket); housing <-> crystal zone: slot empty at (0,75.5,25.7) True
+   PCB pocket empty (22.2,73.2,33)              ok
+   side wall solid (23.6,73.2,33)               ok
+   front wall solid (0,75.3,38)                 ok
+   bottom wall solid (0,73,22.3)                ok
+   top wall solid (0,73,44.8)                   ok
+   PCB top clear (0,73.2,43.5) empty            ok
+   tail relief empty (0,74.8,42.5)              ok
+   ear/lug solid (26.5,70,47)                   ok
+   lug rear face at 69.25: empty (26.5,69.0,47) ok
+   ear screw hole empty (25.5,72,49)            ok
+   counterbore empty (26.8,75.5,49)             ok
+   upright pilot empty (25.5,66,49)             ok
+   upright solid around the pilot (25.5,66,51)  ok
+   crossbar holes gone (15,56.75,12.5) solid    ok
+   keeper lug solid (21,70.0,23.5)              ok
+   keeper pilot empty (21,71.05,23.5)           ok
+   tie slot empty (6.2,71.2,44.8)               ok
+   nothing below z 21.5 (0,62,20) empty         ok
+   rear open behind PCB (0,71,33)               ok
+   lower chamfer (24.5,73,22)                   ok
+clearances: housing-tray 0.05 (foot on the crossbar), housing-caster bridge 0.50, housing-servo bridge 8.20, housing-line sensor PCB 19.16, sensor-servo bridge 3.90, sensor-caster bridge 2.50, sensor-tray 3.07
+   upright front faces: housing empty at (25, 69.4, 40) True, solid at (24.5, 70.0, 40) True
+   housing box x -27.5..27.5 y 69.25..76.5 z 21.5..52.0
+cable: STRAIGHT 1x4 DuPont on the upturned pins (x +-5.1, y 67.1..69.7, z 43..57): to servo bridge 0.00 (plate x 2.75..6.75, bottom z 54.1 -> overlap expected), to housing 0.05, to tray 18.40
+cable: REARWARD pins + 1x4 DuPont (x +-5.1, y 54..68.4, z 40..45.2): to servo bridge 8.80, to housing 1.35, to tray 18.40, to line sensor 28.00
+   arm at  -35.7 deg: to housing  11.1, to sensor  17.2, to rearward cable  23.2
+   arm at  -25.0 deg: to housing  14.7, to sensor  21.9, to rearward cable  25.5
+   arm at  -15.0 deg: to housing  17.4, to sensor  23.1, to rearward cable  26.9
+   arm at    0.0 deg: to housing  18.5, to sensor  23.5, to rearward cable  27.0
+   arm at   45.0 deg: to housing  18.5, to sensor  23.3, to rearward cable  26.9
+   arm at   85.0 deg: to housing  18.5, to sensor  23.3, to rearward cable  26.9
+removal: housing (with sensor) slid +3 mm forward: to tray 3.05, to caster bridge 0.50, to servo bridge 8.20
+removal: housing (with sensor) slid +8 mm forward: to tray 8.04, to caster bridge 0.50, to servo bridge 8.38
+removal: housing (with sensor) slid +15 mm forward: to tray 11.14, to caster bridge 2.80, to servo bridge 11.99
+interference (2 pairs): HCSR04 Ultrasonic Sensor:1/Body4  X  Ultrasonic housing:1/Ultrasonic housing  0.31 mm3 at (-4.6,74.0,40.6)-(4.6,74.4,41.0) | DG01D-E motor with encoder:1/Body2  X  Wheel (3):1/Body1  2.27 mm3 at (67.9,-2.7,26.1)-(68.1,2.7,29.8)
+timeline 1502, non-healthy 7 (baseline 7)
+STL exported
+views saved
+saved, modified False
+STAGE 06 ATTENTION

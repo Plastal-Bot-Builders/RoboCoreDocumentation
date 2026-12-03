@@ -1,0 +1,11 @@
+tray 81.059 -> 80.890 cm3
+cradle 27.422 -> 27.300 cm3 (notches)
+arm 10.263 -> 10.273 cm3
+bridge 11.841 -> 11.804 cm3
+housing ear holes (r1.2, axis y, z~49): [(-25.5, 69.25, 74.0), (25.5, 69.25, 74.0)]
+hardware chassis bodies: 16
+rigid groups 6: chassis 239, arm 19, archive 16
+bearings: to tray [0.05, 0.05], to sleeve [0.05, 44.75], to dowel [43.45, 0.0], to arm [3.95, 3.75]
+dowel: to arm 0.000 (press), to tray 0.150; sleeve to tray 0.200
+inserts to bridge: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+timeline 1975, modified False

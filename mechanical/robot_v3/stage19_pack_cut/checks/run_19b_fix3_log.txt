@@ -1,0 +1,11 @@
+M2x6 horn/servo-tab component still in design: []
+imported True; instances ['Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R):1', 'Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R):2']
+snapshot Position51
+after ):1: xr 15.66 y 148.76 z 112.64 | z-axis (0 0 1) (0.000 off)
+after ):2: xr 18.18 y 151.87 z 112.64 | z-axis (0 0 1) (0.000 off)
+rigid group RG Stage 19 jaw R horn screws (salvaged 2 mm self-tappers): 3
+final ):1: xr 15.66 y 148.76 z 112.64 | z-axis (0 0 1)
+final ):2: xr 18.18 y 151.87 z 112.64 | z-axis (0 0 1)
+jaw R pose: xr 225.60 y -7.23 z 30.04 | z-axis (-0 0 1)
+lift rigid groups: [('Rigid Group 1', 11), ('RG Stage 10 arms (lift arms L+R, dowel, M2x1', 2), ('RG Stage 10 links (follower links L+R)', 2), ('RG Stage 10 head (gripper head, gripper serv', 20), ('RG Stage 10 jawR (jaw R, pad, gripper horn +', 3), ('RG Stage 10 jawL (jaw L, pad)', 2), ('RG Stage 13 link bearings (P2 + H2, both lin', 6), ('RG Stage 13 arm bearings (H1, both arms)', 4), ('RG Stage 13 jaw L bearings', 3), ('RG Stage 13 jaw R bearing', 2), ('RG Stage 19 head hardware (3 x M3x10 jaw stu', 6), ('RG Stage 19 P1 left 683ZZ (arm L)', 2), ('RG Stage 19 arm R kit horn screw', 2), ('RG Stage 19 jaw R horn screws (salvaged 2 mm', 3)]
+pending False; timeline 3526; unhealthy [(3518, 'Position50')]

@@ -1,0 +1,87 @@
+robot bc
+tray             vol  105689.3 bbox xr -72.47..72.47 y -84.00..86.00 z 10.50..85.50
+arm_L            vol    1692.2 bbox xr -32.00..-28.00 y 58.50..128.27 z 71.50..112.54
+arm_R            vol    2016.8 bbox xr 22.50..32.00 y 58.50..128.27 z 71.50..112.54
+link_L           vol    1692.2 bbox xr -32.00..-28.00 y 59.40..129.17 z 53.50..94.54
+link_R           vol    1692.2 bbox xr 28.00..32.00 y 59.40..129.17 z 53.50..94.54
+head             vol   13339.7 bbox xr -29.00..29.00 y 116.77..164.77 z 83.04..124.04
+jaw_L            vol    7271.9 bbox xr -21.09..1.09 y 130.67..187.77 z 83.04..111.14
+jaw_R            vol    7278.8 bbox xr -1.25..21.25 y 130.52..187.77 z 83.04..111.14
+pad_L            SKIPPED: empty or unreadable export (Bnd_Box is void)
+pad_R            SKIPPED: empty or unreadable export (Bnd_Box is void)
+caster_bridge    vol    8562.9 bbox xr -49.00..49.00 y 63.00..83.00 z 3.70..20.50
+upper_bridge     vol   12013.8 bbox xr -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+servo_lift       vol    7435.2 bbox xr -6.33..26.17 y 42.40..74.70 z 70.80..83.20
+servo_grip       vol    7435.2 bbox xr 3.80..16.20 y 131.06..163.36 z 112.52..145.02
+horn_shoulder    vol     150.3 bbox xr 6.50..20.29 y 138.27..154.20 z 111.14..115.14
+hardware 68
+--- 1. fasteners (head / shank / core) and bearings, nuts, inserts
+  7380 M3x14 button @(-32.0,64.9,59.0)               threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(-23.5,64.9,59.0)              nearest: tray 0.00, link_L 4.50, arm_L 10.71
+  7380 M3x14 button @(-32.0,123.7,89.0)              threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(-23.6,123.7,89.0)             nearest: head 0.00, link_L 4.40, arm_L 10.67
+  7380 M3x14 button @(32.0,64.9,59.0)                threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(23.5,64.9,59.0)               nearest: tray 0.00, link_R 4.50, servo_lift 9.05
+  7380 M3x14 button @(32.0,123.7,89.0)               threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(23.6,123.7,89.0)              nearest: head 0.00, link_R 4.40, arm_R 10.67
+  7380 M3x14 button @(-32.0,122.8,107.0)             threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(-23.6,122.8,107.0)            nearest: head 0.00, arm_L 4.40, jaw_L 7.96
+  10511 M3 nyloc nut @(23.6,122.8,107.0)             nearest: head 0.00, arm_R 4.40, jaw_R 8.11
+  7380 M3x14 button @(32.0,122.8,107.0)              threads into no printed part (nut / insert / metal)
+  683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)             nearest: tray 0.00, link_L 0.00, arm_L 9.02
+  683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)           nearest: head 0.00, arm_L 0.00, link_L 9.02
+  683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)            nearest: head 0.00, link_L 0.00, arm_L 8.94
+  683ZZ bearing 3x7x3 @(29.0,64.9,59.0)              nearest: tray 0.00, link_R 0.00, arm_R 9.02
+  683ZZ bearing 3x7x3 @(29.0,122.8,107.0)            nearest: head 0.00, arm_R 0.00, link_R 9.02
+  683ZZ bearing 3x7x3 @(29.0,123.7,89.0)             nearest: head 0.00, link_R 0.00, arm_R 8.94
+  683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)            nearest: jaw_L 0.00, head 0.05, jaw_R 11.00
+  683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)           nearest: jaw_L 0.00, head 0.05, jaw_R 5.25
+  683ZZ bearing 3x7x3 @(10.0,141.8,86.8)             nearest: jaw_R 0.00, head 0.05, jaw_L 11.00
+  MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)  into tray: thread 3.78 mm3 = 4.3 mm engaged; core ok (0.000)
+  MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)      into servo_lift (no pilot modelled there): 2.39 mm3
+  MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)  into tray: thread 3.78 mm3 = 4.3 mm engaged; core ok (0.000)
+  MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7 into head: thread 3.86 mm3 = 4.4 mm engaged; core ok (0.000)
+  MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7 into head: thread 3.86 mm3 = 4.4 mm engaged; core ok (0.000)
+  683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)             nearest: arm_L 0.00, tray 0.00, link_L 8.94
+  7380 M3x14 button @(-32.0,64.0,77.0)               threads into no printed part (nut / insert / metal)
+  10511 M3 nyloc nut @(-23.5,64.0,77.0)              nearest: tray 0.00, arm_L 4.50, link_L 10.71
+  7380 M3x10 button @(-10.0,141.8,83.8)              into head: thread 6.30 mm3 = 2.9 mm engaged; core ok (0.000)
+  7380 M3x10 button @(10.0,141.8,83.8)               into head: thread 6.30 mm3 = 2.9 mm engaged; core ok (0.000)
+  7380 M3x10 button @(-10.0,141.8,117.5)             into head: thread 13.09 mm3 = 6.1 mm engaged; core ok (0.000)
+  2 mm self-tapper, salvaged (not bought) @(15.7,148 HEAD x horn_shoulder 0.043 | SHANK x horn_shoulder 3.008 | into jaw_R: thread 3.82 mm3 = 4.4 mm engaged; core ok (0.000)
+  2 mm self-tapper, salvaged (not bought) @(18.2,151 HEAD x horn_shoulder 0.040 | SHANK x horn_shoulder 3.008 | into jaw_R: thread 3.82 mm3 = 4.4 mm engaged; core ok (0.000)
+  7380 M3x10 button @(10.0,-57.5,10.5)               threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(-10.0,-57.5,10.5)              threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(10.0,22.5,10.5)                threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(-10.0,22.5,10.5)               threads into no printed part (nut / insert / metal)
+  7045 M2x6 pan @(-30.5,26.6,53.5)                   into tray: thread 3.82 mm3 = 4.4 mm engaged; core ok (0.000)
+  7045 M2x6 pan @(30.6,26.2,53.5)                    into tray: thread 3.82 mm3 = 4.4 mm engaged; core ok (0.000)
+  7380 M3x10 button @(-37.8,-33.0,44.5)              into upper_bridge: thread 13.00 mm3 = 6.0 mm engaged; core ok (0.000)
+  7380 M3x10 button @(-37.8,-25.1,44.5)              into upper_bridge: thread 13.42 mm3 = 6.2 mm engaged; core BLOCKED (2.691)
+  7380 M3x10 button @(37.8,-33.0,44.5)               into upper_bridge: thread 13.00 mm3 = 6.0 mm engaged; core ok (0.000)
+  7380 M3x10 button @(37.8,-25.1,44.5)               into upper_bridge: thread 13.42 mm3 = 6.2 mm engaged; core BLOCKED (2.691)
+  7045 M2x6 pan @(30.8,-26.9,53.5)                   into tray: thread 2.62 mm3 = 3.0 mm engaged; core ok (0.000)
+  7045 M2x6 pan @(-31.0,-26.8,53.5)                  into tray: thread 2.62 mm3 = 3.0 mm engaged; core ok (0.000)
+  7380 M3x10 button @(17.0,-78.5,10.5)               threads into no printed part (nut / insert / metal)
+  M3 heat-set insert 4x5 @(40.4,-20.0,19.1)          nearest: tray 0.00, upper_bridge 12.57, caster_bridge 81.00
+  M3 heat-set insert 4x5 @(40.4,-20.0,36.9)          nearest: tray 0.00, upper_bridge 2.56, servo_lift 72.17
+  M3 heat-set insert 4x5 @(-40.4,-20.0,19.1)         nearest: tray 0.00, upper_bridge 12.57, caster_bridge 81.00
+  M3 heat-set insert 4x5 @(-40.4,-20.0,36.9)         nearest: tray 0.00, upper_bridge 2.56, servo_lift 78.94
+  7380 M3x10 button @(-17.0,-78.5,10.5)              threads into no printed part (nut / insert / metal)
+  steel ball 12.7 @(0.0,73.0,0.0)                    clear
+  steel ball 12.7 @(0.0,-82.5,0.5)                   clear
+  7380 M3x25 button @(59.4,-20.0,19.1)               threads into no printed part (nut / insert / metal)
+  7380 M3x25 button @(59.4,-20.0,36.9)               threads into no printed part (nut / insert / metal)
+  7380 M3x25 button @(-59.4,-20.0,19.1)              threads into no printed part (nut / insert / metal)
+  7380 M3x25 button @(-59.4,-20.0,36.9)              threads into no printed part (nut / insert / metal)
+  M3 heat-set insert 4x5 @(44.0,67.0,14.5)           nearest: caster_bridge 0.00, tray 0.00, link_R 35.53
+  M3 heat-set insert 4x5 @(44.0,79.0,14.5)           nearest: caster_bridge 0.00, tray 0.00, link_R 37.57
+  M3 heat-set insert 4x5 @(-44.0,67.0,14.5)          nearest: caster_bridge 0.00, tray 0.00, link_L 35.53
+  M3 heat-set insert 4x5 @(-44.0,79.0,14.5)          nearest: caster_bridge 0.00, tray 0.00, link_L 37.57
+  7380 M3x10 button @(25.8,40.1,10.5)                into tray: thread 12.46 mm3 = 5.8 mm engaged; core ok (0.000)
+  7380 M3x10 button @(-25.8,40.1,10.5)               into tray: thread 12.46 mm3 = 5.8 mm engaged; core ok (0.000)
+  7380 M3x10 button @(44.0,67.0,10.5)                threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(44.0,79.0,10.5)                threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(-44.0,67.0,10.5)               threads into no printed part (nut / insert / metal)
+  7380 M3x10 button @(-44.0,79.0,10.5)               threads into no printed part (nut / insert / metal)
+done

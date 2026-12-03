@@ -1,0 +1,41 @@
+delete group RG Stage 19 head hardware (3 x M3x10 jaw: True
+set 18 positions; pending True
+snapshot Position53 health 1
+moved hardware: relative error 0.0000; parts moved: []
+lower stub -10: counterbore 1.8 -> 0.75 deep (3.0 mm thread) -> 1 body, 31.7 mm3 (profile 30.2 mm2)
+lower stub +10: counterbore 1.8 -> 0.75 deep (3.0 mm thread) -> 1 body, 31.7 mm3 (profile 30.2 mm2)
+gripper tab front: plug over the old pilots -> 1 body, 27.8 mm3 (profile 4.5 mm2)
+gripper tab rear: plug over the old pilots -> 1 body, 27.8 mm3 (profile 4.5 mm2)
+head/join_d: bodies now 5; timeline 3551
+Stage 19d head: lower stub counterbores 0.75 deep (3.0 mm thread), gripper tab pilots on the 28.0 servo pitch (plugs / floors): 4 tools, Stage 10 Gripper head (PETG) 13286.4 -> 13378.2 mm3, bodies 1
+timeline 3552
+lower stub -10: d2.5 pilot through the new floor -> 1 body, 15.8 mm3 (profile 4.9 mm2)
+lower stub +10: d2.5 pilot through the new floor -> 1 body, 15.8 mm3 (profile 4.9 mm2)
+gripper tab front: d1.7 pilot on the servo hole (10.004, 133.211) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+gripper tab rear: d1.7 pilot on the servo hole (10.004, 161.211) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+head/cut_d: bodies now 5; timeline 3560
+Stage 19d head: lower stub counterbores 0.75 deep (3.0 mm thread), gripper tab pilots on the 28.0 servo pitch (pilots): 4 tools, Stage 10 Gripper head (PETG) 13378.2 -> 13339.7 mm3, bodies 1
+timeline 3561
+lift servo post front: plug over the old pilots -> 1 body, 19.9 mm3 (profile 3.1 mm2)
+lift servo post rear: plug over the old pilots -> 1 body, 19.9 mm3 (profile 3.1 mm2)
+tray/join_d: bodies now 3; timeline 3565
+Stage 19d tray copy: lift servo tab pilots on the 28.0 servo pitch (plugs / floors): 2 tools, Ultrasonic housing(Mirror) 105713.7 -> 105742.6 mm3, bodies 1
+timeline 3566
+lift servo post front: d1.7 pilot on the servo hole (y 44.554) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+lift servo post rear: d1.7 pilot on the servo hole (y 72.554) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+tray/cut_d: bodies now 3; timeline 3570
+Stage 19d tray copy: lift servo tab pilots on the 28.0 servo pitch (pilots): 2 tools, Ultrasonic housing(Mirror) 105742.6 -> 105713.7 mm3, bodies 1
+timeline 3571
+lift servo post front: plug over the old pilots -> 1 body, 19.9 mm3 (profile 3.1 mm2)
+lift servo post rear: plug over the old pilots -> 1 body, 19.9 mm3 (profile 3.1 mm2)
+frame18/join_d: bodies now 3; timeline 3575
+Stage 19d Stage 18 frame: lift servo tab pilots on the 28.0 servo pitch (plugs / floors): 2 tools, Stage 18 Frame (V-wheel versio 128741.9 -> 128770.8 mm3, bodies 1
+timeline 3576
+lift servo post front: d1.7 pilot on the servo hole (y 44.554) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+lift servo post rear: d1.7 pilot on the servo hole (y 72.554) -> 1 body, 14.5 mm3 (profile 2.3 mm2)
+frame18/cut_d: bodies now 3; timeline 3580
+Stage 19d Stage 18 frame: lift servo tab pilots on the 28.0 servo pitch (pilots): 2 tools, Stage 18 Frame (V-wheel versio 128770.8 -> 128741.9 mm3, bodies 1
+timeline 3581
+group again: 6 members
+after grouping: relative error 0.0000; parts moved []; timeline 3582 marker 3582 pending False; tail []
+DONE

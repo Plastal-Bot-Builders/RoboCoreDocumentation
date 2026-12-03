@@ -1,0 +1,44 @@
+features 142
+wedge R volume 591.3 mm3 bbox [27.6, 34.25, 23.5, 32.5, 29.5, 44.0]
+wedge L volume 591.3 mm3 bbox [-34.25, -27.6, 23.5, 32.5, 29.5, 44.0]
+part motor R                bbox x 31.61..68.06 y -63.93..16.02 z 20.00..45.00
+part motor L                bbox x -68.06..-31.61 y -63.93..16.02 z 20.00..45.00
+part cradle                 bbox x -29.00..29.00 y -63.00..28.70 z 11.00..33.00
+part cells                  bbox x -28.80..28.80 y -50.50..15.28 z 15.70..33.70
+part PCB (-8)               bbox x -34.00..35.48 y -30.00..30.00 z 39.50..56.30
+part line sensor (+4.05)    bbox x -30.00..30.00 y 29.10..53.10 z 7.46..20.46
+part V-wheel front R        bbox x 41.80..52.03 y 59.50..83.50 z 4.50..28.50
+part M5x25 front R          bbox x 32.03..59.78 y 66.75..76.25 z 11.75..21.25
+part nut front R            bbox x 34.20..38.90 y 67.50..75.50 z 11.88..21.12
+part V-wheel front L        bbox x -52.03..-41.80 y 59.50..83.50 z 4.50..28.50
+part M5x25 front L          bbox x -59.78..-32.03 y 66.75..76.25 z 11.75..21.25
+part nut front L            bbox x -38.90..-34.20 y 67.50..75.50 z 11.88..21.12
+part V-wheel rear R         bbox x 48.27..58.50 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear R           bbox x 38.55..66.30 y -80.25..-70.75 z 12.25..21.75
+part nut rear R             bbox x 40.67..45.37 y -79.50..-71.50 z 12.38..21.62
+part V-wheel rear L         bbox x -58.50..-48.27 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear L           bbox x -66.30..-38.55 y -80.25..-70.75 z 12.25..21.75
+part nut rear L             bbox x -45.37..-40.67 y -79.50..-71.50 z 12.38..21.62
+PCB: dropped 4 Stage 11 screw solids: ['x -30.9 y -26.8 z 41.5..47.1', 'x -30.5 y 26.6 z 39.5..47.1', 'x 30.6 y 26.2 z 39.5..47.1', 'x 30.9 y -26.9 z 41.5..47.1']
+frame18f                         solids 1 volume 128210.0 mm3 bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+bridge18f                        solids 1 volume 10822.8 mm3 bbox x -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+deck18f                          solids 1 volume 8269.5 mm3 bbox x -34.00..34.00 y -83.80..-42.00 z 38.00..42.00
+frame17 (Fred, before Chamfer5)  solids 1 volume 109632.5 mm3 bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+hw Screw_ISO7380_M3x25_button.step    z -25.00..1.52 head r 2.85 vol 199.6 mm3 (head 23.3, shank 176.3)
+hw Screw_ISO7380_M3x10_button.step    z -10.00..1.52 head r 2.85 vol 93.6 mm3 (head 23.3, shank 70.3)
+hw Screw_ISO7045_M2x6_pan.step        z -6.00..1.60 head r 2.00 vol 35.3 mm3 (head 16.6, shank 18.7)
+hw Insert_heatset_M3_OD4.0_L5.0.step  z -5.00..0.00 head r 2.00 vol 36.4 mm3 (head 0.0, shank 36.4)
+motor R: 24 solids, bbox x 31.61..68.06 y -63.93..16.02 z 20.00..45.00
+  dx  8.0 solid 20 (bbox at rest x 32.57..61.18 y -63.93..16.02 z 20.00..45.00) overlaps 1.12 at x 64.70..65.57 y -35.15..-32.00 z 22.68..24.50
+dx  8.0 total 1.12
+  dx 12.0 solid  2 (bbox at rest x 41.76..56.56 y -51.12..-27.12 z 22.55..42.45) overlaps 4.77 at x 64.70..67.03 y -35.15..-32.00 z 23.22..24.50
+  dx 12.0 solid 20 (bbox at rest x 32.57..61.18 y -63.93..16.02 z 20.00..45.00) overlaps 21.41 at x 64.70..69.57 y -35.15..-32.00 z 20.80..24.50
+dx 12.0 total 26.18
+  dx 16.0 solid  2 (bbox at rest x 41.76..56.56 y -51.12..-27.12 z 22.55..42.45) overlaps 20.60 at x 64.70..71.03 y -35.15..-32.00 z 22.55..24.50
+  dx 16.0 solid 20 (bbox at rest x 32.57..61.18 y -63.93..16.02 z 20.00..45.00) overlaps 42.19 at x 64.70..72.47 y -35.15..-32.00 z 20.46..24.50
+dx 16.0 total 62.79
+  dx 20.0 solid  2 (bbox at rest x 41.76..56.56 y -51.12..-27.12 z 22.55..42.45) overlaps 24.24 at x 64.70..72.47 y -35.15..-32.00 z 22.55..24.50
+  dx 20.0 solid 20 (bbox at rest x 32.57..61.18 y -63.93..16.02 z 20.00..45.00) overlaps 42.82 at x 64.70..72.47 y -35.15..-32.00 z 21.30..24.50
+dx 20.0 total 67.06
+  dx 25.0 solid  2 (bbox at rest x 41.76..56.56 y -51.12..-27.12 z 22.55..42.45) overlaps 5.51 at x 68.20..72.47 y -34.04..-32.00 z 22.69..24.50
+EXIT 143

@@ -1,0 +1,112 @@
+empty jaw trim feature deleted
+--- z 88.0: J = jaw R, B = boom, * = both; rows y 157..146 step 0.5, cols x 11..21 step 0.5
+   y 157.0 |JJJJJJJJJ............|
+   y 156.5 |JJJJJJJJJ............|
+   y 156.0 |JJJJJJJJJ............|
+   y 155.5 |JJJJJJJJJ............|
+   y 155.0 |JJJJJJJJJ............|
+   y 154.5 |JJJJJJJJJ............|
+   y 154.0 |JJJJJJJJJ............|
+   y 153.5 |JJJJJJJJJ............|
+   y 153.0 |JJJJJJJJJ............|
+   y 152.5 |JJJJJJJJJ............|
+   y 152.0 |JJJJJJJJJ............|
+   y 151.5 |JJJJJJJJJ............|
+   y 151.0 |JJJJJJJJJ............|
+   y 150.5 |JJJJJJJJJ............|
+   y 150.0 |JJJJJJJJJ............|
+   y 149.5 |JJJJJJJJJ............|
+   y 149.0 |JJJJJJJJJ............|
+   y 148.5 |JJJJJJJJJ............|
+   y 148.0 |JJJJJJJJJ............|
+   y 147.5 |.....................|
+   y 147.0 |.....................|
+   y 146.5 |.....................|
+   y 146.0 |.....................|
+--- z 89.0: J = jaw R, B = boom, * = both; rows y 157..146 step 0.5, cols x 11..21 step 0.5
+   y 157.0 |JJJJJJJJJ............|
+   y 156.5 |JJJJJJJJJ............|
+   y 156.0 |JJJ..................|
+   y 155.5 |JJJ..................|
+   y 155.0 |JJJ..................|
+   y 154.5 |JJJ..................|
+   y 154.0 |JJJ..................|
+   y 153.5 |JJJ..................|
+   y 153.0 |JJJ..................|
+   y 152.5 |JJJ..................|
+   y 152.0 |.....................|
+   y 151.5 |.....................|
+   y 151.0 |.....................|
+   y 150.5 |.....................|
+   y 150.0 |...........BBBB......|
+   y 149.5 |............BBB......|
+   y 149.0 |............BBB......|
+   y 148.5 |B............BBB.....|
+   y 148.0 |BB...........BBB.....|
+   y 147.5 |BBB..........BBB.....|
+   y 147.0 |BBBB.........BBB.....|
+   y 146.5 |BBBBB........BBB.....|
+   y 146.0 |BBBBBB.......BBB.....|
+--- z 89.6: J = jaw R, B = boom, * = both; rows y 157..146 step 0.5, cols x 11..21 step 0.5
+   y 157.0 |JJJJJJJJJ............|
+   y 156.5 |JJJJJJJJJ............|
+   y 156.0 |JJJJJJJJJ............|
+   y 155.5 |JJJJJJJJJ............|
+   y 155.0 |.....................|
+   y 154.5 |.....................|
+   y 154.0 |.....................|
+   y 153.5 |.....................|
+   y 153.0 |.....................|
+   y 152.5 |BBBBBBBBBBB..........|
+   y 152.0 |BBBBBBBBBBBBB........|
+   y 151.5 |BBBBBBBBBBBBB........|
+   y 151.0 |..........BBBB.......|
+   y 150.5 |..........BBBBB......|
+   y 150.0 |...........BBBB......|
+   y 149.5 |............BBB......|
+   y 149.0 |............BBBB.....|
+   y 148.5 |B............BBB.....|
+   y 148.0 |BB...........BBB.....|
+   y 147.5 |BBB..........BBB.....|
+   y 147.0 |BBBB.........BBB.....|
+   y 146.5 |BBBBB........BBB.....|
+   y 146.0 |BBBBBB.......BBB.....|
+--- z 90.4: J = jaw R, B = boom, * = both; rows y 157..146 step 0.5, cols x 11..21 step 0.5
+   y 157.0 |.....................|
+   y 156.5 |.....................|
+   y 156.0 |.....................|
+   y 155.5 |.....................|
+   y 155.0 |.....................|
+   y 154.5 |.....................|
+   y 154.0 |.....................|
+   y 153.5 |.....................|
+   y 153.0 |BBBBBBBBB............|
+   y 152.5 |BBBBBBBBBBB..........|
+   y 152.0 |BBBBBBBBBBBB.........|
+   y 151.5 |BBBBBBBBBBBBB........|
+   y 151.0 |..........BBBB.......|
+   y 150.5 |..........BBBBB......|
+   y 150.0 |...........BBBB......|
+   y 149.5 |...........BBBB......|
+   y 149.0 |............BBBB.....|
+   y 148.5 |B............BBB.....|
+   y 148.0 |BB...........BBB.....|
+   y 147.5 |BBB..........BBB.....|
+   y 147.0 |BBBB.........BBB.....|
+   y 146.5 |BBBBB........BBB.....|
+   y 146.0 |BBBBBB.......BBB.....|
+15 deg contact: jaw (17.12,148.68,88.60) boom (17.12,148.66,88.68) -> jaw point at rest (15.40,150.59,88.60); distance 0.08
+jaw relief cut at (15.4, 150.6) z 87.9..89.2 (boom above)
+   right jaw opened 10 deg: to boom 0.25
+   right jaw opened 15 deg: to boom 0.12
+   right jaw opened 20 deg: to boom 0.00
+   right jaw opened 25 deg: to boom 0.00
+servo bridge: pilot intact True (empty at (4.75,72.51,77)), material ahead of the pilot at (4.75,74.0,77) True, (4.75,73.9,77.6) True
+sweep -55..95 minima: {'servo bridge': 1.9, 'servo body': 0.59, 'housing': 3.01, 'tray': 2.5}
+rear tab gap check at (31.5,-29): pad top solid 47.9 True / empty 48.1 True; tab empty 48.9 True / solid 49.1 True
+interference 18 pairs (unexplained 0); timeline non-healthy 7 (baseline 7); timeline 1541
+jaw R and servo bridge re-exported
+saved, modified False
+
+
+[exited with code 0]

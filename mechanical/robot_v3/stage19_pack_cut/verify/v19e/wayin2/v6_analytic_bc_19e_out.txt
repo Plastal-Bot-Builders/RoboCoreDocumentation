@@ -1,0 +1,138 @@
+== bc_19e (A) exact parameters
+servo spline tip plane x = 26.169387  (x 26.1694..26.1694 y 61.5570..66.4512 z 74.5488..79.4430, area 14.131)
+servo tower cylinder r 6.000000 axis point (16.469387 64.004119 76.995901) dir (-1.000 0.000 -0.000) x 16.4694..22.1694 y 58.6967..70.0041 z 70.9959..82.9959
+servo tab +x face x = 14.669387 x 14.6694..14.6694 y 69.9041..74.7041 z 70.8959..83.0959
+servo tab +x face x = 14.669387 x 14.6694..14.6694 y 42.4041..47.2041 z 70.8959..83.0959
+servo main body +y face = 69.904119 x -6.3306..11.9694 y 69.9041..69.9041 z 70.8959..83.0959
+servo main body +y face = 69.904119 x 14.6694..16.4694 y 69.9041..69.9041 z 70.8959..83.0959
+servo main body -y face = 47.204119 x -6.3306..11.9694 y 47.2041..47.2041 z 70.8959..83.0959
+servo main body -y face = 47.204119 x 14.6694..16.4694 y 47.2041..47.2041 z 70.8959..83.0959
+servo main body +x face (top of body) = 16.469387 x 16.4694..16.4694 y 47.2041..69.9041 z 70.8959..83.0959
+servo main body -x end face = -6.330613 x -6.3306..-6.3306 y 47.2041..69.9041 z 70.8959..83.0959
+servo case bottom z = 70.895901 x -6.3306..16.4694 y 42.4041..74.7041 z 70.8959..70.8959
+servo bottom-label lowest plane z = 70.795901 x 5.3574..7.3574 y 50.6127..66.6127 z 70.7959..70.7959 (min z of the 4 label solids by optimal bbox: 70.795901)
+servo cable stub min x = -1.930613
+frame right upright inner face (n -x)    = 23.500002  x 23.5000..23.5000 y 37.8570..74.0000 z 12.1000..85.0000 area 1239.006
+frame U-plate opening +y wall (n -y)     = 70.310000  x 14.7500..18.7000 y 70.3100..70.3100 z 70.7000..85.5000 area 58.148
+frame U-plate opening -y wall (n +y)     = 46.710000  x 14.7500..18.7000 y 46.7100..46.7100 z 70.7000..85.5000 area 58.460
+frame +y post inner face (n -y)          = 70.500000  x 18.7000..21.2000 y 70.5000..70.5000 z 68.2500..85.5000 area 39.877
+frame -y post inner face (n +y)          = 47.000000  x 18.7000..21.2000 y 47.0000..47.0000 z 68.3500..85.5000 area 39.756
+frame U-plate -x face (n -x)             = 14.750000  x 14.7500..14.7500 y 56.3000..76.4000 z 52.0000..85.5000 area 313.521
+frame U-plate -x face (n -x)             = 14.750001  x 14.7500..14.7500 y 43.6500..44.5898 z 76.1508..77.8500 area 0.092
+frame U-plate -x face (n -x)             = 14.750001  x 14.7500..14.7500 y 44.6038..45.5500 z 76.1500..77.8500 area 0.248
+frame U-plate -x face (n -x)             = 14.750002  x 14.7500..14.7500 y 71.6500..72.5898 z 76.1508..77.8500 area 0.092
+frame U-plate -x face (n -x)             = 14.750000  x 14.7500..14.7500 y 40.4000..47.6000 z 55.0569..85.5000 area 167.070
+frame U-plate -x face (n -x)             = 14.750001  x 14.7500..14.7500 y 56.3454..70.4000 z 52.0000..64.7500 area 41.842
+frame floor block top (n +z)             = 70.750000  x -9.0000..18.7500 y 47.6000..56.3000 z 70.7500..70.7500 area 239.425
+frame U floor top (n +z)                 = 70.700000  x 14.7500..18.7500 y 55.3000..70.3100 z 70.7000..70.7000 area 56.020
+frame U floor top (n +z)                 = 70.700000  x 14.7500..18.7500 y 46.7100..48.6000 z 70.7000..70.7000 area 4.046
+frame left upright inner face (n +x)     = -23.499998  x -23.5000..-23.5000 y 37.8570..74.0000 z 12.1000..85.0000 area 1315.248
+frame drive hole cylinder r 4.700000 axis (23.300000 64.000000 77.000000) dir (1.00 -0.00 0.00) x 23.5000..27.5000 y 59.3000..68.7000 z 72.3000..81.7000
+-- implied gaps (mm):
+  spline tip vs right upright inner face: 23.500002 - (26.169387 + dx) = -2.669385 - dx  -> dx -2.7: 0.0306, -2.8694: 0.2000, -2.9: 0.2306, -3.0: 0.3306, -3.2: 0.5306, -3.5: 0.8306; 0.2 mm needs dx <= -2.8694, 0.3 mm needs dx <= -2.9694
+  tower (gear boss r 6.0000, +y extreme y 70.004119) vs U-plate +y wall y 70.310000: 0.305881 (independent of dx while the boss x range 16.4694+dx..22.1694+dx overlaps the wall x range; boss vs +y post face y 70.500000: 0.495881)
+  main body +y face 69.904119 vs +y wall: 0.405881; -y face 47.204119 vs -y wall 46.710000: 0.494119 (only once the body enters the plate, dx > -1.7194)
+  tab +x faces 14.669387 vs U-plate -x face 14.750000: 0.080613 - dx (end stop, 0 at dx = 0.0806)
+  case bottom 70.895901 vs floor block top 70.750000: 0.145901 + dz; vs U floor 70.700000: 0.195901 + dz
+  bottom label 70.795901 vs floor block top: 0.045901 + dz
+  main body vertical edge (x 16.4694+dx, y 69.9041) vs U-plate edge (x 14.7500, y 70.3100): sqrt((-1.7194-dx)^2+0.4059^2) -> dx -2.7: 1.0613
+  servo -x end -6.330613+dx vs left upright inner face -23.499998: 17.169386 + dx -> 0.2 mm reached at dx = -16.9694
+  spline tip outline radius ~2.4471, spline axis offset from the hole axis 0.00581: the tip faces the upright face for dz in (2.253, 10.447) (hole r 4.7000, upright top R8 about the hole axis)
+== bc_19e (B) classification against the FULL frame on both sides of each gap
+  spline tip +x 0.010 @dx-2.7 dz5              p (23.4794 64.0041 83.9959): OUT (expected OUT)
+  spline tip +x 0.025 @dx-2.7 dz5              p (23.4944 64.0041 83.9959): OUT (expected OUT)
+  spline tip +x 0.036 @dx-2.7 dz5              p (23.5054 64.0041 83.9959): IN (expected IN)
+  spline tip +x 0.050 @dx-2.7 dz5              p (23.5194 64.0041 83.9959): IN (expected IN)
+  spline tip +x 0.010 @dx-2.7 dz5              p (23.4794 62.2041 83.1959): OUT (expected OUT)
+  spline tip +x 0.025 @dx-2.7 dz5              p (23.4944 62.2041 83.1959): OUT (expected OUT)
+  spline tip +x 0.036 @dx-2.7 dz5              p (23.5054 62.2041 83.1959): IN (expected IN)
+  spline tip +x 0.050 @dx-2.7 dz5              p (23.5194 62.2041 83.1959): IN (expected IN)
+  spline tip +x 0.010 @dx-2.7 dz5              p (23.4794 65.8041 83.1959): OUT (expected OUT)
+  spline tip +x 0.025 @dx-2.7 dz5              p (23.4944 65.8041 83.1959): OUT (expected OUT)
+  spline tip +x 0.036 @dx-2.7 dz5              p (23.5054 65.8041 83.1959): IN (expected IN)
+  spline tip +x 0.050 @dx-2.7 dz5              p (23.5194 65.8041 83.1959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz5 x14.9               p (14.9000 70.1041 81.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz5 x14.9               p (14.9000 70.2941 81.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz5 x14.9               p (14.9000 70.3241 81.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz5 x14.9               p (14.9000 70.4041 81.9959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz5 x16.5               p (16.5000 70.1041 81.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz5 x16.5               p (16.5000 70.2941 81.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz5 x16.5               p (16.5000 70.3241 81.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz5 x16.5               p (16.5000 70.4041 81.9959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz5 x18.4               p (18.4000 70.1041 81.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz5 x18.4               p (18.4000 70.2941 81.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz5 x18.4               p (18.4000 70.3241 81.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz5 x18.4               p (18.4000 70.4041 81.9959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz0 x14.9               p (14.9000 70.1041 76.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz0 x14.9               p (14.9000 70.2941 76.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz0 x14.9               p (14.9000 70.3241 76.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz0 x14.9               p (14.9000 70.4041 76.9959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz0 x16.5               p (16.5000 70.1041 76.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz0 x16.5               p (16.5000 70.2941 76.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz0 x16.5               p (16.5000 70.3241 76.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz0 x16.5               p (16.5000 70.4041 76.9959): IN (expected IN)
+  boss +y 0.10 @dx-2.7 dz0 x18.4               p (18.4000 70.1041 76.9959): OUT (expected OUT)
+  boss +y 0.29 @dx-2.7 dz0 x18.4               p (18.4000 70.2941 76.9959): OUT (expected OUT)
+  boss +y 0.32 @dx-2.7 dz0 x18.4               p (18.4000 70.3241 76.9959): IN (expected IN)
+  boss +y 0.40 @dx-2.7 dz0 x18.4               p (18.4000 70.4041 76.9959): IN (expected IN)
+  boss +y 0.45 vs post @dx-2.7 dz5 x19.2       p (19.2000 70.4541 81.9959): OUT (expected OUT)
+  boss +y 0.55 vs post @dx-2.7 dz5 x19.2       p (19.2000 70.5541 81.9959): IN (expected IN)
+  label -z 0.020 @seat                         p (-1.8490 55.4900 70.7759): OUT (expected OUT)
+  label -z 0.040 @seat                         p (-1.8490 55.4900 70.7559): OUT (expected OUT)
+  label -z 0.052 @seat                         p (-1.8490 55.4900 70.7439): IN (expected IN)
+  label -z 0.080 @seat                         p (-1.8490 55.4900 70.7159): IN (expected IN)
+  label -z 0.020 @seat                         p (4.4370 55.2370 70.7759): OUT (expected OUT)
+  label -z 0.040 @seat                         p (4.4370 55.2370 70.7559): OUT (expected OUT)
+  label -z 0.052 @seat                         p (4.4370 55.2370 70.7439): IN (expected IN)
+  label -z 0.080 @seat                         p (4.4370 55.2370 70.7159): IN (expected IN)
+  label -z 0.020 @seat                         p (1.0000 50.0000 70.7759): OUT (expected OUT)
+  label -z 0.040 @seat                         p (1.0000 50.0000 70.7559): OUT (expected OUT)
+  label -z 0.052 @seat                         p (1.0000 50.0000 70.7439): IN (expected IN)
+  label -z 0.080 @seat                         p (1.0000 50.0000 70.7159): IN (expected IN)
+  tab +x 0.03 @dx0 y43.0                       p (14.6994 43.0000 80.0000): OUT (expected OUT)
+  tab +x 0.07 @dx0 y43.0                       p (14.7394 43.0000 80.0000): OUT (expected OUT)
+  tab +x 0.09 @dx0 y43.0                       p (14.7594 43.0000 80.0000): IN (expected IN)
+  tab +x 0.15 @dx0 y43.0                       p (14.8194 43.0000 80.0000): IN (expected IN)
+  tab +x 0.03 @dx0 y46.2                       p (14.6994 46.2000 72.0000): OUT (expected OUT)
+  tab +x 0.07 @dx0 y46.2                       p (14.7394 46.2000 72.0000): OUT (expected OUT)
+  tab +x 0.09 @dx0 y46.2                       p (14.7594 46.2000 72.0000): IN (expected IN)
+  tab +x 0.15 @dx0 y46.2                       p (14.8194 46.2000 72.0000): IN (expected IN)
+  tab +x 0.03 @dx0 y71.0                       p (14.6994 71.0000 80.0000): OUT (expected OUT)
+  tab +x 0.07 @dx0 y71.0                       p (14.7394 71.0000 80.0000): OUT (expected OUT)
+  tab +x 0.09 @dx0 y71.0                       p (14.7594 71.0000 80.0000): IN (expected IN)
+  tab +x 0.15 @dx0 y71.0                       p (14.8194 71.0000 80.0000): IN (expected IN)
+  tab +x 0.03 @dx0 y74.2                       p (14.6994 74.2000 72.0000): OUT (expected OUT)
+  tab +x 0.07 @dx0 y74.2                       p (14.7394 74.2000 72.0000): OUT (expected OUT)
+  tab +x 0.09 @dx0 y74.2                       p (14.7594 74.2000 72.0000): IN (expected IN)
+  tab +x 0.15 @dx0 y74.2                       p (14.8194 74.2000 72.0000): IN (expected IN)
+  -x side free x-9.9 z71.5                     p (-9.9000 58.0000 71.5000): OUT (expected OUT)
+  -x side free x-9.9 z77.0                     p (-9.9000 58.0000 77.0000): OUT (expected OUT)
+  -x side free x-9.9 z83.0                     p (-9.9000 58.0000 83.0000): OUT (expected OUT)
+  -x side free x-12.0 z71.5                    p (-12.0000 58.0000 71.5000): OUT (expected OUT)
+  -x side free x-12.0 z77.0                    p (-12.0000 58.0000 77.0000): OUT (expected OUT)
+  -x side free x-12.0 z83.0                    p (-12.0000 58.0000 83.0000): OUT (expected OUT)
+  -x side free x-16.0 z71.5                    p (-16.0000 58.0000 71.5000): OUT (expected OUT)
+  -x side free x-16.0 z77.0                    p (-16.0000 58.0000 77.0000): OUT (expected OUT)
+  -x side free x-16.0 z83.0                    p (-16.0000 58.0000 83.0000): OUT (expected OUT)
+  -x side free x-20.0 z71.5                    p (-20.0000 58.0000 71.5000): OUT (expected OUT)
+  -x side free x-20.0 z77.0                    p (-20.0000 58.0000 77.0000): OUT (expected OUT)
+  -x side free x-20.0 z83.0                    p (-20.0000 58.0000 83.0000): OUT (expected OUT)
+  -x side free x-23.4 z71.5                    p (-23.4000 58.0000 71.5000): OUT (expected OUT)
+  -x side free x-23.4 z77.0                    p (-23.4000 58.0000 77.0000): OUT (expected OUT)
+  -x side free x-23.4 z83.0                    p (-23.4000 58.0000 83.0000): OUT (expected OUT)
+  left upright material x -23.45               p (-23.4500 58.0000 77.0000): OUT (expected IN)  <-- MISMATCH
+  82 checks, 1 mismatches (41 s)
+== bc_19e (C) servo mesh nodes near the critical gaps vs the FULL frame
+  spline tip nodes     (290 nodes) at dx -2.70 dz 2.40: 0 IN the full frame (143 s)
+  spline tip nodes     (290 nodes) at dx -2.70 dz 5.00: 0 IN the full frame (136 s)
+  spline tip nodes     (290 nodes) at dx -2.70 dz 8.00: 0 IN the full frame (146 s)
+  spline tip nodes     (290 nodes) at dx -2.70 dz 10.40: 0 IN the full frame (126 s)
+  boss cylinder nodes  (217 nodes) at dx -2.70 dz 0.00: 0 IN the full frame (96 s)
+  boss cylinder nodes  (217 nodes) at dx -2.70 dz 5.00: 0 IN the full frame (97 s)
+  boss cylinder nodes  (217 nodes) at dx -3.50 dz 3.00: 0 IN the full frame (107 s)
+  boss cylinder nodes  (217 nodes) at dx +0.00 dz 0.50: 0 IN the full frame (106 s)
+  tab +x face nodes    (107 nodes) at dx +0.00 dz 0.00: 0 IN the full frame (51 s)
+  tab +x face nodes    (107 nodes) at dx +0.00 dz 0.50: 0 IN the full frame (57 s)
+  bottom label nodes   (152 nodes) at dx -2.70 dz 0.00: 0 IN the full frame (88 s)
+  bottom label nodes   (152 nodes) at dx +0.00 dz 0.00: 0 IN the full frame (88 s)
+done

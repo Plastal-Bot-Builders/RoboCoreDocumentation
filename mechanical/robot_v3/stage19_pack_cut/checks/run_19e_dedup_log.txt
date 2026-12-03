@@ -1,0 +1,16 @@
+timeline 3594 marker 3594
+  3582 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9)
+  3583 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (1)
+  3584 Stage 19d tray copy: P2 right d4 tip relief in the merged cradle strut (M3x14 can clamp th
+  3585 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9)
+  3586 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (1)
+  3587 Stage 19d Stage 18 frame: P2 right d4 tip relief in the merged cradle strut (M3x14 can cla
+  3588 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (1)
+  3589 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (2)
+  3590 Stage 19d tray copy: P2 right d4 tip relief in the merged cradle strut (M3x14 can clamp th
+  3591 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (1)
+  3592 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) (2)
+  3593 Stage 19d Stage 18 frame: P2 right d4 tip relief in the merged cradle strut (M3x14 can cla
+not the expected duplicate pattern; nothing deleted
+timeline 3594 marker 3594 pending False; tail warnings []
+DONE

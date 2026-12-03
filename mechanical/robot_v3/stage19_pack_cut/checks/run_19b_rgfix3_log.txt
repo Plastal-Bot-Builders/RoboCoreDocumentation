@@ -1,0 +1,19 @@
+timeline 3524 marker 3524
+members read at the end: [17, 2, 20, 3, 246, 274, 240]
+RG Stage 10 chassis (tray copy, lift servo, P2 screws): 17 members, set True (marker 2319)
+RG Stage 10 arms (lift arms L+R): 2 members, set True (marker 2320)
+RG Stage 10 head (gripper head, gripper servo, H1/H2 hardwar: 20 members, set True (marker 2322)
+RG Stage 10 jawR (jaw R, pad, gripper horn): 3 members, set True (marker 2323)
+RG Stage 12 chassis (tray copy, Stage 11 back, motors, caste: 246 members, set True (marker 2688)
+RG Stage 17 V-wheel version (skeleton frame, back, running g: 274 members, set True (marker 2988)
+RG Stage 18 iteration (frame, bridge, back, running gear, wh: 240 members, set True (marker 3090)
+moved to end: marker 3524 count 3524
+  2319 RG Stage 10 chassis (tray copy, lift servo, P2 screws) health 0 
+  2320 RG Stage 10 arms (lift arms L+R) health 0 
+  2322 RG Stage 10 head (gripper head, gripper servo, H1/H2 hardwar health 0 
+  2323 RG Stage 10 jawR (jaw R, pad, gripper horn) health 0 
+  2688 RG Stage 12 chassis (tray copy, Stage 11 back, motors, caste health 0 
+  2988 RG Stage 17 V-wheel version (skeleton frame, back, running g health 0 
+  3090 RG Stage 18 iteration (frame, bridge, back, running gear, wh health 0 
+pending False; modified True
+DONE

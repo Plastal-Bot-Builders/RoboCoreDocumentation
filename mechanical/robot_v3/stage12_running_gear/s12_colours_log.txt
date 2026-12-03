@@ -1,0 +1,18 @@
+Ultrasonic housing(Mirror)   navy    bodies 1
+Stage 10 Lift arm            yellow  bodies 2
+Stage 10 Lift link           yellow  bodies 2
+Stage 10 Jaw R               yellow  bodies 1
+Stage 10 Jaw L               yellow  bodies 1
+Stage 10 Jaw pad             tpu     bodies 2
+Stage 10 Gripper head        cream   bodies 1
+Stage 11 Battery cradle      navy    bodies 1
+Stage 11 Upper bridge        cream   bodies 1
+Stage 12 Front caster bridge navy    bodies 1
+Stage 12 Rear caster saddle  navy    bodies 1
+Shoulder horn                horn    overrides 1 (Stage 10)
+Heat-set insert              brass   overrides 0 (Stage 10)
+Heat-set insert              brass   overrides 0 (Stage 11)
+Heat-set insert              brass   overrides 8 (Stage 12)
+Ball steel                   chrome  overrides 2 (Stage 12)
+Wheel                        yellow  overrides 2 (Stage 12)
+Tyre                         tpu     overrides 2 (Stage 12)

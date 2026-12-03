@@ -1,0 +1,2 @@
+s18: crop 1181.691 -> remnant filled + re-drilled 1181.742 mm3 (delta 0.0509); common(shank) before 0.0000, after 0.0000 mm3
+bc: crop 1181.691 -> remnant filled + re-drilled 1181.691 mm3 (delta 0.0000); common(shank) before 3.7587, after 3.7587 mm3

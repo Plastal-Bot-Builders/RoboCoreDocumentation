@@ -1,0 +1,52 @@
+loaded 16 s
+--- (a) servo_lift x arm_R over the lift sweep (contact_ok pair); static spline overlap is the reference
+  lift -50.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -45.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -40.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -35.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -30.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -25.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -20.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -15.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift -10.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift  -5.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift  +0.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift  +5.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +10.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +15.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +20.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +25.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +30.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +35.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+  lift +40.0: overlap 5.132 mm3 x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | spline cut away: min dist arm R -> servo 0.331
+--- (c) arms / links vs frame (pivot zone r 7 cut away), lift -50..+40 step 2.5; worst per part
+  arm_L   min 0.500 mm at lift -50.0 (vs frame)
+  arm_R   min 0.500 mm at lift -50.0 (vs frame)
+  link_L  min 0.500 mm at lift -42.5 (vs frame)
+  link_R  min 0.500 mm at lift -50.0 (vs frame)
+  (310 s)
+--- (a)+(b) jaw sweep -20..+15 step 2.5 at the current lift pose (relative motion inside the head does not depend on lift)
+  jaw -20.0: jawL x jawR overlap 0.000  min 0.146 | pad-pad 39.29, pad-other jaw 20.69, pads-head/servo 8.33 | horn x servo overlap 0.154 (spline cut: 1.381) | jawR x servo 1.381
+  jaw -17.5: jawL x jawR overlap 0.000  min 0.147 | pad-pad 38.24, pad-other jaw 20.40, pads-head/servo 8.33 | horn x servo overlap 0.140 (spline cut: 1.381) | jawR x servo 1.381
+  jaw -15.0: jawL x jawR overlap 0.000  min 0.148 | pad-pad 37.15, pad-other jaw 20.02, pads-head/servo 8.33 | horn x servo overlap 0.126 (spline cut: 1.381) | jawR x servo 1.381
+  jaw -12.5: jawL x jawR overlap 0.000  min 0.147 | pad-pad 36.02, pad-other jaw 19.66, pads-head/servo 8.33 | horn x servo overlap 0.113 (spline cut: 1.381) | jawR x servo 1.381
+  jaw -10.0: jawL x jawR overlap 0.000  min 0.148 | pad-pad 34.87, pad-other jaw 19.31, pads-head/servo 8.34 | horn x servo overlap 0.099 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  -7.5: jawL x jawR overlap 0.000  min 0.151 | pad-pad 33.69, pad-other jaw 18.90, pads-head/servo 8.34 | horn x servo overlap 0.086 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  -5.0: jawL x jawR overlap 0.000  min 0.152 | pad-pad 32.48, pad-other jaw 18.50, pads-head/servo 8.34 | horn x servo overlap 0.074 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  -2.5: jawL x jawR overlap 0.000  min 0.154 | pad-pad 31.25, pad-other jaw 18.10, pads-head/servo 8.34 | horn x servo overlap 0.062 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  +0.0: jawL x jawR overlap 0.000  min 0.150 | pad-pad 30.00, pad-other jaw 17.66, pads-head/servo 8.24 | horn x servo overlap 0.052 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  +2.5: jawL x jawR overlap 0.000  min 0.156 | pad-pad 26.20, pad-other jaw 17.21, pads-head/servo 8.03 | horn x servo overlap 0.044 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  +5.0: jawL x jawR overlap 0.000  min 0.156 | pad-pad 22.39, pad-other jaw 16.76, pads-head/servo 7.90 | horn x servo overlap 0.039 (spline cut: 1.381) | jawR x servo 1.381
+  jaw  +7.5: jawL x jawR overlap 0.000  min 0.158 | pad-pad 18.57, pad-other jaw 16.31, pads-head/servo 7.86 | horn x servo overlap 0.039 (spline cut: 1.381) | jawR x servo 1.381
+  jaw +10.0: jawL x jawR overlap 0.000  min 0.157 | pad-pad 14.75, pad-other jaw 15.81, pads-head/servo 7.86 | horn x servo overlap 0.045 (spline cut: 1.381) | jawR x servo 1.381
+  jaw +12.5: jawL x jawR overlap 0.000  min 0.158 | pad-pad 10.95, pad-other jaw 12.83, pads-head/servo 7.86 | horn x servo overlap 0.054 (spline cut: 1.381) | jawR x servo 1.381
+  jaw +15.0: jawL x jawR overlap 0.000  min 0.161 | pad-pad 7.16, pad-other jaw 9.02, pads-head/servo 7.86 | horn x servo overlap 0.064 (spline cut: 1.381) | jawR x servo 1.381
+  (426 s)
+--- (d) lowest head-group point at lift -50 / +40 and jaw extremes
+  lift -50.0 jaw -20.0: lowest z 2.44 (head), head-group y 100.4..165.7
+  lift -50.0 jaw  +0.0: lowest z 2.44 (head), head-group y 100.4..171.4
+  lift -50.0 jaw +15.0: lowest z 2.44 (head), head-group y 100.4..172.4
+  lift +40.0 jaw -20.0: lowest z 95.42 (head), head-group y 108.6..173.9
+  lift +40.0 jaw  +0.0: lowest z 95.42 (head), head-group y 108.6..179.6
+  lift +40.0 jaw +15.0: lowest z 95.42 (head), head-group y 108.6..180.6
+done 426 s

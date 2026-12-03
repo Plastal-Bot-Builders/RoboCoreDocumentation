@@ -1,0 +1,53 @@
+bc servo_lift world [0.0, 0.0, 1.0, -23.79, 0.9999999999999988, 0.0, 0.0, 5.871000000000009, 0.0, 0.9999999999999988, 0.0, 7.454999999999969]
+s18 servo_lift world [0.0, 0.0, 1.0, -68.91, 0.9999999999999984, 0.0, 0.0, 5.871000000000007, 0.0, 0.9999999999999984, 0.0, 7.004999999999966]
+servo solids 16, volume 7435.2, x -6.331..26.169 y 42.404..74.704 z 70.796..83.196  [3 s]
+  solid  0 vol   235.94 x 11.969..26.169 y 61.554..66.454 z 74.546..79.446
+  solid  1 vol  7116.64 x -6.331..22.169 y 42.404..74.704 z 70.896..83.096
+  solid  2 vol    35.73 x -1.243..8.757 y 48.613..68.613 z 70.796..70.996
+  solid  3 vol     0.03 x 6.253..6.980 y 53.906..54.415 z 70.796..70.996
+  solid  4 vol     0.20 x 5.782..6.993 y 58.091..59.116 z 70.796..70.996
+  solid  5 vol     0.07 x 6.475..6.971 y 62.921..63.717 z 70.796..70.996
+  solid  6 vol     3.02 x -1.931..-0.731 y 69.404..72.404 z 76.396..77.596
+  solid  7 vol     0.50 x -1.531..-1.131 y 69.404..73.404 z 76.796..77.196
+  solid  8 vol     3.02 x -1.931..-0.731 y 69.404..72.404 z 75.196..76.396
+  solid  9 vol     3.02 x -1.931..-0.731 y 69.404..72.404 z 77.596..78.796
+  solid 10 vol    35.73 x -1.243..8.757 y 48.595..68.595 z 82.996..83.196
+  solid 11 vol     0.03 x 6.231..6.957 y 62.793..63.302 z 82.996..83.196
+  solid 12 vol     0.20 x 5.759..6.970 y 58.092..59.117 z 82.996..83.196
+  solid 13 vol     0.07 x 6.453..6.949 y 53.490..54.286 z 82.996..83.196
+  solid 14 vol     0.50 x -1.531..-1.131 y 69.404..73.404 z 77.996..78.396
+  solid 15 vol     0.50 x -1.531..-1.131 y 69.404..73.404 z 75.596..75.996
+--- servo material about P1 (y 64, z 77): max radius per x (0.02 mm steps), and max y
+  x 14.00: max r 9.00 (at 7 deg), max y of material within r<9 about P1 72.92
+  x 15.00: max r 9.00 (at 142 deg), max y of material within r<9 about P1 69.90
+  x 16.00: max r 9.00 (at 142 deg), max y of material within r<9 about P1 69.90
+  x 17.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 17.50: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 18.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 18.50: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 18.70: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 19.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 19.50: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 20.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 20.50: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 21.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 21.20: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 21.50: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 22.00: max r 8.18 (at 180 deg), max y of material within r<9 about P1 70.00
+  x 22.50: max r 2.10 (at 0 deg), max y of material within r<9 about P1 66.10
+  x 23.00: max r 2.10 (at 0 deg), max y of material within r<9 about P1 66.10
+  x 24.00: max r 2.44 (at 7 deg), max y of material within r<9 about P1 66.42
+  x 25.00: max r 2.44 (at 7 deg), max y of material within r<9 about P1 66.42
+  x 26.00: max r 2.44 (at 7 deg), max y of material within r<9 about P1 66.42
+--- max y of servo material at y < 71.6, x 14.0..23.0, by z band
+  z  70.8: max y 59.98 at x 14.0
+  z  72.0: max y 71.60 at x 14.0
+  z  74.0: max y 71.60 at x 14.0
+  z  76.0: max y 71.60 at x 14.0
+  z  77.0: max y 71.54 at x 14.0
+  z  78.0: max y 71.60 at x 14.0
+  z  80.0: max y 71.60 at x 14.0
+  z  82.0: max y 71.60 at x 14.0
+  z  83.2: max y 59.98 at x 14.0
+--- servo tab near y 72.55: x extent along the hole axis, sampled at (y 73.6, z 77)
+done 264 s

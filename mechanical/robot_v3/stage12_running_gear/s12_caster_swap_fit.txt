@@ -1,0 +1,20 @@
+ball y 73.00: centre z 6.350, bottom z 0.000
+ball y -82.50: centre z 6.850, bottom z 0.500
+Stage 12 Front caster bridge (lift robot: 8.599 cm3, z 3.70..20.50, to tray 0.000 mm
+   overlap with tray 0.000 mm3
+   vs Screw ISO 7380 M3x8 button (STEP; uprights t overlap 0.000 mm3, gap 0.500
+   vs Screw ISO 7380 M3x8 button (STEP; uprights t overlap 0.000 mm3, gap 0.500
+   vs Screw ISO 7380 M3x8 button (STEP; uprights t overlap 0.000 mm3, gap 0.500
+   vs Screw ISO 7380 M3x8 button (STEP; uprights t overlap 0.000 mm3, gap 0.500
+   vs Ball steel 12.7 (1/2 inch, STEP; snaps into  overlap 0.000 mm3, gap 0.200
+   vs Heat-set insert M3 4.0x5.0 (STEP; bridge pad overlap 0.000 mm3, gap 0.000
+   vs Heat-set insert M3 4.0x5.0 (STEP; bridge pad overlap 0.000 mm3, gap 0.000
+   vs Heat-set insert M3 4.0x5.0 (STEP; bridge pad overlap 0.000 mm3, gap 0.000
+   vs Heat-set insert M3 4.0x5.0 (STEP; bridge pad overlap 0.000 mm3, gap 0.000
+   vs HCSR04 Ultrasonic Sensor:2                   overlap 0.000 mm3, gap 5.000
+   vs HCSR04 Ultrasonic Sensor:2                   overlap 0.000 mm3, gap 5.000
+Stage 12 Rear caster saddle (lift robot : 6.762 cm3, z 4.20..25.00, to tray 0.000 mm
+   overlap with tray 0.000 mm3
+   vs Screw ISO 7380 M3x10 button (STEP; thread-fo overlap 12.573 mm3, gap 0.000
+   vs Screw ISO 7380 M3x10 button (STEP; thread-fo overlap 12.573 mm3, gap 0.000
+   vs Ball steel 12.7 (1/2 inch, STEP; snaps into  overlap 0.000 mm3, gap 0.200

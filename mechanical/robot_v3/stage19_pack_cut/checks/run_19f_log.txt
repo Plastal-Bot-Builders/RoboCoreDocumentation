@@ -1,0 +1,11 @@
+timeline before 3588
+lift servo post rear: d13 relief about P1 for the servo output boss -> 1 body, 358.4 mm3 (profile 132.7 mm2)
+tray/cut_f: bodies now 2; timeline 3590
+Stage 19d tray copy: rear lift servo post d13 relief about P1 (clears the MG90S output boss): 1 tools, Ultrasonic housing(Mirror) 105701.6 -> 105691.4 mm3, bodies 1
+timeline 3591
+lift servo post rear: d13 relief about P1 for the servo output boss -> 1 body, 358.4 mm3 (profile 132.7 mm2)
+frame18/cut_f: bodies now 2; timeline 3593
+Stage 19d Stage 18 frame: rear lift servo post d13 relief about P1 (clears the MG90S output boss): 1 tools, Stage 18 Frame (V-wheel versio 128729.8 -> 128719.6 mm3, bodies 1
+timeline 3594
+timeline 3594 marker 3594 pending False; tail warnings []
+DONE

@@ -1,0 +1,65 @@
+robot s18: servo material in window x 12..32, 1459.801 mm3
+screw Screw_MG90S_kit_horn_PM2.5x4_pan.step: shank x 23.400..27.400, y 62.750..65.250, z 75.750..78.250 (axis y 64.00 z 77.00)
+(a) shank x servo overlap 2.386 mm3 (check: 2.39); x 23.400..26.169
+    finding's reading: /(pi 1.25^2) = 0.49 mm "length"
+(b) overlap per 0.25 mm slab of x (mm3 per mm):
+    x 23.25..23.50  0.017 mm3  (0.066 /mm)
+    x 23.50..23.75  0.196 mm3  (0.786 /mm)
+    x 23.75..24.00  0.224 mm3  (0.895 /mm)
+    x 24.00..24.25  0.225 mm3  (0.902 /mm)
+    x 24.25..24.50  0.224 mm3  (0.896 /mm)
+    x 24.50..24.75  0.225 mm3  (0.900 /mm)
+    x 24.75..25.00  0.225 mm3  (0.899 /mm)
+    x 25.00..25.25  0.224 mm3  (0.897 /mm)
+    x 25.25..25.50  0.225 mm3  (0.901 /mm)
+    x 25.50..25.75  0.224 mm3  (0.895 /mm)
+    x 25.75..26.00  0.226 mm3  (0.903 /mm)
+    x 26.00..26.25  0.151 mm3  (0.606 /mm)
+    x 26.25..26.50  0.000 mm3  (0.000 /mm)
+(c) d2.50 plain cylinder x 24.0..25.0 in the thread: 0.899 mm3 = 0.899 mm3 per mm
+(c) d2.50 plain cylinder x 23.5..25.5 in the thread: 1.798 mm3 = 0.899 mm3 per mm
+(c) d2.50 plain cylinder x 21.0..26.0 in the thread: 4.493 mm3 = 0.899 mm3 per mm
+    d2.50 cylinder x 23.60..26.169 (full-diameter part of the shank inside the spline): 2.307 mm3
+    annulus r 1.035..1.25 = 1.543 mm2 -> fill 58 %
+(d) r 0.95 cylinder x 20.3..26.1 x servo: 0.0000 mm3
+(d) r 1.00 cylinder x 20.3..26.1 x servo: 0.0000 mm3
+(d) r 1.02 cylinder x 20.3..26.1 x servo: 0.0000 mm3
+(d) r 1.05 cylinder x 20.3..26.1 x servo: 0.1872 mm3
+(d) r 1.10 cylinder x 20.3..26.1 x servo: 0.9833 mm3
+(d) r 1.20 cylinder x 20.3..26.1 x servo: 3.4882 mm3
+(d) r 1.26 cylinder x 20.3..26.1 x servo: 5.6501 mm3
+(d) r 1.30 cylinder x 20.3..26.1 x servo: 7.5037 mm3
+    r 0.90 slice x 26.00..26.10: 0.0000 mm3
+    r 0.90 slice x 24.00..24.10: 0.0000 mm3
+    r 0.90 slice x 22.00..22.10: 0.0000 mm3
+    r 0.90 slice x 21.00..21.10: 0.0000 mm3
+    r 0.90 slice x 20.40..20.50: 0.0000 mm3
+    r 0.90 slice x 20.20..20.30: 0.0000 mm3
+    r 0.90 slice x 20.00..20.10: 0.0347 mm3
+    r 0.90 slice x 19.80..19.90: 0.1741 mm3
+    r 0.90 slice x 19.60..19.70: 0.2446 mm3
+    r 0.90 slice x 19.40..19.50: 0.2545 mm3
+(e) old M2x10 shank x 22.80..32.80: overlap with the servo 0.0000 mm3 (an M2 in the M2.5 hole: no thread)
+arm R after bbox x 22.500..32.000
+(f) arm R after: first material radius from the P1 axis
+    x  22.45: material from r <= > 6.9 (none)
+    x  22.55: material from r <= 2.4
+    x  23.00: material from r <= 2.4
+    x  24.00: material from r <= 2.4
+    x  25.00: material from r <= 2.4
+    x  26.00: material from r <= 2.4
+    x  26.35: material from r <= 2.4
+    x  26.45: material from r <= 1.5
+    x  26.90: material from r <= 1.5
+    x  27.35: material from r <= 1.5
+    x  27.45: material from r <= 2.7
+    x  28.00: material from r <= 2.7
+    x  30.00: material from r <= 2.7
+    x  31.95: material from r <= 2.7
+    x  32.05: material from r <= > 6.9 (none)
+    arm R after: planes normal to x near the axis at x = [22.5, 26.4, 27.4]
+(g) arm R web (r<2.2, x 26..27.6) to the spline top: 0.231 mm
+    arm R inner end (x 22.4..23.4) to the servo case top (x 21.3..22.3): 0.279 mm
+    press fit: arm R x servo spline overlap 5.132 mm3
+    screw head to arm R: 0.000 mm, overlap 0.0000 mm3; shank to arm R: 0.150 mm
+done

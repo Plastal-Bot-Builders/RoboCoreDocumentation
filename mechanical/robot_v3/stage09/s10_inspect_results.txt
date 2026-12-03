@@ -1,0 +1,281 @@
+doc RoboCore V3 Robot, timeline 1657 (Stage 08 final was 1544), modified True
+API version 68
+--- timeline items from index 1540:
+   1540 OK   ExtrudeFeature     Servo bridge       Stage 08 cut: front post face set back to y 74.5 above z 75 (boom clea
+   1541 OK   ConstructionPlane                     Plane4
+   1542 OK   Sketch             Jaw R              Stage 08 cut: 0.7 mm skim of the jaw top over the region that passes u
+   1543 OK   ExtrudeFeature     Jaw R              Stage 08 cut: 0.7 mm skim of the jaw top over the region that passes u
+   1544 OK   ExtrudeFeature     Tray               Extrude192
+   1545 OK   Snapshot                              Position6
+   1546 OK   Sketch             RoboCore V3 Robot  Sketch44
+   1547 OK   ExtrudeFeature     Tray               Extrude193
+   1548 OK   Sketch             RoboCore V3 Robot  Sketch45
+   1549 OK   ExtrudeFeature     Battery cradle     Extrude58
+   1550 OK   ExtrudeFeature     Battery cradle     Extrude59
+   1551 OK   ExtrudeFeature     Battery cradle     Extrude60
+   1552 OK   ExtrudeFeature     Battery cradle     Extrude61
+   1553 OK   ExtrudeFeature     Battery cradle     Extrude62
+   1554 OK   ExtrudeFeature     Battery cradle     Extrude63
+   1555 OK   ExtrudeFeature     Battery cradle     Extrude64
+   1556 OK   ExtrudeFeature     Battery cradle     Extrude65
+   1557 OK   Sketch             RoboCore V3 Robot  Sketch46
+   1558 OK   ExtrudeFeature     Battery cradle     Extrude66
+   1559 OK   ExtrudeFeature     Battery cradle     Extrude67
+   1560 OK   ExtrudeFeature     Battery cradle     Extrude68
+   1561 OK   Sketch             RoboCore V3 Robot  Sketch47
+   1562 OK   ExtrudeFeature     Battery cradle     Extrude69
+   1563 OK   ExtrudeFeature     Battery cradle     Extrude70
+   1564 OK   ExtrudeFeature     Battery cradle     Extrude71
+   1565 OK   ExtrudeFeature     Battery cradle     Extrude72
+   1566 OK   ExtrudeFeature     Battery cradle     Extrude73
+   1567 OK   Sketch             RoboCore V3 Robot  Sketch48
+   1568 OK   ExtrudeFeature     Battery cradle     Extrude74
+   1569 OK   ExtrudeFeature     Battery cradle     Extrude75
+   1570 OK   ExtrudeFeature     Battery cradle     Extrude76
+   1571 OK   ExtrudeFeature     Battery cradle     Extrude77
+   1572 OK   Sketch             RoboCore V3 Robot  Sketch49
+   1573 OK   ExtrudeFeature     Battery cradle     Extrude78
+   1574 OK   ExtrudeFeature     Battery cradle     Extrude79
+   1575 OK   ExtrudeFeature     Battery cradle     Extrude80
+   1576 OK   ExtrudeFeature     Battery cradle     Extrude81
+   1577 OK   ExtrudeFeature     Battery cradle     Extrude82
+   1578 OK   Sketch             RoboCore V3 Robot  Sketch50
+   1579 OK   ExtrudeFeature     Battery cradle     Extrude83
+   1580 OK   Sketch             RoboCore V3 Robot  Sketch51
+   1581 OK   ConstructionPlane                     Plane25
+   1582 OK   ExtrudeFeature     Battery cradle     Extrude84
+   1583 OK   ExtrudeFeature     Battery cradle     Extrude85
+   1584 OK   ExtrudeFeature     Battery cradle     Extrude86
+   1585 OK   Sketch             RoboCore V3 Robot  Sketch52
+   1586 OK   ExtrudeFeature     Battery cradle     Extrude87
+   1587 OK   ExtrudeFeature     Battery cradle     Extrude88
+   1588 OK   ExtrudeFeature     Battery cradle     Extrude89
+   1589 OK   Sketch             RoboCore V3 Robot  Sketch53
+   1590 OK   ExtrudeFeature     Battery cradle     Extrude90
+   1591 OK   ExtrudeFeature     Battery cradle     Extrude91
+   1592 OK   ExtrudeFeature     Battery cradle     Extrude92
+   1593 OK   ConstructionPlane                     Plane26
+   1594 OK   ExtrudeFeature     Battery cradle     Extrude93
+   1595 OK   Sketch             RoboCore V3 Robot  Sketch54
+   1596 OK   ExtrudeFeature     Battery cradle     Extrude94
+   1597 OK   ExtrudeFeature     Battery cradle     Extrude95
+   1598 OK   ExtrudeFeature     Battery cradle     Extrude96
+   1599 OK   ExtrudeFeature     Battery cradle     Extrude97
+   1600 OK   ExtrudeFeature     Battery cradle     Extrude98
+   1601 OK   ExtrudeFeature     Battery cradle     Extrude99
+   1602 OK   ExtrudeFeature     Battery cradle     Extrude100
+   1603 OK   ExtrudeFeature     Battery cradle     Extrude101
+   1604 OK   ExtrudeFeature     Battery cradle     Extrude102
+   1605 OK   Sketch             RoboCore V3 Robot  Sketch55
+   1606 OK   ExtrudeFeature     Battery cradle     Extrude103
+   1607 OK   ExtrudeFeature     Battery cradle     Extrude104
+   1608 OK   Sketch             RoboCore V3 Robot  Sketch56
+   1609 OK   ExtrudeFeature     Battery cradle     Extrude105
+   1610 OK   ExtrudeFeature     Battery cradle     Extrude106
+   1611 OK   ExtrudeFeature     Battery cradle     Extrude107
+   1612 OK   ExtrudeFeature     Battery cradle     Extrude108
+   1613 OK   ExtrudeFeature     Battery cradle     Extrude109
+   1614 OK   ExtrudeFeature     Battery cradle     Extrude110
+   1615 OK   ExtrudeFeature     Battery cradle     Extrude111
+   1616 OK   Sketch             RoboCore V3 Robot  Sketch57
+   1617 OK   ExtrudeFeature     Battery cradle     Extrude112
+   1618 OK   ExtrudeFeature     Battery cradle     Extrude113
+   1619 OK   ExtrudeFeature     Battery cradle     Extrude114
+   1620 OK   ExtrudeFeature     Battery cradle     Extrude115
+   1621 OK   ExtrudeFeature     Battery cradle     Extrude116
+   1622 OK   ExtrudeFeature     Battery cradle     Extrude117
+   1623 OK   ExtrudeFeature     Battery cradle     Extrude118
+   1624 OK   ExtrudeFeature     Battery cradle     Extrude119
+   1625 OK   ExtrudeFeature     Battery cradle     Extrude120
+   1626 OK   Sketch             RoboCore V3 Robot  Sketch58
+   1627 OK   ExtrudeFeature     Tray               Extrude194
+   1628 OK   Sketch             RoboCore V3 Robot  Sketch59
+   1629 OK   ExtrudeFeature     Tray               Extrude195
+   1630 OK   Sketch             RoboCore V3 Robot  Sketch60
+   1631 OK   ExtrudeFeature     Tray               Extrude196
+   1632 OK   ExtrudeFeature     Tray               Extrude197
+   1633 OK   ExtrudeFeature     Tray               Extrude198
+   1634 OK   ExtrudeFeature     Front caster bridg Extrude15
+   1635 OK   ExtrudeFeature     Servo bridge       Extrude14
+   1636 OK   ExtrudeFeature     Ultrasonic housing Extrude19
+   1637 OK   Sketch             RoboCore V3 Robot  Sketch61
+   1638 OK   ExtrudeFeature     Tray               Extrude199
+   1639 OK   MirrorFeature      Tray               Mirror8
+   1640 OK   ConstructionPlane                     Plane27
+   1641 OK   Sketch             RoboCore V3 Robot  Sketch62
+   1642 OK   ExtrudeFeature     Tray               Extrude200
+   1643 OK   ExtrudeFeature     Tray               Extrude201
+   1644 OK   ExtrudeFeature     Tray               Extrude202
+   1645 OK   MirrorFeature      Tray               Mirror9
+   1646 OK   ExtrudeFeature     Tray               Extrude203
+   1647 OK   ExtrudeFeature     Tray               Extrude204
+   1648 OK   Sketch             RoboCore V3 Robot  Sketch63
+   1649 OK   ExtrudeFeature     Tray               Extrude205
+   1650 OK   Sketch             RoboCore V3 Robot  Sketch64
+   1651 OK   ExtrudeFeature     Tray               Extrude206
+   1652 OK   MirrorFeature      Tray               Mirror10
+   1653 OK   Sketch             RoboCore V3 Robot  Sketch65
+   1654 OK   ExtrudeFeature     Tray               Extrude207
+   1655 OK   ExtrudeFeature     Tray               Extrude208
+   1656 OK   MirrorFeature      Tray               Mirror11
+--- root occurrences (vis/hid, bodies, box):
+   hid RoboCore_V2:1 (subtree skipped)
+   VIS HCSR04 Ultrasonic Sensor:1                            4 bodies    6.28 cm3  x  -22.5..  22.5 y   57.1..  93.4 z  19.9.. 50.3
+   VIS RoboCore_LineSensor:1 (subtree skipped)
+   VIS BatteryHolder3S (subtree skipped)
+   VIS MG90S:1                                               4 bodies    7.42 cm3  x  -18.3..  14.2 y   42.4..  74.7 z  70.8.. 83.2
+   VIS DG01D-E motor with encoder:1                         19 bodies   47.01 cm3  x  -68.1.. -31.6 y  -63.9..  16.0 z  15.5.. 40.5
+   VIS DG01D-E motor with encoder:2                         19 bodies   47.01 cm3  x   31.6..  68.1 y  -63.9..  16.0 z  15.5.. 40.5
+   VIS MG90S:2                                               4 bodies    7.42 cm3  x  -15.2..  -2.8 y  115.1.. 152.9 z  83.2..118.0
+   VIS Wheel (3):1                                           1 bodies    9.43 cm3  x  -76.8.. -62.4 y  -25.0..  25.0 z   3.0.. 53.0
+   VIS Wheel (3):2                                           1 bodies    9.43 cm3  x   62.4..  76.8 y  -25.0..  25.0 z   3.0.. 53.0
+   VIS Tyre (2):1                                            1 bodies    7.45 cm3  x  -73.6.. -63.6 y  -28.0..  28.0 z   0.0.. 56.0
+   VIS Tyre (2):2                                            1 bodies    7.45 cm3  x   63.6..  73.6 y  -28.0..  28.0 z   0.0.. 56.0
+   VIS Tray:1                                                1 bodies   80.93 cm3  x  -72.5..  72.5 y  -84.0..  86.0 z  10.5.. 85.0
+   VIS Truss R:1                                            (no bodies)
+   VIS Truss L:1                                            (no bodies)
+   hid Motor plate R:1                                      (no bodies)
+   VIS Motor plate L:1                                      (no bodies)
+   hid Backplate:1                                           1 bodies    4.30 cm3  x  -28.5..  28.5 y   60.4..  64.4 z   9.3.. 40.0
+   hid Bezel:1                                               1 bodies    6.01 cm3  x  -28.0..  28.0 y   76.6..  80.6 z   9.3.. 51.8
+   hid Caster cup (1):2                                      1 bodies    1.37 cm3  x  -55.5.. -36.5 y  -77.5.. -58.5 z   3.7.. 16.5
+   hid Caster cup (1):3                                      1 bodies    1.37 cm3  x   36.5..  55.5 y  -77.5.. -58.5 z   3.7.. 16.5
+   hid Peg (1):2                                             1 bodies    0.23 cm3  x   23.5..  35.0 y   48.0..  56.0 z  58.0.. 66.0
+   hid Peg (1):3                                             1 bodies    0.23 cm3  x  -35.0.. -23.5 y   48.0..  56.0 z  58.0.. 66.0
+   hid Pin (1):2                                             1 bodies    0.24 cm3  x   88.8..  95.2 y  -93.2.. -86.8 z   0.0.. 16.0
+   hid Crossbar (1):1                                        1 bodies    2.47 cm3  x  -29.3..  29.3 y   50.0..  54.0 z  56.0.. 68.0
+   hid Shoulder peg:1                                        1 bodies    0.70 cm3  x  -35.0.. -18.4 y   59.5..  68.5 z  72.5.. 81.5
+   hid Servo seat:1                                          1 bodies    2.40 cm3  x   -4.0..  -0.1 y   40.0..  74.5 z  56.0.. 83.4
+   VIS Arm:1                                                 1 bodies   10.64 cm3  x  -23.0..  21.0 y   57.0.. 153.3 z  70.0..102.5
+   VIS Jaw L:1                                               1 bodies    1.06 cm3  x  -15.5..   1.2 y  136.0.. 176.3 z  81.5.. 94.2
+   VIS Jaw R:1                                               1 bodies    1.35 cm3  x   -1.0..  15.5 y  134.9.. 176.3 z  81.3.. 94.2
+   VIS Shoulder horn:1                                       1 bodies    0.15 cm3  x   11.6..  15.6 y   60.5..  79.6 z  73.5.. 81.6
+   VIS Wrist horn:1                                          1 bodies    0.15 cm3  x  -14.0..  -5.5 y  139.1.. 158.5 z  81.6.. 87.2
+   VIS Screws M2x4 (gripper horn):1                          3 bodies    0.07 cm3  x  -14.0..  -7.1 y  141.5.. 157.7 z  80.8.. 89.2
+   VIS Screws M2x5 (boom to horn):1                          2 bodies    0.05 cm3  x   13.6..  19.9 y   70.9..  78.6 z  77.1.. 81.7
+   VIS Screw M2x8 (shoulder horn centre):1                   1 bodies    0.03 cm3  x   11.6..  20.9 y   62.1..  65.9 z  75.1.. 78.9
+   VIS Screws M2x8 (wrist servo tabs):1                      2 bodies    0.07 cm3  x  -10.9..  -7.1 y  119.3.. 150.8 z  85.3..100.9
+   VIS Screws M2x8 (shoulder servo tabs):1                   2 bodies    0.07 cm3  x   -5.6..   3.7 y   43.7..  75.0 z  75.0.. 78.9
+   VIS Screw M3x8 (idle jaw pivot):1                         1 bodies    0.09 cm3  x    6.2..  11.8 y  140.1.. 146.2 z  80.7.. 91.0
+   VIS Battery cells (blue, from BatteryHolder3S):1          3 bodies   49.60 cm3  x  -28.8..  28.8 y  -50.5..  15.3 z  15.7.. 33.7
+   hid Upper bridge:1                                        1 bodies    3.38 cm3  x  -34.0..  34.0 y  -36.0.. -24.0 z  33.0.. 48.0
+   VIS Battery cradle:1                                      1 bodies   27.42 cm3  x  -29.0..  29.0 y  -63.0..  28.7 z  11.0.. 33.0
+   VIS Caster REF front (PROVISIONAL N20-type, not measured  2 bodies    4.50 cm3  x  -11.0..  11.0 y   65.0..  81.0 z   0.5.. 16.5
+   VIS Caster REF rear (PROVISIONAL N20-type, not measured)  2 bodies    4.50 cm3  x  -11.0..  11.0 y  -90.5.. -74.5 z   0.0.. 16.0
+   VIS Front caster bridge:1                                 1 bodies    7.41 cm3  x  -49.0..  49.0 y   63.0..  83.0 z  14.5.. 21.0
+   VIS Servo bridge:1                                        1 bodies    5.44 cm3  x  -23.5..  23.5 y   40.0..  76.0 z  54.0.. 80.5
+   VIS Shoulder pivot pin 5x10 (REF, ISO 2338 dowel, press   1 bodies    0.20 cm3  x  -28.5.. -18.5 y   61.5..  66.5 z  74.5.. 79.5
+   VIS Ultrasonic housing:1                                  1 bodies    3.68 cm3  x  -29.5..  29.5 y   69.2..  76.5 z  21.5.. 52.0
+   VIS Rear caster saddle:1                                  1 bodies    2.82 cm3  x  -21.5..  21.5 y  -91.5.. -73.5 z  14.5.. 21.0
+tray bodies 1: [('Tray', 80.93, True)]
+--- upright at x 25.5: cols y 20..92 step 1, rows z 92..10 step 2
+z 92 |.........................................................................|
+z 90 |.........................................................................|
+z 88 |.........................................................................|
+z 86 |.........................................................................|
+z 84 |.........................................#######.........................|
+z 82 |......................................#############......................|
+z 80 |.....................................###############.....................|
+z 78 |.....................................#####.....#####.....................|
+z 76 |....................................######.....#####.....................|
+z 74 |...................................#################.....................|
+z 72 |.................................##################......................|
+z 70 |................................##################.......................|
+z 68 |..............................####################.......................|
+z 66 |.............................#####################.......................|
+z 64 |...........................#######################.......................|
+z 62 |..........................####...####...##########.......................|
+z 60 |.........................###########....##########.......................|
+z 58 |.......................###########......##########.......................|
+z 56 |......................####....###.......##########.......................|
+z 54 |....................############........##########.......................|
+z 52 |...................############.........##########.......................|
+z 50 |...................##########...........##########.......................|
+z 48 |...................#########............##########.......................|
+z 46 |...................########.............##########.......................|
+z 44 |...................#########...........##########........................|
+z 42 |...................##############################........................|
+z 40 |...................######..........##############........................|
+z 38 |...................#####.............############........................|
+z 36 |...................#####...........##############........................|
+z 34 |...................#####..........###############........................|
+z 32 |...................#####........#################........................|
+z 30 |...................#####......#######...#########........................|
+z 28 |...................#####.....######.....#########........................|
+z 26 |..................######...#######......#########........................|
+z 24 |..................##############........#########........................|
+z 22 |..................############..........#######..........................|
+z 20 |..................##.#########..........######...........................|
+z 18 |..................##.#######################.............................|
+z 16 |..................##.#####################...............................|
+z 14 |###################...##################.................................|
+z 12 |#########.........................######.................................|
+z 10 |.........................................................................|
+--- upright at x -25.5: cols y 20..92 step 1, rows z 92..10 step 2
+z 92 |.........................................................................|
+z 90 |.........................................................................|
+z 88 |.........................................................................|
+z 86 |.........................................................................|
+z 84 |.........................................#######.........................|
+z 82 |......................................#############......................|
+z 80 |.....................................###############.....................|
+z 78 |.....................................#####.....#####.....................|
+z 76 |....................................######.....#####.....................|
+z 74 |...................................#################.....................|
+z 72 |.................................##################......................|
+z 70 |................................##################.......................|
+z 68 |..............................####################.......................|
+z 66 |.............................#####################.......................|
+z 64 |...........................#######################.......................|
+z 62 |..........................####...####...##########.......................|
+z 60 |.........................###########....##########.......................|
+z 58 |.......................###########......##########.......................|
+z 56 |......................####....###.......##########.......................|
+z 54 |....................############........##########.......................|
+z 52 |...................############.........##########.......................|
+z 50 |..................###########...........##########.......................|
+z 48 |..................##########............##########.......................|
+z 46 |..................#########.............##########.......................|
+z 44 |..................##########...........##########........................|
+z 42 |..................###############################........................|
+z 40 |..................#######..........##############........................|
+z 38 |...................#####.............############........................|
+z 36 |...................#####...........##############........................|
+z 34 |...................#####..........###############........................|
+z 32 |...................#####........#################........................|
+z 30 |...................#####......#######...#########........................|
+z 28 |...................#####.....######.....#########........................|
+z 26 |..................######...#######......#########........................|
+z 24 |..................##############........#########........................|
+z 22 |..................############..........#######..........................|
+z 20 |..................##.#########..........######...........................|
+z 18 |..................##.#######################.............................|
+z 16 |..................##.#####################...............................|
+z 14 |###################...##################.................................|
+z 12 |#########.........................######.................................|
+z 10 |.........................................................................|
+--- shoulder connectivity (min distances, mm):
+   Arm                  <-> Shoulder horn        0.05
+   Arm                  <-> Shoulder pivot pin   0.20
+   Arm                  <-> MG90S:1              0.62
+   Shoulder horn        <-> MG90S:1              0.00
+   Shoulder pivot pin   <-> Tray                 0.00
+   Arm                  <-> Tray                 2.50
+   Servo bridge         <-> Tray                 0.00
+   Servo bridge         <-> MG90S:1              0.08
+   Arm                  <-> Servo bridge         7.09
+   MG90S:2              <-> Arm                  0.00
+   Jaw L                <-> Arm                  0.50
+   Jaw R                <-> Arm                  0.50
+   servo shaft axis (dia,y,z): [(2.07, 64.0, 77.0), (2.52, 64.0, 77.0)]; x -0.0..14.2
+   upright bore at x 25.5, z 77: empty y 61.55..66.45
+   upright bore at x -25.5, z 77: empty y 61.55..66.45
+FAILED:
+Traceback (most recent call last):
+  File "<string>", line 108, in run
+  File "<string>", line 107, in walk2
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b9041698fad88cba44b05d94f431a86999b9c5ba/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 57465, in _get_component
+    return _fusion.Occurrence__get_component(self)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+RuntimeError: 3 : The occurrence's referenced component is unavailable (broken or missing external reference).
+

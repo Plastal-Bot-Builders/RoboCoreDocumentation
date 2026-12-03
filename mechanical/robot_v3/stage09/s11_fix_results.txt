@@ -1,0 +1,55 @@
+placeholders now: ['Body11', 'Body10', 'Body9', 'Body8', 'REF placeholder M2x10 pan head (ho', 'REF placeholder M2x10 pan head (ho', 'REF placeholder M3x8 button head (', 'REF placeholder M3x8 button head (', 'REF placeholder M3x8 button head (', 'REF placeholder M3x8 button head (']
+jaw limits: L 0..+15 (opens +), R -15..0 (opens -)
+joint +0 (design -0): 39 bodies, 17 pairs:
+     Arm/Body1 ~ Screw M3x8 (id/Body1: 3.47
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body1: 2.56
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body2: 2.56
+     Shoulder horn/Body1 ~ axe/Body1: 0.05
+     Screws M2x8 (w/Body1 ~ base001/Body1: 1.84
+     Screws M2x8 (w/Body2 ~ base001/Body1: 3.99
+     axe/Body1 ~ base001/Body1: 94.29
+     axe/Body1 ~ Wrist horn/Body1: 2.83
+     axe/Body1 ~ Screws M2x4 (g/Body2: 0.43
+     Jaw L/Body1 ~ Screws M2x4 (g/Body1: 1.86
+     Jaw L/Body1 ~ Screws M2x4 (g/Body3: 1.86
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body1: 2.56
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body3: 2.56
+     Tray/Tray ~ Shoulder pivot/Dowel pin (r: 3.11
+     Servo bridge/Servo bridge ~ Screws M2x8 (s/Body2: 6.13
+     axe/Body1 ~ base001/Body1: 94.29
+     base001/Body1 ~ Screws M2x8 (s/Body2: 2.19
+joint +45 (design -45): 49 bodies, 17 pairs:
+     Arm/Body1 ~ Screw M3x8 (id/Body1: 3.47
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body1: 2.56
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body2: 2.56
+     Shoulder horn/Body1 ~ axe/Body1: 0.05
+     axe/Body1 ~ base001/Body1: 94.29
+     Jaw L/Body1 ~ Screws M2x4 (g/Body1: 1.86
+     Jaw L/Body1 ~ Screws M2x4 (g/Body3: 1.86
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body1: 2.56
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body3: 2.56
+     Tray/Tray ~ REF fasteners /REF placehol: 0.73
+     Tray/Tray ~ REF fasteners /REF placehol: 0.73
+     Tray/Tray ~ Shoulder pivot/Dowel pin (r: 3.11
+     Servo bridge/Servo bridge ~ REF fasteners /REF placehol: 0.62
+     Servo bridge/Servo bridge ~ Screws M2x8 (s/Body2: 6.13
+     axe/Body1 ~ base001/Body1: 94.29
+     base001/Body1 ~ Screws M2x8 (s/Body2: 2.19
+     Caster REF fro/Block (ref) ~ Caster REF fro/Ball (ref): 560.77
+joint -95 (design +95): 40 bodies, 15 pairs:
+     Arm/Body1 ~ Screw M3x8 (id/Body1: 3.47
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body1: 2.56
+     Shoulder horn/Body1 ~ Screws M2x5 (b/Body2: 2.56
+     Shoulder horn/Body1 ~ axe/Body1: 0.05
+     axe/Body1 ~ base001/Body1: 94.29
+     Jaw L/Body1 ~ Screws M2x4 (g/Body1: 1.86
+     Jaw L/Body1 ~ Screws M2x4 (g/Body3: 1.86
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body1: 2.56
+     Wrist horn/Body1 ~ Screws M2x4 (g/Body3: 2.56
+     Tray/Tray ~ Shoulder pivot/Dowel pin (r: 3.11
+     Servo bridge/Servo bridge ~ Screws M2x8 (s/Body1: 5.33
+     Servo bridge/Servo bridge ~ Screws M2x8 (s/Body2: 6.13
+     axe/Body1 ~ base001/Body1: 94.29
+     base001/Body1 ~ Screws M2x8 (s/Body1: 6.35
+     base001/Body1 ~ Screws M2x8 (s/Body2: 2.19
+saved; timeline 1780

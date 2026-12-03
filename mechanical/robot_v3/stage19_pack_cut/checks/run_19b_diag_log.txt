@@ -1,0 +1,71 @@
+lift instances: [('Stage 10 Lift + gripper (tray copy):1', [9.0, 0.0, -0.0]), ('RoboCore V3 lift robot - V-wheel version (Stage 15):1+Stage 10 Lift + ', [-216.6, 0.0, -0.0]), ('RoboCore V3 – Stage 18 iteration (V-wheel version):1+Stage 10 Lift + g', [-442.2, 0.0, -4.5])]
+brg      transform2 (-29.0, 64.0, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -263.60 64.90 59.00
+         bc   transform2 (-29.0, 64.0, 77.0) body centre (-30.5, 64.0, 77.0)
+         s17  transform2 (189.94, -80.97, 30.93) body centre (188.44, -80.97, 30.93)
+         s18  transform2 (189.94, -84.76, -35.64) body centre (188.44, -84.76, -35.64)
+m314     transform2 (-32.0, 64.0, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -266.60 64.90 59.00
+         bc   transform2 (-32.0, 64.0, 77.0) body centre (-25.76, 64.0, 77.0)
+         s17  transform2 (-32.0, 64.9, 59.0) body centre (-25.76, 64.9, 59.0)
+         s18  transform2 (-32.0, 64.9, 59.0) body centre (-25.76, 64.9, 59.0)
+nyl      transform2 (-23.5, 64.0, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -258.10 64.90 59.00
+         bc   transform2 (-23.5, 64.0, 77.0) body centre (-21.5, 64.0, 77.0)
+         s17  transform2 (-23.5, 64.9, 59.0) body centre (-21.5, 64.9, 59.0)
+         s18  transform2 (-23.5, 64.9, 59.0) body centre (-21.5, 64.9, 59.0)
+stubLlo  transform2 (-10.0, 141.77, 84.84) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -272.40 -33.00 44.50
+         bc   transform2 (-10.0, 141.77, 84.84) body centre (-10.0, 141.77, 89.09)
+         s17  transform2 (208.94, -6.99, -27.8) body centre (208.94, -6.99, -23.55)
+         s18  transform2 (208.94, -6.99, -27.8) body centre (208.94, -6.99, -23.55)
+stubR    transform2 (10.0, 141.77, 84.84) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -272.40 -33.00 44.50
+         bc   transform2 (10.0, 141.77, 84.84) body centre (10.0, 141.77, 89.09)
+         s17  transform2 (228.94, -6.99, -27.8) body centre (228.94, -6.99, -23.55)
+         s18  transform2 (228.94, -6.99, -27.8) body centre (228.94, -6.99, -23.55)
+stubLup  transform2 (-10.0, 141.8, 117.5) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation -272.40 -33.00 44.50
+         bc   transform2 (-10.0, 141.8, 117.5) body centre (-10.0, 141.8, 113.26)
+         s17  transform2 (208.94, -6.96, 4.86) body centre (208.94, -6.96, 0.62)
+         s18  transform2 (208.94, -6.96, 4.86) body centre (208.94, -6.96, 0.62)
+horn     transform2 (27.4, 64.0, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (27.4, 64.0, 77.0) body centre (26.3, 64.0, 77.0)
+         s17  transform2 (246.34, -80.97, 30.93) body centre (245.24, -80.97, 30.93)
+         s18  transform2 (246.34, -84.76, -35.64) body centre (245.24, -84.76, -35.64)
+tabLf    transform2 (12.0, 44.7, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (12.0, 44.7, 77.0) body centre (15.3, 44.7, 77.0)
+         s17  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -3.3)
+         s18  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -3.3)
+tabLr    transform2 (12.0, 72.5, 77.0) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (12.0, 72.5, 77.0) body centre (15.3, 72.5, 77.0)
+         s17  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -3.3)
+         s18  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -3.3)
+tabGf    transform2 (10.0, 133.3, 126.7) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (10.0, 133.3, 126.7) body centre (10.0, 133.3, 123.4)
+         s17  transform2 (228.94, -15.46, 14.06) body centre (228.94, -15.46, 10.76)
+         s18  transform2 (228.94, -15.46, 14.06) body centre (228.94, -15.46, 10.76)
+tabGr    transform2 (10.0, 161.1, 126.7) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (10.0, 161.1, 126.7) body centre (10.0, 161.1, 123.4)
+         s17  transform2 (228.94, 12.34, 14.06) body centre (228.94, 12.34, 10.76)
+         s18  transform2 (228.94, 12.34, 14.06) body centre (228.94, 12.34, 10.76)
+hs1      transform2 (15.66, 148.76, 112.64) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (15.66, 148.76, 112.64) body centre (15.66, 148.76, 110.44)
+         s17  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -2.2)
+         s18  transform2 (234.6, 0.0, -0.0) body centre (234.6, 0.0, -2.2)
+hs2      transform2 (18.18, 151.87, 112.64) | body centre vs transform2-predicted: 0.000 mm
+         native (component) translation 0.00 0.00 0.00
+         bc   transform2 (18.18, 151.87, 112.64) body centre (18.18, 151.87, 110.44)
+         s17  transform2 (237.12, 3.11, -0.0) body centre (237.12, 3.11, -2.2)
+         s18  transform2 (237.12, 3.11, -0.0) body centre (237.12, 3.11, -2.2)
+pcb1     transform2 (30.85, -26.95, 53.5) | body centre vs transform2-predicted: 0.000 mm
+pcb2     transform2 (-30.95, -26.8, 53.5) | body centre vs transform2-predicted: 0.000 mm
+ls1      transform2 (25.8, 40.1, 10.5) | body centre vs transform2-predicted: 0.000 mm
+cb1      transform2 (44.0, 67.0, 10.5) | body centre vs transform2-predicted: 0.000 mm
+DONE

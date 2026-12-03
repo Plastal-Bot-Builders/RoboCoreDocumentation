@@ -1,0 +1,58 @@
+timeline 3519
+  167 Snap slot (8) state 1 | No target body!Compute FailedSnap slot (8)
+  170 Snap slot (9) state 1 | No target body!Compute FailedSnap slot (9)
+  173 Snap slot (10) state 1 | No target body!Compute FailedSnap slot (10)
+  176 Snap slot (11) state 1 | No target body!Compute FailedSnap slot (11)
+  2078 Extrude27 state 1 | Cannot extend extrusion to object. The extrusion profile falls outside the boundary of the selected body. Sele
+  2331 Stage 10 jaw gears 1:1 (m1.25 z16 pair) state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2505 Position21 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2619 Position22 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2620 Position23 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2798 Position29 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2799 Position30 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2829 Position31 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2926 Position32 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2927 Position33 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2928 Position34 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2938 Position35 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2968 Position36 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2982 Position37 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  2985 Position38 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3006 Position39 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3034 Position40 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3082 Position41 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3087 Position42 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3262 Position43 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3264 Position44 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3332 Position46 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3354 Position47 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3514 Position48 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3515 Position49 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+  3518 Position52 state 1 | Can’t resolve some component positions because there are conflicts with assembly relationships in the design.
+
+healthy Position items: 18
+DONE

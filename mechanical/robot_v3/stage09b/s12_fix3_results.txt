@@ -1,0 +1,5 @@
+cradle before 26.490
+cradle after 26.490 (Fred 27.422 minus the two plug zones)
+side rail check (world): (28.5,-46,19) False (28.5,-30,15) True; plug zone (27.5,-57,25) False
+cradle feature names at the end: ['Stage 09b cut: right motor encoder JST p', 'Plane63', 'Stage 09b cut: left motor encoder JST pl', 'Stage 09b cut: left motor encoder JST pl']
+saved; timeline 1992; modified False

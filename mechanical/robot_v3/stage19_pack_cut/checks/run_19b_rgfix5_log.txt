@@ -1,0 +1,18 @@
+last item 3523 RG Stage 19 chassis hardware (P1 left M3x14 + nyloc, lift servo kit tab screws)
+delete: True
+item 3514 Position48
+moved to end: marker 3523 count 3523
+  3512 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, health 0 
+  3513 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, health 0 
+  3514 Position48 health 1 Can’t resolve some component positions because there are conflicts wit
+  3515 Position49 health 1 Can’t resolve some component positions because there are conflicts wit
+  3516 RG Stage 19 head hardware (3 x M3x10 jaw stubs, gripper serv health 0 
+  3517 RG Stage 19 P1 left 683ZZ (arm L) health 0 
+  3518 RG Stage 19 arm R kit horn screw health 0 
+  3519 Group53 health 5 
+  3520 CopyPaste Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pa health 0 
+  3521 Position51 health 1 Can’t resolve some component positions because there are conflicts wit
+  3522 RG Stage 19 jaw R horn screws (salvaged 2 mm self-tappers) health 0 
+joints 15, unhealthy []
+pending False; modified True
+DONE

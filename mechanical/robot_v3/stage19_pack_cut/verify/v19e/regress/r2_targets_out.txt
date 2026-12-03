@@ -1,0 +1,10 @@
+bc   tray          19d  vol 105689.2880 mm3  area 69049.5629 mm2  solids 1 shells 3 faces 5838 edges 34130 vertices 68260  bbox x -72.472..72.472 y -84.000..86.000 z 10.500..85.500  (load 3.3s, props 0.7s)
+bc   tray          19e  vol 105663.4319 mm3  area 69032.1792 mm2  solids 1 shells 3 faces 5839 edges 34134 vertices 68268  bbox x -72.472..72.472 y -84.000..86.000 z 10.500..85.500  (load 3.2s, props 0.7s)
+     tray          19e-19d: vol -25.8561 mm3, area -17.3837 mm2, faces +1, bbox change [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+s18  frame18       19d  vol 128719.6327 mm3  area 86006.9496 mm2  solids 1 shells 5 faces 7776 edges 45624 vertices 91248  bbox x -72.472..72.472 y -90.800..86.000 z 10.500..85.500  (load 4.1s, props 0.8s)
+s18  frame18       19e  vol 128693.7765 mm3  area 85989.5659 mm2  solids 1 shells 5 faces 7777 edges 45628 vertices 91256  bbox x -72.472..72.472 y -90.800..86.000 z 10.500..85.500  (load 4.2s, props 0.9s)
+     frame18       19e-19d: vol -25.8562 mm3, area -17.3837 mm2, faces +1, bbox change [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+bc   upper_bridge  19d  vol 12013.7813 mm3  area 7610.2338 mm2  solids 1 shells 1 faces 1356 edges 7926 vertices 15852  bbox x -34.000..34.000 y -39.000..-24.000 z 33.000..82.000  (load 0.6s, props 0.1s)
+bc   upper_bridge  19e  vol 12006.2435 mm3  area 7598.7097 mm2  solids 1 shells 1 faces 1364 edges 7974 vertices 15948  bbox x -34.000..34.000 y -39.000..-24.000 z 33.000..82.000  (load 0.6s, props 0.1s)
+     upper_bridge  19e-19d: vol -7.5378 mm3, area -11.5242 mm2, faces +8, bbox change [0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+done 19.1s

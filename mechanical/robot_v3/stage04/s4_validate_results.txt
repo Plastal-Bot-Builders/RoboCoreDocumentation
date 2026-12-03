@@ -1,0 +1,54 @@
+timeline 1405, tray 81.337 cm3 (1 bodies), bridge 5.490 cm3
+servo MG90S:1 transform unchanged: True
+   x  25.5 pivot     (64.0,77.0) d4.9: hole empty, rim solid
+   x  25.5 rail M3 hole (new) (47.5,56.0) d3.4: hole empty, rim solid
+   x  25.5 rail M3 hole (new) (51.0,62.0) d3.4: hole empty, rim solid
+   x -25.5 pivot     (64.0,77.0) d4.9: hole empty, rim solid
+   x -25.5 rail M3 hole (new) (47.5,56.0) d3.4: hole empty, rim solid
+   x -25.5 rail M3 hole (new) (51.0,62.0) d3.4: hole empty, rim solid
+   bottom chord (25.5,50,17)                            solid
+   rear post low (25.5,40,24)                           solid
+   rear post closed (25.5,40.5,33)                      solid
+   tie block (31,40,24)                                 solid
+   lower diagonal mid (25.5,52,28)                      solid
+   front column (25.5,63.5,30)                          solid
+   front column (25.5,63.5,55)                          solid
+   mid tie (25.5,52,42)                                 solid
+   rail (25.5,46,51)                                    solid
+   rail between the new holes (25.5,49.2,59)            solid
+   pivot island (25.5,64,71)                            solid
+   cap (25.5,64,82)                                     solid
+   opening A1 (25.5,47,36)                              empty
+   opening A2 (25.5,56,23)                              empty
+   opening B (25.5,55,50)                               empty
+   old window still open (25.5,45,30)                   empty
+   L front column (-25.5,63.5,30)                       solid
+   L opening B (-25.5,55,50)                            empty
+   L diagonal (-25.5,52,28)                             solid
+   bridge plate (4.8,42,60)                             solid
+   bridge slot empty (4.8,57.8,77)                      empty
+   bridge tab hole empty (4.8,43.8,77)                  empty
+   bridge post beside tab (4.8,42.5,79.5)               solid
+   bridge bar (0,50,58)                                 solid
+   bridge pad R (22,50,58)                              solid
+   bridge pad R thick (18,50,58)                        solid
+   bridge insert hole R empty (21,51,62)                empty
+   bridge insert hole L empty (-21,47.5,56)             empty
+   bridge nothing in the upright plane (25.5,51,62)     empty
+   bridge post top at 80.5: (4.5,42.5,81) empty         empty
+   bridge flat bottom: nothing below z 54 (0,52,53.5)   empty
+upright L/R symmetry on a 1 mm grid: True
+clearances: bridge-tray 0.00 (pads on the uprights), bridge-servo body 0.08 (flange on the plate), bridge-cradle 30.27, bridge-upper bridge 66.94
+arm sweep: 14 hidden bodies copied
+    -35.7 deg: to bridge  1.01 (Arm:1), to tray  2.50
+    -28.0 deg: to bridge  1.93 (Arm:1), to tray  2.50
+    -20.0 deg: to bridge  3.47 (Arm:1), to tray  2.50
+    -10.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+      0.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+     20.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+     45.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+     65.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+     85.0 deg: to bridge  5.24 (Shoulder horn:1), to tray  2.50
+interference (1 pairs): DG01D-E motor with encoder:1/Body2  X  Wheel (3):1/Body1  2.27 mm3 at (67.9,-2.7,26.1)-(68.1,2.7,29.8)
+timeline 1405, non-healthy 7 (baseline 7)
+STAGE 04 PASS

@@ -1,0 +1,57 @@
+grounded tray True; rigid groups 6; as-built joints 5
+   RG: RG wheel left (2)
+   RG: RG wheel right (2)
+   RG: RG archive (obsolete or empty components, hidden, grounded, not in the (15)
+   RG: RG gripper driven (jaw L + wrist horn + its screws) (3)
+   RG: RG arm (boom, horn, sleeve, screw placeholder, wrist servo; rotates ab (8)
+   RG: RG chassis (grounded: tray, bridges, housing, sensors, cradle, motors, (19)
+   joint: Shoulder revolute (arm about the pivot a | Tray:1 -> Arm:1 | limits -95.0..50.0 deg | axis (1.0, 0.0, 0.0) at (-20.0, 64.0, 77.0)
+   joint: Wheel revolute left (about the motor sha | DG01D-E motor  -> Wheel (3):1 | limits -..- deg | axis (0.0, 0.0, 1.0) at (-65.3, -0.0, 28.0)
+   joint: Wheel revolute right (about the motor sh | DG01D-E motor  -> Wheel (3):2 | limits -..- deg | axis (0.0, 0.0, 1.0) at (65.3, -0.0, 28.0)
+   joint: Wrist revolute (jaw L + wrist horn about | Arm:1 -> Jaw L:1 | limits -15.0..15.0 deg | axis (0.0, 0.22, -0.98) at (-9.0, 142.8, 84.6)
+   joint: Idle jaw revolute (jaw R about the M3 id | Arm:1 -> Jaw R:1 | limits -15.0..15.0 deg | axis (-0.0, 0.22, -0.98) at (9.0, 142.8, 85.0)
+root occurrences neither grouped, jointed nor grounded: ['BatteryHolder3S (broken reference, cannot be grouped)']
+wheel joint check: bbox at 0 (-76.8, -62.4, -25.0, 25.0, 3.0, 53.0), at 90 deg (-76.8, -62.4, -25.0, 25.0, 3.0, 53.0) (equal => rotation about the x shaft axis)
+--- shoulder axis (r, y, z, x0, x1):
+   tray bores         [(2.45, 64.0, 77.0, -27.5, -23.5), (2.65, 64.0, 77.0, 23.5, 27.5)]
+   arm                [(1.2, 64.0, 77.0, 15.6, 19.6), (2.1, 64.0, 77.0, 19.6, 21.0), (2.7, 64.0, 77.0, -21.0, -18.95)]
+   horn               [(0.6, 72.785, 78.956, 14.05, 15.55), (0.6, 76.689, 79.826, 14.05, 15.55), (1.1, 64.0, 77.0, 14.55, 15.55), (2.45, 64.0, 77.0, 11.55, 14.55), (3.5, 64.0, 77.0, 11.55, 15.55)]
+   servo shaft        [(2.1, 64.004, 76.996, 10.16, 11.16), (2.45, 64.004, 76.996, -0.03, 10.16), (2.45, 64.004, 76.996, 11.16, 14.17)]
+   sleeve             [(1.2, 64.0, 77.0, 19.8, 28.75), (2.0, 64.0, 77.0, 19.8, 21.0), (2.45, 64.0, 77.0, 22.5, 27.75), (3.5, 64.0, 77.0, 21.0, 22.5), (4.0, 64.0, 77.0, 27.75, 28.75)]
+   dowel              [(2.5, 64.0, 77.0, -28.5, -18.5)]
+   M2x20 placeholder  [(1.0, 64.0, 77.0, 8.75, 28.75), (1.9, 64.0, 77.0, 28.75, 30.15)]
+--- right bearing at 0 deg: sleeve-tray 0.200, sleeve-arm 0.000, sleeve-horn 4.250, screw-sleeve 0.000, screw-arm 0.200, screw-horn 0.100, screw-tray 1.458, screw-shaft 0.029; left: dowel-arm 0.200, dowel-tray 0.000 (press fit), dowel-shaft 18.469
+   flange inner face at x 27.76 (upright outer face 27.45 -> axial gap 0.31); upright wall around the 5.3 bore: r 2.65..7.9 = 5.25 mm
+--- joint-driven sweep (joint angle = -design angle; min distances mm, None = > 6 mm):
+   joint | design | zmin | Tray | Servo brid | Ultrasonic | HCSR04 | Front cast | Rear caste | Battery cr | Battery ce | MG90S | Upper brid | REF fasten | Shoulder p | RoboCore_L | RoboCore_V | Caster REF
+   -95 | 95 | 67.8 | 0.2 | 3.14 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -90 | 90 | 70.0 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -85 | 85 | 69.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -80 | 80 | 68.9 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -75 | 75 | 68.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -70 | 70 | 68.0 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -65 | 65 | 67.7 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -60 | 60 | 67.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -55 | 55 | 67.3 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -50 | 50 | 67.1 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -45 | 45 | 67.1 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -40 | 40 | 67.1 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -35 | 35 | 67.3 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -30 | 30 | 67.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -25 | 25 | 67.7 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -20 | 20 | 68.0 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -15 | 15 | 68.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -10 | 10 | 68.9 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   -5 | 5 | 69.4 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   0 | 0 | 70.0 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | None | 0.2 | None | None | None
+   5 | -5 | 62.2 | 0.2 | 3.41 | None | None | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   10 | -10 | 54.6 | 0.2 | 3.41 | 18.21 | 23.4 | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   15 | -15 | 47.1 | 0.2 | 3.41 | 17.44 | 23.08 | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   20 | -20 | 39.9 | 0.2 | 3.41 | 16.17 | 22.56 | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   25 | -25 | 32.9 | 0.2 | 3.41 | 14.72 | 21.89 | None | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   30 | -30 | 24.5 | 0.2 | 3.41 | 13.1 | 20.49 | 41.03 | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | None
+   35 | -35 | 16.1 | 0.2 | 3.41 | 11.33 | 17.63 | 37.89 | None | None | None | 0.0 | None | 11.35 | 0.2 | None | None | 42.43
+   40 | -40 | 8.1 | 0.2 | 3.22 | 9.43 | 14.45 | 34.4 | None | None | None | 0.0 | None | 11.35 | 0.2 | 55.41 | None | 38.88
+   45 | -45 | 0.6 | 0.2 | 2.97 | 7.39 | 11.25 | 30.6 | None | None | None | 0.0 | None | 9.94 | 0.2 | 53.69 | None | 35.29
+   50 | -50 | -6.3 | 0.2 | 2.79 | 5.25 | 7.91 | 26.52 | None | None | None | 0.0 | None | 8.03 | 0.2 | 51.23 | None | 31.1
+sweep time 28 s

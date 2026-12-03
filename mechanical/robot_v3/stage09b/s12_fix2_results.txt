@@ -1,0 +1,14 @@
+cradle occurrence translation (0.00, 10.00, 0.00); rotation row0 (1.00, 0.00, -0.00)
+   Tray translation (0.00, 0.00, 0.00)
+   Arm translation (0.00, 0.00, 0.00)
+   Servo bridge translation (0.00, 0.00, 0.00)
+   Ultrasonic housing translation (0.00, 0.00, 0.00)
+   Battery cells translation (0.00, 10.00, 0.00)
+   my feature 1989 Stage 09b cut: left motor encoder JST plug + wire : world faces bbox (-26.0, -24.0, -51.0, -50.5, 19.5, 33.0)
+   my feature 1986 Stage 09b cut: right motor encoder JST plug + wire: world faces bbox (24.0, 26.0, -51.0, -50.5, 19.5, 33.0)
+my 2 cradle cuts removed; cradle volume 27.300 (Fred: 27.422)
+cradle 27.300 -> 26.490 cm3 (plug zones)
+world probe after the cut: (27.5,-57,25) False, (25,-57,30) False, (28,-57,21) False, (26,-62,25) True (should stay solid), (26,-52,25) True
+motor plug (right): housing -> cradle 0.93 at (27.5, -61.0, 20.7), cells 4.07; wire zone -> cradle 0.50, cells 4.07
+motor plug (left): housing -> cradle 0.93 at (-27.5, -61.0, 20.7), cells 4.07; wire zone -> cradle 0.50, cells 4.07
+cradle STL re-exported; timeline 1992; modified False

@@ -1,0 +1,31 @@
+--- ground contact (joint +a = design -a): lowest arm-group point
+   joint 40.0 (design -40.0): zmin 8.07 (Jaw R/Body1)
+   joint 42.0 (design -42.0): zmin 5.01 (Jaw R/Body1)
+   joint 44.0 (design -44.0): zmin 2.04 (Jaw R/Body1)
+   joint 45.5 (design -45.5): zmin -0.12 (Jaw R/Body1)
+   joint 46.0 (design -46.0): zmin -0.83 (Jaw R/Body1)
+   joint 48.0 (design -48.0): zmin -3.62 (Jaw R/Body1)
+   joint 50.0 (design -50.0): zmin -6.30 (Jaw R/Body1)
+ground contact at design -45.5 deg -> shoulder limit set to design -45.0 (joint +45.0)
+--- interference at poses (mm3; pairs):
+   joint -95.0 (design +95.0): 40 bodies checked, 15 interferences: root/Body1~root/Body1 3.47; root/Body1~root/Body1 2.56; root/Body1~root/Body2 2.56; root/Body1~root/Body1 0.05; root/Body1~root/Body1 94.29; root/Body1~root/Body1 1.86; root/Body1~root/Body3 1.86; root/Body1~root/Body1 2.56; root/Body1~root/Body3 2.56; root/Tray~root/Dowel pin (ref 3.11; root/Servo bridge~root/Body1 5.33; root/Servo bridge~root/Body2 6.13; root/Body1~root/Body1 94.29; root/Body1~root/Body1 6.35; root/Body1~root/Body2 2.19
+   joint -45.0 (design +45.0): 40 bodies checked, 15 interferences: root/Body1~root/Body1 3.47; root/Body1~root/Body1 2.56; root/Body1~root/Body2 2.56; root/Body1~root/Body1 0.05; root/Body1~root/Body1 94.29; root/Body1~root/Body1 1.86; root/Body1~root/Body3 1.86; root/Body1~root/Body1 2.56; root/Body1~root/Body3 2.56; root/Tray~root/Dowel pin (ref 3.11; root/Servo bridge~root/Body1 5.33; root/Servo bridge~root/Body2 6.13; root/Body1~root/Body1 94.29; root/Body1~root/Body1 6.35; root/Body1~root/Body2 2.19
+   joint +0.0 (design +0.0): 39 bodies checked, 17 interferences: root/Body1~root/Body1 3.47; root/Body1~root/Body1 2.56; root/Body1~root/Body2 2.56; root/Body1~root/Body1 0.05; root/Body1~root/Body1 1.84; root/Body2~root/Body1 3.99; root/Body1~root/Body1 94.29; root/Body1~root/Body1 2.83; root/Body1~root/Body2 0.43; root/Body1~root/Body1 1.86; root/Body1~root/Body3 1.86; root/Body1~root/Body1 2.56; root/Body1~root/Body3 2.56; root/Tray~root/Dowel pin (ref 3.11; root/Servo bridge~root/Body2 6.13; root/Body1~root/Body1 94.29; root/Body1~root/Body2 2.19
+   joint +30.0 (design -30.0): 44 bodies checked, 13 interferences: root/Body1~root/Body1 3.47; root/Body1~root/Body1 2.56; root/Body1~root/Body2 2.56; root/Body1~root/Body1 0.05; root/Body1~root/Body1 94.29; root/Body1~root/Body1 1.86; root/Body1~root/Body3 1.86; root/Body1~root/Body1 2.56; root/Body1~root/Body3 2.56; root/Tray~root/Dowel pin (ref 3.11; root/Servo bridge~root/Body2 6.13; root/Body1~root/Body1 94.29; root/Body1~root/Body2 2.19
+   joint +45.0 (design -45.0): 49 bodies checked, 18 interferences: root/Body1~root/Body1 3.47; root/Body1~root/Body1 2.56; root/Body1~root/Body2 2.56; root/Body1~root/Body1 0.05; root/Body1~root/Body1 94.29; root/Body1~root/Body1 1.86; root/Body1~root/Body3 1.86; root/Body1~root/Body1 2.56; root/Body1~root/Body3 2.56; root/Tray~root/REF placeholde 0.73; root/Tray~root/REF placeholde 0.73; root/Tray~root/Dowel pin (ref 3.11; root/Servo bridge~root/REF placeholde 7.42; root/Servo bridge~root/REF placeholde 9.11; root/Servo bridge~root/Body2 6.13; root/Body1~root/Body1 94.29; root/Body1~root/Body2 2.19; root/Block (ref)~root/Ball (ref) 560.77
+--- gripper (jaw angles deg; min distances mm):
+   shoulder -0.0 jawL +0 jawR +0: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 0.95, R-wrist servo 2.45, tips y 176.3/176.3, outer spread x -15.5..15.5, zmin 81.3
+   shoulder -0.0 jawL +15 jawR -15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 0.95, R-wrist servo 2.10, tips y 177.8/177.8, outer spread x -24.3..24.3, zmin 80.7
+   shoulder -0.0 jawL -15 jawR +15: L-R 0.00, L-arm 0.50, R-arm 0.50, L-wrist servo 0.95, R-wrist servo 2.10, tips y 176.9/176.9, outer spread x -17.2..17.5, zmin 80.5
+   shoulder -0.0 jawL +15 jawR +15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 0.95, R-wrist servo 2.10, tips y 177.8/176.9, outer spread x -24.3..17.5, zmin 80.5
+   shoulder -0.0 jawL -15 jawR -15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 0.95, R-wrist servo 2.10, tips y 176.9/177.8, outer spread x -17.2..24.3, zmin 80.7
+   shoulder -45.0 jawL +0 jawR +0: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 55.22, R-wrist servo 56.06, tips y 155.6/155.6, outer spread x -15.5..15.5, zmin 0.6
+   shoulder -45.0 jawL +15 jawR -15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 55.22, R-wrist servo 56.14, tips y 156.8/156.7, outer spread x -24.3..24.3, zmin -0.2
+   shoulder -45.0 jawL -15 jawR +15: L-R 0.00, L-arm 0.50, R-arm 0.50, L-wrist servo 55.22, R-wrist servo 56.14, tips y 156.0/156.0, outer spread x -17.2..17.5, zmin 0.3
+   shoulder -45.0 jawL +15 jawR +15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 55.22, R-wrist servo 56.14, tips y 156.8/156.0, outer spread x -24.3..17.5, zmin -0.1
+   shoulder -45.0 jawL -15 jawR -15: L-R 0.35, L-arm 0.50, R-arm 0.50, L-wrist servo 55.22, R-wrist servo 56.14, tips y 156.0/156.7, outer spread x -17.2..24.3, zmin -0.2
+   driver path (O4, x -6..-40) at (45.6, 77.0): tray 6.82, bridge 0.85
+   driver path (O4, x -6..-40) at (73.1, 77.0): tray 0.00, bridge 8.75
+   continuity probes (right upright post/rail/front post/ties/side chord): [((25.5, 41, 15), True), ((25.5, 41, 25), True), ((25.5, 41, 35), True), ((25.5, 41, 43), True), ((25.5, 48, 50), True), ((25.5, 54, 60), True), ((25.5, 58, 68), True), ((25.5, 62, 74), True), ((25.5, 66, 84), True), ((25.5, 64.5, 30), True), ((25.5, 64.5, 50), True), ((25.5, 66, 68), True), ((30.5, 41, 24), True), ((30.5, 41, 42), True), ((36.2, 25, 48), True)]
+   mirror (left): [((-25.5, 41, 15), True), ((-25.5, 41, 25), True), ((-25.5, 41, 35), True), ((-25.5, 41, 43), True), ((-25.5, 48, 50), True), ((-25.5, 54, 60), True), ((-25.5, 58, 68), True), ((-25.5, 62, 74), True), ((-25.5, 66, 84), True), ((-25.5, 64.5, 30), True), ((-25.5, 64.5, 50), True), ((-25.5, 66, 68), True), ((-30.5, 41, 24), True), ((-30.5, 41, 42), True), ((-36.2, 25, 48), True)]
+saved; timeline 1760; time 52 s

@@ -1,0 +1,32 @@
+=== head_after (head_native.step)
+  -- front tab spot (screw axis at y 133.30)
+     cyl d 1.7000 centre x 10.0000 y 133.3000  z 117.900..124.044   vs screw axis dy +0.0000 | vs servo hole dx -0.0041 dy +0.0889
+     cyl d 1.7000 centre x 10.0000 y 133.2653  z 121.200..124.044   vs screw axis dy -0.0347 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+  -- rear tab spot (screw axis at y 161.10)
+     cyl d 1.7000 centre x 10.0000 y 161.1000  z 117.900..124.044   vs screw axis dy +0.0000 | vs servo hole dx -0.0041 dy -0.1111
+     cyl d 1.7000 centre x 10.0000 y 161.2653  z 121.200..124.044   vs screw axis dy +0.1653 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+=== head_after_s18 (head_native.step)
+  -- front tab spot (screw axis at y 133.30)
+     cyl d 1.7000 centre x 10.0000 y 133.3000  z 117.900..124.044   vs screw axis dy +0.0000 | vs servo hole dx -0.0041 dy +0.0889
+     cyl d 1.7000 centre x 10.0000 y 133.2653  z 121.200..124.044   vs screw axis dy -0.0347 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+  -- rear tab spot (screw axis at y 161.10)
+     cyl d 1.7000 centre x 10.0000 y 161.1000  z 117.900..124.044   vs screw axis dy +0.0000 | vs servo hole dx -0.0041 dy -0.1111
+     cyl d 1.7000 centre x 10.0000 y 161.2653  z 121.200..124.044   vs screw axis dy +0.1653 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+=== head_before (head_native.step)
+  -- front tab spot (screw axis at y 133.30)
+     cyl d 1.7000 centre x 10.0000 y 133.2653  z 121.044..124.044   vs screw axis dy -0.0347 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+  -- rear tab spot (screw axis at y 161.10)
+     cyl d 1.7000 centre x 10.0000 y 161.2653  z 121.044..124.044   vs screw axis dy +0.1653 | vs servo hole dx -0.0041 dy +0.0542
+     material on the screw axis: none
+     material on the servo hole axis: none
+done

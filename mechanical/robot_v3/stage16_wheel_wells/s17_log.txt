@@ -1,0 +1,9 @@
+--- s17 step_import
+deleted RG Stage 16 V-wheel version
+imported Stage 17 Frame skeleton with open wheel wells (V-wheel version, PETG):1; timeline 3013
+--- s17 step_swap
+snapshot: 3 : Has no pending snapshot
+deleted the Stage 16 frame
+frame at xr 451.20..451.20 y 0.00..0.00 z 0.00..0.00
+--- step_rigid
+grounded frame; rigid group of 32 occurrences

@@ -1,0 +1,15 @@
+=== s18_after
+  frame18[front]         vol    43833.8  x -40.00..40.00 y 36.00..86.00 z 10.50..85.50
+  servo_lift             vol     7435.2  x -6.33..26.17 y 42.40..74.70 z 70.80..83.20
+  arm_L                  vol     1692.2  x -32.00..-28.00 y 58.50..128.27 z 71.50..112.54
+  arm_R                  vol     2016.8  x 22.50..32.00 y 58.50..128.27 z 71.50..112.54
+  link_L                 vol     1692.2  x -32.00..-28.00 y 59.40..129.17 z 53.50..94.54
+  link_R                 vol     1692.2  x 28.00..32.00 y 59.40..129.17 z 53.50..94.54
+  frame18[front]         x servo_lift             overlap     2.936 mm3 at x 18.70..21.20 y 69.60..70.00 z 74.83..79.16 | min dist 0.000
+  frame18[front]         x arm_L                  overlap     0.000 mm3  | min dist 0.300
+  frame18[front]         x arm_R                  overlap     0.000 mm3  | min dist 0.200
+  frame18[front]         x link_L                 overlap     0.000 mm3  | min dist 0.300
+  frame18[front]         x link_R                 overlap     0.000 mm3  | min dist 0.300
+  servo_lift             x arm_R                  overlap     5.132 mm3 at x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | min dist 0.000
+  (17 s)
+done 17 s

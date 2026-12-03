@@ -1,0 +1,43 @@
+timeline 1515
+checkpoint saved
+--- printed parts (volume cm3, box mm, faces; overhang = downward-facing area beyond 45 deg in the print orientation, bridges = near-horizontal downward area, excluding the bed face)
+   Tray                   82.69 cm3 (105.0 g solid) box 144.9 x 170.0 x  74.5  faces  531 | bed face  10236 mm2, bridging   1457 mm2, overhang>45    810 mm2 | floor down
+   Battery cradle         15.63 cm3 ( 19.9 g solid) box  58.0 x  91.7 x  22.0  faces  231 | bed face   2089 mm2, bridging   1119 mm2, overhang>45      0 mm2 | base plate down
+   Upper bridge            3.38 cm3 (  4.3 g solid) box  68.0 x  12.0 x  15.0  faces   32 | bed face    267 mm2, bridging    264 mm2, overhang>45      0 mm2 | bar bottom down
+   Front caster bridge     7.13 cm3 (  9.1 g solid) box  98.0 x  20.0 x   6.5  faces   52 | bed face   1394 mm2, bridging     38 mm2, overhang>45      0 mm2 | flat top down
+   Rear caster saddle      2.64 cm3 (  3.3 g solid) box  43.0 x  18.0 x   6.5  faces   38 | bed face    502 mm2, bridging     38 mm2, overhang>45      0 mm2 | flat top down
+   Servo bridge            5.49 cm3 (  7.0 g solid) box  47.0 x  36.0 x  26.5  faces   48 | bed face    471 mm2, bridging     68 mm2, overhang>45     55 mm2 | flat bottom down
+   Ultrasonic housing      3.49 cm3 (  4.4 g solid) box  55.0 x   7.3 x  30.5  faces   71 | bed face    580 mm2, bridging    189 mm2, overhang>45     98 mm2 | front face down
+   Arm                    10.79 cm3 ( 13.7 g solid) box  44.0 x  96.3 x  32.5  faces  237 | bed face     18 mm2, bridging   1962 mm2, overhang>45    168 mm2 | on its side (V2 orientation to confirm)
+   Jaw L                   1.06 cm3 (  1.3 g solid) box  16.7 x  40.3 x  12.6  faces  111 | bed face      0 mm2, bridging    250 mm2, overhang>45     26 mm2 | flat
+   Jaw R                   1.37 cm3 (  1.7 g solid) box  16.5 x  41.4 x  12.9  faces  105 | bed face      0 mm2, bridging    303 mm2, overhang>45     26 mm2 | flat
+--- edge distances at screwed joints (mm)
+   upright rail M3 hole at (47.5,56.0): rail y 41.1..52.6 -> walls 4.7 rear / 3.4 front (hole d3.4)
+   upright rail M3 hole at (51.0,62.0): rail y 45.6..61.0 -> walls 3.7 rear / 8.3 front (hole d3.4)
+   upright M2 pilot (25.5, 49) d1.7: plate x 23.55..27.45 -> walls 1.10 / 1.10
+   housing ear: x extent at (y 72, z 49) 20.0..27.45; screw hole d2.4 at 25.5 -> outer wall 0.75; counterbore d4.2 -> outer wall -0.15 (negative = breakout)
+   housing counterbore breakout probe: housing solid at (27.45, 75.5, 49)? False ; at (27.45, 75.5, 46.5)? True
+   housing keeper lug at (21, 71): x 19.55..23.35 -> walls round the d1.7 pilot 0.60 / 1.50
+   rear saddle lug insert (17,-78.5) d4: lug y -81.45..-75.55 -> walls 0.95 rear / 0.95 front
+   caster bridge pad insert (44,67) d4: pad x 38.05..48.95 -> walls 3.95 / 2.95
+      pad y 63.05..72.0 -> walls 1.95 / 3.00
+   board tab pilot (-30.50,26.65) d1.7: tab x -36.0..-27.549999999999997 -> walls 2.10 inner / 4.65 outer(wall)
+   board tab pilot (-30.95,-26.80) d1.7: tab x -36.0..-28.55 -> walls 1.55 inner / 4.20 outer(wall)
+   cradle boss (10,-67.5) d7 with d2.5 pilot: boss x 6.550000000000001..13.450000000000001
+   servo bridge tab pilot (y 44.51) d1.7: post y 40.05..46.7 -> walls 3.61 / 1.34
+   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm   upper bridge <-> tray (rear board tabs above the pads): 0.02 mm
+--- tray member thicknesses (mm, probed)
+   side frame top chord (z)           46.05..51.95 = 5.95
+   side frame bottom chord (z)        13.0..20.95 = 8.0
+   wall plate (x)                     34.25..38.15 = 3.95
+   upright plate (x)                  23.55..27.45 = 3.95
+   upright front column (y)           55.0..68.45 = 13.5
+   upright mid tie (z)                40.05..43.95 = 3.95
+   upright rear post (y)              38.05..43.45 = 5.45
+   floor plate (z)                    None..None = None
+   floor spine beside the bay (x)     29.55..41.45 = 11.95
+   nose prong (x)                     36.05..51.95 = 15.95
+   rear bumper lip (y)                -83.95..-81.55 = 2.45
+   board tab FL (z)                   46.05..51.95 = 5.95
+   board tab RL (z)                   None..None = None
+voxel mask: 2315 of 30229 cells solid (4 mm grid)

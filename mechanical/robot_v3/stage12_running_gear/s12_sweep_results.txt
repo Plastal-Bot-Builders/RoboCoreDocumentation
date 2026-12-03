@@ -1,0 +1,9 @@
+current lift angle -47.20 deg
+theta -50: 0 clash [] | closest clear (7.33, 'link Stage 10 Lift link R (', 'Front caster bridge:2')
+theta -40: 0 clash [] | closest clear (14.12, 'link Stage 10 Lift link R (', 'Front caster bridge:2')
+theta -30: 0 clash [] | closest clear (20.02, 'arm Stage 10 Lift arm R (d', 'HCSR04 Ultrasonic Sensor:2')
+theta -20: 0 clash [] | closest clear (24.68, 'arm Stage 10 Lift arm R (d', 'HCSR04 Ultrasonic Sensor:2')
+theta -10: 0 clash [] | closest clear (99.0, '', '')
+theta +0: 0 clash [] | closest clear (99.0, '', '')
+theta +20: 0 clash [] | closest clear (99.0, '', '')
+theta +40: 0 clash [] | closest clear (99.0, '', '')

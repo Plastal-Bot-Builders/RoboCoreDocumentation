@@ -1,0 +1,11 @@
+spacings {'hA': 0.1, 'hB': 0.2, 'hC': 0.5}
+=== bc upper_bridge (load + classifier setup 0.2s); crop box x -35.100..35.100 y -37.000..-22.850 z 32.000..49.000
+  A region 0 "upper bridge: d2.5 pilot on the front M3x10 axis (": 32538 points (h 0.100) in 195.1s
+      19d IN 3800, ON 0 -> removed-volume estimate 3.800 mm3 (region 32.3977 mm3, region grid estimate 32.538)
+      19e IN 0, ON 0 (deeper than 0.01 mm: 0) -> cut complete: no 19e material inside the region
+  A region 1 "upper bridge: d2.5 pilot on the front M3x10 axis (": 32538 points (h 0.100) in 207.4s
+      19d IN 3800, ON 0 -> removed-volume estimate 3.800 mm3 (region 32.3977 mm3, region grid estimate 32.538)
+      19e IN 0, ON 0 (deeper than 0.01 mm: 0) -> cut complete: no 19e material inside the region
+  B shell 0..1 mm: 24632 points (h 0.200) in 129.4s; state differs at 0 (within 0.01 mm of a region 0, farther 0); removed-type 0, added-type 0
+  C crop box: 136911 points (h 0.500) in 725.6s; state differs at 0 (within 0.01 mm of a region 0, farther 0); removed-type 0, added-type 0
+done 1257.7s

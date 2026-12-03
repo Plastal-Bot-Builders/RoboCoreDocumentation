@@ -1,0 +1,4 @@
+wall area: old 2190 mm2 (8.76 cm3 at 4 mm), new 2063 mm2 (8.25 cm3): 6 % less material
+  A vertical   compliance new/old = 0.98
+  B fore-aft   compliance new/old = 0.76
+  C torque     compliance new/old = 0.67

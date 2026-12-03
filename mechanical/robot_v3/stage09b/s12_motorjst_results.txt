@@ -1,0 +1,119 @@
+--- DG01D-E motor with encoder:2: 27 bodies
+   /DG01D-E motor with encoder/Body3            vol   0.065 box (31.61, 32.61, -58.03, -53.28, 21.12, 34.88)  cradle 3.61 cells 4.12 tray 3.64
+   /DG01D-E motor with encoder/Body1            vol  31.637 box (32.57, 61.19, -63.92, 16.02, 15.5, 40.5)  cradle 3.78 cells 3.80 tray 0.38
+   /PCB:1/Body1                                 vol   0.665 box (35.47, 56.87, -54.57, -52.77, 17.75, 38.25)  cradle 7.34 cells 7.15 tray 2.63
+   /S3B-PH-SM4-TB v12 (2):1/Body1               vol   0.003 box (35.47, 38.77, -56.57, -54.57, 35.05, 35.55)  cradle 7.74 cells 10.71 tray 4.57
+   /S3B-PH-SM4-TB v12 (8):1/Body1               vol   0.166 box (35.47, 43.07, -60.07, -54.57, 20.05, 35.95)  cradle 7.47 cells 8.07 tray 4.57
+   /S3B-PH-SM4-TB v12 (6):1/Body1               vol   0.003 box (35.47, 38.77, -56.57, -54.57, 20.45, 20.95)  cradle 7.47 cells 8.34 tray 4.57
+   /S3B-PH-SM4-TB v12:1/Body1                   vol   0.003 box (35.87, 44.07, -57.92, -54.57, 24.75, 25.25)  cradle 7.87 cells 10.13 tray 6.16
+   /S3B-PH-SM4-TB v12 (1):1/Body1               vol   0.003 box (35.87, 44.07, -57.92, -54.57, 26.75, 27.25)  cradle 7.87 cells 10.22 tray 6.16
+   /S3B-PH-SM4-TB v12 (5):1/Body1               vol   0.003 box (35.87, 44.07, -57.92, -54.57, 28.75, 29.25)  cradle 7.87 cells 10.49 tray 6.16
+   /S3B-PH-SM4-TB v12 (7):1/Body1               vol   0.003 box (35.87, 44.07, -57.92, -54.57, 30.75, 31.25)  cradle 7.87 cells 10.94 tray 6.16
+   /S3B-PH-SM4-TB v12 (3):1/Body1               vol   0.003 box (35.87, 44.07, -57.92, -54.57, 32.75, 33.25)  cradle 7.87 cells 11.56 tray 6.16
+   /S3B-PH-SM4-TB v12 (4):1/Body1               vol   0.003 box (35.87, 44.07, -57.92, -54.57, 22.75, 23.25)  cradle 7.87 cells 10.17 tray 6.16
+   /Bottom half of the case:1/Body1             vol   3.144 box (38.22, 59.47, -52.47, 16.02, 16.75, 39.25)  cradle 10.79 cells 9.43 tray 1.16
+   /Gear shaft:1/Body1                          vol   0.791 box (41.37, 67.87, -7.84, 7.89, 20.1, 35.9)  cradle 14.62 cells 12.62 tray 3.79
+   /Part 1:1/Body1                              vol   6.348 box (41.77, 56.57, -51.13, -27.13, 18.05, 37.95)  cradle 12.83 cells 12.97 tray 2.93
+   /Magnet:1/Body1                              vol   0.603 box (42.12, 56.12, -60.57, -56.57, 21.0, 35.0)  cradle 14.12 cells 14.93 tray 3.96
+   /Srew M2.5x15mm:1/Body1                      vol   0.046 box (44.02, 58.52, -25.03, -21.43, 20.2, 23.8)  cradle 15.72 cells 15.29 tray 5.70
+   /Srew M2.5x15mm:2/Body1                      vol   0.046 box (44.02, 58.52, -25.03, -21.43, 32.2, 35.8)  cradle 22.28 cells 16.65 tray 6.22
+   ith encoder/92949A081_NO THREADS_18-8 /Body1 vol   0.057 box (45.22, 59.08, -24.63, -20.47, 32.04, 36.21)  cradle 23.40 cells 17.85 tray 7.42
+   ith encoder/92949A081_NO THREADS_18-8 /Body1 vol   0.057 box (45.22, 59.08, -36.88, -32.72, 32.04, 36.21)  cradle 21.02 cells 17.85 tray 7.42
+   /Hall Effect Sensor 1:1/Body1                vol   0.030 box (46.33, 50.38, -59.77, -54.77, 18.76, 20.66)  cradle 18.17 cells 18.61 tray 4.26
+   /Part 3:1/Body1                              vol   0.007 box (46.49, 47.73, -55.77, -50.77, 34.42, 36.55)  cradle 18.79 cells 19.90 tray 8.72
+   /Hall Effect Snesor 2:1/Body1                vol   0.030 box (47.85, 51.9, -59.77, -54.77, 35.34, 37.24)  cradle 20.14 cells 21.90 tray 11.12
+   /Part 4:1/Body1                              vol   0.104 box (48.12, 50.12, -62.27, -28.97, 27.0, 29.0)  cradle 20.12 cells 19.50 tray 9.96
+   /Upper half of the case:1/Body1              vol   3.081 box (48.35, 60.97, -52.47, 16.02, 16.75, 39.25)  cradle 19.35 cells 19.55 tray 1.12
+   /Part 2:1/Body1                              vol   0.008 box (50.5, 51.74, -55.77, -50.77, 19.45, 21.58)  cradle 21.59 cells 21.89 tray 4.95
+   /DG01D-E motor with encoder/Body2            vol   0.126 box (59.42, 68.07, -2.65, 2.75, 25.3, 30.7)  cradle 31.27 cells 30.62 tray 10.80
+--- DG01D-E motor with encoder:1: 27 bodies
+   /DG01D-E motor with encoder/Body3            vol   0.065 box (-32.61, -31.61, -58.03, -53.28, 21.12, 34.88)  cradle 3.61 cells 4.12 tray 3.64
+   /DG01D-E motor with encoder/Body1            vol  31.637 box (-61.19, -32.57, -63.92, 16.02, 15.5, 40.5)  cradle 3.78 cells 3.80 tray 0.38
+   /PCB:1/Body1                                 vol   0.665 box (-56.87, -35.47, -54.57, -52.77, 17.75, 38.25)  cradle 7.34 cells 7.15 tray 2.63
+   /S3B-PH-SM4-TB v12 (2):1/Body1               vol   0.003 box (-38.77, -35.47, -56.57, -54.57, 20.45, 20.95)  cradle 7.47 cells 8.34 tray 4.57
+   /S3B-PH-SM4-TB v12 (8):1/Body1               vol   0.166 box (-43.07, -35.47, -60.07, -54.57, 20.05, 35.95)  cradle 7.47 cells 8.07 tray 4.57
+   /S3B-PH-SM4-TB v12 (6):1/Body1               vol   0.003 box (-38.77, -35.47, -56.57, -54.57, 35.05, 35.55)  cradle 7.74 cells 10.71 tray 4.57
+   /S3B-PH-SM4-TB v12:1/Body1                   vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 30.75, 31.25)  cradle 7.87 cells 10.94 tray 6.16
+   /S3B-PH-SM4-TB v12 (1):1/Body1               vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 28.75, 29.25)  cradle 7.87 cells 10.49 tray 6.16
+   /S3B-PH-SM4-TB v12 (5):1/Body1               vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 26.75, 27.25)  cradle 7.87 cells 10.22 tray 6.16
+   /S3B-PH-SM4-TB v12 (7):1/Body1               vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 24.75, 25.25)  cradle 7.87 cells 10.13 tray 6.16
+   /S3B-PH-SM4-TB v12 (3):1/Body1               vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 22.75, 23.25)  cradle 7.87 cells 10.17 tray 6.16
+   /S3B-PH-SM4-TB v12 (4):1/Body1               vol   0.003 box (-44.07, -35.87, -57.92, -54.57, 32.75, 33.25)  cradle 7.87 cells 11.56 tray 6.16
+   /Bottom half of the case:1/Body1             vol   3.144 box (-59.47, -38.22, -52.47, 16.02, 16.75, 39.25)  cradle 10.79 cells 9.43 tray 1.17
+   /Gear shaft:1/Body1                          vol   0.791 box (-67.87, -41.37, -7.84, 7.89, 20.1, 35.9)  cradle 14.62 cells 12.62 tray 3.79
+   /Part 1:1/Body1                              vol   6.348 box (-56.57, -41.77, -51.13, -27.13, 18.05, 37.95)  cradle 12.83 cells 12.97 tray 2.93
+   /Magnet:1/Body1                              vol   0.603 box (-56.12, -42.12, -60.57, -56.57, 21.0, 35.0)  cradle 14.12 cells 14.93 tray 3.96
+   /Srew M2.5x15mm:1/Body1                      vol   0.046 box (-58.52, -44.02, -25.03, -21.43, 32.2, 35.8)  cradle 22.28 cells 16.65 tray 6.22
+   /Srew M2.5x15mm:2/Body1                      vol   0.046 box (-58.52, -44.02, -25.03, -21.43, 20.2, 23.8)  cradle 15.72 cells 15.29 tray 5.70
+   ith encoder/92949A081_NO THREADS_18-8 /Body1 vol   0.057 box (-59.08, -45.22, -24.63, -20.47, 19.79, 23.96)  cradle 16.86 cells 16.50 tray 5.29
+   ith encoder/92949A081_NO THREADS_18-8 /Body1 vol   0.057 box (-59.08, -45.22, -36.88, -32.72, 19.79, 23.96)  cradle 16.25 cells 16.50 tray 0.42
+   /Hall Effect Sensor 1:1/Body1                vol   0.030 box (-50.38, -46.33, -59.77, -54.77, 35.34, 37.24)  cradle 18.66 cells 20.47 tray 9.77
+   /Part 3:1/Body1                              vol   0.007 box (-47.73, -46.49, -55.77, -50.77, 19.45, 21.58)  cradle 17.55 cells 18.17 tray 4.95
+   /Hall Effect Snesor 2:1/Body1                vol   0.030 box (-51.9, -47.85, -59.77, -54.77, 18.76, 20.66)  cradle 19.62 cells 20.05 tray 4.26
+   /Part 4:1/Body1                              vol   0.104 box (-50.12, -48.12, -62.27, -28.97, 27.0, 29.0)  cradle 20.12 cells 19.50 tray 9.96
+   /Upper half of the case:1/Body1              vol   3.081 box (-60.97, -48.35, -52.47, 16.02, 16.75, 39.25)  cradle 19.35 cells 19.55 tray 1.12
+   /Part 2:1/Body1                              vol   0.008 box (-51.74, -50.5, -55.77, -50.77, 34.42, 36.55)  cradle 22.56 cells 23.27 tray 12.72
+   /DG01D-E motor with encoder/Body2            vol   0.126 box (-68.07, -59.42, -2.65, 2.75, 25.3, 30.7)  cradle 31.27 cells 30.62 tray 10.80
+right motor inner-end solid map (x 28..40 step 0.5 across, z 16..42 step 2 down) at y -20 and at y -5 and y 10:
+  y -20
+   z 42 |.............TTTTTTT.....|
+   z 40 |..................TT.....|
+   z 38 |.........................|
+   z 36 |.........................|
+   z 34 |..................TT.....|
+   z 32 |.............TTTTTTT.....|
+   z 30 |.............TTTTTTT.....|
+   z 28 |.............TTTTTTT.....|
+   z 26 |.............TTTTTTT.....|
+   z 24 |.............TTTTTTT.....|
+   z 22 |..................TT.....|
+   z 20 |.........................|
+   z 18 |.........................|
+   z 16 |CC................TT.....|
+  y -5
+   z 42 |.........................|
+   z 40 |.........................|
+   z 38 |.........................|
+   z 36 |.........................|
+   z 34 |.............TTTTTTT.....|
+   z 32 |.............TTTTTTT.....|
+   z 30 |.............TTTTTTT.....|
+   z 28 |.............TTTTTTT.....|
+   z 26 |.........................|
+   z 24 |.........................|
+   z 22 |.........................|
+   z 20 |.............TTTTTTT.....|
+   z 18 |.............TTTTTTT.....|
+   z 16 |CC...........TTTTTTT.....|
+  y 5
+   z 42 |.............TTTTTTT.....|
+   z 40 |.............TTTTTTT.....|
+   z 38 |.........................|
+   z 36 |.........................|
+   z 34 |.........................|
+   z 32 |.........................|
+   z 30 |.........................|
+   z 28 |.........................|
+   z 26 |.........................|
+   z 24 |.........................|
+   z 22 |.........................|
+   z 20 |.............TTTTTTT.....|
+   z 18 |.............TTTTTTT.....|
+   z 16 |CC...........TTTTTTT.....|
+  y 12
+   z 42 |.............TTTTTTT.....|
+   z 40 |.............TTTTTTT.....|
+   z 38 |.............TTTTTTT.....|
+   z 36 |.........................|
+   z 34 |.........................|
+   z 32 |.........................|
+   z 30 |.........................|
+   z 28 |.........................|
+   z 26 |.........................|
+   z 24 |.........................|
+   z 22 |.........................|
+   z 20 |.............TTTTTTT.....|
+   z 18 |CC...........TTTTTTT.....|
+   z 16 |CC...........TTTTTTT.....|
+cradle wall at (x, y 0, z 25): ........................
+cradle box [(-29.0, 29.0, -63.0, 28.7, 11.0, 33.0)]; cells boxes [(-28.8, -10.8, -50.5, 15.28, 15.7, 33.7), (-9.0, 9.0, -50.5, 15.28, 15.7, 33.7), (10.8, 28.8, -50.5, 15.28, 15.7, 33.7)]

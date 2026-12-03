@@ -1,0 +1,76 @@
+timeline 3526, not healthy: 60
+  5 Group2 state 5 supp False rb False | 
+  8 Group3 state 5 supp False rb False | 
+  10 Group4 state 5 supp False rb False | 
+  167 Snap slot (8) state 1 supp False rb False | No target body!Compute FailedSnap slot (8)
+  170 Snap slot (9) state 1 supp False rb False | No target body!Compute FailedSnap slot (9)
+  173 Snap slot (10) state 1 supp False rb False | No target body!Compute FailedSnap slot (10)
+  176 Snap slot (11) state 1 supp False rb False | No target body!Compute FailedSnap slot (11)
+  1848 Group5 state 5 supp False rb False | 
+  1849 Group6 state 5 supp False rb False | 
+  1850 Group7 state 5 supp False rb False | 
+  1852 Group8 state 5 supp False rb False | 
+  1853 Group9 state 5 supp False rb False | 
+  1854 Group10 state 5 supp False rb False | 
+  1858 Group11 state 5 supp False rb False | 
+  1860 Group12 state 5 supp False rb False | 
+  1862 Group13 state 5 supp False rb False | 
+  1866 Group14 state 5 supp False rb False | 
+  1880 Group15 state 5 supp False rb False | 
+  1888 Group16 state 5 supp False rb False | 
+  1890 Group17 state 5 supp False rb False | 
+  1928 Group20 state 5 supp False rb False | 
+  1994 Group21 state 5 supp False rb False | 
+  2078 Extrude27 state 1 supp False rb False | Cannot extend extrusion to object. The extrusion profile falls outside the boundary of the selected body. Select a face or plane instead, or adjust the profile 
+  2235 Group22 state 5 supp False rb False | 
+  2236 Group23 state 5 supp False rb False | 
+  2237 Group24 state 5 supp False rb False | 
+  2238 Group25 state 5 supp False rb False | 
+  2239 Group26 state 5 supp False rb False | 
+  2240 Group27 state 5 supp False rb False | 
+  2241 Group28 state 5 supp False rb False | 
+  2242 Group29 state 5 supp False rb False | 
+  2280 Group30 state 5 supp False rb False | 
+  2306 Group31 state 5 supp False rb False | 
+  2308 Position20 state 1 supp False rb False | Capture Position has no positions for current Components and JointsCompute FailedPosition20
+  2320 RG Stage 10 chassis (tray copy, lift servo, left bearing, ta state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 10 chassis (tray copy, lift servo, left bearing, tab + P2 screws)
+  2321 RG Stage 10 arms (lift arms L+R, dowel, M2x10, washer) state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 10 arms (lift arms L+R, dowel, M2x10, washer)
+  2323 RG Stage 10 head (gripper head, gripper servo, H1/H2 + axle  state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 10 head (gripper head, gripper servo, H1/H2 + axle hardware)
+  2324 RG Stage 10 jawR (jaw R, pad, gripper horn + screws) state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 10 jawR (jaw R, pad, gripper horn + screws)
+  2646 Group32 state 5 supp False rb False | 
+  2689 RG Stage 12 chassis (tray copy, Stage 11 back, motors, caste state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 12 chassis (tray copy, Stage 11 back, motors, casters, sensors, all their hardware)
+  2918 Group33 state 5 supp False rb False | 
+  2934 Group35 state 5 supp False rb False | 
+  2935 Group36 state 5 supp False rb False | 
+  2936 Group37 state 5 supp False rb False | 
+  2937 Group38 state 5 supp False rb False | 
+  2938 Group39 state 5 supp False rb False | 
+  2970 Group43 state 5 supp False rb False | 
+  2971 Group44 state 5 supp False rb False | 
+  2972 Group45 state 5 supp False rb False | 
+  2973 Group46 state 5 supp False rb False | 
+  2987 Group48 state 5 supp False rb False | 
+  2989 RG Stage 17 V-wheel version (skeleton frame, back, running g state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 17 V-wheel version (skeleton frame, back, running gear, wheels)
+  3050 Group49 state 5 supp False rb False | 
+  3091 RG Stage 18 iteration (frame, bridge, back, running gear, wh state 1 supp False rb False | Rigid group operands are missingCompute FailedRG Stage 18 iteration (frame, bridge, back, running gear, wheels)
+  3264 Group50 state 5 supp False rb False | 
+  3274 Position45 state 1 supp False rb False | Capture Position has no positions for current Components and JointsCompute FailedPosition45
+  3497 Group51 state 5 supp False rb False | 
+  3498 Group52 state 5 supp False rb False | 
+  3518 Position50 state 1 supp False rb False | Capture Position has no positions for current Components and JointsCompute FailedPosition50
+  3522 Group53 state 5 supp False rb False | 
+item 3518: Position50 state 1
+delete Position50: True
+timeline now 3525; pending False
+  3513 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, 0
+  3514 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, 0
+  3515 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, 0
+  3516 Position48 0
+  3517 Position49 0
+  3518 RG Stage 19 head hardware (3 x M3x10 jaw stubs, gripper serv 0
+  3519 RG Stage 19 P1 left 683ZZ (arm L) 0
+  3520 RG Stage 19 arm R kit horn screw 0
+  3521 Group53 5
+  3522 CopyPaste Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pa 0
+  3523 Position51 0
+  3524 RG Stage 19 jaw R horn screws (salvaged 2 mm self-tappers) 0

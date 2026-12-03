@@ -1,0 +1,13 @@
+== bc_19e descent dx-2.7: 601 poses (1072 s)
+  case      min 0.14590 at dx -2.700 dz 0.000; min within 1e-3 over dz 0.000..0.000 (1 samples); samples < 0.3 mm: dz 0.000..0.140 (8); Lipschitz lower bound between samples 0.14590
+  spline    min 0.03061 at dx -2.700 dz 8.400; min within 1e-3 over dz 2.260..10.440 (410 samples); samples < 0.3 mm: dz 1.960..10.740 (440); Lipschitz lower bound between samples 0.02061
+== bc_19e landing dx-2.7: 61 poses (97 s)
+  label_bot min 0.04590 at dx -2.700 dz 0.000; min within 1e-3 over dz 0.000..0.000 (1 samples); samples < 0.3 mm: dz 0.000..0.250 (26); Lipschitz lower bound between samples 0.04590
+  case      min 0.14590 at dx -2.700 dz 0.000; min within 1e-3 over dz 0.000..0.000 (1 samples); samples < 0.3 mm: dz 0.000..0.150 (16); Lipschitz lower bound between samples 0.14590
+== bc_19e slide dz0: 271 poses (424 s)
+  case      min 0.08061 at dx +0.000 dz 0.000; min within 1e-3 over dx 0.000..0.000 (1 samples); samples < 0.3 mm: dx -2.700..0.000 (271); Lipschitz lower bound between samples 0.08061
+  label_bot min 0.04590 at dx -2.700 dz 0.000; min within 1e-3 over dx -2.700..0.000 (271 samples); samples < 0.3 mm: dx -2.700..0.000 (271); Lipschitz lower bound between samples 0.04090
+== bc_19e slide dz0.5: 271 poses (381 s)
+  case      min 0.08061 at dx +0.000 dz 0.500; min within 1e-3 over dx 0.000..0.000 (1 samples); samples < 0.3 mm: dx -0.210..0.000 (22); Lipschitz lower bound between samples 0.08061
+  label_bot min 0.54590 at dx -2.700 dz 0.500; min within 1e-3 over dx -2.700..0.000 (271 samples); samples < 0.3 mm: none; Lipschitz lower bound between samples 0.54090
+done

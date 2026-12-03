@@ -1,0 +1,68 @@
+cradle solid inside the right plug zone (x 27..30 step 0.5 across; rows z 36..17; at y -57):
+   z 36 |.......|
+   z 35 |.......|
+   z 34 |.......|
+   z 33 |.......|
+   z 32 |CC.....|
+   z 31 |CC.....|
+   z 30 |CC.....|
+   z 29 |CC.....|
+   z 28 |CC.....|
+   z 27 |CC.....|
+   z 26 |CC.....|
+   z 25 |CC.....|
+   z 24 |CC.....|
+   z 23 |CC.....|
+   z 22 |CC.....|
+   z 21 |CC.....|
+   z 20 |CC.....|
+   z 19 |CC.....|
+   z 18 |CC.....|
+   z 17 |CC.....|
+cradle solid at x 28, y -64..-49 (cols) x z 36..17 (rows):
+   z 36 |................|
+   z 35 |................|
+   z 34 |................|
+   z 33 |................|
+   z 32 |................|
+   z 31 |................|
+   z 30 |................|
+   z 29 |................|
+   z 28 |................|
+   z 27 |................|
+   z 26 |................|
+   z 25 |................|
+   z 24 |................|
+   z 23 |................|
+   z 22 |................|
+   z 21 |................|
+   z 20 |................|
+   z 19 |................|
+   z 18 |................|
+   z 17 |..............CC|
+cradle solid at z 25, x 20..30 (cols step 0.5) x y -64..-49 (rows):
+   y -64 |.....................|
+   y -63 |.....................|
+   y -62 |CCCCCCCCCCCCCCCC.....|
+   y -61 |.......CCCCCCCCC.....|
+   y -60 |.......CCCCCCCCC.....|
+   y -59 |.......CCCCCCCCC.....|
+   y -58 |.......CCCCCCCCC.....|
+   y -57 |.......CCCCCCCCC.....|
+   y -56 |.......CCCCCCCCC.....|
+   y -55 |.......CCCCCCCCC.....|
+   y -54 |.......CCCCCCCCC.....|
+   y -53 |.......CCCCCCCCC.....|
+   y -52 |.......CCCCCCCCC.....|
+   y -51 |.......CCCCC.........|
+   y -50 |.....................|
+   y -49 |.....................|
+cradle 27.300 -> 27.273 cm3
+motor plug (right): housing -> cradle 0.00, cells 4.07; wire bend zone -> cradle 0.00, cells 4.07
+motor plug (left): housing -> cradle 0.00, cells 4.07; wire bend zone -> cradle 0.00, cells 4.07
+dowel / left bearing interference now 0.00 mm3
+   insert ad right y47.5 vs its screw: 8.75 mm3 (thread engagement, expected 8.6)
+   insert ad right y51.0 vs its screw: 8.75 mm3 (thread engagement, expected 8.6)
+   insert pad left y47.5 vs its screw: 8.75 mm3 (thread engagement, expected 8.6)
+   insert pad left y51.0 vs its screw: 8.75 mm3 (thread engagement, expected 8.6)
+cradle STL re-exported; timeline 1990; modified False

@@ -1,0 +1,37 @@
+  tab screw shank (native) tolerances: vertex n 20 max tol 1.00e-07, > 1e-4: 0
+    edge n 10 max tol 1.00e-07, > 1e-4: 0
+    face n 4 max tol 1.00e-07, > 1e-4: 0
+
+=== s18 front crop: valid True, solids 1, shells 1, faces 29, vol 1181.691
+  s18 front crop tolerances: vertex n 312 max tol 1.00e-07, > 1e-4: 0
+    edge n 156 max tol 1.00e-07, > 1e-4: 0
+    face n 29 max tol 1.00e-07, > 1e-4: 0
+  BOPAlgo_ArgumentAnalyzer(crop, shank): has faulty False
+  common(crop, box inside the post (x 15..18, y 41..43, z 79..82)        ) = 18.0000 mm3
+  common(crop, cyl r1.0 at (y 42.0, z 81) x 12..19 (away from the pilot) ) = 13.3518 mm3
+  common(crop, cyl r1.0 at the pilot, x 16..19 only (inside the post)    ) = 2.6154 mm3
+  common(crop, cyl r1.0 at the pilot, x 12..16 (through the face x 14.75)) = 0.0000 mm3
+  common(crop, cyl r1.0 at the pilot, x 14.95..19                        ) = 3.5308 mm3
+  common(crop, cyl r0.95 at the pilot, x 12..19                          ) = 0.0000 mm3
+  common(crop, cyl r1.2 at the pilot, x 12..19                           ) = 9.5290 mm3
+  common(crop, shank as placed                                           ) = 0.0000 mm3
+  after ShapeFix_Shape: valid True, vol 1181.691, common(shank) 0.0000
+  BRepBuilderAPI_Copy: common(shank) 0.0000
+  common(shank, crop) (argument order swapped) 0.0000
+
+=== bc front crop: valid True, solids 1, shells 1, faces 29, vol 1181.691
+  bc front crop tolerances: vertex n 312 max tol 1.00e-07, > 1e-4: 0
+    edge n 156 max tol 1.00e-07, > 1e-4: 0
+    face n 29 max tol 1.00e-07, > 1e-4: 0
+  BOPAlgo_ArgumentAnalyzer(crop, shank): has faulty False
+  common(crop, box inside the post (x 15..18, y 41..43, z 79..82)        ) = 18.0000 mm3
+  common(crop, cyl r1.0 at (y 42.0, z 81) x 12..19 (away from the pilot) ) = 13.3518 mm3
+  common(crop, cyl r1.0 at the pilot, x 16..19 only (inside the post)    ) = 2.6154 mm3
+  common(crop, cyl r1.0 at the pilot, x 12..16 (through the face x 14.75)) = 1.0455 mm3
+  common(crop, cyl r1.0 at the pilot, x 14.95..19                        ) = 3.5308 mm3
+  common(crop, cyl r0.95 at the pilot, x 12..19                          ) = 2.3709 mm3
+  common(crop, cyl r1.2 at the pilot, x 12..19                           ) = 9.5290 mm3
+  common(crop, shank as placed                                           ) = 3.7587 mm3
+  after ShapeFix_Shape: valid True, vol 1181.691, common(shank) 3.7587
+  BRepBuilderAPI_Copy: common(shank) 3.7587
+  common(shank, crop) (argument order swapped) 3.7587

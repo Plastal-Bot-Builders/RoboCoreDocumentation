@@ -1,0 +1,84 @@
+features 130
+wedge R volume 591.3 mm3 bbox [27.6, 34.25, 23.5, 32.5, 29.5, 44.0]
+wedge L volume 591.3 mm3 bbox [-34.25, -27.6, 23.5, 32.5, 29.5, 44.0]
+part motor R                bbox x 31.61..68.06 y -63.93..16.02 z 20.00..45.00
+part motor L                bbox x -68.06..-31.61 y -63.93..16.02 z 20.00..45.00
+part cradle                 bbox x -29.00..29.00 y -63.00..28.70 z 11.00..33.00
+part cells                  bbox x -28.80..28.80 y -50.50..15.28 z 15.70..33.70
+part PCB (-8)               bbox x -34.00..35.48 y -30.00..30.00 z 39.50..56.30
+part line sensor (+4.05)    bbox x -30.00..30.00 y 29.10..53.10 z 7.46..20.46
+part V-wheel front R        bbox x 41.80..52.03 y 59.50..83.50 z 4.50..28.50
+part M5x25 front R          bbox x 32.03..59.78 y 66.75..76.25 z 11.75..21.25
+part nut front R            bbox x 34.20..38.90 y 67.50..75.50 z 11.88..21.12
+part V-wheel front L        bbox x -52.03..-41.80 y 59.50..83.50 z 4.50..28.50
+part M5x25 front L          bbox x -59.78..-32.03 y 66.75..76.25 z 11.75..21.25
+part nut front L            bbox x -38.90..-34.20 y 67.50..75.50 z 11.88..21.12
+part V-wheel rear R         bbox x 48.27..58.50 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear R           bbox x 38.55..66.30 y -80.25..-70.75 z 12.25..21.75
+part nut rear R             bbox x 40.67..45.37 y -79.50..-71.50 z 12.38..21.62
+part V-wheel rear L         bbox x -58.50..-48.27 y -87.50..-63.50 z 5.00..29.00
+part M5x25 rear L           bbox x -66.30..-38.55 y -80.25..-70.75 z 12.25..21.75
+part nut rear L             bbox x -45.37..-40.67 y -79.50..-71.50 z 12.38..21.62
+PCB: dropped 4 Stage 11 screw solids: ['x -30.9 y -26.8 z 41.5..47.1', 'x -30.5 y 26.6 z 39.5..47.1', 'x 30.6 y 26.2 z 39.5..47.1', 'x 30.9 y -26.9 z 41.5..47.1']
+frame18f                         solids 1 volume 128210.0 mm3 bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+bridge18f                        solids 1 volume 10822.8 mm3 bbox x -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+deck18f                          solids 1 volume 8269.5 mm3 bbox x -34.00..34.00 y -83.80..-42.00 z 38.00..42.00
+frame17 (Fred, before Chamfer5)  solids 1 volume 109632.5 mm3 bbox x -72.47..72.47 y -90.80..86.00 z 10.50..85.50
+hw Screw_ISO7380_M3x25_button.step    z -25.00..1.52 head r 2.85 vol 199.6 mm3 (head 23.3, shank 176.3)
+hw Screw_ISO7380_M3x10_button.step    z -10.00..1.52 head r 2.85 vol 93.6 mm3 (head 23.3, shank 70.3)
+hw Screw_ISO7045_M2x6_pan.step        z -6.00..1.60 head r 2.00 vol 35.3 mm3 (head 16.6, shank 18.7)
+hw Insert_heatset_M3_OD4.0_L5.0.step  z -5.00..0.00 head r 2.00 vol 36.4 mm3 (head 0.0, shank 36.4)
+--- 1c. line sensor vs frame, per solid (where the 18d overlap was)
+  solid  7 bbox x -30.00..30.00 y 29.10..53.10 z 14.79..16.30 overlaps 3.461 at x -23.00..23.00 y 38.00..42.20 z 14.79..16.30
+--- 2. print base
+  frame faces below z 10.5: 0; bed faces at 10.5: 64, area 9847 mm2 (Stage 17: 9159)
+  deck underside z 38.00, 1 faces, area 2113 mm2 (prints flat, seats up)
+--- 3. clearances (mm)
+  V-wheel front R vs frame             0.00
+  V-wheel rear R vs frame              0.00
+  motor R vs frame (portal, pads)      0.21
+  PCB vs frame                         0.00
+  line sensor vs frame                 0.00
+  cells vs frame                       1.79
+  deck screw head R y-47.6 vs frame    0.00
+  deck screw head R y-69.1 vs frame    0.00
+  line sensor screw R vs frame         0.00
+  M3x10 bridge R z44.5 vs motor R      2.88
+  M3x10 bridge R z38.5 vs motor R      0.73
+  deck vs motor R                      0.23
+  deck vs motor L                      0.23
+  deck vs cells                        4.30
+  deck vs cradle                       5.00
+  deck vs bridge18                     6.00
+  bridge18 vs PCB                      0.00
+  bridge18 vs motor R                  4.16
+  deck ledge (frame) vs cradle         1.39
+  deck ledge (frame) vs motor R        0.52
+  M2x6 PCB rear R head vs bridge       0.00
+  USB-C plug envelope (12.4 x 6.5)     frame 23.76 bridge 2.55 deck 1.55
+--- 4. assembly / escape paths (overlap mm3 after each move; 0 = free)
+  front nut R: out of pocket (-x), then up (-4.0, 0, 0) 0.00 | (-6.5, 0, 0) 0.00 | (-6.5, 0, 8.0) 0.00 | (-6.5, 0, 20.0) 0.00
+  rear nut R: tunnel -> floor channel (-x) (-6.0, 0, 0) 0.00 | (-11.5, 0, 0) 0.00 | (-16.2, 0, 0) 0.00
+  rear nut R: then up, cradle NOT fitted   (-16.2, 0, 4.0) 0.00 | (-16.2, 0, 12.0) 0.00 | (-16.2, 0, 24.0) 0.00 | (-16.2, 0, 40.0) 0.00
+  rear nut R: then up, cradle fitted       (-16.2, 0, 4.0) 0.00 | (-16.2, 0, 12.0) 0.00 | (-16.2, 0, 24.0) 0.00
+  rear nut R: straight up at channel x     (-11.5, 0, 6.0) 0.13 | (-11.5, 0, 12.0) 29.81 | (-11.5, 0, 24.0) 0.31
+  deck lifted (+z)                         (0, 0, 1.0) 0.00 | (0, 0, 10.0) 0.00 | (0, 0, 40.0) 0.00
+  bridge lifted, PCB off (+z)              (0, 0, 1.0) 0.00 | (0, 0, 10.0) 0.00 | (0, 0, 40.0) 0.00
+  motor R out (+x), wheel off              (2.0, 0, 0) 0.00 | (6.0, 0, 0) 0.00 | (12.0, 0, 0) 21.41 | (20.0, 0, 0) 42.82 | (30.0, 0, 0) 0.15 | (45.0, 0, 0) 0.00
+  motor R out (+x) vs rear V-wheel set     (2.0, 0, 0) 0.00 | (6.0, 0, 0) 0.00 | (12.0, 0, 0) 0.00 | (20.0, 0, 0) 0.00 | (30.0, 0, 0) 0.00
+  line sensor dropped out (-z)             (0, 0, -1.0) 1.60 | (0, 0, -6.0) 0.00 | (0, 0, -15.0) 0.00
+  V-wheel front R lifted, axle out (+z)    (0, 0, 3.0) 0.00 | (0, 0, 15.0) 0.00 | (0, 0, 30.0) 0.00
+  V-wheel rear R lifted, axle out (+z)     (0, 0, 3.0) 0.00 | (0, 0, 15.0) 0.00 | (0, 0, 30.0) 0.00
+  cells dropped (-z), cradle off           (0, 0, -5.0) 0.00 | (0, 0, -15.0) 0.18 | (0, 0, -30.0) 0.00
+--- 5. mass and CG change (PETG 1.27 x 0.8 effective, as Stage 12)
+  frame             111.4 g (y   10.8 z  28.3) ->  130.3 g (y    2.3 z  28.5)
+  bridge + handle    12.2 g (y  -32.9 z  54.8) ->   11.0 g (y  -33.1 z  56.3)
+  rear deck           0.0 g (y    0.0 z   0.0) ->    8.4 g (y  -63.9 z  40.0)
+  M5x25 vs M5x20 (4x)                +3.08 g
+  2 x M3x10 bridge lower             +1.47 g
+  4 x M3x10 deck                     +2.94 g
+  2 x M3x10 line sensor (was M2x8)   +0.82 g
+  2 x M2x6 PCB rear (was M2x4)       +0.10 g
+  total 588 g -> 622 g (+34 g); CG y 12.7 -> 9.4 mm ahead of the drive axle; CG z 34.9 -> 31.2 mm above the ground
+done
+EXIT 0

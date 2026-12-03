@@ -1,0 +1,5 @@
+voxel elements: current 2315, floor-filled reference 3049 (+32 % material in the model)
+  torsion (couple at the right motor mount, left mount fixed)    compliance current / floor-filled = 1.74
+  nose bending (motor mounts fixed, load on the prong tips)      compliance current / floor-filled = 1.19
+  arm pivot fore-aft (motor mounts fixed, +y at the pivot caps)  compliance current / floor-filled = 1.06
+limitations: 4 mm voxels (one voxel across 4 mm plates), isotropic linear PETG, no layer anisotropy, bolted parts (bridges, board, cradle) not included, loads as unit couples/forces at zones; relative ratios only.

@@ -1,0 +1,30 @@
+part                                                   g       x       y       z  source
+Tray (printed, 84 cm3 PETG, ~100 % solid walls)      100     0.0     0.5    22.3  API centroid
+18650 cells x3                                       141     0.0   -27.9    24.7  API centroid
+Battery cradle (15.6 cm3)                             18     0.0   -26.3    16.6  API centroid
+Upper bridge (3.4 cm3)                                 4     0.0   -30.0    39.0  API centroid
+DG01D-E motors x2 (30 g each)                         60     0.0   -27.0    28.0  API centroid, +-49.1
+Wheels + tyres x2                                     38     0.0     0.0    28.0  API centroid, +-68
+Controller board (hidden, on the top chords)          25     0.0    -1.0    54.2  hidden body centroid
+Line sensor PCB                                        6     0.0    42.1    10.5  API centroid
+HC-SR04 + housing (nose)                              15     0.0    70.0    35.0  hidden body centroid
+Shoulder servo MG90S                                  13    -5.0    58.4    77.0  API centroid
+Crossbar + servo seat (hidden)                         5     0.0    55.0    65.0  estimate
+Wiring, fasteners                                     15     0.0     0.0    30.0  estimate
+Casters x2 (8 g) + carriers (7.7 + 3.0 g)             27     0.0    -5.0    14.0  this stage
+TOTAL (driving, no arm) 467 g, CG (-0.1, -8.4, 27.9)
+TOTAL (arm forward + payload) 512 g, CG (-0.1, 4.5, 33.3)
+TOTAL (arm stowed up + payload) 512 g, CG (-0.1, -1.3, 38.6)
+
+--- two casters on the centreline: front y 73, rear y -82.5
+driving                              CG y   -8.4 -> rests on the REAR caster: caster  47.5 g (10.2 %), wheels 419.5 g (89.8 %)
+arm forward + payload                CG y    4.5 -> rests on the FRONT caster: caster  31.6 g ( 6.2 %), wheels 480.4 g (93.8 %)
+arm stowed up                        CG y   -1.3 -> rests on the REAR caster: caster   8.1 g ( 1.6 %), wheels 503.9 g (98.4 %)
+driving                              no front support: nose-dives when braking harder than 0.30 g (CG y -8.4, z 27.9)
+arm stowed up                        no front support: nose-dives when braking harder than 0.03 g (CG y -1.3, z 38.6)
+
+--- four casters at the corners (front pair at +-44, 73 under the prongs; rear pair at +-42, -72):
+driving                              rear pair carries  54.5 g (11.7 %) = 27.2 g each; wheels 88.3 %
+arm forward + payload                front pair carries  31.6 g ( 6.2 %) = 15.8 g each; wheels 93.8 %
+wheel-lift margin (lateral CG offset that unloads a drive wheel): corner rear pair 55 mm, corner front pair 60 mm, centreline casters: none (rocking axis = wheel axle)
+roll from a 2 mm step under one caster of a pair: rear pair 1.36 deg (84 mm apart), front pair 1.30 deg (88 mm apart); centreline caster: 0 (pure pitch 0.74 deg over 155 mm)

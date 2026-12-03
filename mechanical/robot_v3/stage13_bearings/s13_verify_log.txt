@@ -1,0 +1,10 @@
+brg P2 L          c(-30.50, 64.90, 59.00) size 3.02 x 9.86 x 9.86 | Lift link L gap 0.00; Screw ISO 7380 M3x14 b gap 0.00; TRAY gap 0.00
+stub jaw R        c(10.00, 134.74, 17.06) size 5.72 x 5.72 x 9.54 | Gripper head gap 0.00
+brg H1 L          c(-30.50, 115.74, 36.02) size 3.02 x 9.86 x 9.86 | Gripper head gap 0.00; Lift arm L gap 0.00; Screw ISO 7380 M3x14 b gap 0.00
+brg H2 L          c(-30.50, 116.64, 18.02) size 3.02 x 9.86 x 9.86 | Gripper head gap 0.00; Lift link L gap 0.00; Screw ISO 7380 M3x14 b gap 0.00
+brg P2 R          c(30.50, 64.90, 59.00) size 3.02 x 9.86 x 9.86 | Lift link R gap 0.00; Screw ISO 7380 M3x14 b gap 0.00; TRAY gap 0.00
+brg H1 R          c(30.50, 115.74, 36.02) size 3.02 x 9.86 x 9.86 | Gripper head gap 0.00; Lift arm R gap 0.00; Screw ISO 7380 M3x14 b gap 0.00
+brg H2 R          c(30.50, 116.64, 18.02) size 3.02 x 9.86 x 9.86 | Gripper head gap 0.00; Lift link R gap 0.00; Screw ISO 7380 M3x14 b gap 0.00
+brg jaw L bottom  c(-10.00, 134.74, 17.32) size 7.02 x 7.02 x 3.02 | Gripper head gap 0.05; Jaw L gap 0.00
+brg jaw L top     c(-10.00, 134.74, 38.62) size 7.02 x 7.02 x 3.02 | Gripper head gap 0.05; Jaw L gap 0.00
+brg jaw R bottom  c(10.00, 134.74, 17.32) size 7.02 x 7.02 x 3.02 | Gripper head gap 0.05; Jaw R gap 0.00

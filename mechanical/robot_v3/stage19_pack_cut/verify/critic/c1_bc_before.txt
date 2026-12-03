@@ -1,0 +1,38 @@
+=== bc_before
+  tray[front]            vol    39658.8  x -40.00..40.00 y 36.00..86.00 z 10.50..85.50
+  tray[rear]             vol     4395.8  x -40.45..40.45 y -45.00..-15.00 z 28.00..52.00
+  caster_bridge          vol     8599.2  x -49.00..49.00 y 63.00..83.00 z 3.70..20.50
+  upper_bridge           vol    12024.4  x -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+  servo_lift             vol     7435.2  x -6.33..26.17 y 42.40..74.70 z 70.80..83.20
+  arm_L                  vol     1760.2  x -32.00..-28.00 y 58.50..128.27 z 71.50..112.54
+  arm_R                  vol     2099.4  x 22.50..32.00 y 58.50..128.27 z 71.50..112.54
+  link_L                 vol     1692.2  x -32.00..-28.00 y 59.40..129.17 z 53.50..94.54
+  link_R                 vol     1692.2  x 28.00..32.00 y 59.40..129.17 z 53.50..94.54
+  head                   vol    13240.9  x -29.00..29.00 y 116.77..164.77 z 83.04..124.04
+  servo_grip             vol     7435.2  x 3.80..16.20 y 131.06..163.36 z 112.52..145.02
+  jaw_L                  vol     7271.9  x -21.09..1.09 y 130.67..187.77 z 83.04..111.14
+  jaw_R                  vol     7285.5  x -1.25..21.25 y 130.52..187.77 z 83.04..111.14
+  horn_shoulder          vol      150.3  x 6.50..20.29 y 138.27..154.20 z 111.14..115.14
+  pad_L(rebuilt)         vol     1499.0  x -17.00..-15.00 y 156.26..185.26 z 84.04..110.04
+  pad_R(rebuilt)         vol     1499.0  x 15.00..17.00 y 156.26..185.26 z 84.04..110.04
+  tray[front]            x caster_bridge          overlap     0.000 mm3  | min dist 0.000
+  tray[front]            x servo_lift             overlap     0.000 mm3  | min dist 0.046
+  tray[front]            x arm_R                  overlap     0.000 mm3  | min dist 0.200
+  tray[front]            x link_L                 overlap     0.000 mm3  | min dist 0.300
+  tray[front]            x link_R                 overlap     0.000 mm3  | min dist 0.300
+  tray[rear]             x upper_bridge           overlap     0.000 mm3  | min dist 0.200
+  servo_lift             x arm_R                  overlap     5.132 mm3 at x 23.16..26.17 y 61.56..66.45 z 74.55..79.44 | min dist 0.000
+  arm_L                  x head                   overlap     0.000 mm3  | min dist 0.300
+  arm_R                  x head                   overlap     0.000 mm3  | min dist 0.300
+  link_L                 x head                   overlap     0.000 mm3  | min dist 0.300
+  link_R                 x head                   overlap     0.000 mm3  | min dist 0.300
+  head                   x servo_grip             overlap     1.974 mm3 at x 3.90..16.10 y 131.06..163.36 z 124.02..124.04 | min dist 0.000
+  head                   x jaw_L                  overlap     0.000 mm3  | min dist 0.300
+  head                   x jaw_R                  overlap     0.000 mm3  | min dist 0.300
+  servo_grip             x horn_shoulder          overlap     0.052 mm3 at x 8.27..12.45 y 139.31..143.49 z 112.52..115.14 | min dist 0.000
+  jaw_L                  x jaw_R                  overlap     0.000 mm3  | min dist 0.150
+  jaw_L                  x pad_L(rebuilt)         overlap     0.000 mm3  | min dist 0.000
+  jaw_R                  x horn_shoulder          overlap     0.000 mm3  | min dist 0.000
+  jaw_R                  x pad_R(rebuilt)         overlap     0.000 mm3  | min dist 0.000
+  (42 s)
+done 42 s

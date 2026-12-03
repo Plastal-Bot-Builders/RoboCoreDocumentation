@@ -1,0 +1,8 @@
+   1987 Sketch           Stage 09b cut: right motor encoder JST plug + wire clearance sk
+   1988 ExtrudeFeature   Stage 09b cut: right motor encoder JST plug + wire clearance
+   1990 Sketch           Stage 09b cut: left motor encoder JST plug + wire clearance sk
+   1991 ExtrudeFeature   Stage 09b cut: left motor encoder JST plug + wire clearance
+cradle volume before 26.490
+cradle volume after 26.490 (expect 27.422 - plug zones = 26.612)
+probes: rail (28.5,-46,19) False, block front corner (27.5,-50.5,25) False, plug zone (27.5,-57,25) False, block rear (26,-62,25) True
+saved; timeline 1992; modified False

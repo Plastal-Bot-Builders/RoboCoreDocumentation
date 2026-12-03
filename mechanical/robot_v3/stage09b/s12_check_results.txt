@@ -1,0 +1,111 @@
+checkpoint saved True, timeline 1881
+--- line sensor parts (box; dist to cradle):
+   RoboCore_LineS/C_0603_1608Metric:1       (24.0, 24.8, 32.9, 34.5, 12.1, 12.9)  cradle 4.50
+   RoboCore_LineS/R_0603_1608Metric:1       (4.8, 6.4, 48.3, 49.1, 12.1, 12.54)  cradle 19.70
+   RoboCore_LineS/LED_0603_1608Metric:1     (-16.8, -15.2, 39.3, 40.1, 12.1, 13.2)  cradle 10.68
+   ore_LineS/JST_SH_BM05B-SRSS-TB_1x05-1MP_ (8.2, 11.8, 30.4, 37.4, 12.1, 16.42)  cradle 1.70
+   RoboCore_LineS/C_0805_2012Metric:1       (21.38, 22.62, 32.7, 34.7, 12.1, 13.35)  cradle 4.16
+   boCore_LineS/SOIC-14_3.9x8.7mm_P1.27mm:1 (-9.35, -0.65, 30.5, 36.5, 12.1, 13.85)  cradle 2.75
+   RoboCore_LineS/Vishay_TCRT5000:1         (-19.55, -12.45, 42.0, 52.21, 3.41, 13.92)  cradle 13.55
+   RoboCore_LineS/RoboCore_LineSensor_PCB:1 (-30.0, 30.0, 29.1, 53.1, 10.5, 12.01)  cradle 2.52
+   RoboCore_LineS/LED_0603_1608Metric:2     (15.2, 16.8, 39.3, 40.1, 12.1, 13.2)  cradle 10.68
+   RoboCore_LineS/R_0603_1608Metric:2       (4.8, 6.4, 45.3, 46.1, 12.1, 12.54)  cradle 16.71
+   RoboCore_LineS/R_0603_1608Metric:3       (2.6, 4.2, 39.3, 40.1, 12.1, 12.54)  cradle 10.78
+   RoboCore_LineS/R_0603_1608Metric:4       (20.8, 22.4, 45.3, 46.1, 12.1, 12.54)  cradle 16.71
+   RoboCore_LineS/R_0603_1608Metric:5       (20.8, 22.4, 48.3, 49.1, 12.1, 12.54)  cradle 19.70
+   RoboCore_LineS/R_0603_1608Metric:6       (-11.2, -9.6, 48.3, 49.1, 12.1, 12.54)  cradle 19.70
+   RoboCore_LineS/R_0603_1608Metric:7       (-14.2, -12.6, 32.1, 32.9, 12.1, 12.54)  cradle 3.92
+   RoboCore_LineS/LED_0603_1608Metric:3     (-0.8, 0.8, 39.3, 40.1, 12.1, 13.2)  cradle 10.68
+   RoboCore_LineS/R_0603_1608Metric:8       (-13.4, -11.8, 39.3, 40.1, 12.1, 12.54)  cradle 10.78
+   RoboCore_LineS/R_0603_1608Metric:9       (-14.2, -12.6, 33.9, 34.7, 12.1, 12.54)  cradle 5.56
+   RoboCore_LineS/C_0603_1608Metric:2       (-13.0, -11.4, 36.1, 36.9, 12.1, 12.9)  cradle 7.58
+   RoboCore_LineS/C_0603_1608Metric:3       (-14.2, -12.6, 30.3, 31.1, 12.1, 12.9)  cradle 2.28
+   RoboCore_LineS/R_0603_1608Metric:10      (-11.2, -9.6, 45.3, 46.1, 12.1, 12.54)  cradle 16.71
+   RoboCore_LineS/R_0603_1608Metric:11      (18.6, 20.2, 39.3, 40.1, 12.1, 12.54)  cradle 10.78
+   RoboCore_LineS/Vishay_TCRT5000:2         (12.45, 19.55, 42.0, 52.21, 3.41, 13.92)  cradle 13.55
+   RoboCore_LineS/Vishay_TCRT5000:3         (-3.55, 3.55, 42.0, 52.21, 3.41, 13.92)  cradle 13.55
+   plug on JST_SH_BM05B-SRSS-TB_1x05-1MP_: top-entry envelope -> cradle 1.20, tray 1.96; rear-entry (-y) -> cradle 0.00, tray 0.00; front-entry (+y) -> cradle 8.70, tray 7.60
+cradle solid at (0, 28, z) for z 12..34: ...##################..
+cradle solid at (10, y, 20) for y 10..32 step 1: ......######..#####....
+servo case box (-18.33, 10.17, 42.4, 74.7, 70.9, 83.1); bridge box (-23.5, 23.5, 41.51, 78.0, 48.88, 80.5); housing box (-29.5, 29.5, 62.25, 82.53, 21.5, 52.0); arm box (-23.0, 21.0, 57.0, 153.28, 70.0, 102.46)
+bridge-servo 0.000, bridge-tray 0.000, bridge-arm 2.930, bridge-housing 2.062, housing-tray 0.000, housing-sensor 0.000, arm-tray 2.500, arm-sleeve 0.000
+bridge slice at y 50 (x -30..30, z 82..46 step 2): B bridge S servo T tray
+   z 82 |............SSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 80 |............SSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 78 |............SSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 76 |............SSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 74 |.......BBBBBSSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 72 |.......BBBBBSSSSSSSSSSSSSSSSSSSSSSS..........................|
+   z 70 |.......BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB.......|
+   z 68 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 66 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 64 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 62 |............BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB............|
+   z 60 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 58 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 56 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 54 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 52 |...TTTTBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBTTTT...|
+   z 50 |.............................................................|
+   z 48 |.............................................................|
+   z 46 |.............................................................|
+bridge slice at x -10 (y 38..80, z 82..46 step 2):
+   z 82 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 80 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 78 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 76 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 74 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 72 |..........SSSSSSSSSSSSSSSSSSSSSS...........|
+   z 70 |.........BBBBBBBBBB........................|
+   z 68 |.........BBBBBBBBBB........................|
+   z 66 |.........BBBBBBBBBB........................|
+   z 64 |.........BBBBBBBBBB........................|
+   z 62 |........BBBBBBBBBBB........................|
+   z 60 |.......BBBBBBBBBBB.........................|
+   z 58 |.....BBBBBBBBBBB...........................|
+   z 56 |....BBBBBBBBBBB............................|
+   z 54 |....BBBBBBBBBB.............................|
+   z 52 |....BBBBBBBBB..............................|
+   z 50 |....BBBBBBB................................|
+   z 48 |...........................................|
+   z 46 |...........................................|
+arm left cheek at y 64 (x -24..-14 step 0.5, z 85..69): A arm, D dowel, T tray
+   z 85 |.....................|
+   z 84 |T......AAAA..........|
+   z 83 |T......AAAA..........|
+   z 82 |T......AAAA..........|
+   z 81 |T......AAAA..........|
+   z 80 |T......AAAA..........|
+   z 79 |DDDDDDDDDDD..........|
+   z 78 |DDDDDDDDDDD..........|
+   z 77 |DDDDDDDDDDD..........|
+   z 76 |DDDDDDDDDDD..........|
+   z 75 |DDDDDDDDDDD..........|
+   z 74 |T......AAAA..........|
+   z 73 |T......AAAA..........|
+   z 72 |T......AAAA..........|
+   z 71 |T......AAAA..........|
+   z 70 |T....................|
+   z 69 |T....................|
+--- interference pairs (self-overlap subtracted, mm3): 20
+   ('MG90S:1', 'Shoulder horn:1', 0.05)
+   ('MG90S:1', 'Screws M2x8 (shoulder servo tabs):', 8.54)
+   ('MG90S:1', 'Servo bridge:1', 0.91)
+   ('DG01D-E motor with encoder:1', 'Wheel (3):1', 2.27)
+   ('DG01D-E motor with encoder:2', 'Wheel (3):2', 2.27)
+   ('MG90S:2', 'Wrist horn:1', 2.83)
+   ('MG90S:2', 'Screws M2x4 (gripper horn):1', 0.43)
+   ('MG90S:2', 'Screws M2x8 (wrist servo tabs):1', 5.83)
+   ('Wheel (3):1', 'Tyre (2):1', 444.1)
+   ('Wheel (3):2', 'Tyre (2):2', 444.1)
+   ('Tray:1', 'Shoulder pivot pin 5x10 (REF, ISO ', 3.11)
+   ('Tray:1', 'REF fasteners (placeholders, NOT i', 11.84)
+   ('Arm:1', 'Screw M3x8 (idle jaw pivot):1', 3.47)
+   ('Jaw L:1', 'Screws M2x4 (gripper horn):1', 3.71)
+   ('Shoulder horn:1', 'Screws M2x5 (boom to horn):1', 5.11)
+   ('Wrist horn:1', 'Screws M2x4 (gripper horn):1', 5.11)
+   ('Screw M2x8 (shoulder horn centre):', 'Shoulder sleeve R (printed PETG, S', 5.67)
+   ('Screw M2x8 (shoulder horn centre):', 'REF fastener M2x20 placeholder (ar', 25.56)
+   ('Screws M2x8 (shoulder servo tabs):', 'Servo bridge:1', 12.87)
+   ('Servo bridge:1', 'REF fasteners (placeholders, NOT i', 0.62)
+time 18 s

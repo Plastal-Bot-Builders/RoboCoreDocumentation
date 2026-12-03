@@ -1,0 +1,15 @@
+before :4: xr 12.00 y 44.50 z 77.00 | z-axis (-1 0 0)
+set    :4: xr 15.66 y 148.76 z 112.64 | z-axis (0 0 1) | pending True
+before :5: xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+set    :5: xr 18.18 y 151.87 z 112.64 | z-axis (0 0 1) | pending True
+snapshot added: Position50
+after  :4: xr 12.00 y 44.50 z 77.00 | z-axis (-1 0 0)
+after  :5: xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+found head 1 armL 1 armR 1 jawR 1 stubs 3 gtabs 2 horn 1 P1 bearing 1 horn screws 2
+rigid group RG Stage 19 head hardware (3 x M3x10 jaw stubs, gripper servo kit tab screws): 6 occurrences
+rigid group RG Stage 19 jaw R horn screws (2 mm self-tappers, M2x6 model): 3 occurrences
+rigid group RG Stage 19 P1 left 683ZZ (arm L): 2 occurrences
+rigid group RG Stage 19 arm R kit horn screw: 2 occurrences
+final  :4: xr 12.00 y 44.50 z 77.00 | z-axis (-1 0 0)
+final  :5: xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+pending False; timeline 3525; unhealthy []

@@ -1,0 +1,1458 @@
+{
+"pose": {
+"p1_deg": 27.078631779497524,
+"jaw_deg": -1.3531876456706475e-16,
+"jaw_y": 141.8
+},
+"hw": [
+{
+"label": "7380 M3x14 button @(-32.0,64.9,59.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+0.0,
+0.0,
+-1.0,
+-70.88,
+0.0,
+0.9999999999999997,
+0.0,
+6.4899999999999975,
+0.9999999999999997,
+0.0,
+0.0,
+5.4499999999999975,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(-23.5,64.9,59.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+0.0,
+0.0,
+1.0,
+-70.03,
+0.0,
+0.9999999999999997,
+0.0,
+6.4899999999999975,
+-0.9999999999999997,
+0.0,
+0.0,
+5.4499999999999975,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(-32.0,123.7,89.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+6.011561048031471e-18,
+9.303265600595383e-18,
+-1.0,
+-70.88,
+4.769946563066821e-15,
+0.9999999999999981,
+9.303265600595387e-18,
+12.366525399311225,
+0.9999999999999981,
+-4.769946563066823e-15,
+6.011561048031473e-18,
+8.4544049712471,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(-23.6,123.7,89.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+-6.011561048031471e-18,
+9.303265600595383e-18,
+1.0,
+-70.03999999999999,
+-4.769946563066821e-15,
+0.9999999999999981,
+-9.303265600595387e-18,
+12.366525399311225,
+-0.9999999999999981,
+-4.769946563066823e-15,
+-6.011561048031473e-18,
+8.454404971247104,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(32.0,64.9,59.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+0.0,
+0.0,
+1.0,
+-64.47999999999999,
+0.0,
+0.9999999999999997,
+0.0,
+6.4899999999999975,
+-0.9999999999999997,
+0.0,
+0.0,
+5.4499999999999975,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(23.5,64.9,59.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+0.0,
+0.0,
+-1.0,
+-65.33,
+0.0,
+0.9999999999999997,
+0.0,
+6.4899999999999975,
+0.9999999999999997,
+0.0,
+0.0,
+5.4499999999999975,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(32.0,123.7,89.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+-6.011561048031471e-18,
+9.303265600595383e-18,
+1.0,
+-64.48,
+-4.769946563066821e-15,
+0.9999999999999981,
+-9.303265600595387e-18,
+12.366525399311222,
+-0.9999999999999981,
+-4.769946563066823e-15,
+-6.011561048031473e-18,
+8.454404971247104,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(23.6,123.7,89.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+6.011561048031471e-18,
+9.303265600595383e-18,
+-1.0,
+-65.32,
+4.769946563066821e-15,
+0.9999999999999981,
+9.303265600595387e-18,
+12.366525399311223,
+0.9999999999999981,
+-4.769946563066823e-15,
+6.011561048031473e-18,
+8.4544049712471,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(-32.0,122.8,107.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+6.011561048031471e-18,
+9.303265600595383e-18,
+-1.0,
+-70.88,
+4.769946563066821e-15,
+0.9999999999999981,
+9.303265600595387e-18,
+12.276525399311241,
+0.9999999999999981,
+-4.769946563066823e-15,
+6.011561048031473e-18,
+10.254404971247094,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(-23.6,122.8,107.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+-6.011561048031471e-18,
+9.303265600595383e-18,
+1.0,
+-70.03999999999999,
+-4.769946563066821e-15,
+0.9999999999999981,
+-9.303265600595387e-18,
+12.27652539931124,
+-0.9999999999999981,
+-4.769946563066823e-15,
+-6.011561048031473e-18,
+10.254404971247094,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(23.6,122.8,107.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+6.011561048031471e-18,
+9.303265600595383e-18,
+-1.0,
+-65.32,
+4.769946563066821e-15,
+0.9999999999999981,
+9.303265600595387e-18,
+12.27652539931124,
+0.9999999999999981,
+-4.769946563066823e-15,
+6.011561048031473e-18,
+10.254404971247098,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(32.0,122.8,107.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+-3.3863308693457085e-18,
+5.35197653488712e-18,
+1.0,
+-64.48,
+-4.880968865529299e-15,
+1.0000000000000018,
+-5.351976534887205e-18,
+12.276525399311241,
+-1.0000000000000018,
+-4.880968865529307e-15,
+-3.3863308693457166e-18,
+10.254404971247094,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+-6.4668960449297e-17,
+1.8959765922367654e-17,
+-0.9999999999999998,
+-70.58,
+-0.45521287443135616,
+0.8903826362592691,
+4.6319589737427025e-17,
+6.489999999999975,
+0.8903826362592695,
+0.45521287443135705,
+-4.8949389944920953e-17,
+5.449999999999983,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+-6.589466739868537e-17,
+6.522206624216348e-18,
+-1.0,
+-70.58,
+-0.45521287443135744,
+0.8903826362592684,
+3.580336048454961e-17,
+12.276525399311165,
+0.8903826362592686,
+0.45521287443135733,
+-5.570247524882162e-17,
+10.254404971246956,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+-6.466896044929722e-17,
+1.8959765922367592e-17,
+-0.9999999999999998,
+-70.58,
+-0.4552128744313577,
+0.8903826362592708,
+4.6319589737427e-17,
+12.36652539931115,
+0.8903826362592725,
+0.4552128744313581,
+-4.8949389944921e-17,
+8.45440497124694,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(29.0,64.9,59.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+6.4668960449297e-17,
+1.8959765922367654e-17,
+0.9999999999999998,
+-64.78,
+0.45521287443135616,
+0.8903826362592691,
+-4.6319589737427025e-17,
+6.48999999999998,
+-0.8903826362592695,
+0.45521287443135705,
+4.8949389944920953e-17,
+5.449999999999987,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(29.0,122.8,107.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+6.589466739868532e-17,
+6.522206624216345e-18,
+1.0,
+-64.78,
+0.45521287443135744,
+0.8903826362592684,
+-3.5803360484549555e-17,
+12.276525399311165,
+-0.8903826362592686,
+0.45521287443135733,
+5.570247524882166e-17,
+10.254404971246956,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(29.0,123.7,89.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+6.526715454773647e-17,
+1.2889738682288795e-17,
+0.9999999999999998,
+-64.78,
+0.45521287443135716,
+0.890382636259271,
+-4.118724853625844e-17,
+12.366525399311154,
+-0.8903826362592709,
+0.4552128744313567,
+5.2245166131117306e-17,
+8.454404971246943,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+7.67812439002136e-17,
+0.9999999999999991,
+6.163979312406425e-17,
+-68.68,
+-0.9999999999999983,
+-6.485482946654403e-18,
+1.6815866380249735e-14,
+14.176525399311064,
+1.6094221414243418e-14,
+-6.163979312406513e-17,
+1.0,
+8.234404971247058,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+7.678124390021372e-17,
+0.9999999999999993,
+6.163979312406424e-17,
+-68.68,
+-0.9999999999999992,
+2.1270092668974465e-17,
+1.6871377531481e-14,
+14.176525399311101,
+1.725995559009982e-14,
+-6.16397931240651e-17,
+1.0000000000000002,
+10.364404971247039,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(10.0,141.8,86.8)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+2.808457600837636e-17,
+0.9999999999999993,
+-6.148716435961326e-17,
+-66.68,
+-0.9999999999999992,
+-8.293772645412397e-17,
+1.6926888682712235e-14,
+14.176525399311066,
+1.7482000195024857e-14,
+6.148716435961192e-17,
+0.9999999999999999,
+8.234404971247054,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)",
+"component": "Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut: servo tabs)",
+"step": "Screw_MG90S_kit_tab_PWA2.0x8_selftap.step",
+"world": [
+0.0,
+0.0,
+-0.9999999999999999,
+-66.4831,
+0.0,
+0.9999999999999972,
+0.0,
+4.455400000000002,
+0.9999999999999972,
+0.0,
+0.0,
+7.249599999999995,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "MG90S kit tab self-tapper 2.0x8 (servo bag)",
+"visible": true
+},
+{
+"label": "MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"component": "Screw MG90S kit horn PM2.5x4 pan (comes with the servo; Pack cut: lift arm R onto the spline)",
+"step": "Screw_MG90S_kit_horn_PM2.5x4_pan.step",
+"world": [
+3.569381953358676e-30,
+1.9813967267855882e-30,
+0.9999999999999997,
+-64.94,
+-1.6653345369377348e-16,
+1.0000000000000984,
+1.9690707751415096e-30,
+6.400000000000217,
+-1.0000000000001,
+1.1102230246251564e-16,
+-3.566300465447656e-30,
+7.250000000000973,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.25,
+"pilot_r": null,
+"item": "MG90S kit horn screw M2.5x4 (servo bag)",
+"visible": true
+},
+{
+"label": "MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)",
+"component": "Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut: servo tabs)",
+"step": "Screw_MG90S_kit_tab_PWA2.0x8_selftap.step",
+"world": [
+0.0,
+0.0,
+-1.0,
+-66.4831,
+0.0,
+0.9999999999999971,
+0.0,
+7.255399999999993,
+0.9999999999999971,
+0.0,
+0.0,
+7.249599999999996,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "MG90S kit tab self-tapper 2.0x8 (servo bag)",
+"visible": true
+},
+{
+"label": "MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7)",
+"component": "Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut: servo tabs)",
+"step": "Screw_MG90S_kit_tab_PWA2.0x8_selftap.step",
+"world": [
+1.0,
+1.9437447963728143e-31,
+-1.9116050676709546e-32,
+-66.6796,
+1.9432633138867175e-31,
+1.0000000000000013,
+-9.466330862652142e-30,
+13.321100000000023,
+-1.9116050676709524e-32,
+-9.466330862652142e-30,
+1.0000000000000013,
+12.22250000000001,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "MG90S kit tab self-tapper 2.0x8 (servo bag)",
+"visible": true
+},
+{
+"label": "MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7)",
+"component": "Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut: servo tabs)",
+"step": "Screw_MG90S_kit_tab_PWA2.0x8_selftap.step",
+"world": [
+1.0,
+1.9437447963728143e-31,
+-1.9116050676709546e-32,
+-66.6796,
+1.9432633138867175e-31,
+1.0000000000000013,
+-9.466330862652142e-30,
+16.121100000000023,
+-1.9116050676709524e-32,
+-9.466330862652142e-30,
+1.0000000000000013,
+12.22250000000001,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "MG90S kit tab self-tapper 2.0x8 (servo bag)",
+"visible": true
+},
+{
+"label": "683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"component": "Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots)",
+"step": "Bearing_683ZZ_3x7x3.step",
+"world": [
+-6.46689604493011e-17,
+1.8959765922367802e-17,
+-1.0,
+-70.58,
+-0.45521287443140107,
+0.8903826362593573,
+4.6319589737429657e-17,
+6.400000000000215,
+0.8903826362593589,
+0.45521287443140285,
+-4.894938994492229e-17,
+7.250000000000978,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "bearing",
+"major_r": null,
+"pilot_r": null,
+"item": "683ZZ bearing 3x7x3",
+"visible": true
+},
+{
+"label": "7380 M3x14 button @(-32.0,64.0,77.0)",
+"component": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"step": "Screw_ISO7380_M3x14_button.step",
+"world": [
+0.0,
+0.0,
+-1.0,
+-70.88,
+0.0,
+0.9999999999999971,
+0.0,
+6.399999999999994,
+0.9999999999999971,
+0.0,
+0.0,
+7.249999999999996,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x14 button",
+"visible": true
+},
+{
+"label": "10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"component": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"step": "Nut_ISO10511_M3_nyloc.step",
+"world": [
+0.0,
+0.0,
+1.0,
+-70.03,
+0.0,
+0.9999999999999971,
+0.0,
+6.399999999999994,
+-0.9999999999999971,
+0.0,
+0.0,
+7.249999999999996,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "nut",
+"major_r": null,
+"pilot_r": null,
+"item": "ISO 10511 M3 nyloc nut",
+"visible": true
+},
+{
+"label": "7380 M3x10 button @(-10.0,141.8,83.8)",
+"component": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"step": "Screw_ISO7380_M3x10_button.step",
+"world": [
+1.215754951051794e-18,
+0.9999999999999992,
+4.37955371443938e-32,
+-68.67999999999998,
+1.0000000000000004,
+-1.2157549510512819e-18,
+-1.687137753148101e-14,
+14.176500000000019,
+-1.7093422136406065e-14,
+-6.960115946923221e-33,
+-1.0000000000000013,
+7.929400000000006,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x10 button",
+"visible": true
+},
+{
+"label": "7380 M3x10 button @(10.0,141.8,83.8)",
+"component": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"step": "Screw_ISO7380_M3x10_button.step",
+"world": [
+1.215754951051794e-18,
+0.9999999999999992,
+4.37955371443938e-32,
+-66.67999999999999,
+1.0000000000000004,
+-1.2157549510512819e-18,
+-1.687137753148101e-14,
+14.176500000000019,
+-1.7093422136406065e-14,
+-6.960115946923221e-33,
+-1.0000000000000013,
+7.929400000000006,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x10 button",
+"visible": true
+},
+{
+"label": "7380 M3x10 button @(-10.0,141.8,117.5)",
+"component": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"step": "Screw_ISO7380_M3x10_button.step",
+"world": [
+0.9999999999999997,
+1.943744796372814e-31,
+-1.9116050676709543e-32,
+-68.67999999999999,
+1.9432633138867173e-31,
+1.0000000000000009,
+-9.466330862652142e-30,
+14.180000000000017,
+-1.9116050676709518e-32,
+-9.46633086265214e-30,
+1.0000000000000013,
+11.300000000000011,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.5,
+"pilot_r": 1.25,
+"item": "ISO 7380 M3x10 button",
+"visible": true
+},
+{
+"label": "2 mm self-tapper, salvaged (not bought) @(15.7,148.8,112.6)",
+"component": "Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R)",
+"step": "Screw_ISO7045_M2x6_pan.step",
+"world": [
+1.0,
+-5.551115123124759e-17,
+-1.1582198418829892e-30,
+-66.11399999999999,
+-5.551115123124758e-17,
+0.9999999999999994,
+1.1102230246250539e-16,
+14.875999999999996,
+-1.1582198418829888e-30,
+1.1102230246250539e-16,
+0.999999999999999,
+10.813999999999993,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "2 mm self-tapper, salvaged (not bought)",
+"visible": true
+},
+{
+"label": "2 mm self-tapper, salvaged (not bought) @(18.2,151.9,112.6)",
+"component": "Screw 2 mm self-tapper, salvaged (ISO 7045 M2x6 pan model; Pack cut: gripper horn to jaw R)",
+"step": "Screw_ISO7045_M2x6_pan.step",
+"world": [
+1.0,
+-5.5511151231247596e-17,
+-1.1582198418829894e-30,
+-65.862,
+-5.551115123124758e-17,
+0.9999999999999996,
+1.110223024625054e-16,
+15.186999999999998,
+-1.1582198418829888e-30,
+1.110223024625054e-16,
+0.9999999999999991,
+10.813999999999995,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"kind": "screw",
+"major_r": 1.0,
+"pilot_r": 0.85,
+"item": "2 mm self-tapper, salvaged (not bought)",
+"visible": true
+}
+],
+"groups": {
+"frame18": "frame",
+"caster_bridge": "frame",
+"upper_bridge": "frame",
+"servo_lift": "frame",
+"arm_L": "arm",
+"arm_R": "arm",
+"link_L": "link",
+"link_R": "link",
+"head": "head",
+"servo_grip": "head",
+"jaw_L": "jawL",
+"pad_L": "jawL",
+"jaw_R": "jawR",
+"pad_R": "jawR",
+"horn_shoulder": "jawR",
+"7380 M3x14 button @(-32.0,64.9,59.0)": "frame",
+"10511 M3 nyloc nut @(-23.5,64.9,59.0)": "frame",
+"7380 M3x14 button @(-32.0,123.7,89.0)": "head",
+"10511 M3 nyloc nut @(-23.6,123.7,89.0)": "head",
+"7380 M3x14 button @(32.0,64.9,59.0)": "frame",
+"10511 M3 nyloc nut @(23.5,64.9,59.0)": "frame",
+"7380 M3x14 button @(32.0,123.7,89.0)": "head",
+"10511 M3 nyloc nut @(23.6,123.7,89.0)": "head",
+"7380 M3x14 button @(-32.0,122.8,107.0)": "head",
+"10511 M3 nyloc nut @(-23.6,122.8,107.0)": "head",
+"10511 M3 nyloc nut @(23.6,122.8,107.0)": "head",
+"7380 M3x14 button @(32.0,122.8,107.0)": "head",
+"683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)": "frame",
+"683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)": "head",
+"683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)": "head",
+"683ZZ bearing 3x7x3 @(29.0,64.9,59.0)": "frame",
+"683ZZ bearing 3x7x3 @(29.0,122.8,107.0)": "head",
+"683ZZ bearing 3x7x3 @(29.0,123.7,89.0)": "head",
+"683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)": "head",
+"683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)": "head",
+"683ZZ bearing 3x7x3 @(10.0,141.8,86.8)": "head",
+"MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)": "frame",
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)": "frame",
+"MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)": "frame",
+"MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7)": "head",
+"MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7)": "head",
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)": "frame",
+"7380 M3x14 button @(-32.0,64.0,77.0)": "frame",
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)": "frame",
+"7380 M3x10 button @(-10.0,141.8,83.8)": "head",
+"7380 M3x10 button @(10.0,141.8,83.8)": "head",
+"7380 M3x10 button @(-10.0,141.8,117.5)": "head",
+"2 mm self-tapper, salvaged (not bought) @(15.7,148.8,112.6)": "jawR",
+"2 mm self-tapper, salvaged (not bought) @(18.2,151.9,112.6)": "jawR"
+},
+"contact_ok": [
+[
+"servo_lift",
+"arm_R"
+],
+[
+"servo_grip",
+"jaw_R"
+],
+[
+"jaw_L",
+"jaw_R"
+],
+[
+"frame18",
+"arm_R"
+],
+[
+"horn_shoulder",
+"jaw_R"
+],
+[
+"horn_shoulder",
+"servo_grip"
+],
+[
+"horn_shoulder",
+"pad_R"
+],
+[
+"7380 M3x14 button @(-32.0,64.9,59.0)",
+"link_L"
+],
+[
+"7380 M3x14 button @(-32.0,64.9,59.0)",
+"link_R"
+],
+[
+"7380 M3x14 button @(-32.0,64.9,59.0)",
+"frame18"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.9,59.0)",
+"link_L"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.9,59.0)",
+"link_R"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.9,59.0)",
+"frame18"
+],
+[
+"7380 M3x14 button @(-32.0,123.7,89.0)",
+"link_L"
+],
+[
+"7380 M3x14 button @(-32.0,123.7,89.0)",
+"link_R"
+],
+[
+"7380 M3x14 button @(-32.0,123.7,89.0)",
+"head"
+],
+[
+"10511 M3 nyloc nut @(-23.6,123.7,89.0)",
+"link_L"
+],
+[
+"10511 M3 nyloc nut @(-23.6,123.7,89.0)",
+"link_R"
+],
+[
+"10511 M3 nyloc nut @(-23.6,123.7,89.0)",
+"head"
+],
+[
+"7380 M3x14 button @(32.0,64.9,59.0)",
+"link_L"
+],
+[
+"7380 M3x14 button @(32.0,64.9,59.0)",
+"link_R"
+],
+[
+"7380 M3x14 button @(32.0,64.9,59.0)",
+"frame18"
+],
+[
+"10511 M3 nyloc nut @(23.5,64.9,59.0)",
+"link_L"
+],
+[
+"10511 M3 nyloc nut @(23.5,64.9,59.0)",
+"link_R"
+],
+[
+"10511 M3 nyloc nut @(23.5,64.9,59.0)",
+"frame18"
+],
+[
+"7380 M3x14 button @(32.0,123.7,89.0)",
+"link_L"
+],
+[
+"7380 M3x14 button @(32.0,123.7,89.0)",
+"link_R"
+],
+[
+"7380 M3x14 button @(32.0,123.7,89.0)",
+"head"
+],
+[
+"10511 M3 nyloc nut @(23.6,123.7,89.0)",
+"link_L"
+],
+[
+"10511 M3 nyloc nut @(23.6,123.7,89.0)",
+"link_R"
+],
+[
+"10511 M3 nyloc nut @(23.6,123.7,89.0)",
+"head"
+],
+[
+"7380 M3x14 button @(-32.0,122.8,107.0)",
+"arm_L"
+],
+[
+"7380 M3x14 button @(-32.0,122.8,107.0)",
+"arm_R"
+],
+[
+"7380 M3x14 button @(-32.0,122.8,107.0)",
+"head"
+],
+[
+"10511 M3 nyloc nut @(-23.6,122.8,107.0)",
+"arm_L"
+],
+[
+"10511 M3 nyloc nut @(-23.6,122.8,107.0)",
+"arm_R"
+],
+[
+"10511 M3 nyloc nut @(-23.6,122.8,107.0)",
+"head"
+],
+[
+"10511 M3 nyloc nut @(23.6,122.8,107.0)",
+"arm_L"
+],
+[
+"10511 M3 nyloc nut @(23.6,122.8,107.0)",
+"arm_R"
+],
+[
+"10511 M3 nyloc nut @(23.6,122.8,107.0)",
+"head"
+],
+[
+"7380 M3x14 button @(32.0,122.8,107.0)",
+"arm_L"
+],
+[
+"7380 M3x14 button @(32.0,122.8,107.0)",
+"arm_R"
+],
+[
+"7380 M3x14 button @(32.0,122.8,107.0)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)",
+"link_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)",
+"link_R"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.9,59.0)",
+"frame18"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)",
+"arm_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)",
+"arm_R"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,122.8,107.0)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)",
+"link_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)",
+"link_R"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,123.7,89.0)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,64.9,59.0)",
+"link_L"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,64.9,59.0)",
+"link_R"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,64.9,59.0)",
+"frame18"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,122.8,107.0)",
+"arm_L"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,122.8,107.0)",
+"arm_R"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,122.8,107.0)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,123.7,89.0)",
+"link_L"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,123.7,89.0)",
+"link_R"
+],
+[
+"683ZZ bearing 3x7x3 @(29.0,123.7,89.0)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)",
+"jaw_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,86.8)",
+"pad_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)",
+"jaw_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-10.0,141.8,108.1)",
+"pad_L"
+],
+[
+"683ZZ bearing 3x7x3 @(10.0,141.8,86.8)",
+"jaw_R"
+],
+[
+"683ZZ bearing 3x7x3 @(10.0,141.8,86.8)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(10.0,141.8,86.8)",
+"servo_grip"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)",
+"servo_lift"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(12.0,44.6,77.0)",
+"frame18"
+],
+[
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"arm_L"
+],
+[
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"arm_R"
+],
+[
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"frame18"
+],
+[
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"servo_lift"
+],
+[
+"MG90S kit horn screw M2.5x4 @(27.4,64.0,77.0)",
+"horn_shoulder"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)",
+"servo_lift"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(12.0,72.6,77.0)",
+"frame18"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7)",
+"servo_grip"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(10.0,133.2,126.7)",
+"head"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7)",
+"servo_grip"
+],
+[
+"MG90S kit tab self-tapper 2.0x8 @(10.0,161.2,126.7)",
+"head"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"arm_L"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"arm_R"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"frame18"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"servo_lift"
+],
+[
+"683ZZ bearing 3x7x3 @(-29.0,64.0,77.0)",
+"horn_shoulder"
+],
+[
+"7380 M3x14 button @(-32.0,64.0,77.0)",
+"arm_L"
+],
+[
+"7380 M3x14 button @(-32.0,64.0,77.0)",
+"arm_R"
+],
+[
+"7380 M3x14 button @(-32.0,64.0,77.0)",
+"frame18"
+],
+[
+"7380 M3x14 button @(-32.0,64.0,77.0)",
+"servo_lift"
+],
+[
+"7380 M3x14 button @(-32.0,64.0,77.0)",
+"horn_shoulder"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"arm_L"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"arm_R"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"frame18"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"servo_lift"
+],
+[
+"10511 M3 nyloc nut @(-23.5,64.0,77.0)",
+"horn_shoulder"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,83.8)",
+"jaw_L"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,83.8)",
+"head"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,83.8)",
+"pad_L"
+],
+[
+"7380 M3x10 button @(10.0,141.8,83.8)",
+"jaw_R"
+],
+[
+"7380 M3x10 button @(10.0,141.8,83.8)",
+"head"
+],
+[
+"7380 M3x10 button @(10.0,141.8,83.8)",
+"servo_grip"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,117.5)",
+"jaw_L"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,117.5)",
+"head"
+],
+[
+"7380 M3x10 button @(-10.0,141.8,117.5)",
+"pad_L"
+],
+[
+"2 mm self-tapper, salvaged (not bought) @(15.7,148.8,112.6)",
+"jaw_R"
+],
+[
+"2 mm self-tapper, salvaged (not bought) @(15.7,148.8,112.6)",
+"servo_grip"
+],
+[
+"2 mm self-tapper, salvaged (not bought) @(18.2,151.9,112.6)",
+"jaw_R"
+],
+[
+"2 mm self-tapper, salvaged (not bought) @(18.2,151.9,112.6)",
+"servo_grip"
+]
+]
+}

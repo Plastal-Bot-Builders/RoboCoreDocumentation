@@ -1,0 +1,80 @@
+modified True; pending snapshot False
+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):4         tl  2244 | xr 12.00 y 44.50 z 77.00 | z-axis (-1 0 0)
+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):5         tl  2245 | xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2246 | xr -32.00 y 64.90 z 59.00 | z-axis (-1 0 0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):2                            tl  2247 | xr -23.50 y 64.90 z 59.00 | z-axis (1 0 0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2248 | xr -32.00 y 123.67 z 89.04 | z-axis (-1 0 0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):3                            tl  2249 | xr -23.60 y 123.67 z 89.04 | z-axis (1 -0 -0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2250 | xr 32.00 y 64.90 z 59.00 | z-axis (1 0 0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):4                            tl  2251 | xr 23.50 y 64.90 z 59.00 | z-axis (-1 0 0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2252 | xr 32.00 y 123.67 z 89.04 | z-axis (1 -0 -0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):5                            tl  2253 | xr 23.60 y 123.67 z 89.04 | z-axis (-1 0 0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2254 | xr -32.00 y 122.77 z 107.04 | z-axis (-1 0 0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):6                            tl  2255 | xr -23.60 y 122.77 z 107.04 | z-axis (1 -0 -0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):7                            tl  2256 | xr 23.60 y 122.77 z 107.04 | z-axis (-1 0 0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  2283 | xr 32.00 y 122.77 z 107.04 | z-axis (1 -0 -0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):1                               tl    -2 | xr -29.00 y 64.90 z 59.00 | z-axis (-1 0 -0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):2                               tl  2921 | xr -29.00 y 122.77 z 107.04 | z-axis (-1 0 -0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):3                               tl  2922 | xr -29.00 y 123.67 z 89.04 | z-axis (-1 0 -0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):4                               tl  2923 | xr 29.00 y 64.90 z 59.00 | z-axis (1 -0 0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):5                               tl  2924 | xr 29.00 y 122.77 z 107.04 | z-axis (1 -0 0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):6                               tl  2925 | xr 29.00 y 123.67 z 89.04 | z-axis (1 -0 0)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):7                               tl  2926 | xr -10.00 y 141.77 z 86.84 | z-axis (0 0 1)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):8                               tl  2927 | xr -10.00 y 141.77 z 108.14 | z-axis (0 0 1)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):9                               tl  2928 | xr 10.00 y 141.77 z 86.84 | z-axis (-0 0 1)
+Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut:  tl    -2 | xr 12.00 y 44.70 z 77.00 | z-axis (-1 0 0)
+Screw MG90S kit horn PM2.5x4 pan (comes with the servo; Pack cut: lift arm  tl    -2 | xr 27.40 y 64.00 z 77.00 | z-axis (1 0 0)
+Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut:  tl  3501 | xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut:  tl  3502 | xr 10.00 y 133.30 z 126.70 | z-axis (0 0 1)
+Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the servo; Pack cut:  tl  3503 | xr 10.00 y 161.10 z 126.70 | z-axis (0 0 1)
+Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):10                              tl  3504 | xr -29.00 y 64.00 z 77.00 | z-axis (-1 0 -0)
+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2) tl  3505 | xr -32.00 y 64.00 z 77.00 | z-axis (-1 0 0)
+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):8                            tl  3506 | xr -23.50 y 64.00 z 77.00 | z-axis (1 0 0)
+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):1 tl  3507 | xr -10.00 y 141.77 z 84.84 | z-axis (0 -0 -1)
+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):1 tl  3508 | xr 10.00 y 141.77 z 84.84 | z-axis (0 -0 -1)
+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):1 tl  3509 | xr -10.00 y 141.80 z 117.50 | z-axis (0 0 1)
+--- rigid groups in the lift component
+  Rigid Group 1: ['MG90S:3', 'axe:1', 'base001:1', 'etiquette:1', 'Tube:1', 'Cylindre:1', 'Tube001:1', 'Tube002:1', 'etiquette001:1', 'Cylindre001:1', 'Cylindre002:1']
+  RG Stage 10 arms (lift arms L+R, dowel, M2x10, washer): ['Stage 10 Lift arm L (driven, PETG)', 'Stage 10 Lift arm R (driven, PETG)']
+  RG Stage 10 links (follower links L+R): ['Stage 10 Lift link L (follower, PE', 'Stage 10 Lift link R (follower, PE']
+  RG Stage 10 head (gripper head, gripper servo, H1/H2 + axle hardware): ['Stage 10 Gripper head (PETG):1', 'Screw ISO 7380 M3x14 button (STEP;', 'Nut ISO 10511 M3 nyloc (STEP; Stag', 'Screw ISO 7380 M3x14 button (STEP;', 'Nut ISO 10511 M3 nyloc (STEP; Stag', 'Screw ISO 7380 M3x14 button (STEP;', 'Nut ISO 10511 M3 nyloc (STEP; Stag', 'Nut ISO 10511 M3 nyloc (STEP; Stag', 'MG90S:4', 'axe:1', 'base001:1', 'etiquette:1', 'Tube:1', 'Cylindre:1', 'Tube001:1', 'Tube002:1', 'etiquette001:1', 'Cylindre001:1', 'Cylindre002:1', 'Screw ISO 7380 M3x14 button (STEP;']
+  RG Stage 10 jawR (jaw R, pad, gripper horn + screws): ['Stage 10 Jaw R (PETG; gear m1.25 z', 'Stage 10 Jaw pad R (TPU 95A):1', 'Shoulder horn:3']
+  RG Stage 10 jawL (jaw L, pad): ['Stage 10 Jaw L (PETG; gear m1.25 z', 'Stage 10 Jaw pad L (TPU 95A):1']
+  RG Stage 13 link bearings (P2 + H2, both links): ['Stage 10 Lift link L (follower, PE', 'Stage 10 Lift link R (follower, PE', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1']
+  RG Stage 13 arm bearings (H1, both arms): ['Stage 10 Lift arm L (driven, PETG)', 'Stage 10 Lift arm R (driven, PETG)', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1']
+  RG Stage 13 jaw L bearings: ['Stage 10 Jaw L (PETG; gear m1.25 z', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1']
+  RG Stage 13 jaw R bearing: ['Stage 10 Jaw R (PETG; gear m1.25 z', 'Bearing 683ZZ 3x7x3 (STEP; Stage 1']
+--- joints / as-built joints touching hardware in the lift component
+--- Stage 11 Back: battery, controller PCB, 
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 10.00 y -57.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -10.00 y -57.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 10.00 y 22.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -10.00 y 22.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins xr -30.50 y 26.60 z 53.50 | z-axis (0 0 1)
+  Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins xr 30.60 y 26.20 z 53.50 | z-axis (0 0 1)
+  Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins xr 30.85 y -26.95 z 53.50 | z-axis (0 0 1)
+  Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins xr -30.95 y -26.80 z 53.50 | z-axis (0 0 1)
+--- Stage 12 Running gear + sensors (tray co
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 17.00 y -78.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -17.00 y -78.50 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 25.80 y 40.10 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -25.80 y 40.10 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 44.00 y 67.00 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr 44.00 y 79.00 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -44.00 y 67.00 z 10.50 | z-axis (0 0 -1)
+  Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  xr -44.00 y 79.00 z 10.50 | z-axis (0 0 -1)
+--- timeline tail (count 3520, marker 3520)
+  3506 CopyPaste Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):8 0
+  3507 CopyPaste Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to 0
+  3508 CopyPaste Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to 0
+  3509 CopyPaste Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to 0
+  3510 CopyPaste Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins 0
+  3511 CopyPaste Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate ins 0
+  3512 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3513 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3514 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3515 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3516 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3517 CopyPaste Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  0
+  3518 Position48 0
+  3519 Position49 0

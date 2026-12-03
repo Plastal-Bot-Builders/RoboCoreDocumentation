@@ -1,0 +1,142 @@
+--- right motor solid at x 38.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.................................................|
+   z 36 |.................................................|
+   z 34 |.................................................|
+   z 32 |.................................................|
+   z 30 |MM...............................................|
+   z 28 |MM...............................................|
+   z 26 |MM...............................................|
+   z 24 |.................................................|
+   z 22 |.................................................|
+   z 20 |.................................................|
+   z 18 |.................................................|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- right motor solid at x 39.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.................................................|
+   z 36 |.................................................|
+   z 34 |.................................................|
+   z 32 |.................................................|
+   z 30 |MM...............................................|
+   z 28 |MM...............................................|
+   z 26 |MM...............................................|
+   z 24 |.................................................|
+   z 22 |.................................................|
+   z 20 |.................................................|
+   z 18 |.................................................|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- right motor solid at x 40.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.......M..M..MMMMMMMMMMMMMMMMMMMMMMMMMMMMM.......|
+   z 36 |.......MMM....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 34 |MMMMMMMMM.....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 32 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 30 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 28 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 26 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 24 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 22 |MMMMMMMMM.....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 20 |.......MMM....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 18 |.......M..M..MMMMMMMMMMMMMMMMMMMMMMMMMMMMM.......|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- right motor solid at x 41.2 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.......M.MM..MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 36 |.......MMMM...MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 34 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 32 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 30 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 28 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 26 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 24 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 22 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 20 |.......MMMM...MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 18 |.......M.MM..MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+motor solid along x at (y -20, z 28): 40.7..59.4
+motor solid along x at (y 0, z 28) [shaft line]: [40.5, 59.4]
+tray solid along x at (y -20, z 19.1): none -> through hole (hole open where the wall is absent)
+   wall at x 36 z 19.1: open y -22.8..-17.2
+tray solid along x at (y -20, z 36.9): none -> through hole (hole open where the wall is absent)
+   wall at x 36 z 36.9: open y -22.8..-17.2
+--- left motor solid at x -38.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.................................................|
+   z 36 |.................................................|
+   z 34 |.................................................|
+   z 32 |.................................................|
+   z 30 |MM...............................................|
+   z 28 |MM...............................................|
+   z 26 |MM...............................................|
+   z 24 |.................................................|
+   z 22 |.................................................|
+   z 20 |.................................................|
+   z 18 |.................................................|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- left motor solid at x -39.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.................................................|
+   z 36 |.................................................|
+   z 34 |.................................................|
+   z 32 |.................................................|
+   z 30 |MM...............................................|
+   z 28 |MM...............................................|
+   z 26 |MM...............................................|
+   z 24 |.................................................|
+   z 22 |.................................................|
+   z 20 |.................................................|
+   z 18 |.................................................|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- left motor solid at x -40.5 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.......M..M..MMMMMMMMMMMMMMMMMMMMMMMMMMMMM.......|
+   z 36 |.......MMM....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 34 |MMMMMMMMM.....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 32 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 30 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 28 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 26 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 24 |MMMMMMMM.......MMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 22 |MMMMMMMMM.....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 20 |.......MMM....MMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 18 |.......M..M..MMMMMMMMMMMMMMMMMMMMMMMMMMMMM.......|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+--- left motor solid at x -41.2 (y -32..16 step 1, z 42..14 step 2): M motor, T tray
+   z 42 |.................................................|
+   z 40 |.................................................|
+   z 38 |.......M.MM..MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 36 |.......MMMM...MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 34 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 32 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 30 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 28 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 26 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 24 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 22 |MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 20 |.......MMMM...MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM.....|
+   z 18 |.......M.MM..MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM......|
+   z 16 |.................................................|
+   z 14 |TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT|
+motor solid along x at (y -20, z 28): -40.7..-59.4
+motor solid along x at (y 0, z 28) [shaft line]: [-40.5, -59.4]
+tray solid along x at (y -20, z 19.1): none -> through hole (hole open where the wall is absent)
+   wall at x -36 z 19.1: open y -22.8..-17.2
+tray solid along x at (y -20, z 36.9): none -> through hole (hole open where the wall is absent)
+   wall at x -36 z 36.9: open y -22.8..-17.2
+Wheel (3):2 x 62.4..76.8
+Wheel (3):1 x -76.8..-62.4

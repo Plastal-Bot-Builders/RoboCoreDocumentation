@@ -1,0 +1,143 @@
+timeline 1881 (Stage 09 final v2 was 1784), modified True
+   1784 ExtrudeFeature   Tray                 Extrude210                   CUT bbox x -37.8..-34.2 y -45.0..-30.6 z 24.4..46.0
+   1785 ExtrudeFeature   Tray                 Extrude211                   JOIN bbox x -37.8..-34.2 y -45.0..-42.9 z 43.9..46.0
+   1786 ExtrudeFeature   Servo bridge         Extrude21                    JOIN 
+   1787 Sketch           RoboCore V3 Robot    Sketch66                     
+   1788 ExtrudeFeature   Servo bridge         Extrude22                    CUT 
+   1789 Sketch           RoboCore V3 Robot    Sketch67                     
+   1790 ExtrudeFeature   Servo bridge         Extrude23                    CUT 
+   1791 ExtrudeFeature   Servo bridge         Extrude24                    CUT 
+   1792 ExtrudeFeature   Servo bridge         Extrude25                    CUT 
+   1793 ExtrudeFeature   Servo bridge         Extrude26                    CUT 
+   1794 ExtrudeFeature   Servo bridge         Extrude27                    JOIN 
+   1795 Sketch           RoboCore V3 Robot    Sketch68                     
+   1796 ExtrudeFeature   Servo bridge         Extrude28                    JOIN 
+   1797 ExtrudeFeature   Servo bridge         Extrude29                    CUT 
+   1798 ExtrudeFeature   Servo bridge         Extrude30                    CUT 
+   1799 ExtrudeFeature   Servo bridge         Extrude31                    CUT 
+   1800 Sketch           RoboCore V3 Robot    Sketch69                     
+   1801 ExtrudeFeature   Servo bridge         Extrude32                    JOIN bbox x -23.5..2.7 y 42.1..46.3 z 57.4..63.0
+   1802 Sketch           RoboCore V3 Robot    Sketch70                     
+   1803 ExtrudeFeature   Servo bridge         Extrude33                    JOIN 
+   1804 Sketch           RoboCore V3 Robot    Sketch71                     
+   1805 ExtrudeFeature   Servo bridge         Extrude34                    CUT 
+   1806 ExtrudeFeature   Servo bridge         Extrude35                    JOIN bbox x 6.8..23.5 y 42.1..46.7 z 57.4..63.6
+   1807 Sketch           RoboCore V3 Robot    Sketch72                     
+   1808 ExtrudeFeature   Servo bridge         Extrude36                    CUT 
+   1809 ExtrudeFeature   Servo bridge         Extrude37                    JOIN 
+   1810 ExtrudeFeature   Servo bridge         Extrude38                    CUT 
+   1811 ExtrudeFeature   Servo bridge         Extrude39                    JOIN 
+   1812 ExtrudeFeature   Servo bridge         Extrude40                    JOIN bbox x 18.5..23.5 y 46.0..46.0 z 54.7..57.3
+   1813 Sketch           RoboCore V3 Robot    Sketch73                     
+   1814 ExtrudeFeature   Tray                 Extrude212                   JOIN 
+   1815 ExtrudeFeature   Tray                 Extrude213                   JOIN bbox x 34.2..37.8 y -9.8..25.8 z 21.0..21.0
+   1816 ExtrudeFeature   Tray                 Extrude214                   CUT bbox x -65.0..65.0 y -81.5..83.5 z 14.5..21.0
+   1817 ExtrudeFeature   Tray                 Extrude215                   JOIN bbox x 34.2..37.8 y -50.0..32.6 z 14.5..52.0
+   1818 Sketch           RoboCore V3 Robot    Sketch74                     
+   1819 ExtrudeFeature   Tray                 Extrude216                   CUT bbox x -37.8..-34.2 y -41.2..-27.9 z 21.0..41.0
+   1820 ExtrudeFeature   Tray                 Extrude217                   JOIN bbox x -37.8..-34.2 y -50.0..32.6 z 14.5..52.0
+   1821 Sketch           RoboCore V3 Robot    Sketch75                     
+   1822 ExtrudeFeature   Ultrasonic housing   Extrude20                    JOIN bbox x -21.9..21.9 y 70.3..71.8 z 21.9..22.5
+   1823 Sketch           RoboCore V3 Robot    Sketch76                     
+   1824 ExtrudeFeature   Ultrasonic housing   Extrude21                    JOIN 
+   1825 Sketch           RoboCore V3 Robot    Sketch77                     
+   1826 ExtrudeFeature   Ultrasonic housing   Extrude22                    CUT 
+   1827 Sketch           RoboCore V3 Robot    Sketch78                     
+   1828 ExtrudeFeature   Ultrasonic housing   Extrude23                    JOIN 
+   1829 ExtrudeFeature   Ultrasonic housing   Extrude24                    JOIN bbox x -22.5..22.5 y 69.2..76.5 z 21.5..45.8
+   1830 Sketch           RoboCore V3 Robot    Sketch79                     
+   1831 ExtrudeFeature   Ultrasonic housing   Extrude25                    JOIN bbox x -29.5..29.5 y 62.2..76.5 z 21.5..52.0
+   1832 Sketch           RoboCore V3 Robot    Sketch80                     
+   1833 ExtrudeFeature   Ultrasonic housing   Extrude26                    CUT bbox x -29.5..29.5 y 62.2..67.2 z 21.5..25.5
+   1834 Sketch           RoboCore V3 Robot    Sketch81                     
+   1835 ExtrudeFeature   Ultrasonic housing   Extrude27                    JOIN bbox x -22.5..22.5 y 74.0..74.0 z 23.3..43.8
+   1836 Sketch           RoboCore V3 Robot    Sketch82                     
+   1837 ExtrudeFeature   Ultrasonic housing   Extrude28                    CUT bbox x -29.5..29.5 y 62.2..64.0 z 50.7..52.0
+   1838 Sketch           RoboCore V3 Robot    Sketch83                     
+   1839 ExtrudeFeature   Ultrasonic housing   Extrude29                    CUT 
+   1840 Sketch           RoboCore V3 Robot    Sketch84                     
+   1841 ExtrudeFeature   Ultrasonic housing   Extrude30                    CUT bbox x -29.5..29.5 y 62.2..69.2 z 21.5..52.0
+   1842 Sketch           RoboCore V3 Robot    Sketch85                     
+   1843 ExtrudeFeature   Servo bridge         Extrude41                    JOIN bbox x 2.8..6.8 y 58.7..72.3 z 59.5..67.0
+   1844 ExtrudeFeature   Servo bridge         Extrude42                    JOIN bbox x 2.8..6.8 y 51.4..78.0 z 54.0..74.5
+   1845 ChamferFeature   Servo bridge         Chamfer1                     bbox x 2.8..6.8 y 76.0..78.0 z 54.0..56.0
+   1846 ChamferFeature   Servo bridge         Chamfer2                     bbox x 2.8..6.8 y 57.0..74.0 z 58.5..68.0
+   1847 Sketch           RoboCore V3 Robot    Sketch86                     
+   1848 ExtrudeFeature   Servo bridge         Extrude43                    CUT 
+   1849 ExtrudeFeature   Servo bridge         Extrude44                    CUT 
+   1850 ExtrudeFeature   Servo bridge         Extrude45                    JOIN bbox x -23.5..23.5 y 42.5..55.8 z 48.9..61.0
+   1851 Sketch           RoboCore V3 Robot    Sketch87                     
+   1852 ExtrudeFeature   Servo bridge         Extrude46                    JOIN 
+   1853 Sketch           RoboCore V3 Robot    Sketch88                     
+   1854 ExtrudeFeature   Servo bridge         Extrude47                    JOIN 
+   1855 ExtrudeFeature   Servo bridge         Extrude48                    JOIN bbox x -23.5..-18.5 y 47.3..54.0 z 70.7..74.1
+   1856 ExtrudeFeature   Servo bridge         Extrude49                    JOIN 
+   1857 Sketch           RoboCore V3 Robot    Sketch89                     
+   1858 ExtrudeFeature   Servo bridge         Extrude50                    CUT bbox x -23.5..23.5 y 41.5..41.5 z 49.9..78.5
+   1859 Sketch           RoboCore V3 Robot    Sketch90                     
+   1860 ExtrudeFeature   Servo bridge         Extrude51                    JOIN bbox x -23.5..2.7 y 46.3..46.3 z 63.0..73.1
+   1861 Sketch           RoboCore V3 Robot    Sketch91                     
+   1862 ExtrudeFeature   Servo bridge         Extrude52                    JOIN bbox x 2.8..6.8 y 51.4..78.0 z 54.0..80.5
+   1863 ExtrudeFeature   Servo bridge         Extrude53                    CUT bbox x 2.8..6.8 y 72.0..78.0 z 74.5..80.5
+   1864 ChamferFeature   Servo bridge         Chamfer3                     bbox x 2.8..6.8 y 41.5..43.5 z 78.5..80.5
+   1865 Sketch           RoboCore V3 Robot    Sketch92                     
+   1866 ExtrudeFeature   Servo bridge         Extrude54                    JOIN bbox x -23.5..23.5 y 41.5..56.4 z 48.9..74.1
+   1867 ExtrudeFeature   Servo bridge         Extrude55                    CUT bbox x -23.5..23.5 y 46.3..70.3 z 69.7..74.1
+   1868 ChamferFeature   Servo bridge         Chamfer4                     bbox x -23.5..23.5 y 41.5..47.3 z 55.6..74.1
+   1869 ChamferFeature   Servo bridge         Chamfer5                     bbox x -23.5..23.5 y 41.5..56.4 z 48.9..62.8
+   1870 Sketch           RoboCore V3 Robot    Sketch93                     
+   1871 ExtrudeFeature   Servo bridge         Extrude56                    JOIN bbox x 2.8..6.8 y 41.5..47.3 z 55.6..80.5
+   1872 Sketch           RoboCore V3 Robot    Sketch94                     
+   1873 ExtrudeFeature   Ultrasonic housing   Extrude31                    JOIN bbox x -29.5..29.5 y 62.2..82.5 z 21.5..52.0
+   1874 ExtrudeFeature   Ultrasonic housing   Extrude32                    CUT bbox x -22.7..22.7 y 74.0..82.5 z 23.4..43.2
+   1875 ExtrudeFeature   Ultrasonic housing   Extrude33                    JOIN bbox x -22.7..22.7 y 74.0..78.7 z 23.8..43.2
+   1876 ExtrudeFeature   Arm                  Extrude4                     CUT 
+   1877 ExtrudeFeature   Arm                  Extrude5                     CUT bbox x -21.0..18.6 y 100.0..152.7 z 79.2..98.3
+   1878 ExtrudeFeature   Arm                  Extrude6                     CUT bbox x -18.9..16.0 y 97.3..100.7 z 78.0..93.1
+   1879 ExtrudeFeature   Arm                  Extrude7                     CUT bbox x -18.9..-18.9 y 57.0..127.3 z 70.0..98.2
+   1880 ExtrudeFeature   Arm                  Extrude8                     JOIN bbox x -21.0..15.6 y 62.5..97.3 z 83.8..93.1
+   occ VIS Shoulder pivot pin 5x10 (REF, ISO 2338 dowel
+   occ VIS Ultrasonic housing:1
+   occ VIS Rear caster saddle:1
+   occ VIS Shoulder sleeve R (printed PETG, Stage 09):1
+   occ VIS REF fasteners (placeholders, NOT inserted ha
+   occ VIS REF fastener M2x20 placeholder (arm group, N
+volume Tray                 [81.059]
+volume Battery cradle       [27.422]
+volume Servo bridge         [11.841]
+volume Arm                  [10.263]
+volume Shoulder sleeve R    [0.182]
+volume Ultrasonic housing   [11.16]
+PCB board box (-34.0, 34.0, -30.0, 30.0, 52.0, 53.51); cradle boxes [(-29.0, 29.0, -63.0, 28.7, 11.0, 33.0)]; cells z top 33.7
+--- PCB parts below the board underside and all connectors (dist to cradle / cells):
+   PinSocket_1x14_P2.54mm_Vertical:1            box (12.43, 14.97, -15.13, 20.43, 50.5, 62.09)  cradle 17.49 cells 17.48
+   PinHeader_1x03_P2.54mm_Vertical:1            box (25.33, 27.87, -10.46, -2.84, 50.6, 62.14)  cradle 26.14 cells 17.73
+   JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.0           box (19.3, 27.3, 17.75, 21.35, 53.6, 57.92)  cradle 20.59 cells 20.17
+   PinHeader_1x05_P2.54mm_Vertical:1            box (13.93, 26.63, -27.02, -24.48, 50.6, 62.14)  cradle 30.20 cells 16.90
+   USB-C_SMD-TYPE-C-31-M-12_1:1                 box (-4.47, 4.47, -29.98, -22.08, 52.75, 56.85)  cradle 29.12 cells 19.36
+   JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.0           box (29.35, 32.95, 16.65, 22.65, 53.6, 57.92)  cradle 20.66 cells 21.59
+   PinHeader_1x04_P2.54mm_Vertical:1            box (-28.07, -17.91, -27.02, -24.48, 50.6, 62.14)  cradle 30.20 cells 16.90
+   CONN-TH_XT30UPB-M:1                          box (-16.5, -6.3, -28.85, -23.65, 51.59, 64.3)  cradle 29.88 cells 18.43
+   JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.0           box (-27.3, -19.3, 17.75, 21.35, 53.6, 57.92)  cradle 20.60 cells 20.17
+   PinHeader_1x03_P2.54mm_Vertical:2            box (-27.87, -25.33, -1.71, 5.91, 50.6, 62.14)  cradle 20.54 cells 17.73
+   PinHeader_1x03_P2.54mm_Vertical:3            box (25.33, 27.87, -1.71, 5.91, 50.6, 62.14)  cradle 20.54 cells 17.73
+   PinHeader_1x03_P2.54mm_Vertical:4            box (-27.87, -25.33, -10.46, -2.84, 50.6, 62.14)  cradle 26.14 cells 17.73
+   PinSocket_1x14_P2.54mm_Vertical:2            box (-14.97, -12.43, -15.13, 20.43, 50.5, 62.09)  cradle 17.50 cells 17.48
+   plug envelope on JST_SH_BM06B-SRSS-TB_1x06-1MP_: cradle 24.92, cells 24.37, tray 5.92, servo bridge 19.80, arm (0 deg) 37.13
+   plug envelope on JST_SH_BM04B-SRSS-TB_1x04-1MP_: cradle 24.93, cells 25.48, tray 5.92, servo bridge 19.27, arm (0 deg) 37.30
+   plug envelope on CONN-TH_XT30UPB-M:1           : cradle 37.50, cells 30.67, tray 16.50, servo bridge 64.66, arm (0 deg) 79.66
+   plug envelope on JST_SH_BM06B-SRSS-TB_1x06-1MP_: cradle 24.92, cells 24.37, tray 5.92, servo bridge 19.80, arm (0 deg) 37.13
+cradle top z 33.0 vs board underside z 52.0
+bridge pad insert pockets (x cyl r 1.5..2.5): [(2.0, (-23.5, 47.5, 56.0), -23.5, -18.5), (2.0, (-23.5, 51.0, 62.0), -23.5, -18.5), (2.0, (23.5, 47.5, 56.0), 18.5, 23.5), (2.0, (23.5, 51.0, 62.0), 18.5, 23.5)]
+bridge tab pilots (x cyl r 0.7..1.0): [(0.85, (2.25, 44.51, 76.95), 2.75, 6.75), (0.85, (2.25, 72.51, 76.95), 2.75, 6.75)]
+tray rail holes (x cyl r 1.6..1.8, y 45..53): [(1.7, (-23.0, 47.5, 56.0), -27.5, -23.5), (1.7, (-23.0, 51.0, 62.0), -27.5, -23.5), (1.7, (23.0, 47.5, 56.0), 23.5, 27.5), (1.7, (23.0, 51.0, 62.0), 23.5, 27.5)]
+tray pivot bores: [(2.45, (-23.5, 64.0, 77.0), -27.5, -23.5), (2.65, (23.0, 64.0, 77.0), 23.5, 27.5)]
+tray housing pilots (y cyl r 0.8..0.9 near z 49): [(0.85, (-25.5, 69.75, 49.0), 63.25, 69.13), (0.85, (25.5, 69.75, 49.0), 63.25, 69.13)]
+arm left cheek bore + boss: [(2.7, (-21.5, 64.0, 77.0), -21.0, -18.95), (7.0, (-21.0, 64.0, 77.0), -21.0, -18.95), (7.0, (15.6, 64.0, 77.0), 15.6, 18.6)]
+upright at x 25.5: solid radius about the pivot per 15 deg: [7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 9.6, 14.9, 15.9, 15.9, 15.9, 15.9, 15.9, 11.3, 8.2, 7.9, 7.9]
+upright at x -25.5: solid radius about the pivot per 15 deg: [7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 7.9, 9.6, 14.9, 15.9, 15.9, 15.9, 15.9, 15.9, 11.3, 8.2, 7.9, 7.9]
+right front post at z 49 (x 25.5): y 60.00..63.20
+right front post thickness at (y 66, z 49): x 23.55..27.45
+bridge plate at (y 44.51, z 79.5): x 2.80..6.70
+bridge plate at (y 72.51, z 79.5): x 2.80..6.70
+V2 tab screw refs: [(-5.56, 3.74, 43.66, 47.46, 75.05, 78.85), (-5.56, 3.74, 71.16, 74.96, 75.05, 78.85)]

@@ -1,0 +1,10 @@
+P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) -> 1 body, 18.8 mm3 (profile 12.6 mm2)
+tray/cut_e: bodies now 2; timeline 3590
+Stage 19d tray copy: P2 right d4 tip relief in the merged cradle strut (M3x14 can clamp the 683ZZ): 1 tools, Ultrasonic housing(Mirror) 105701.6 -> 105701.6 mm3, bodies 1
+timeline 3591
+P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9) -> 1 body, 18.8 mm3 (profile 12.6 mm2)
+frame18/cut_e: bodies now 2; timeline 3593
+Stage 19d Stage 18 frame: P2 right d4 tip relief in the merged cradle strut (M3x14 can clamp the 683ZZ): 1 tools, Stage 18 Frame (V-wheel versio 128729.8 -> 128729.8 mm3, bodies 1
+timeline 3594
+timeline 3594 marker 3594 pending False; tail warnings []
+DONE

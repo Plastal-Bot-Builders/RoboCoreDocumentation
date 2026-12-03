@@ -1,0 +1,8 @@
+frame18g2 volume 128042.4 mm3, solids 1
+deck screw head x +31.75 y -47.6: distance to frame 0.25 mm, overlap 0.000 mm3
+deck screw head x +31.75 y -69.1: distance to frame 0.25 mm, overlap 0.000 mm3
+deck screw head x -31.75 y -47.6: distance to frame 0.25 mm, overlap 0.000 mm3
+deck screw head x -31.75 y -69.1: distance to frame 0.25 mm, overlap 0.000 mm3
+done
+
+[exited with code 0]

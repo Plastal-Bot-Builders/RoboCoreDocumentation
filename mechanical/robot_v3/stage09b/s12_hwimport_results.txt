@@ -1,0 +1,37 @@
+last occurrence from the test: Open CASCADE STEP translator 7.9 5:1, bodies 1, children 0
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Bearing MR85ZZ 5x8x2.5 (STEP): 1 bodies, 2 instances (5 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Dowel ISO 2338 5 m6 x 10 (STEP; pressed : 1 bodies, 1 instances (9 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Screw ISO 7045 M2x20 pan (STEP; shoulder: 1 bodies, 1 instances (13 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Screw ISO 7380 M3x8 button (STEP; uprigh: 1 bodies, 4 instances (19 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Screw ISO 7045 M2x6 pan (STEP; servo tab: 1 bodies, 2 instances (25 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Screw ISO 7045 M2x10 pan (STEP; housing : 1 bodies, 2 instances (30 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Heat-set insert M3 4.0x5.0 (STEP; bridge: 1 bodies, 4 instances (37 s)
+   (import raised 2 : InternalValidationError : results; checking what was added)
+Heat-set insert M2 3.2x3.0 (STEP; bridge: 1 bodies, 2 instances (42 s)
+rigid groups 6: chassis 254, arm 19, archive 17
+   Bearing MR85ZZ 5x8x2.5 (STEP at x  -4.00..  4.00: tray d 14.99 i 0.00, sleeve d 94.45 i 0.00
+   Bearing MR85ZZ 5x8x2.5 (STEP at x  -4.00..  4.00: tray d 61.72 i 0.00, sleeve d 138.43 i 0.00
+   Dowel ISO 2338 5 m6 x 10 (ST at x  -2.50..  2.50: arm d 85.74 i 0.00, tray d 14.14 i 0.00
+   Screw ISO 7045 M2x20 pan (ST at x  -2.00..  2.00: sleeve d 96.66 i 0.00, arm d 92.20 i 0.00
+   Screw ISO 7380 M3x8 button ( at x  -2.85..  2.85: tray d 17.09 i 0.00, bridge d 62.62 i 0.00
+   Screw ISO 7380 M3x8 button ( at x  -8.85.. -3.15: tray d 14.42 i 0.00, bridge d 60.44 i 0.00
+   Screw ISO 7380 M3x8 button ( at x  -2.85..  2.85: tray d 59.43 i 0.00, bridge d 104.31 i 0.00
+   Screw ISO 7380 M3x8 button ( at x  -8.85.. -3.15: tray d 58.62 i 0.00, bridge d 102.97 i 0.00
+   Screw ISO 7045 M2x6 pan (STE at x  -2.00..  2.00: bridge d 62.55 i 0.00
+   Screw ISO 7045 M2x6 pan (STE at x  -2.00..  2.00: bridge d 49.07 i 0.00
+   Screw ISO 7045 M2x10 pan (ST at x  -2.00..  2.00: housing d 68.72 i 0.00, tray d 17.37 i 0.00
+   Screw ISO 7045 M2x10 pan (ST at x -53.00..-49.00: housing d 68.41 i 0.00, tray d 8.90 i 0.00
+   Heat-set insert M3 4.0x5.0 ( at x  -2.00..  2.00: bridge d 63.48 i 0.00
+   Heat-set insert M3 4.0x5.0 ( at x  -8.00.. -4.00: bridge d 61.31 i 0.00
+   Heat-set insert M3 4.0x5.0 ( at x  -2.00..  2.00: bridge d 99.56 i 0.00
+   Heat-set insert M3 4.0x5.0 ( at x  -8.00.. -4.00: bridge d 98.18 i 0.00
+   Heat-set insert M2 3.2x3.0 ( at x   2.75..  5.75: bridge d 0.00 i 0.00
+   Heat-set insert M2 3.2x3.0 ( at x -75.80..-72.60: bridge d 77.98 i 0.00
+done; timeline 1873; modified False; 68 s

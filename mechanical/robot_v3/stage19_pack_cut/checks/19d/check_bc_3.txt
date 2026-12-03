@@ -1,0 +1,26 @@
+robot bc
+tray             vol  105689.3 bbox xr -72.47..72.47 y -84.00..86.00 z 10.50..85.50
+arm_L            vol    1692.2 bbox xr -32.00..-28.00 y 58.50..128.27 z 71.50..112.54
+arm_R            vol    2016.8 bbox xr 22.50..32.00 y 58.50..128.27 z 71.50..112.54
+link_L           vol    1692.2 bbox xr -32.00..-28.00 y 59.40..129.17 z 53.50..94.54
+link_R           vol    1692.2 bbox xr 28.00..32.00 y 59.40..129.17 z 53.50..94.54
+head             vol   13339.7 bbox xr -29.00..29.00 y 116.77..164.77 z 83.04..124.04
+jaw_L            vol    7271.9 bbox xr -21.09..1.09 y 130.67..187.77 z 83.04..111.14
+jaw_R            vol    7278.8 bbox xr -1.25..21.25 y 130.52..187.77 z 83.04..111.14
+pad_L            SKIPPED: empty or unreadable export (Bnd_Box is void)
+pad_R            SKIPPED: empty or unreadable export (Bnd_Box is void)
+caster_bridge    vol    8562.9 bbox xr -49.00..49.00 y 63.00..83.00 z 3.70..20.50
+upper_bridge     vol   12013.8 bbox xr -34.00..34.00 y -39.00..-24.00 z 33.00..82.00
+servo_lift       vol    7435.2 bbox xr -6.33..26.17 y 42.40..74.70 z 70.80..83.20
+servo_grip       vol    7435.2 bbox xr 3.80..16.20 y 131.06..163.36 z 112.52..145.02
+horn_shoulder    vol     150.3 bbox xr 6.50..20.29 y 138.27..154.20 z 111.14..115.14
+hardware 68
+--- 3. motion: lift -50..+40 deg, jaws -20..+15 deg (moving vs fixed / vs each other; clearance mm)
+  lift -50.0 deg, jaw  -0.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift -25.0 deg, jaw  -0.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift  +0.0 deg, jaw  -0.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift +20.0 deg, jaw  -0.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift +40.0 deg, jaw  -0.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift +27.1 deg, jaw -20.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+  lift +27.1 deg, jaw +15.0 deg: all >= 0.3 mm | P1-right plain bearing tray x arm_R 0.200 mm (designed 0.20 radial)
+done

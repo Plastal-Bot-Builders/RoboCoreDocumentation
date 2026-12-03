@@ -1,0 +1,208 @@
+== screw Screw_ISO7380_M3x10_button.step native bbox x -2.850..2.850 y -2.850..2.850 z -10.000..1.515, vol 93.61
+   native z +0.001: section circles (dia, cx, cy) [(5.7, 0.0, 0.0)]
+   native z +0.200: section circles (dia, cx, cy) [(5.7, 0.0, 0.0)]
+   native z +0.500: section circles (dia, cx, cy) [(5.425, -0.0, 0.0)]
+   native z +1.000: section circles (dia, cx, cy) [(4.235, -0.0, 0.0)]
+   native z +1.400: section circles (dia, cx, cy) [(2.701, -0.0, 0.0)]
+   native z +1.600: section circles (dia, cx, cy) []
+   native z -0.001: section circles (dia, cx, cy) [(3.0, 0.0, 0.0)]
+   native z -0.300: section circles (dia, cx, cy) [(3.0, 0.0, 0.0)]
+   native z -1.000: section circles (dia, cx, cy) [(3.0, 0.0, 0.0)]
+   native z -5.000: section circles (dia, cx, cy) [(3.0, 0.0, 0.0)]
+   native z -9.500: section circles (dia, cx, cy) [(3.0, 0.0, 0.0)]
+   native z -9.950: section circles (dia, cx, cy) [(2.5, 0.0, 0.0)]
+   horizontal planes z [-10.0, 0.0, 0.61]
+   z-cylinders (dia, z0, z1) [(3.0, -9.7, 0.0), (5.7, 0.0, 0.35)]
+   head part (z>=0) vol 23.324 bbox (-2.850..2.850, -2.850..2.850, 0.000..1.515); shank (z<0) vol 70.290 bbox (-1.500..1.500, -1.500..1.500, -10.000..0.000)
+== 683ZZ native bbox (-3.500..3.500, -3.500..3.500, -0.000..3.000)
+   bearing native z 0.05: circles [(3.1, 0.0, -0.0), (4.1, 0.0, 0.0), (5.9, 0.0, 0.0), (6.9, 0.0, 0.0)]
+   bearing native z 1.50: circles [(3.0, 0.0, -0.0), (4.2, 0.0, 0.0), (5.8, 0.0, 0.0), (7.0, 0.0, 0.0)]
+   bearing native z 2.95: circles [(3.1, 0.0, -0.0), (4.1, 0.0, 0.0), (5.9, 0.0, 0.0), (6.9, 0.0, 0.0)]
+
+######## robot bc: head vol 13286.36 bbox (-29.000..29.000, 116.765..164.765, 83.044..124.044)
+   BEFORE head vol 13240.94 bbox (-29.000..29.000, 116.765..164.765, 83.044..124.044)
+
+== bc stub L: seating face at (-10.0000, 141.7653, 84.8440), +Z native -> (0.000, -0.000, -1.000); screw bbox (-12.850..-7.150, 138.915..144.615, 83.329..94.844)
+   AFTER head local: horizontal planes z [83.044, 84.8, 84.844, 86.544, 86.79, 86.794]
+   AFTER head local: z-cylinders on the axis (dia, z0, z1) [(2.5, 84.8, 86.79), (3.3, 86.79, 86.794), (3.5, 84.8, 84.844), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  after circles [(6.2, -10.0, 141.765)]
+      z 84.000  after circles [(6.2, -10.0, 141.765)]
+      z 84.700  after circles [(6.2, -10.0, 141.765)]
+      z 84.810  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.830  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.843  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.846  after circles [(2.5, -10.0, 141.8)]
+      z 84.900  after circles [(2.5, -10.0, 141.8)]
+      z 85.800  after circles [(2.5, -10.0, 141.8)]
+      z 86.500  after circles [(2.5, -10.0, 141.8)]
+      z 86.600  after circles [(2.5, -10.0, 141.8), (5.0, -10.0, 141.765)]
+      z 86.790  after circles [(2.5, -10.0, 141.8), (3.3, -10.0, 141.765), (5.0, -10.0, 141.765)]
+      z 86.793  after circles [(3.3, -10.0, 141.765), (5.0, -10.0, 141.765)]
+   BEFORE head local: horizontal planes z [83.044, 84.844, 86.544, 86.794]
+   BEFORE head local: z-cylinders on the axis (dia, z0, z1) [(3.3, 84.844, 86.794), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  before circles [(6.2, -10.0, 141.765)]
+      z 84.000  before circles [(6.2, -10.0, 141.765)]
+      z 84.810  before circles [(6.2, -10.0, 141.765)]
+      z 84.843  before circles [(6.2, -10.0, 141.765)]
+      z 84.846  before circles [(3.3, -10.0, 141.765)]
+      z 85.800  before circles [(3.3, -10.0, 141.765)]
+      z 86.600  before circles [(3.3, -10.0, 141.765), (5.0, -10.0, 141.765)]
+   HEAD x head (after): 0.2076 mm3, bbox (-11.750..-8.250, 140.050..143.550, 84.800..84.844)
+      part of it in r<1.25 (pilot)                             0.0038
+      part of it in r 1.25..1.75 (Stage19 fill ring)           0.1984
+      part of it in r 1.75..3.2 (outside fill, inside cbore)   0.0054
+      part of it in z 84.800..84.840                           0.1885
+      part of it in z 84.840..84.850                           0.0191
+      part of it in z < 84.800                                 0.0000
+      expected sliver pi*(1.75^2-1.25^2)*(84.8440-84.800) = 0.2076
+   head-to-counterbore wall: min dist head solid vs head part, excluding the ceiling sliver: radial gap = 0.056
+   head bottom (dome tip) z 83.3289 vs plate bottom face
+   SHANK x head (after): 4.203 mm3, z 84.8440..86.7900 -> 1.946 mm engaged (vol/ring 1.946)
+   shank radius check: shank bbox (-11.500..-8.500, 140.265..143.265, 84.844..94.844)
+   BEFORE: HEAD x head 0.0000 mm3; SHANK x head 0.0000 mm3; min dist shank-head 0.150 (d3.3 clearance -> 0 thread)
+   bearing bbox (-13.500..-6.500, 138.265..145.265, 86.844..89.844); bearing vs head part 0.050; bearing vs screw 0.000 (overlap 0.0000)
+   screw vs jaw L: min dist 0.700; shank above the bearing (z>89.9) vs jaw 0.700; jaw vs head 0.300
+   screw tip z 94.844
+
+== bc stub R: seating face at (10.0000, 141.7653, 84.8440), +Z native -> (0.000, -0.000, -1.000); screw bbox (7.150..12.850, 138.915..144.615, 83.329..94.844)
+   AFTER head local: horizontal planes z [83.044, 84.8, 84.844, 86.544, 86.79, 86.794]
+   AFTER head local: z-cylinders on the axis (dia, z0, z1) [(2.5, 84.8, 86.79), (3.3, 86.79, 86.794), (3.5, 84.8, 84.844), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  after circles [(6.2, 10.0, 141.765)]
+      z 84.000  after circles [(6.2, 10.0, 141.765)]
+      z 84.700  after circles [(6.2, 10.0, 141.765)]
+      z 84.810  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.830  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.843  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.846  after circles [(2.5, 10.0, 141.8)]
+      z 84.900  after circles [(2.5, 10.0, 141.8)]
+      z 85.800  after circles [(2.5, 10.0, 141.8)]
+      z 86.500  after circles [(2.5, 10.0, 141.8)]
+      z 86.600  after circles [(2.5, 10.0, 141.8), (5.0, 10.0, 141.765)]
+      z 86.790  after circles [(2.5, 10.0, 141.8), (3.3, 10.0, 141.765), (5.0, 10.0, 141.765)]
+      z 86.793  after circles [(3.3, 10.0, 141.765), (5.0, 10.0, 141.765)]
+   BEFORE head local: horizontal planes z [83.044, 84.844, 86.544, 86.794]
+   BEFORE head local: z-cylinders on the axis (dia, z0, z1) [(3.3, 84.844, 86.794), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  before circles [(6.2, 10.0, 141.765)]
+      z 84.000  before circles [(6.2, 10.0, 141.765)]
+      z 84.810  before circles [(6.2, 10.0, 141.765)]
+      z 84.843  before circles [(6.2, 10.0, 141.765)]
+      z 84.846  before circles [(3.3, 10.0, 141.765)]
+      z 85.800  before circles [(3.3, 10.0, 141.765)]
+      z 86.600  before circles [(3.3, 10.0, 141.765), (5.0, 10.0, 141.765)]
+   HEAD x head (after): 0.2076 mm3, bbox (8.250..11.750, 140.050..143.550, 84.800..84.844)
+      part of it in r<1.25 (pilot)                             0.0038
+      part of it in r 1.25..1.75 (Stage19 fill ring)           0.1984
+      part of it in r 1.75..3.2 (outside fill, inside cbore)   0.0054
+      part of it in z 84.800..84.840                           0.1885
+      part of it in z 84.840..84.850                           0.0191
+      part of it in z < 84.800                                 0.0000
+      expected sliver pi*(1.75^2-1.25^2)*(84.8440-84.800) = 0.2076
+   head-to-counterbore wall: min dist head solid vs head part, excluding the ceiling sliver: radial gap = 0.056
+   head bottom (dome tip) z 83.3289 vs plate bottom face
+   SHANK x head (after): 4.203 mm3, z 84.8440..86.7900 -> 1.946 mm engaged (vol/ring 1.946)
+   shank radius check: shank bbox (8.500..11.500, 140.265..143.265, 84.844..94.844)
+   BEFORE: HEAD x head 0.0000 mm3; SHANK x head 0.0000 mm3; min dist shank-head 0.150 (d3.3 clearance -> 0 thread)
+   bearing bbox (6.500..13.500, 138.265..145.265, 86.844..89.844); bearing vs head part 0.050; bearing vs screw 0.000 (overlap 0.0000)
+   screw vs jaw R: min dist 0.800; shank above the bearing (z>89.9) vs jaw 0.800; jaw vs head 0.300
+   screw tip z 94.844
+
+######## robot s18: head vol 13286.36 bbox (-29.000..29.000, 116.765..164.765, 83.044..124.044)
+
+== s18 stub L: seating face at (-10.0000, 141.7653, 84.8440), +Z native -> (0.000, -0.000, -1.000); screw bbox (-12.850..-7.150, 138.915..144.615, 83.329..94.844)
+   AFTER head local: horizontal planes z [83.044, 84.8, 84.844, 86.544, 86.79, 86.794]
+   AFTER head local: z-cylinders on the axis (dia, z0, z1) [(2.5, 84.8, 86.79), (3.3, 86.79, 86.794), (3.5, 84.8, 84.844), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  after circles [(6.2, -10.0, 141.765)]
+      z 84.000  after circles [(6.2, -10.0, 141.765)]
+      z 84.700  after circles [(6.2, -10.0, 141.765)]
+      z 84.810  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.830  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.843  after circles [(2.5, -10.0, 141.8), (3.5, -10.0, 141.8), (6.2, -10.0, 141.765)]
+      z 84.846  after circles [(2.5, -10.0, 141.8)]
+      z 84.900  after circles [(2.5, -10.0, 141.8)]
+      z 85.800  after circles [(2.5, -10.0, 141.8)]
+      z 86.500  after circles [(2.5, -10.0, 141.8)]
+      z 86.600  after circles [(2.5, -10.0, 141.8), (5.0, -10.0, 141.765)]
+      z 86.790  after circles [(2.5, -10.0, 141.8), (3.3, -10.0, 141.765), (5.0, -10.0, 141.765)]
+      z 86.793  after circles [(3.3, -10.0, 141.765), (5.0, -10.0, 141.765)]
+   HEAD x head (after): 0.2076 mm3, bbox (-11.750..-8.250, 140.050..143.550, 84.800..84.844)
+      part of it in r<1.25 (pilot)                             0.0038
+      part of it in r 1.25..1.75 (Stage19 fill ring)           0.1984
+      part of it in r 1.75..3.2 (outside fill, inside cbore)   0.0054
+      part of it in z 84.800..84.840                           0.1885
+      part of it in z 84.840..84.850                           0.0191
+      part of it in z < 84.800                                 0.0000
+      expected sliver pi*(1.75^2-1.25^2)*(84.8440-84.800) = 0.2076
+   head-to-counterbore wall: min dist head solid vs head part, excluding the ceiling sliver: radial gap = 0.056
+   head bottom (dome tip) z 83.3289 vs plate bottom face
+   SHANK x head (after): 4.203 mm3, z 84.8440..86.7900 -> 1.946 mm engaged (vol/ring 1.946)
+   shank radius check: shank bbox (-11.500..-8.500, 140.265..143.265, 84.844..94.844)
+   bearing bbox (-13.500..-6.500, 138.265..145.265, 86.844..89.844); bearing vs head part 0.050; bearing vs screw 0.000 (overlap 0.0000)
+   screw vs jaw L: min dist 0.700; shank above the bearing (z>89.9) vs jaw 0.700; jaw vs head 0.300
+   screw tip z 94.844
+
+== s18 stub R: seating face at (10.0000, 141.7653, 84.8440), +Z native -> (0.000, -0.000, -1.000); screw bbox (7.150..12.850, 138.915..144.615, 83.329..94.844)
+   AFTER head local: horizontal planes z [83.044, 84.8, 84.844, 86.544, 86.79, 86.794]
+   AFTER head local: z-cylinders on the axis (dia, z0, z1) [(2.5, 84.8, 86.79), (3.3, 86.79, 86.794), (3.5, 84.8, 84.844), (5.0, 86.544, 86.794), (6.2, 83.044, 84.844), (14.0, 83.044, 86.5441)]
+      z 83.100  after circles [(6.2, 10.0, 141.765)]
+      z 84.000  after circles [(6.2, 10.0, 141.765)]
+      z 84.700  after circles [(6.2, 10.0, 141.765)]
+      z 84.810  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.830  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.843  after circles [(2.5, 10.0, 141.8), (3.5, 10.0, 141.8), (6.2, 10.0, 141.765)]
+      z 84.846  after circles [(2.5, 10.0, 141.8)]
+      z 84.900  after circles [(2.5, 10.0, 141.8)]
+      z 85.800  after circles [(2.5, 10.0, 141.8)]
+      z 86.500  after circles [(2.5, 10.0, 141.8)]
+      z 86.600  after circles [(2.5, 10.0, 141.8), (5.0, 10.0, 141.765)]
+      z 86.790  after circles [(2.5, 10.0, 141.8), (3.3, 10.0, 141.765), (5.0, 10.0, 141.765)]
+      z 86.793  after circles [(3.3, 10.0, 141.765), (5.0, 10.0, 141.765)]
+   HEAD x head (after): 0.2076 mm3, bbox (8.250..11.750, 140.050..143.550, 84.800..84.844)
+      part of it in r<1.25 (pilot)                             0.0038
+      part of it in r 1.25..1.75 (Stage19 fill ring)           0.1984
+      part of it in r 1.75..3.2 (outside fill, inside cbore)   0.0054
+      part of it in z 84.800..84.840                           0.1885
+      part of it in z 84.840..84.850                           0.0191
+      part of it in z < 84.800                                 0.0000
+      expected sliver pi*(1.75^2-1.25^2)*(84.8440-84.800) = 0.2076
+   head-to-counterbore wall: min dist head solid vs head part, excluding the ceiling sliver: radial gap = 0.056
+   head bottom (dome tip) z 83.3289 vs plate bottom face
+   SHANK x head (after): 4.203 mm3, z 84.8440..86.7900 -> 1.946 mm engaged (vol/ring 1.946)
+   shank radius check: shank bbox (8.500..11.500, 140.265..143.265, 84.844..94.844)
+   bearing bbox (6.500..13.500, 138.265..145.265, 86.844..89.844); bearing vs head part 0.050; bearing vs screw 0.000 (overlap 0.0000)
+   screw vs jaw R: min dist 0.800; shank above the bearing (z>89.9) vs jaw 0.800; jaw vs head 0.300
+   screw tip z 94.844
+
+== ball native bbox (-6.350..6.350, -6.350..6.350, 0.000..12.700) (robot z of its origin = 0 for the front ball -> ground)
+   bc ground z 0.0: head proud 0.00 mm -> lowest point z 83.044 (pose), floor contact at -53.42 deg, clearance at limit -50 deg 2.44 mm
+   bc ground z 0.0: head proud 0.75 mm -> lowest point z 82.294 (pose), floor contact at -52.34 deg, clearance at limit -50 deg 1.69 mm
+   bc ground z 0.0: head proud 1.65 mm -> lowest point z 81.394 (pose), floor contact at -51.08 deg, clearance at limit -50 deg 0.79 mm
+   s18 ground z 4.5: head proud 0.00 mm -> lowest point z 83.044 (pose), floor contact at -47.29 deg, clearance at limit -44 deg 2.65 mm
+   s18 ground z 4.5: head proud 0.75 mm -> lowest point z 82.294 (pose), floor contact at -46.34 deg, clearance at limit -44 deg 1.90 mm
+   s18 ground z 4.5: head proud 1.65 mm -> lowest point z 81.394 (pose), floor contact at -45.22 deg, clearance at limit -44 deg 1.00 mm
+{
+ "bc_L": {
+  "head_overlap": 0.2075793208697736,
+  "thread_len": 1.9459503000003906,
+  "thread_vol": 4.202950927128018,
+  "seat": 84.84404971247056
+ },
+ "bc_R": {
+  "head_overlap": 0.20757932086977374,
+  "thread_len": 1.9459503000003906,
+  "thread_vol": 4.202950927128018,
+  "seat": 84.84404971247056
+ },
+ "s18_L": {
+  "head_overlap": 0.20757932086972505,
+  "thread_len": 1.9459503000003622,
+  "thread_vol": 4.202950927127988,
+  "seat": 84.84404971247056
+ },
+ "s18_R": {
+  "head_overlap": 0.20757932086972503,
+  "thread_len": 1.9459503000003622,
+  "thread_vol": 4.202950927127989,
+  "seat": 84.84404971247056
+ }
+}
+done

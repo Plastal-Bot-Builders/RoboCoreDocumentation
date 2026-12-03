@@ -1,0 +1,54 @@
+--- front socket section at y 74.5 (x -10..10 step 0.5, z 22..2): # part, o ball
+   z 22 |.........................................|
+   z 21 |.........................................|
+   z 20 |################.........################|
+   z 19 |################.........################|
+   z 18 |################.........################|
+   z 17 |################.........################|
+   z 16 |.....###########.........###########.....|
+   z 15 |.....###########.........###########.....|
+   z 14 |.....###########.........###########.....|
+   z 13 |.....##########.....o.....##########.....|
+   z 12 |.....########.ooooooooooooo.########.....|
+   z 11 |.....######ooooooooooooooooooo######.....|
+   z 10 |.....####.ooooooooooooooooooooo.####.....|
+   z  9 |.....###.ooooooooooooooooooooooo.###.....|
+   z  8 |.....###ooooooooooooooooooooooooo###.....|
+   z  7 |.....###ooooooooooooooooooooooooo###.....|
+   z  6 |.....###ooooooooooooooooooooooooo###.....|
+   z  5 |.....###.ooooooooooooooooooooooo.###.....|
+   z  4 |..........ooooooooooooooooooooo..........|
+   z  3 |...........ooooooooooooooooooo...........|
+   z  2 |.............ooooooooooooooo.............|
+--- rear socket section at y -81.0 (x -10..10 step 0.5, z 22..2): # part, o ball
+   z 22 |.........................................|
+   z 21 |.........................................|
+   z 20 |################.........################|
+   z 19 |################.........################|
+   z 18 |################.........################|
+   z 17 |################.........################|
+   z 16 |.....###########.........###########.....|
+   z 15 |.....###########.........###########.....|
+   z 14 |.....###########.........###########.....|
+   z 13 |.....###########.........###########.....|
+   z 12 |.....#########..ooooooooo..#########.....|
+   z 11 |.....#######ooooooooooooooooo#######.....|
+   z 10 |.....#####.ooooooooooooooooooo.#####.....|
+   z  9 |.....####ooooooooooooooooooooooo####.....|
+   z  8 |.....###.ooooooooooooooooooooooo.###.....|
+   z  7 |.....###ooooooooooooooooooooooooo###.....|
+   z  6 |.....###ooooooooooooooooooooooooo###.....|
+   z  5 |.....###ooooooooooooooooooooooooo###.....|
+   z  4 |.....####ooooooooooooooooooooooo####.....|
+   z  3 |..........ooooooooooooooooooooo..........|
+   z  2 |............ooooooooooooooooo............|
+front lip at z 4.20 (off the slit): solid from r 5.95 (opening 11.90) to r 7.90
+front along the axis (offset 2 mm in y): solid z None
+rear lip at z 3.70 (off the slit): solid from r 5.95 (opening 11.90) to r 7.90
+rear along the axis (offset 2 mm in y): solid z None
+front bridge: tray d 0.00 i 0.00, housing d 0.50, ball d 0.20 i 0.00; rear saddle: tray d 0.00 i 0.00, cradle d 10.50, ball d 0.20 i 0.00
+ball bottoms: front z 0.50 (hover 0.5), rear z 0.00; tyre plane z 0
+archive group: 19 members
+exported Front_caster_bridge.stl (120 kB)
+exported Rear_caster_saddle.stl (159 kB)
+saved; timeline 1933; modified False

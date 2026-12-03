@@ -1,0 +1,145 @@
+lift angle -38.38
+== P1 axis x at (64.0, 77.0); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+  -40.00..-31.75  . | . | . | . | . | . | . | . | .
+  -31.75..-28.00  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Lift arm L | Lift arm L | Lift arm L | Lift arm L | Lift arm L | Lift arm L
+  -28.00..-27.25  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | . | . | . | . | . | .
+  -27.25..-25.25  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Bearing MR85ZZ 5x8 | . | Bearing MR85ZZ 5x8 | TRAY | TRAY | TRAY
+  -25.25..-25.00  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Bearing MR85ZZ 5x8 | Bearing MR85ZZ 5x8 | Bearing MR85ZZ 5x8 | TRAY | TRAY | TRAY
+  -25.00..-24.75  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Bearing MR85ZZ 5x8 | . | Bearing MR85ZZ 5x8 | TRAY | TRAY | TRAY
+  -24.75..-23.50  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | . | TRAY | TRAY | TRAY | TRAY | TRAY
+  -23.50..-22.00  Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | Dowel ISO 2338 5 m | . | . | . | . | . | .
+  -22.00.. -6.25  . | . | . | . | . | . | . | . | .
+   -6.25.. -1.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   -1.75.. -0.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | . | MG90S
+   -0.50.. 12.00  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   12.00.. 14.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   14.75.. 19.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   19.75.. 22.25  . | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   22.25.. 22.75  . | MG90S | MG90S | . | . | . | . | . | .
+   22.75.. 23.00  . | MG90S | MG90S | Lift arm R | Lift arm R | Lift arm R | . | . | .
+   23.00.. 23.75  Screw ISO 7045 M2x | MG90S | MG90S | Lift arm R | Lift arm R | Lift arm R | . | . | .
+   23.75.. 26.25  Screw ISO 7045 M2x | MG90S | MG90S | Lift arm R | Lift arm R | Lift arm R | . | TRAY | TRAY
+   26.25.. 26.50  Screw ISO 7045 M2x | . | . | Lift arm R | Lift arm R | Lift arm R | . | TRAY | TRAY
+   26.50.. 27.50  Screw ISO 7045 M2x | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | . | TRAY | TRAY
+   27.50.. 28.25  Screw ISO 7045 M2x | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | . | . | .
+   28.25.. 32.00  Screw ISO 7045 M2x | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R
+   32.00.. 32.25  Screw ISO 7045 M2x | . | . | . | . | . | . | . | .
+   32.25.. 33.00  Screw ISO 7045 M2x | Washer DIN 9021 M2 | Washer DIN 9021 M2 | Washer DIN 9021 M2 | . | . | . | . | .
+   33.00.. 33.50  Screw ISO 7045 M2x | Screw ISO 7045 M2x | . | . | . | . | . | . | .
+   33.50.. 34.50  . | Screw ISO 7045 M2x | . | . | . | . | . | . | .
+   34.50.. 40.00  . | . | . | . | . | . | . | . | .
+== P2 axis x at (64.9, 59.0); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+  -40.00..-33.25  . | . | . | . | . | . | . | . | .
+  -33.25..-33.00  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -33.00..-32.50  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+  -32.50..-32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+  -32.00..-31.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -31.75..-28.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift link L | Lift link L | Lift link L | Lift link L | Lift link L | Lift link L | Lift link L
+  -28.00..-27.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -27.25..-23.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | TRAY | TRAY | TRAY | TRAY | TRAY | . | .
+  -23.50..-23.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -23.25..-20.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+  -20.50..-19.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | . | . | . | . | . | .
+  -19.50..-18.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -18.00.. 15.00  . | . | . | . | . | . | . | . | .
+   15.00.. 17.50  TRAY | TRAY | . | . | . | . | TRAY | TRAY | TRAY
+   17.50.. 18.25  TRAY | . | . | . | . | . | TRAY | TRAY | TRAY
+   18.25.. 18.75  TRAY | Screw ISO 7380 M3x | . | . | . | . | TRAY | TRAY | TRAY
+   18.75.. 19.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   19.75.. 20.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | . | . | . | . | . | .
+   20.75.. 23.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+   23.50.. 23.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   23.75.. 27.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | TRAY | TRAY | TRAY | TRAY | TRAY | . | .
+   27.50.. 28.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   28.25.. 32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift link R | Lift link R | Lift link R | Lift link R | Lift link R | Lift link R | Lift link R
+   32.00.. 32.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   32.25.. 32.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+   32.75.. 33.25  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+   33.25.. 33.50  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   33.50.. 40.00  . | . | . | . | . | . | . | . | .
+== H1 axis x at (115.74, 36.02); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+  -40.00..-33.25  . | . | . | . | . | . | . | . | .
+  -33.25..-33.00  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -33.00..-32.50  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+  -32.50..-32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+  -32.00..-31.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -31.75..-28.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift arm L | Lift arm L | Lift arm L | Lift arm L | Lift arm L | Lift arm L | .
+  -28.00..-27.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -27.50..-23.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+  -23.50..-20.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+  -20.50..-19.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | . | . | . | . | . | .
+  -19.50..-18.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -18.25..-18.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | Gripper head | Gripper head | Gripper head
+  -18.00..-13.25  . | . | . | . | . | . | Gripper head | Gripper head | Gripper head
+  -13.25.. 10.25  . | . | . | . | . | . | . | . | .
+   10.25.. 15.25  . | . | . | . | . | . | Gripper head | Gripper head | Gripper head
+   15.25.. 18.25  . | . | . | . | . | . | . | . | .
+   18.25.. 19.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   19.75.. 20.75  Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | . | .
+   20.75.. 23.75  Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+   23.75.. 27.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+   27.75.. 28.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   28.25.. 32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | Lift arm R | .
+   32.00.. 32.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   32.25.. 32.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+   32.75.. 33.25  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+   33.25.. 33.50  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   33.50.. 40.00  . | . | . | . | . | . | . | . | .
+== H2 axis x at (116.64, 18.02); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+  -40.00..-33.25  . | . | . | . | . | . | . | . | .
+  -33.25..-33.00  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -33.00..-32.50  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+  -32.50..-32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+  -32.00..-31.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -31.75..-28.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift link L | Lift link L | Lift link L | Lift link L | Lift link L | Lift link L | .
+  -28.00..-27.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -27.50..-23.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+  -23.50..-20.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+  -20.50..-19.50  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | . | . | . | . | . | .
+  -19.50..-18.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+  -18.25..-18.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | Gripper head | Gripper head | Gripper head | Gripper head | .
+  -18.00.. 15.25  . | . | . | . | Gripper head | Gripper head | Gripper head | Gripper head | .
+   15.25.. 18.25  . | . | . | . | . | . | . | . | .
+   18.25.. 19.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   19.75.. 20.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | . | . | . | . | . | .
+   20.75.. 23.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Nut ISO 10511 M3 n | Nut ISO 10511 M3 n | . | . | . | . | .
+   23.75.. 27.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+   27.75.. 28.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   28.25.. 32.00  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Lift link R | Lift link R | Lift link R | Lift link R | Lift link R | Lift link R | .
+   32.00.. 32.25  Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   32.25.. 32.75  Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | .
+   32.75.. 33.25  . | Screw ISO 7380 M3x | Screw ISO 7380 M3x | . | . | . | . | . | .
+   33.25.. 33.50  . | Screw ISO 7380 M3x | . | . | . | . | . | . | .
+   33.50.. 40.00  . | . | . | . | . | . | . | . | .
+== jaw L axis z at (-10.0, 134.74); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+   40.00.. 40.25  . | . | Jaw L | Jaw L | Jaw L | Jaw L | Jaw L | Jaw L | Jaw L
+   40.25.. 40.50  . | . | . | . | . | . | . | . | .
+   40.50.. 50.25  . | . | Gripper head | Gripper head | Gripper head | Gripper head | . | . | .
+   50.25.. 50.75  . | . | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+   50.75.. 53.25  . | Nut ISO 4032 M3 | Nut ISO 4032 M3 | Nut ISO 4032 M3 | Gripper head | Gripper head | Gripper head | Gripper head | Gripper head
+   53.25..110.00  . | . | . | . | . | . | . | . | .
+== jaw R axis z at (10.0, 134.74); columns r = (0.0, 1.4, 2.0, 2.6, 3.2, 3.8, 4.6, 5.4, 6.2)
+   40.00.. 40.25  Screw ISO 7045 M2x | Screw ISO 7045 M2x | . | Jaw R | Jaw R | Jaw R | Jaw R | Jaw R | Jaw R
+   40.25.. 41.25  Screw ISO 7045 M2x | Shoulder horn | Shoulder horn | Shoulder horn | Shoulder horn | . | . | . | .
+   41.25.. 41.50  Screw ISO 7045 M2x | . | . | Shoulder horn | Shoulder horn | . | . | . | .
+   41.50.. 44.25  Screw ISO 7045 M2x | MG90S | MG90S | Shoulder horn | Shoulder horn | . | . | . | .
+   44.25.. 45.50  . | MG90S | MG90S | . | . | . | . | . | .
+   45.50.. 48.25  . | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   48.25.. 59.00  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   59.00.. 60.25  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   60.25.. 60.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   60.50.. 62.00  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   62.00.. 62.25  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   62.25.. 62.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   62.50.. 62.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   62.75.. 63.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   63.50.. 63.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   63.75.. 64.25  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   64.25.. 64.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   64.50.. 65.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   65.50.. 65.75  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   65.75.. 66.25  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   66.25.. 66.50  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   66.50.. 69.00  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S
+   69.00.. 74.00  MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | MG90S | .
+   74.00..110.00  . | . | . | . | . | . | . | . | .

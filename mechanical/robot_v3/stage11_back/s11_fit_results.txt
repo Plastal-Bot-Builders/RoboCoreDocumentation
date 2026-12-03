@@ -1,0 +1,26 @@
+new parts: [('Stage 11 Battery cradle (tray copy', 1), ('Battery cells (blue, from BatteryH', 3), ('Stage 11 Upper bridge (tray copy, ', 1), ('Screw ISO 7045 M2x4 pan (STEP; con', 1), ('Screw ISO 7380 M3x10 button (STEP;', 1), ('Screw ISO 7380 M3x10 button (STEP;', 1), ('Screw ISO 7380 M3x10 button (STEP;', 1), ('Screw ISO 7380 M3x10 button (STEP;', 1), ('Screw ISO 7045 M2x6 pan (STEP; ser', 1), ('Screw ISO 7045 M2x6 pan (STEP; ser', 1), ('Screw ISO 7045 M2x4 pan (STEP; con', 1), ('RoboCore_V2:2', 842)]
+CLASH Stage 11 Battery cradle (tray copy x Screw ISO 7380 M3x10 button (STEP; 12.57 mm3 (1 body pairs)
+CLASH Stage 11 Battery cradle (tray copy x Screw ISO 7380 M3x10 button (STEP; 12.57 mm3 (1 body pairs)
+CLASH Stage 11 Battery cradle (tray copy x Screw ISO 7380 M3x10 button (STEP; 12.57 mm3 (1 body pairs)
+CLASH Stage 11 Battery cradle (tray copy x Screw ISO 7380 M3x10 button (STEP; 12.57 mm3 (1 body pairs)
+checked Stage 11 Battery cradle (tray copy
+checked Battery cells (blue, from BatteryH
+checked Stage 11 Upper bridge (tray copy, 
+CLASH Screw ISO 7045 M2x4 pan (STEP; con x RoboCore_V2:2                      0.24 mm3 (1 body pairs)
+checked Screw ISO 7045 M2x4 pan (STEP; con
+CLASH Screw ISO 7380 M3x10 button (STEP; x tray copy                          8.64 mm3 (1 body pairs)
+checked Screw ISO 7380 M3x10 button (STEP;
+CLASH Screw ISO 7380 M3x10 button (STEP; x tray copy                          8.64 mm3 (1 body pairs)
+checked Screw ISO 7380 M3x10 button (STEP;
+CLASH Screw ISO 7380 M3x10 button (STEP; x tray copy                          8.64 mm3 (1 body pairs)
+checked Screw ISO 7380 M3x10 button (STEP;
+CLASH Screw ISO 7380 M3x10 button (STEP; x tray copy                          8.64 mm3 (1 body pairs)
+checked Screw ISO 7380 M3x10 button (STEP;
+CLASH Screw ISO 7045 M2x6 pan (STEP; ser x RoboCore_V2:2                      0.24 mm3 (1 body pairs)
+checked Screw ISO 7045 M2x6 pan (STEP; ser
+CLASH Screw ISO 7045 M2x6 pan (STEP; ser x RoboCore_V2:2                      0.24 mm3 (1 body pairs)
+checked Screw ISO 7045 M2x6 pan (STEP; ser
+CLASH Screw ISO 7045 M2x4 pan (STEP; con x RoboCore_V2:2                      0.31 mm3 (1 body pairs)
+checked Screw ISO 7045 M2x4 pan (STEP; con
+checked RoboCore_V2:2
+DONE

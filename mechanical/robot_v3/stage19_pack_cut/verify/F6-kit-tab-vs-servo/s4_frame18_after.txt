@@ -1,0 +1,12 @@
+=== frame18_after (frame18_native.step)
+  -- front tab spot (screw axis at y 44.70)
+     cyl d 1.7000 centre y 44.5000 z 77.0000  x 14.750..14.900   vs screw axis dy -0.2000 | vs servo hole dy -0.0541 dz +0.0041
+     cyl d 1.7000 centre y 44.7000 z 77.0000  x 14.750..21.100   vs screw axis dy +0.0000 | vs servo hole dy +0.1459 dz +0.0041
+     material on the screw axis: 21.10..21.20
+     material on the servo hole axis: 21.10..21.20
+  -- rear tab spot (screw axis at y 72.50)
+     cyl d 1.7000 centre y 72.5000 z 77.0000  x 14.750..14.900   vs screw axis dy +0.0000 | vs servo hole dy -0.0541 dz +0.0041
+     cyl d 1.7000 centre y 72.5000 z 77.0000  x 14.900..21.100   vs screw axis dy +0.0000 | vs servo hole dy -0.0541 dz +0.0041
+     material on the screw axis: 21.10..21.20
+     material on the servo hole axis: 21.10..21.20
+done

@@ -1,0 +1,51 @@
+theta0 (dumped pose) 0.00 deg
+total 588 g, CG x 0.4 y 12.7 z 34.9 (lift level, no payload)
+
+mass breakdown                                     g       y       z
+Battery cells                                  138.0   -17.9    24.7
+Ultrasonic housing(Mirror)                     107.5    12.7    28.2
+DG01D-E motor with encoder                      70.0   -29.4    28.0
+Stage 11 Battery cradle                         27.0   -17.0    19.2
+MG90S                                           26.8   106.5    89.3
+RoboCore_V2                                     25.0    -1.0    54.2
+wiring, switch, connectors                      20.0    -5.0    40.0
+Wheel                                           19.2     0.0    28.0
+Ball steel 12.7                                 16.8    -4.8     6.6
+Tyre                                            16.2     0.0    28.0
+Stage 10 Gripper head                           13.2   139.5    74.5
+Stage 11 Upper bridge + carry handle            12.3   -32.9    54.7
+Stage 10 Jaw R                                   9.4   162.5    69.1
+Front caster bridge                              9.0    72.8    17.4
+Stage 10 Jaw L                                   8.5   162.1    69.1
+HCSR04 Ultrasonic Sensor                         8.5    77.9    33.5
+Screw ISO 7380 M3x10 button                      7.3   -34.3    26.3
+Rear caster saddle                               6.7   -81.4    17.9
+Screw ISO 7380 M3x25 button                      6.3   -20.0    28.0
+RoboCore_LineSensor                              6.0    42.1    10.5
+Screw ISO 7380 M3x14 button                      5.7   108.6    65.0
+Nut ISO 10511 M3 nyloc                           3.6   108.6    65.0
+Screw ISO 7380 M3x8 button                       2.5    73.0    13.2
+Heat-set insert M3 4.0x5.0                       2.5    26.5    22.5
+Screw ISO 7380 M3x40 button                      2.4   149.0    73.2
+Stage 10 Lift arm R                              2.2    92.5    77.0
+Screw ISO 7045 M2x6 pan                          2.2    99.2    76.5
+
+pose  payload  mass   CG y   CG z  wheels  front  rear  rock(m/s2) brake-tip(m/s2) side-margin(mm) turn-tip(m/s2) tip-payload(g)
+ -50      0 g   588   10.3   29.6    86%    14%    0%      3.4        20.8           42.7           14.1        442
+ -50     50 g   638   21.7   28.6    70%    30%    0%      7.5        17.6           34.9           12.0        
+ -50    100 g   688   31.5   27.7    57%    43%    0%     11.2        14.7           28.2           10.0        
+  +0      0 g   588   12.7   34.9    83%    17%    0%      3.6        16.9           41.0           11.5        331
+  +0     50 g   638   25.8   37.4    65%    35%    0%      6.8        12.4           32.0            8.4        
+  +0    100 g   688   37.0   39.6    49%    51%    0%      9.2         8.9           24.4            6.0        
+ +40      0 g   588   11.1   39.4    85%    15%    0%      2.8        15.4           42.1           10.5        398
+ +40     50 g   638   23.1   44.9    68%    32%    0%      5.1        10.9           33.9            7.4        
+ +40    100 g   688   33.4   49.6    54%    46%    0%      6.6         7.8           26.9            5.3        
+
+sensitivity PETG fill 0.70, motor 30 g: level CG y 13.1 (empty) / 26.9 (+50 g), mass 552 g
+sensitivity PETG fill 0.80, motor 35 g: level CG y 12.7 (empty) / 25.8 (+50 g), mass 588 g
+sensitivity PETG fill 0.95, motor 40 g: level CG y 12.6 (empty) / 24.8 (+50 g), mass 638 g
+
+lift servo holding torque at level reach, payload   0 g: 0.040 N*m = 0.41 kg*cm (MG90S stall ~2.2 kg*cm @ 6 V)
+lift servo holding torque at level reach, payload  50 g: 0.073 N*m = 0.74 kg*cm (MG90S stall ~2.2 kg*cm @ 6 V)
+lift servo holding torque at level reach, payload 100 g: 0.105 N*m = 1.07 kg*cm (MG90S stall ~2.2 kg*cm @ 6 V)
+lift servo holding torque at level reach, payload 150 g: 0.137 N*m = 1.40 kg*cm (MG90S stall ~2.2 kg*cm @ 6 V)

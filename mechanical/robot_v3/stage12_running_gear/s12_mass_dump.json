@@ -1,0 +1,8510 @@
+{
+"theta0": 0.0,
+"rows": [
+{
+"path": "Ultrasonic housing(Mirror):1",
+"comp": "Ultrasonic housing(Mirror)",
+"body": "Ultrasonic housing",
+"mat": "Steel",
+"vol": 105.79098833095316,
+"c": [
+0.3130776427491355,
+12.673463002618956,
+28.170632824772323
+],
+"grp": "chassis",
+"bb": [
+-72.47167697537745,
+-83.9999990942371,
+10.499999999999975,
+72.47167899675222,
+86.00000416115006,
+85.49999999999977
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Lift link L (follower, PETG):1",
+"comp": "Stage 10 Lift link L (follower, PETG)",
+"body": "Lift link L",
+"mat": "Steel",
+"vol": 1.9105703847444,
+"c": [
+-29.99999999999997,
+97.9,
+59.00000000000618
+],
+"grp": "links",
+"bb": [
+-31.99999999999997,
+59.400000000000006,
+53.50000000000001,
+-28.0,
+136.4,
+64.5
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Lift link R (follower, PETG):1",
+"comp": "Stage 10 Lift link R (follower, PETG)",
+"body": "Lift link R",
+"mat": "Steel",
+"vol": 1.9105703847444,
+"c": [
+30.00000000000003,
+97.9,
+59.00000000000618
+],
+"grp": "links",
+"bb": [
+28.00000000000003,
+59.400000000000006,
+53.50000000000001,
+32.0,
+136.4,
+64.5
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Gripper head (PETG):1",
+"comp": "Stage 10 Gripper head (PETG)",
+"body": "Gripper head",
+"mat": "Steel",
+"vol": 13.029331420276737,
+"c": [
+-0.18242402485410025,
+139.52953740813197,
+74.52502612536166
+],
+"grp": "head",
+"bb": [
+-27.599999999999994,
+124.0,
+53.0,
+27.599999999999994,
+172.0,
+94.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Jaw R (PETG; gear m1.25 z16, horn-driven):1",
+"comp": "Stage 10 Jaw R (PETG; gear m1.25 z16, horn-driven)",
+"body": "Jaw R",
+"mat": "Steel",
+"vol": 8.167448680438827,
+"c": [
+14.507446427727785,
+162.45120916939948,
+69.06506118877152
+],
+"grp": "jawR",
+"bb": [
+-1.25,
+137.75,
+53.0,
+21.25,
+195.0,
+81.1
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Jaw L (PETG; gear m1.25 z16, M3 pivot):1",
+"comp": "Stage 10 Jaw L (PETG; gear m1.25 z16, M3 pivot)",
+"body": "Jaw L",
+"mat": "Steel",
+"vol": 8.393151085639907,
+"c": [
+-14.41380752376088,
+162.11575736955157,
+69.09429208795216
+],
+"grp": "jawL",
+"bb": [
+-21.092803153727488,
+137.9071968462725,
+53.0,
+1.0928031537274876,
+195.0,
+81.1
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Jaw pad R (TPU 95A):1",
+"comp": "Stage 10 Jaw pad R (TPU 95A)",
+"body": "Jaw pad R",
+"mat": "Steel",
+"vol": 1.498999999999994,
+"c": [
+15.999999999999972,
+178.00000000000006,
+67.0
+],
+"grp": "jawR",
+"bb": [
+15.0,
+163.5,
+54.0,
+17.0,
+192.5,
+80.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Jaw pad L (TPU 95A):1",
+"comp": "Stage 10 Jaw pad L (TPU 95A)",
+"body": "Jaw pad L",
+"mat": "Steel",
+"vol": 1.498999999999994,
+"c": [
+-15.999999999999943,
+178.00000000000006,
+67.0
+],
+"grp": "jawL",
+"bb": [
+-16.99999999999997,
+163.5,
+54.0,
+-15.0,
+192.5,
+80.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+axe:1",
+"comp": "axe",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.23594202613745063,
+"c": [
+18.521514473051013,
+64.00405869996357,
+76.99597647614857
+],
+"grp": "chassis",
+"bb": [
+11.969387388269894,
+61.55411872547276,
+74.54590112366019,
+26.16938738826994,
+66.45411872547278,
+79.44590112366019
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+base001:1",
+"comp": "base001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 7.116648791690656,
+"c": [
+6.6252544190822675,
+58.951705980058755,
+76.99590124611927
+],
+"grp": "chassis",
+"bb": [
+-6.330612611730118,
+42.40411872547277,
+70.89590112366014,
+22.16938738826994,
+74.7041187254728,
+83.09590112366023
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette:1",
+"comp": "etiquette",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.035729580164012,
+"c": [
+3.6547775775405853,
+58.61034579615306,
+70.8994968738891
+],
+"grp": "chassis",
+"bb": [
+-1.2425946117301123,
+48.61273872547278,
+70.79590112366014,
+8.757405388269916,
+68.61273872547275,
+70.99590112366022
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette:1",
+"comp": "etiquette",
+"body": "Body2",
+"mat": "Steel",
+"vol": 3.5008425969227936e-05,
+"c": [
+6.484374966560466,
+54.15989823100982,
+70.89590112366021
+],
+"grp": "chassis",
+"bb": [
+6.253217188075496,
+53.90610257954207,
+70.7959011236602,
+6.979683814004375,
+54.414629143186474,
+70.9959011236602
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette:1",
+"comp": "etiquette",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.00020075236604852567,
+"c": [
+6.387452210688792,
+58.60281666940903,
+70.8959011236602
+],
+"grp": "chassis",
+"bb": [
+5.7815254008326065,
+58.09095929236021,
+70.79590112366019,
+6.992985335544063,
+59.11619852156248,
+70.99590112366019
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette:1",
+"comp": "etiquette",
+"body": "Body4",
+"mat": "Steel",
+"vol": 7.302136393096862e-05,
+"c": [
+6.724201107469042,
+63.29240091091327,
+70.89590112366018
+],
+"grp": "chassis",
+"bb": [
+6.475249928787662,
+62.92145083517636,
+70.7959011236602,
+6.971498159125758,
+63.71749470800961,
+70.99590112366018
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Tube:1",
+"comp": "Tube",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+-1.3306126115940913,
+70.90411872547277,
+76.99590112366016
+],
+"grp": "chassis",
+"bb": [
+-1.9306126117299982,
+69.40411872547277,
+76.39590112366017,
+-0.7306126117300096,
+72.40411872547277,
+77.59590112366016
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Cylindre:1",
+"comp": "Cylindre",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+-1.3306126116881956,
+71.40411872547277,
+76.99590112366016
+],
+"grp": "chassis",
+"bb": [
+-1.5306126117299925,
+69.40411872547277,
+76.79590112366016,
+-1.1306126117300153,
+73.40411872547277,
+77.19590112366016
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Tube001:1",
+"comp": "Tube001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+-1.3306126115940913,
+70.90411872547277,
+75.79590112366017
+],
+"grp": "chassis",
+"bb": [
+-1.9306126117299982,
+69.40411872547277,
+75.19590112366016,
+-0.7306126117300096,
+72.40411872547277,
+76.39590112366017
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Tube002:1",
+"comp": "Tube002",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+-1.3306126115940913,
+70.90411872547277,
+78.19590112366016
+],
+"grp": "chassis",
+"bb": [
+-1.9306126117299982,
+69.40411872547277,
+77.59590112366016,
+-0.7306126117300096,
+72.40411872547277,
+78.79590112366016
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03572959772253773,
+"c": [
+3.6558561356779933,
+58.59790501938103,
+83.09230537519835
+],
+"grp": "chassis",
+"bb": [
+-1.2425946117301123,
+48.59549872547281,
+82.99590112366018,
+8.757405388269916,
+68.5954987254728,
+83.19590112366024
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body2",
+"mat": "Steel",
+"vol": 3.498022093340204e-05,
+"c": [
+6.462693689774625,
+63.047937887851546,
+83.09590112366018
+],
+"grp": "chassis",
+"bb": [
+6.230576361319976,
+62.79317559024029,
+82.99590112366019,
+6.957042987248855,
+63.3017021538847,
+83.19590112366018
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.00020075222246986472,
+"c": [
+6.364812645078615,
+58.604987672986255,
+83.09590112366018
+],
+"grp": "chassis",
+"bb": [
+5.75888457407703,
+58.09160621186428,
+82.99590112366019,
+6.970344508788543,
+59.11684544106655,
+83.19590112366018
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body4",
+"mat": "Steel",
+"vol": 7.297278438628187e-05,
+"c": [
+6.702620478756955,
+53.915517030404416,
+83.09590112366021
+],
+"grp": "chassis",
+"bb": [
+6.452609102032085,
+53.49031002541715,
+82.9959011236602,
+6.948857332370238,
+54.2863538982504,
+83.19590112366018
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Cylindre001:1",
+"comp": "Cylindre001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+-1.3306126116881956,
+71.40411872547277,
+78.19590112366016
+],
+"grp": "chassis",
+"bb": [
+-1.5306126117299925,
+69.40411872547277,
+77.99590112366016,
+-1.1306126117300153,
+73.40411872547277,
+78.39590112366017
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:3+Cylindre002:1",
+"comp": "Cylindre002",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+-1.3306126116881956,
+71.40411872547277,
+75.79590112366016
+],
+"grp": "chassis",
+"bb": [
+-1.5306126117299925,
+69.40411872547277,
+75.59590112366016,
+-1.1306126117300153,
+73.40411872547277,
+75.99590112366015
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Bearing MR85ZZ 5x8x2.5 (STEP):4",
+"comp": "Bearing MR85ZZ 5x8x2.5 (STEP)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.049670464808837494,
+"c": [
+-26.199999999999733,
+64.0,
+77.00000000027636
+],
+"grp": "chassis",
+"bb": [
+-27.450000000000017,
+60.0,
+73.0,
+-24.950000000000017,
+68.0,
+81.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Dowel ISO 2338 5 m6 x 10 (STEP; pressed in the arm left cheek):2",
+"comp": "Dowel ISO 2338 5 m6 x 10 (STEP; pressed in the arm left cheek)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19259981341618956,
+"c": [
+-27.035772247954526,
+64.0,
+76.99999999950874
+],
+"grp": "arms",
+"bb": [
+-32.00000000000003,
+61.49999999999999,
+74.5,
+-22.00000000000003,
+66.5,
+79.5
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):4",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+13.253195411896797,
+44.50000000000009,
+77.00000000024156
+],
+"grp": "chassis",
+"bb": [
+10.400000000000006,
+42.500000000000085,
+74.99999999999972,
+18.00000000000003,
+46.50000000000009,
+78.9999999999997
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):5",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+13.253195411896797,
+72.50000000000009,
+77.00000000024156
+],
+"grp": "chassis",
+"bb": [
+10.400000000000006,
+70.5000000000001,
+74.99999999999972,
+18.00000000000003,
+74.50000000000009,
+78.9999999999997
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):2",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+-26.460723757647912,
+64.9,
+59.00000000038492
+],
+"grp": "chassis",
+"bb": [
+-33.515105161510036,
+62.05,
+56.150000000000006,
+-18.00000000000003,
+67.75,
+61.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):2",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+-21.612822096749653,
+64.9,
+58.99999999994792
+],
+"grp": "chassis",
+"bb": [
+-23.5,
+62.15,
+56.03000000000001,
+-19.50000000000003,
+67.65,
+61.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):3",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+-26.460723757647912,
+130.9,
+59.00000000038492
+],
+"grp": "head",
+"bb": [
+-33.515105161510036,
+128.05,
+56.150000000000006,
+-18.00000000000003,
+133.75,
+61.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):3",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+-21.71282209674962,
+130.9,
+58.99999999994792
+],
+"grp": "head",
+"bb": [
+-23.599999999999994,
+128.15,
+56.03000000000001,
+-19.599999999999994,
+133.65,
+61.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):4",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+26.460723757647884,
+64.9,
+58.999999999615085
+],
+"grp": "chassis",
+"bb": [
+18.00000000000003,
+62.05,
+56.150000000000006,
+33.51510516150998,
+67.75,
+61.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):4",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+21.612822096749625,
+64.9,
+59.00000000005208
+],
+"grp": "chassis",
+"bb": [
+19.5,
+62.15,
+56.03000000000001,
+23.49999999999997,
+67.65,
+61.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):5",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+26.460723757647884,
+130.9,
+58.999999999615085
+],
+"grp": "head",
+"bb": [
+18.00000000000003,
+128.05,
+56.150000000000006,
+33.51510516150998,
+133.75,
+61.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):5",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+21.712822096749647,
+130.9,
+59.00000000005208
+],
+"grp": "head",
+"bb": [
+19.600000000000023,
+128.15,
+56.03000000000001,
+23.599999999999994,
+133.65,
+61.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):6",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+-26.460723757647912,
+130.0,
+77.00000000038492
+],
+"grp": "head",
+"bb": [
+-33.515105161510036,
+127.15,
+74.15,
+-18.00000000000003,
+132.85,
+79.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):6",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+-21.71282209674962,
+130.0,
+76.99999999994793
+],
+"grp": "head",
+"bb": [
+-23.599999999999994,
+127.25,
+74.03,
+-19.599999999999994,
+132.75,
+79.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):7",
+"comp": "Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07629591073691391,
+"c": [
+21.712822096749647,
+130.0,
+77.00000000005207
+],
+"grp": "head",
+"bb": [
+19.600000000000023,
+127.25,
+74.03,
+23.599999999999994,
+132.75,
+79.97
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+axe:1",
+"comp": "axe",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.23594202613745063,
+"c": [
+10.004023523851146,
+148.99594130003652,
+90.12848552694899
+],
+"grp": "head",
+"bb": [
+7.554098876339509,
+146.5458812745273,
+82.48061261173007,
+12.454098876339515,
+151.44588127452732,
+96.6806126117301
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+base001:1",
+"comp": "base001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 7.116648791690656,
+"c": [
+10.004098753880413,
+154.04829401994132,
+102.02474558091772
+],
+"grp": "head",
+"bb": [
+3.9040988763394466,
+138.29588127452726,
+86.4806126117301,
+16.10409887633952,
+170.5958812745273,
+114.98061261173012
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette:1",
+"comp": "etiquette",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.035729580164012,
+"c": [
+16.100503126110596,
+154.38965420384702,
+104.99522242245943
+],
+"grp": "head",
+"bb": [
+16.00409887633944,
+144.38726127452728,
+99.89259461173009,
+16.204098876339543,
+164.3872612745273,
+109.89259461173012
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette:1",
+"comp": "etiquette",
+"body": "Body2",
+"mat": "Steel",
+"vol": 3.5008425969227936e-05,
+"c": [
+16.104098876339464,
+158.84010176899025,
+102.16562503343954
+],
+"grp": "head",
+"bb": [
+16.004098876339498,
+158.5853708568136,
+101.67031618599565,
+16.204098876339486,
+159.093897420458,
+102.39678281192452
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette:1",
+"comp": "etiquette",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.00020075236604852567,
+"c": [
+16.104098876339492,
+154.39718333059102,
+102.26254778931121
+],
+"grp": "head",
+"bb": [
+16.004098876339498,
+153.8838014784376,
+101.65701466445594,
+16.204098876339486,
+154.90904070763986,
+102.86847459916741
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette:1",
+"comp": "etiquette",
+"body": "Body4",
+"mat": "Steel",
+"vol": 7.302136393096862e-05,
+"c": [
+16.104098876339492,
+149.70759908908678,
+101.92579889253099
+],
+"grp": "head",
+"bb": [
+16.004098876339526,
+149.28250529199045,
+101.67850184087426,
+16.204098876339486,
+150.0785491648237,
+102.17475007121236
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Tube:1",
+"comp": "Tube",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+10.004098876339555,
+142.09588127452727,
+109.98061261159407
+],
+"grp": "head",
+"bb": [
+9.40409887633956,
+140.59588127452727,
+109.38061261173002,
+10.604098876339577,
+143.59588127452727,
+110.58061261173002
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Cylindre:1",
+"comp": "Cylindre",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+10.004098876339555,
+141.5958812745273,
+109.98061261168817
+],
+"grp": "head",
+"bb": [
+9.804098876339538,
+139.59588127452727,
+109.78061261173002,
+10.204098876339543,
+143.59588127452727,
+110.18061261173001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Tube001:1",
+"comp": "Tube001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+11.204098876339486,
+142.09588127452727,
+109.98061261159407
+],
+"grp": "head",
+"bb": [
+10.60409887633952,
+140.59588127452727,
+109.38061261173002,
+11.804098876339538,
+143.59588127452727,
+110.58061261173002
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Tube002:1",
+"comp": "Tube002",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0030159289474460723,
+"c": [
+8.804098876339566,
+142.09588127452727,
+109.98061261159407
+],
+"grp": "head",
+"bb": [
+8.204098876339543,
+140.59588127452727,
+109.38061261173002,
+9.40409887633956,
+143.59588127452727,
+110.58061261173002
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03572959772253773,
+"c": [
+3.907694624801337,
+154.402094980619,
+104.99414386432204
+],
+"grp": "head",
+"bb": [
+3.8040988763394523,
+144.40450127452726,
+99.89259461173009,
+4.004098876339526,
+164.40450127452726,
+109.89259461173012
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body2",
+"mat": "Steel",
+"vol": 3.498022093340204e-05,
+"c": [
+3.9040988763395035,
+149.95206211214852,
+102.18730631022538
+],
+"grp": "head",
+"bb": [
+3.804098876339509,
+149.69829784611537,
+101.69295701275118,
+4.004098876339498,
+150.20682440975978,
+102.41942363868006
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.00020075222246986472,
+"c": [
+3.904098876339475,
+154.39501232701383,
+102.28518735492139
+],
+"grp": "head",
+"bb": [
+3.804098876339509,
+153.8831545589335,
+101.67965549121149,
+4.004098876339498,
+154.90839378813578,
+102.89111542592295
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+etiquette001:1",
+"comp": "etiquette001",
+"body": "Body4",
+"mat": "Steel",
+"vol": 7.297278438628187e-05,
+"c": [
+3.904098876339475,
+159.08448296959565,
+101.94737952124302
+],
+"grp": "head",
+"bb": [
+3.804098876339509,
+158.71364610174967,
+101.7011426676298,
+4.004098876339498,
+159.50968997458293,
+102.19739089796789
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Cylindre001:1",
+"comp": "Cylindre001",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+8.804098876339538,
+141.5958812745273,
+109.98061261168817
+],
+"grp": "head",
+"bb": [
+8.60409887633952,
+139.59588127452727,
+109.78061261173002,
+9.004098876339526,
+143.59588127452727,
+110.18061261173001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+MG90S:4+Cylindre002:1",
+"comp": "Cylindre002",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005026548245743456,
+"c": [
+11.204098876339543,
+141.5958812745273,
+109.98061261168817
+],
+"grp": "head",
+"bb": [
+11.004098876339555,
+139.59588127452727,
+109.78061261173002,
+11.404098876339532,
+143.59588127452727,
+110.18061261173001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Shoulder horn:3",
+"comp": "Shoulder horn",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.1503151638523349,
+"c": [
+12.121416318669645,
+151.62244945419232,
+82.47782408241349
+],
+"grp": "jawR",
+"bb": [
+5.308347015522884,
+143.81181325061152,
+81.10000000000001,
+21.082057008985572,
+164.54385597344117,
+85.10000000000002
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):6",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+15.663883519448547,
+155.99431365287091,
+81.3468045881032
+],
+"grp": "jawR",
+"bb": [
+13.663883519448575,
+153.99431365311273,
+76.6,
+17.663883519448547,
+157.99431365311273,
+84.2
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):7",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+18.181165083647898,
+159.10289749869878,
+81.3468045881032
+],
+"grp": "jawR",
+"bb": [
+16.181165083647898,
+157.10289749894062,
+76.6,
+20.18116508364787,
+161.10289749894062,
+84.2
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x4 pan (STEP; Stage 10: gripper horn centre screw):2",
+"comp": "Screw ISO 7045 M2x4 pan (STEP; Stage 10: gripper horn centre screw)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.029001690772836236,
+"c": [
+10.0,
+149.00000000024892,
+81.54954242945743
+],
+"grp": "jawR",
+"bb": [
+8.000000000000028,
+147.0,
+79.5,
+12.0,
+151.0,
+85.1
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):8",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+10.0,
+140.4999999997582,
+95.2468045881032
+],
+"grp": "head",
+"bb": [
+8.000000000000028,
+138.5,
+90.5,
+12.0,
+142.5,
+98.10000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs):9",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo tabs)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+10.0,
+168.4999999997582,
+95.2468045881032
+],
+"grp": "head",
+"bb": [
+8.000000000000028,
+166.50000000000003,
+90.5,
+12.0,
+170.5,
+98.10000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x40 button (STEP; Stage 10: left jaw axle, from below):2",
+"comp": "Screw ISO 7380 M3x40 button (STEP; Stage 10: left jaw axle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.3056711760038815,
+"c": [
+-10.0,
+149.0000000003421,
+73.20875265688618
+],
+"grp": "head",
+"bb": [
+-12.849999999999994,
+146.15,
+53.28489483848999,
+-7.150000000000006,
+151.85,
+94.80000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Nut ISO 4032 M3 (STEP; Stage 10: left jaw axle, top pocket):2",
+"comp": "Nut ISO 4032 M3 (STEP; Stage 10: left jaw axle, top pocket)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.04880133140346876,
+"c": [
+-10.0,
+149.000000000259,
+92.80000000000067
+],
+"grp": "head",
+"bb": [
+-12.749999999999972,
+146.03,
+91.6,
+-7.25,
+151.97,
+94.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Lift arm L (driven, PETG):1",
+"comp": "Stage 10 Lift arm L (driven, PETG)",
+"body": "Lift arm L",
+"mat": "Steel",
+"vol": 1.8693526891293006,
+"c": [
+-30.0,
+97.72762296981628,
+77.0000000000135
+],
+"grp": "arms",
+"bb": [
+-31.99999999999997,
+58.50000000000001,
+71.5,
+-28.0,
+135.5,
+82.5
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Stage 10 Lift arm R (driven, PETG):1",
+"comp": "Stage 10 Lift arm R (driven, PETG)",
+"body": "Lift arm R",
+"mat": "Steel",
+"vol": 2.2085755806786347,
+"c": [
+29.41806295641149,
+92.54727872939355,
+76.99999999993629
+],
+"grp": "arms",
+"bb": [
+22.5,
+58.50000000000001,
+71.5,
+32.0,
+135.5,
+82.5
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):7",
+"comp": "Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.12188800576888646,
+"c": [
+26.460723757647884,
+130.0,
+76.99999999961508
+],
+"grp": "head",
+"bb": [
+18.00000000000003,
+127.15,
+74.15,
+33.51510516150998,
+132.85,
+79.85000000000001
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Washer DIN 9021 M2 (STEP; Stage 10: drive hub retaining screw):2",
+"comp": "Washer DIN 9021 M2 (STEP; Stage 10: drive hub retaining screw)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.01932079481957718,
+"c": [
+32.400000000000034,
+64.0,
+77.00000000030825
+],
+"grp": "arms",
+"bb": [
+32.0,
+61.00000000000001,
+74.0,
+32.79999999999998,
+67.0,
+80.0
+]
+},
+{
+"path": "Stage 10 Lift + gripper (tray copy):1+Screw ISO 7045 M2x10 pan (STEP; Stage 10: arm R onto the servo spline):2",
+"comp": "Screw ISO 7045 M2x10 pan (STEP; Stage 10: arm R onto the servo spline)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.04785124669437418,
+"c": [
+29.784808647802294,
+63.99999999999999,
+76.99999999976676
+],
+"grp": "arms",
+"bb": [
+22.799999999999983,
+61.99999999999999,
+75.0,
+34.39999999999998,
+66.0,
+79.0
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Stage 11 Battery cradle (tray copy, PETG):1",
+"comp": "Stage 11 Battery cradle (tray copy, PETG)",
+"body": "Battery cradle",
+"mat": "Steel",
+"vol": 26.550427697256914,
+"c": [
+0.002953452862186623,
+-16.95357352000482,
+19.249208720500633
+],
+"grp": "chassis",
+"bb": [
+-28.99999999999997,
+-63.0,
+10.999999999999968,
+28.99999999999997,
+28.700000000000003,
+32.99999999999996
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Battery cells (blue, from BatteryHolder3S):2",
+"comp": "Battery cells (blue, from BatteryHolder3S)",
+"body": "Cell 1 (Battery18650, nipple to +y)",
+"mat": "Steel",
+"vol": 16.53339840343216,
+"c": [
+-19.799999907919215,
+-17.92790490197259,
+24.69999819233077
+],
+"grp": "chassis",
+"bb": [
+-28.799999999999955,
+-50.5,
+15.69999999999996,
+-10.799999999999926,
+15.280000000000005,
+33.699999999999946
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Battery cells (blue, from BatteryHolder3S):2",
+"comp": "Battery cells (blue, from BatteryHolder3S)",
+"body": "Cell 2 (Battery18650, nipple to +y (flipped))",
+"mat": "Steel",
+"vol": 16.53340466339889,
+"c": [
+-1.7693906784188584e-08,
+-17.927892357310608,
+24.699998305938315
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+-50.5,
+15.699999999999982,
+9.000000000000028,
+15.28000000000004,
+33.69999999999997
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Battery cells (blue, from BatteryHolder3S):2",
+"comp": "Battery cells (blue, from BatteryHolder3S)",
+"body": "Cell 3 (Battery18650, nipple to +y)",
+"mat": "Steel",
+"vol": 16.533398403432155,
+"c": [
+19.80000009208075,
+-17.927904901972582,
+24.699998192330803
+],
+"grp": "chassis",
+"bb": [
+10.80000000000004,
+-50.5,
+15.699999999999985,
+28.799999999999983,
+15.280000000000005,
+33.69999999999997
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Stage 11 Upper bridge + carry handle (tray copy, PETG):1",
+"comp": "Stage 11 Upper bridge + carry handle (tray copy, PETG)",
+"body": "Upper bridge",
+"mat": "Steel",
+"vol": 12.133619991438021,
+"c": [
+0.0,
+-32.90202788186733,
+54.68762419672851
+],
+"grp": "chassis",
+"bb": [
+-33.99999999999997,
+-39.0,
+33.0,
+34.0,
+-24.0,
+82.0
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-forming):3",
+"comp": "Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-forming)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.029001690772836236,
+"c": [
+-30.899999999751145,
+-26.8,
+53.050457570542555
+],
+"grp": "chassis",
+"bb": [
+-32.900000000000006,
+-28.800000000000004,
+49.49999999999999,
+-28.900000000000006,
+-24.8,
+55.099999999999994
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):7",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+10.00000000040643,
+-57.50000000000001,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+7.150000000000006,
+-60.35,
+8.98489483849,
+12.849999999999994,
+-54.65,
+20.5
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):8",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+-9.99999999959357,
+-57.50000000000001,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+-12.849999999999994,
+-60.35,
+8.98489483849,
+-7.150000000000006,
+-54.65,
+20.5
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):9",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+10.00000000040643,
+22.5,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+7.150000000000006,
+19.65,
+8.98489483849,
+12.849999999999994,
+25.35,
+20.5
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):10",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+-9.99999999959357,
+22.5,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+-12.849999999999994,
+19.65,
+8.98489483849,
+-7.150000000000006,
+25.35,
+20.5
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate inserts):5",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate inserts)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+-30.49999999975816,
+26.6,
+52.2468045881032
+],
+"grp": "chassis",
+"bb": [
+-32.49999999999997,
+24.6,
+47.500000000000014,
+-28.5,
+28.6,
+55.100000000000016
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate inserts):6",
+"comp": "Screw ISO 7045 M2x6 pan (STEP; servo tabs into the plate inserts)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03528487608001554,
+"c": [
+30.600000000241835,
+26.200000000000003,
+52.24680458810319
+],
+"grp": "chassis",
+"bb": [
+28.599999999999994,
+24.2,
+47.5,
+32.599999999999994,
+28.200000000000003,
+55.099999999999994
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-forming):4",
+"comp": "Screw ISO 7045 M2x4 pan (STEP; controller PCB rear tabs, thread-forming)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.029001690772836236,
+"c": [
+30.900000000248923,
+-26.9,
+53.050457570542555
+],
+"grp": "chassis",
+"bb": [
+28.900000000000006,
+-28.900000000000002,
+49.49999999999999,
+32.900000000000006,
+-24.9,
+55.099999999999994
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:1",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+12.955000000000013,
+-20.005000000000003,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+12.455000000000013,
+-20.255000000000003,
+53.595000000000006,
+13.455000000000013,
+-19.755000000000003,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:1",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+11.215000000000003,
+1.3250000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.965000000000032,
+0.8250000000000001,
+53.595000000000006,
+11.465000000000003,
+1.825,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinSocket_1x14_P2.54mm_Vertical:1",
+"comp": "PinSocket_1x14_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.7229724133333233,
+"c": [
+13.700000000000017,
+2.6499999999999746,
+57.83504652385911
+],
+"grp": "chassis",
+"bb": [
+12.430000000000035,
+-15.13,
+50.495000000000005,
+14.969999999999999,
+20.43,
+62.095
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm:1",
+"comp": "WQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0067419334073464095,
+"c": [
+-20.89942525003542,
+11.149425250035438,
+54.00711630442423
+],
+"grp": "chassis",
+"bb": [
+-22.399999999999977,
+9.65,
+53.595000000000006,
+-19.400000000000006,
+12.650000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+D_SOD-123:1",
+"comp": "D_SOD-123",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0049143238128659126,
+"c": [
+9.244999999999976,
+-17.79615506975778,
+54.249630562722174
+],
+"grp": "chassis",
+"bb": [
+8.445000000000022,
+-19.695000000000004,
+53.595000000000006,
+10.044999999999987,
+-15.895000000000003,
+54.85500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x03_P2.54mm_Vertical:1",
+"comp": "PinHeader_1x03_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05907332816000005,
+"c": [
+26.599999999999994,
+-6.649999999999996,
+55.22090965762171
+],
+"grp": "chassis",
+"bb": [
+25.330000000000013,
+-10.46,
+50.595000000000006,
+27.870000000000005,
+-2.8400000000000003,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0603_1608Metric:1",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+-17.424999999999983,
+-1.275,
+53.995000000000005
+],
+"grp": "chassis",
+"bb": [
+-18.224999999999966,
+-1.675,
+53.595000000000006,
+-16.625,
+-0.875,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SOT-23-6:1",
+"comp": "SOT-23-6",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.006565613634439697,
+"c": [
+1.5449999999997601,
+-17.145000000000007,
+54.38054973462316
+],
+"grp": "chassis",
+"bb": [
+0.1449999999999818,
+-18.595000000000002,
+53.595000000000006,
+2.944999999999993,
+-15.695,
+55.14500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm:1",
+"comp": "QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.012044303981633989,
+"c": [
+3.1002667009161087,
+-9.450266700916067,
+53.984709202618966
+],
+"grp": "chassis",
+"bb": [
+1.0999999999999943,
+-11.45,
+53.595000000000006,
+5.099999999999994,
+-7.449999999999999,
+54.36500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:1",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-31.299999999999983,
+-17.85,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-32.09999999999994,
+-19.450000000000003,
+53.595000000000006,
+-30.50000000000003,
+-16.25,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm:1",
+"comp": "VSON-10-1EP_3x3mm_P0.5mm_EP1.65x2.4mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.008098343460032943,
+"c": [
+18.100279408176306,
+10.149720536256766,
+54.05873866778043
+],
+"grp": "chassis",
+"bb": [
+16.599999999999994,
+8.65,
+53.595000000000006,
+19.599999999999994,
+11.65,
+54.515
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED_0603_1608Metric:1",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-31.499769667409026,
+9.35,
+54.08203071086969
+],
+"grp": "chassis",
+"bb": [
+-32.29999999999998,
+8.95,
+53.595000000000006,
+-30.700000000000017,
+9.75,
+54.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW_SPST_SKQG_WithoutStem:1",
+"comp": "SW_SPST_SKQG_WithoutStem",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.019169679993052916,
+"c": [
+-6.099999999995504,
+-0.6500000000000028,
+53.99476118582865
+],
+"grp": "chassis",
+"bb": [
+-9.299999999999983,
+-3.25,
+53.595000000000006,
+-2.8999999999999773,
+1.9500000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:1",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+28.39500000000001,
+10.175,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+27.39500000000001,
+9.55,
+53.595000000000006,
+29.39500000000004,
+10.8,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns-SRN4018:1",
+"comp": "L_Bourns-SRN4018",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0016359720663000428,
+"c": [
+22.50577063659719,
+10.35,
+53.77078205794902
+],
+"grp": "chassis",
+"bb": [
+21.900000000000006,
+8.35,
+53.595000000000006,
+23.100000000000023,
+12.349999999999998,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns-SRN4018:1",
+"comp": "L_Bourns-SRN4018",
+"body": "Body2",
+"mat": "Steel",
+"vol": 0.0016359720662986515,
+"c": [
+25.294229363402337,
+10.35,
+53.77078205794903
+],
+"grp": "chassis",
+"bb": [
+24.69999999999999,
+8.35,
+53.595000000000006,
+25.89999999999901,
+12.349999999999998,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns-SRN4018:1",
+"comp": "L_Bourns-SRN4018",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.022682652429176824,
+"c": [
+23.900000000001256,
+10.349999999999998,
+54.558003439972495
+],
+"grp": "chassis",
+"bb": [
+21.900000000000006,
+8.35,
+53.595000000000006,
+25.900000000000006,
+12.349999999999998,
+55.400000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns-SRN4018:1",
+"comp": "L_Bourns-SRN4018",
+"body": "Body4",
+"mat": "Steel",
+"vol": 2.711168744679516e-05,
+"c": [
+23.000000010558722,
+8.530069080530936,
+54.362939288734324
+],
+"grp": "chassis",
+"bb": [
+22.900000000000006,
+8.35,
+53.94500000000001,
+23.100000000000023,
+8.749999999999998,
+54.79500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns-SRN4018:1",
+"comp": "L_Bourns-SRN4018",
+"body": "Body5",
+"mat": "Steel",
+"vol": 2.711168744679539e-05,
+"c": [
+24.80000001055876,
+8.530069080530934,
+54.36293928873432
+],
+"grp": "chassis",
+"bb": [
+24.69999999999999,
+8.35,
+53.94500000000001,
+24.900000000000034,
+8.749999999999998,
+54.79500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+DFN-10-1EP_2x3mm_P0.5mm_EP0.64x2.4mm:1",
+"comp": "DFN-10-1EP_2x3mm_P0.5mm_EP0.64x2.4mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0037281765505160153,
+"c": [
+-19.699677062241108,
+-13.349833143208814,
+53.98556147539637
+],
+"grp": "chassis",
+"bb": [
+-20.94117,
+-14.350000000000001,
+53.595000000000006,
+-18.45882999999995,
+-12.349999999999998,
+54.36500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+TSOT-23-6:1",
+"comp": "TSOT-23-6",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.003982407250345988,
+"c": [
+8.144999999999754,
+-8.545000000000007,
+54.09724818101502
+],
+"grp": "chassis",
+"bb": [
+6.744999999999976,
+-9.995000000000001,
+53.595000000000006,
+9.544999999999987,
+-7.095000000000001,
+54.545
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_1812_4532Metric:1",
+"comp": "R_1812_4532Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00794822229473871,
+"c": [
+8.64500000000001,
+-23.095,
+53.91782774603827
+],
+"grp": "chassis",
+"bb": [
+6.394999999999982,
+-24.695,
+53.595000000000006,
+10.89500000000001,
+-21.494999999999997,
+54.195
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SOT-23:1",
+"comp": "SOT-23",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.004402523112082189,
+"c": [
+5.812956654439006,
+-17.145000000000003,
+54.225149579395186
+],
+"grp": "chassis",
+"bb": [
+4.575000000000017,
+-18.645,
+53.595000000000006,
+7.075000000000017,
+-15.645000000000003,
+54.79500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+BUZ-SMD_4P-L8.5-W8.5-P8.50-TL-A:1",
+"comp": "BUZ-SMD_4P-L8.5-W8.5-P8.50-TL-A",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19885339082841358,
+"c": [
+-6.004919618769463,
+-10.651003562097806,
+53.57901163482626
+],
+"grp": "chassis",
+"bb": [
+-10.250000000000028,
+-14.900000000000002,
+52.08500000000001,
+-1.75,
+-6.400000000000001,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical:1",
+"comp": "JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.056437650000000256,
+"c": [
+23.30000000000004,
+19.905397091598722,
+55.30927134929727
+],
+"grp": "chassis",
+"bb": [
+19.30000000000004,
+17.75,
+53.595000000000006,
+27.30000000000001,
+21.35,
+57.915000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+D_SOD-323:1",
+"comp": "D_SOD-323",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0019920013936967343,
+"c": [
+-13.756014543743788,
+-16.845,
+54.176273351517175
+],
+"grp": "chassis",
+"bb": [
+-15.004999999999967,
+-17.47,
+53.595000000000006,
+-12.504999999999967,
+-16.22,
+54.705000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+VSON-8_3.3x3.3mm_P0.65mm_NexFET:1",
+"comp": "VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.010345091566611767,
+"c": [
+-30.299740267317276,
+-13.65025977618161,
+54.08394564965529
+],
+"grp": "chassis",
+"bb": [
+-31.950000000000017,
+-15.290000000000001,
+53.595000000000006,
+-28.650000000000006,
+-12.010000000000003,
+54.56500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x05_P2.54mm_Vertical:1",
+"comp": "PinHeader_1x05_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09845554693333672,
+"c": [
+20.28000000000017,
+-25.75000000000003,
+55.220909657621746
+],
+"grp": "chassis",
+"bb": [
+13.930000000000007,
+-27.020000000000003,
+50.595000000000006,
+26.630000000000024,
+-24.48,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.1258571902204357,
+"c": [
+1.1517697942053928e-06,
+-25.444367504505365,
+55.22813219112148
+],
+"grp": "chassis",
+"bb": [
+-4.469999999999999,
+-29.980000000000004,
+52.745000000000005,
+4.469999999999999,
+-22.080000000000002,
+56.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body2",
+"mat": "Steel",
+"vol": 1.623932116761924e-08,
+"c": [
+-1.9528556549630594e-09,
+-27.38000000304808,
+53.59500000000813
+],
+"grp": "chassis",
+"bb": [
+0.14118668955501334,
+-28.522959981062,
+56.845000000000006,
+0.3020632331569857,
+-28.217895008415002,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body3",
+"mat": "Steel",
+"vol": 2.2499852559088483e-08,
+"c": [
+-3.001247250722372e-09,
+-27.380000003587067,
+53.59500000001126
+],
+"grp": "chassis",
+"bb": [
+0.31454032815202027,
+-28.528106782748,
+56.845000000000006,
+0.5429491484200071,
+-28.212748206729003,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body4",
+"mat": "Steel",
+"vol": 2.4294059202488832e-08,
+"c": [
+-2.5442261630814755e-09,
+-27.38000000372502,
+53.595000000012156
+],
+"grp": "chassis",
+"bb": [
+0.6040089320560185,
+-28.522959981062,
+56.845000000000006,
+0.7680827312500185,
+-28.217895008415002,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body5",
+"mat": "Steel",
+"vol": 3.184792365982851e-08,
+"c": [
+-4.482387794269016e-09,
+-27.380000004839154,
+53.59500000001593
+],
+"grp": "chassis",
+"bb": [
+0.825711313763037,
+-28.522959981062,
+56.845000000000006,
+1.0740834860229995,
+-28.217895008415002,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body6",
+"mat": "Steel",
+"vol": 2.7891880665189463e-08,
+"c": [
+-3.816552407442941e-09,
+-27.380000004662094,
+53.595000000013954
+],
+"grp": "chassis",
+"bb": [
+1.091005546112001,
+-28.522959981062,
+56.845000000000006,
+1.3655016360189904,
+-28.217895008415002,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body7",
+"mat": "Steel",
+"vol": 2.4294059202551645e-08,
+"c": [
+-2.5442830065003363e-09,
+-27.380000003725023,
+53.595000000012156
+],
+"grp": "chassis",
+"bb": [
+0.14118668955501334,
+-29.006915303211002,
+56.845000000000006,
+0.3052604887500081,
+-28.701850330564,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body8",
+"mat": "Steel",
+"vol": 2.130101657965288e-08,
+"c": [
+-1.6199521724047372e-09,
+-27.380000002578004,
+53.59500000001066
+],
+"grp": "chassis",
+"bb": [
+0.34183397345600497,
+-29.012062104898,
+56.845000000000006,
+0.5169032126160005,
+-28.784043193849,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body9",
+"mat": "Steel",
+"vol": 1.598632756757924e-08,
+"c": [
+-1.203119381898432e-09,
+-27.380000001857006,
+53.595000000008
+],
+"grp": "chassis",
+"bb": [
+0.568683156849005,
+-29.012062104898,
+56.845000000000006,
+0.7158348959549983,
+-28.784043193849,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body10",
+"mat": "Steel",
+"vol": 2.0481450895659624e-08,
+"c": [
+-2.3370034796244e-09,
+-27.38000000292994,
+53.595000000010245
+],
+"grp": "chassis",
+"bb": [
+0.7357202661050053,
+-29.109539409553,
+56.845000000000006,
+0.9448675709720078,
+-28.789034031848,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body11",
+"mat": "Steel",
+"vol": 2.4294059202716975e-08,
+"c": [
+-2.5442830065003363e-09,
+-27.38000000372502,
+53.595000000012156
+],
+"grp": "chassis",
+"bb": [
+0.9860419844590353,
+-29.006915303211002,
+56.845000000000006,
+1.1501157836540017,
+-28.701850330564,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body12",
+"mat": "Steel",
+"vol": 3.1847923659840056e-08,
+"c": [
+-4.482387794269016e-09,
+-27.380000004839154,
+53.59500000001593
+],
+"grp": "chassis",
+"bb": [
+1.2077443661669918,
+-29.006915303211002,
+56.845000000000006,
+1.4561165384270112,
+-28.701850330564,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body13",
+"mat": "Steel",
+"vol": 2.789188066479456e-08,
+"c": [
+-3.816523985733511e-09,
+-27.380000004662094,
+53.595000000013954
+],
+"grp": "chassis",
+"bb": [
+1.4730385985120051,
+-29.006915303211002,
+56.845000000000006,
+1.7475346884209841,
+-28.701850330564,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+USB-C_SMD-TYPE-C-31-M-12_1:1",
+"comp": "USB-C_SMD-TYPE-C-31-M-12_1",
+"body": "Body14",
+"mat": "Steel",
+"vol": 5.16788132430197e-07,
+"c": [
+-3.728355579823983e-07,
+-27.38000027199048,
+53.595000000259205
+],
+"grp": "chassis",
+"bb": [
+-1.4924653115780018,
+-29.151126015164998,
+56.845000000000006,
+-0.10865560588800349,
+-28.136043120710998,
+56.846000000000004
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y:1",
+"comp": "LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.005657971681469283,
+"c": [
+8.328760281983705e-05,
+-0.649888949862938,
+53.99764344238284
+],
+"grp": "chassis",
+"bb": [
+-1.25,
+-2.1500000000000004,
+53.595000000000006,
+1.25,
+0.8500000000000002,
+54.37500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+L_Bourns_SRP5030T:1",
+"comp": "L_Bourns_SRP5030T",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.08255023541378818,
+"c": [
+-24.799999999999983,
+-14.450000000000001,
+54.989752713786075
+],
+"grp": "chassis",
+"bb": [
+-27.659999999999997,
+-17.05,
+53.595000000000006,
+-21.93999999999997,
+-11.850000000000001,
+56.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+D_SMF:1",
+"comp": "D_SMF",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00494831637140039,
+"c": [
+8.046375130392875,
+-26.495,
+54.075194212994035
+],
+"grp": "chassis",
+"bb": [
+6.14500000000001,
+-27.395,
+53.595000000000006,
+9.945000000000022,
+-25.595000000000002,
+54.595
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007499999999999995,
+"c": [
+0.45666666666667766,
+27.21333333333334,
+54.495000000000005
+],
+"grp": "chassis",
+"bb": [
+-7.5,
+23.75,
+54.39500000000001,
+7.5,
+29.250000000000004,
+54.595
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body2",
+"mat": "Steel",
+"vol": 0.34556400000000104,
+"c": [
+0.012657568496706517,
+17.335757891447,
+54.0000213563913
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+4.25,
+53.595000000000006,
+9.0,
+29.750000000000007,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.6381824049622771,
+"c": [
+0.10350743729108558,
+14.104122777166722,
+55.543389688080055
+],
+"grp": "chassis",
+"bb": [
+-7.800000000000011,
+5.3000000000000025,
+54.39500000000001,
+8.000000000000028,
+22.9,
+56.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body4",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+8.583318611546815,
+20.990000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+20.540000000000003,
+53.595000000000006,
+9.0,
+21.44,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body5",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+8.583318611546787,
+19.720000000000006,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+19.270000000000003,
+53.595000000000006,
+9.0,
+20.17,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body6",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+8.583318611546787,
+18.450000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+18.000000000000004,
+53.595000000000006,
+9.0,
+18.900000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body7",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+8.583318611546787,
+17.180000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+16.730000000000004,
+53.595000000000006,
+9.0,
+17.630000000000003,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body8",
+"mat": "Steel",
+"vol": 0.00037296682222890857,
+"c": [
+8.583318611546787,
+15.910000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+15.460000000000003,
+53.595000000000006,
+9.0,
+16.36,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body9",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+8.583318611546815,
+14.640000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+14.190000000000001,
+53.595000000000006,
+9.0,
+15.090000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body10",
+"mat": "Steel",
+"vol": 0.0003729668222289083,
+"c": [
+8.583318611546787,
+13.37,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+12.920000000000002,
+53.595000000000006,
+9.0,
+13.82,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body11",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+8.583318611546787,
+12.100000000000001,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+11.65,
+53.595000000000006,
+9.0,
+12.55,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body12",
+"mat": "Steel",
+"vol": 0.00037296682222890884,
+"c": [
+8.583318611546787,
+10.830000000000002,
+53.91778133527298
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+10.380000000000003,
+53.595000000000006,
+9.0,
+11.280000000000001,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body13",
+"mat": "Steel",
+"vol": 0.0003729668222289082,
+"c": [
+8.583318611546787,
+9.56,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+9.110000000000001,
+53.595000000000006,
+9.0,
+10.010000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body14",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+8.583318611546815,
+8.290000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+7.840000000000002,
+53.595000000000006,
+9.0,
+8.740000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body15",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+8.583318611546787,
+7.020000000000001,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+6.570000000000002,
+53.595000000000006,
+9.0,
+7.470000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body16",
+"mat": "Steel",
+"vol": 0.00037296682222890743,
+"c": [
+8.583318611546815,
+5.750000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+5.3000000000000025,
+53.595000000000006,
+9.0,
+6.200000000000001,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body17",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+6.984999999999985,
+4.666681388453238,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+6.535000000000025,
+4.25,
+53.595000000000006,
+7.435000000000031,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body18",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+5.715000000000003,
+4.666681388453238,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+5.264999999999986,
+4.25,
+53.595000000000006,
+6.164999999999992,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body19",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+4.445000000000022,
+4.666681388453236,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+3.9950000000000045,
+4.25,
+53.595000000000006,
+4.89500000000001,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body20",
+"mat": "Steel",
+"vol": 0.0003729668222289083,
+"c": [
+3.1749999999999545,
+4.666681388453236,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+2.7250000000000227,
+4.25,
+53.595000000000006,
+3.6250000000000284,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body21",
+"mat": "Steel",
+"vol": 0.0003729668222289082,
+"c": [
+1.9050000000000011,
+4.666681388453235,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+1.454999999999984,
+4.25,
+53.595000000000006,
+2.3549999999999898,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body22",
+"mat": "Steel",
+"vol": 0.0003729668222289082,
+"c": [
+0.6350000000000477,
+4.666681388453238,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+0.18500000000000227,
+4.25,
+53.595000000000006,
+1.085000000000008,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body23",
+"mat": "Steel",
+"vol": 0.000372966822228909,
+"c": [
+8.583318611546787,
+22.259999999999998,
+53.91778133527298
+],
+"grp": "chassis",
+"bb": [
+8.150000000000006,
+21.810000000000002,
+53.595000000000006,
+9.0,
+22.710000000000004,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body24",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+-8.583318611546787,
+20.990000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+20.540000000000003,
+53.595000000000006,
+-8.150000000000006,
+21.44,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body25",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+-8.583318611546787,
+19.720000000000006,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+19.270000000000003,
+53.595000000000006,
+-8.150000000000006,
+20.17,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body26",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+-8.583318611546787,
+18.450000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+18.000000000000004,
+53.595000000000006,
+-8.150000000000006,
+18.900000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body27",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+-8.583318611546787,
+17.180000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+16.730000000000004,
+53.595000000000006,
+-8.150000000000006,
+17.630000000000003,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body28",
+"mat": "Steel",
+"vol": 0.00037296682222890857,
+"c": [
+-8.583318611546787,
+15.910000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+15.460000000000003,
+53.595000000000006,
+-8.150000000000006,
+16.36,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body29",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+-8.583318611546787,
+14.640000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+14.190000000000001,
+53.595000000000006,
+-8.150000000000006,
+15.090000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body30",
+"mat": "Steel",
+"vol": 0.00037296682222890835,
+"c": [
+-8.583318611546787,
+13.370000000000001,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+12.920000000000002,
+53.595000000000006,
+-8.150000000000006,
+13.82,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body31",
+"mat": "Steel",
+"vol": 0.0003729668222289084,
+"c": [
+-8.583318611546787,
+12.100000000000001,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+11.65,
+53.595000000000006,
+-8.150000000000006,
+12.55,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body32",
+"mat": "Steel",
+"vol": 0.00037296682222890884,
+"c": [
+-8.583318611546815,
+10.830000000000002,
+53.91778133527298
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+10.380000000000003,
+53.595000000000006,
+-8.150000000000006,
+11.280000000000001,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body33",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+-8.583318611546815,
+9.560000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+9.110000000000001,
+53.595000000000006,
+-8.150000000000006,
+10.010000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body34",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+-8.583318611546787,
+8.290000000000003,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+7.840000000000002,
+53.595000000000006,
+-8.150000000000006,
+8.740000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body35",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+-8.583318611546815,
+7.020000000000001,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+6.570000000000002,
+53.595000000000006,
+-8.150000000000006,
+7.470000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body36",
+"mat": "Steel",
+"vol": 0.00037296682222890743,
+"c": [
+-8.583318611546815,
+5.750000000000002,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+5.3000000000000025,
+53.595000000000006,
+-8.150000000000006,
+6.200000000000001,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body37",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+-6.984999999999957,
+4.666681388453238,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-7.435000000000002,
+4.25,
+53.595000000000006,
+-6.534999999999997,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body38",
+"mat": "Steel",
+"vol": 0.0003729668222289086,
+"c": [
+-5.715000000000003,
+4.666681388453238,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-6.164999999999992,
+4.25,
+53.595000000000006,
+-5.264999999999986,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body39",
+"mat": "Steel",
+"vol": 0.00037296682222890824,
+"c": [
+-4.445000000000022,
+4.666681388453236,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-4.894999999999982,
+4.25,
+53.595000000000006,
+-3.994999999999976,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body40",
+"mat": "Steel",
+"vol": 0.0003729668222289083,
+"c": [
+-3.174999999999983,
+4.666681388453236,
+53.91778133527297
+],
+"grp": "chassis",
+"bb": [
+-3.625,
+4.25,
+53.595000000000006,
+-2.7249999999999943,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body41",
+"mat": "Steel",
+"vol": 0.0003729668222289082,
+"c": [
+-1.9049999999999443,
+4.666681388453235,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+-2.3549999999999898,
+4.25,
+53.595000000000006,
+-1.454999999999984,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body42",
+"mat": "Steel",
+"vol": 0.0003729668222289082,
+"c": [
+-0.6350000000000193,
+4.666681388453235,
+53.91778133527296
+],
+"grp": "chassis",
+"bb": [
+-1.0849999999999795,
+4.25,
+53.595000000000006,
+-0.18499999999997385,
+5.1,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body43",
+"mat": "Steel",
+"vol": 0.000372966822228909,
+"c": [
+-8.583318611546787,
+22.259999999999998,
+53.91778133527298
+],
+"grp": "chassis",
+"bb": [
+-8.999999999999972,
+21.810000000000002,
+53.595000000000006,
+-8.150000000000006,
+22.710000000000004,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body44",
+"mat": "Steel",
+"vol": 0.00032400000000000023,
+"c": [
+-1.4999999999999716,
+14.540000000000003,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-1.9499999999999886,
+14.090000000000003,
+53.595000000000006,
+-1.049999999999983,
+14.990000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body45",
+"mat": "Steel",
+"vol": 0.0003240000000000002,
+"c": [
+-0.09999999999999432,
+15.940000000000001,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-0.549999999999983,
+15.490000000000002,
+53.595000000000006,
+0.3499999999999943,
+16.39,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body46",
+"mat": "Steel",
+"vol": 0.0003240000000000002,
+"c": [
+-1.4999999999999716,
+15.940000000000001,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-1.9499999999999886,
+15.490000000000002,
+53.595000000000006,
+-1.049999999999983,
+16.39,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body47",
+"mat": "Steel",
+"vol": 0.0003240000000000002,
+"c": [
+-2.8999999999999773,
+15.940000000000001,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-3.3499999999999943,
+15.490000000000002,
+53.595000000000006,
+-2.450000000000017,
+16.39,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body48",
+"mat": "Steel",
+"vol": 0.00032400000000000023,
+"c": [
+-0.09999999999999432,
+14.540000000000003,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-0.549999999999983,
+14.090000000000003,
+53.595000000000006,
+0.3499999999999943,
+14.990000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body49",
+"mat": "Steel",
+"vol": 0.00032400000000000023,
+"c": [
+-2.8999999999999773,
+14.540000000000003,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-3.3499999999999943,
+14.090000000000003,
+53.595000000000006,
+-2.450000000000017,
+14.990000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body50",
+"mat": "Steel",
+"vol": 0.00032399999999999996,
+"c": [
+-0.09999999999999432,
+13.14,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-0.549999999999983,
+12.690000000000001,
+53.595000000000006,
+0.3499999999999943,
+13.590000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body51",
+"mat": "Steel",
+"vol": 0.00032399999999999996,
+"c": [
+-1.4999999999999716,
+13.14,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-1.9499999999999886,
+12.690000000000001,
+53.595000000000006,
+-1.049999999999983,
+13.590000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+ESP32-S3-WROOM-1:1",
+"comp": "ESP32-S3-WROOM-1",
+"body": "Body52",
+"mat": "Steel",
+"vol": 0.00032399999999999996,
+"c": [
+-2.8999999999999773,
+13.14,
+53.795
+],
+"grp": "chassis",
+"bb": [
+-3.3499999999999943,
+12.690000000000001,
+53.595000000000006,
+-2.450000000000017,
+13.590000000000002,
+53.995000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.11338868905082648,
+"c": [
+31.817511811617663,
+-17.527050230959226,
+54.90367891717738
+],
+"grp": "chassis",
+"bb": [
+28.025000000000034,
+-21.950000000000003,
+52.32,
+35.47500000000005,
+-12.95,
+56.620000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body2",
+"mat": "Steel",
+"vol": 1.0393165547319576e-08,
+"c": [
+32.199999999994844,
+-17.44999999900503,
+53.59500000098293
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.023544078002,
+55.65776457136501,
+29.975000000000023,
+-14.894648747712,
+55.90272318375301
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body3",
+"mat": "Steel",
+"vol": 1.4399905638030067e-08,
+"c": [
+32.199999999992826,
+-17.44999999845139,
+53.59500000180305
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.217739901399002,
+55.65275968102501,
+29.975000000000023,
+-15.034160859617,
+55.90497117484101
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body4",
+"mat": "Steel",
+"vol": 1.554819788968382e-08,
+"c": [
+32.19999999999226,
+-17.449999998707682,
+53.59500000189656
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.396350300233001,
+55.65512049658901,
+29.975000000000023,
+-15.264897229798,
+55.90009724938301
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body5",
+"mat": "Steel",
+"vol": 2.03826711425397e-08,
+"c": [
+32.19999999998984,
+-17.449999997699464,
+53.595000002499575
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.641834967685,
+55.65431745179001,
+29.975000000000023,
+-15.442254674544,
+55.89883936708901
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body6",
+"mat": "Steel",
+"vol": 1.7850803623559115e-08,
+"c": [
+32.19999999999112,
+-17.44999999805993,
+53.595000001983344
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.874076071848,
+55.65173089537501,
+29.975000000000023,
+-15.654484722744,
+55.89667490694801
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body7",
+"mat": "Steel",
+"vol": 1.5548197887255995e-08,
+"c": [
+32.19999999999226,
+-17.449999998707682,
+53.59500000189656
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.023355980119,
+55.270591910349005,
+29.975000000000023,
+-14.891902909683001,
+55.515568663142005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body8",
+"mat": "Steel",
+"vol": 1.363265061090331e-08,
+"c": [
+32.199999999993196,
+-17.44999999916337,
+53.595000001166795
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.193264091939,
+55.265875054259006,
+29.975000000000023,
+-15.052747651607001,
+55.44813118071601
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body9",
+"mat": "Steel",
+"vol": 1.0231249643180511e-08,
+"c": [
+32.1999999999949,
+-17.449999999385934,
+53.59500000091629
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.35194617415,
+55.264644603799,
+29.975000000000023,
+-15.233934842348,
+55.44690780943901
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body10",
+"mat": "Steel",
+"vol": 1.3108128573267045e-08,
+"c": [
+32.19999999999348,
+-17.44999999879284,
+53.595000001858644
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.536067647174,
+55.18586787078901,
+29.975000000000023,
+-15.368754011293,
+55.44245022563501
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body11",
+"mat": "Steel",
+"vol": 1.554819789151895e-08,
+"c": [
+32.19999999999226,
+-17.449999998707682,
+53.59500000189656
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.69922321768,
+55.265798418695,
+29.975000000000023,
+-15.567770147244,
+55.51077517148901
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body12",
+"mat": "Steel",
+"vol": 2.0382671142378257e-08,
+"c": [
+32.19999999998984,
+-17.449999997699464,
+53.595000002499575
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-15.944707885130999,
+55.26499537389601,
+29.975000000000023,
+-15.745127591991,
+55.509517289195
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body13",
+"mat": "Steel",
+"vol": 1.7850803627130524e-08,
+"c": [
+32.19999999999112,
+-17.44999999805993,
+53.595000001983344
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-16.176948989293003,
+55.26240881748101,
+29.975000000000023,
+-15.957357640187,
+55.50735282905401
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW-SMD_JS102011SAQN:1",
+"comp": "SW-SMD_JS102011SAQN",
+"body": "Body14",
+"mat": "Steel",
+"vol": 3.307423014213593e-07,
+"c": [
+32.19999999983426,
+-17.449999809192107,
+53.59500012918673
+],
+"grp": "chassis",
+"bb": [
+29.974000000000018,
+-14.693750970668,
+55.162755622165,
+29.975000000000023,
+-13.58696486642,
+55.97317709077401
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical:1",
+"comp": "JST_SH_BM04B-SRSS-TB_1x04-1MP_P1.00mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.044038350000000226,
+"c": [
+30.79348123094229,
+19.650000000000002,
+55.35584303226621
+],
+"grp": "chassis",
+"bb": [
+29.349999999999994,
+16.65,
+53.595000000000006,
+32.94999999999999,
+22.65,
+57.915000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED-SMD_4P-L2.0-W2.0-H0.8-TL_WS2812B-2020:1",
+"comp": "LED-SMD_4P-L2.0-W2.0-H0.8-TL_WS2812B-2020",
+"body": "Body1",
+"mat": "Steel",
+"vol": 8.167647582382802e-06,
+"c": [
+-31.4052389869494,
+19.150000000000002,
+53.59000000000001
+],
+"grp": "chassis",
+"bb": [
+-31.609430176508937,
+18.15,
+53.585,
+-31.20104779738986,
+20.150000000000002,
+53.595000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED-SMD_4P-L2.0-W2.0-H0.8-TL_WS2812B-2020:1",
+"comp": "LED-SMD_4P-L2.0-W2.0-H0.8-TL_WS2812B-2020",
+"body": "Body2",
+"mat": "Steel",
+"vol": 0.002273225790495472,
+"c": [
+-31.15000238781525,
+19.149936624575407,
+53.93970029199724
+],
+"grp": "chassis",
+"bb": [
+-32.150000000000006,
+18.14,
+53.57500000000001,
+-30.14999999999995,
+20.150000000000002,
+54.415000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x04_P2.54mm_Vertical:1",
+"comp": "PinHeader_1x04_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07876443754666676,
+"c": [
+-22.98999999999998,
+-25.75,
+55.220909657621704
+],
+"grp": "chassis",
+"bb": [
+-28.069999999999965,
+-27.020000000000003,
+50.595000000000006,
+-17.909999999999997,
+-24.48,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+CONN-TH_XT30UPB-M:1",
+"comp": "CONN-TH_XT30UPB-M",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.281468628329394,
+"c": [
+-11.372747491193167,
+-26.27543147485429,
+57.96995453669968
+],
+"grp": "chassis",
+"bb": [
+-16.50000000000003,
+-28.849999999999998,
+51.594999999977006,
+-6.299999999999983,
+-23.650000000000002,
+64.29500000000002
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+RoboCore_V2_PCB:1",
+"comp": "RoboCore_V2_PCB",
+"body": "Body1",
+"mat": "Steel",
+"vol": 5.437435151606032,
+"c": [
+0.0030029938257030153,
+-1.8052113919239736,
+52.755
+],
+"grp": "chassis",
+"bb": [
+-34.00000000000003,
+-30.0,
+52.0,
+34.00000000000003,
+30.0,
+53.51
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:2",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+11.125,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+10.625,
+53.595000000000006,
+10.765000000000015,
+11.625,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:3",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+-4.415,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+-4.665,
+53.595000000000006,
+17.325000000000017,
+-4.165,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:2",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+10.554999999999978,
+-4.755000000000001,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+10.305000000000007,
+-5.255000000000001,
+53.595000000000006,
+10.804999999999978,
+-4.255000000000001,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:3",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-21.095,
+7.695000000000002,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-21.595,
+7.445,
+53.595000000000006,
+-20.595,
+7.945000000000001,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:4",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+12.365000000000009,
+-22.075,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+12.115000000000009,
+-22.575,
+53.595000000000006,
+12.61499999999998,
+-21.575000000000003,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:5",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-16.87500000000003,
+13.885000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-17.375,
+13.635000000000002,
+53.595000000000006,
+-16.37499999999997,
+14.135,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:2",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-17.754999999999995,
+3.5549999999999997,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-18.55499999999998,
+1.955,
+53.595000000000006,
+-16.955000000000013,
+5.155000000000001,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:6",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+-5.615,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+-5.865,
+53.595000000000006,
+17.325000000000017,
+-5.365,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:7",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.965000000000003,
+-9.975000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.715000000000003,
+-10.475000000000001,
+53.595000000000006,
+11.214999999999975,
+-9.475,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:8",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-25.399999999999977,
+11.35,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-25.900000000000006,
+11.100000000000001,
+53.595000000000006,
+-24.899999999999977,
+11.6,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0603_1608Metric:2",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+0.9749999999999943,
+-19.975,
+53.995000000000005
+],
+"grp": "chassis",
+"bb": [
+0.1750000000000398,
+-20.375,
+53.595000000000006,
+1.7750000000000057,
+-19.575000000000003,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:9",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+14.715000000000003,
+-19.075,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+14.465000000000003,
+-19.575,
+53.595000000000006,
+14.964999999999975,
+-18.575,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:10",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+-3.215,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+-3.4650000000000003,
+53.595000000000006,
+17.325000000000017,
+-2.965,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:11",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-16.87500000000003,
+10.285,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-17.375,
+10.035,
+53.595000000000006,
+-16.37499999999997,
+10.534999999999998,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:12",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-23.87499999999997,
+-19.365,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-24.375,
+-19.615,
+53.595000000000006,
+-23.37499999999997,
+-19.115,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED_0603_1608Metric:2",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-31.499769667409026,
+13.35,
+54.08203071086969
+],
+"grp": "chassis",
+"bb": [
+-32.29999999999998,
+12.95,
+53.595000000000006,
+-30.700000000000017,
+13.75,
+54.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:13",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.965000000000003,
+-7.775,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.715000000000003,
+-8.275000000000002,
+53.595000000000006,
+11.214999999999975,
+-7.275,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:4",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+12.35499999999999,
+-24.255,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+12.10499999999999,
+-24.755,
+53.595000000000006,
+12.60499999999999,
+-23.755000000000003,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:14",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+15.525000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+15.025000000000002,
+53.595000000000006,
+10.765000000000015,
+16.025000000000002,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:5",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+16.80499999999998,
+-6.805,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+16.30499999999998,
+-7.055,
+53.595000000000006,
+17.305000000000007,
+-6.555,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED_0603_1608Metric:3",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-31.499769667409026,
+15.350000000000001,
+54.08203071086969
+],
+"grp": "chassis",
+"bb": [
+-32.29999999999998,
+14.950000000000001,
+53.595000000000006,
+-30.700000000000017,
+15.750000000000002,
+54.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:15",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+26.965000000000003,
+-12.275,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+26.715000000000032,
+-12.775,
+53.595000000000006,
+27.215000000000003,
+-11.775,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:6",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-16.245000000000005,
+-5.455,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-16.494999999999976,
+-5.955,
+53.595000000000006,
+-15.995000000000033,
+-4.955,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:16",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-11.08499999999998,
+15.525000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-11.33499999999998,
+15.025000000000002,
+53.595000000000006,
+-10.835000000000008,
+16.025000000000002,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:7",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-28.849999999999994,
+19.15,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-29.099999999999994,
+18.65,
+53.595000000000006,
+-28.600000000000023,
+19.650000000000002,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:17",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+0.3850000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+0.13500000000000006,
+53.595000000000006,
+17.325000000000017,
+0.635,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:18",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-20.674999999999983,
+-15.765000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-21.174999999999983,
+-16.015,
+53.595000000000006,
+-20.174999999999983,
+-15.515000000000004,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED_0603_1608Metric:4",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-31.499769667409026,
+11.35,
+54.08203071086969
+],
+"grp": "chassis",
+"bb": [
+-32.29999999999998,
+10.95,
+53.595000000000006,
+-30.700000000000017,
+11.75,
+54.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:19",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-11.08499999999998,
+13.325,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-11.33499999999998,
+12.825,
+53.595000000000006,
+-10.835000000000008,
+13.825000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical:2",
+"comp": "JST_SH_BM06B-SRSS-TB_1x06-1MP_P1.00mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.056437650000000256,
+"c": [
+-23.30000000000001,
+19.905397091598722,
+55.30927134929727
+],
+"grp": "chassis",
+"bb": [
+-27.299999999999983,
+17.75,
+53.595000000000006,
+-19.30000000000004,
+21.35,
+57.915000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:20",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-11.08499999999998,
+17.725,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-11.33499999999998,
+17.225,
+53.595000000000006,
+-10.835000000000008,
+18.225,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:21",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+-0.8150000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+-1.0650000000000002,
+53.595000000000006,
+17.325000000000017,
+-0.5650000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:3",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-16.799999999999983,
+-14.050000000000002,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-17.599999999999966,
+-15.650000000000004,
+53.595000000000006,
+-16.0,
+-12.450000000000001,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:2",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+-17.50499999999994,
+15.575000000000001,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+-18.504999999999995,
+14.950000000000001,
+53.595000000000006,
+-16.504999999999967,
+16.200000000000003,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:22",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+25.100000000000023,
+15.55,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+24.600000000000023,
+15.300000000000002,
+53.595000000000006,
+25.600000000000023,
+15.8,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:23",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-17.974999999999994,
+0.3850000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-18.474999999999994,
+0.13500000000000006,
+53.595000000000006,
+-17.474999999999994,
+0.635,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:24",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+19.925,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+19.425,
+53.595000000000006,
+10.765000000000015,
+20.425,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:25",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-25.399999999999977,
+9.350000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-25.900000000000006,
+9.1,
+53.595000000000006,
+-24.899999999999977,
+9.600000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:8",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-23.294999999999987,
+7.695000000000002,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-23.794999999999987,
+7.445,
+53.595000000000006,
+-22.794999999999987,
+7.945000000000001,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:9",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-11.094999999999999,
+11.145000000000003,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-11.344999999999999,
+10.645,
+53.595000000000006,
+-10.844999999999999,
+11.645000000000001,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:26",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+13.325,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+12.825,
+53.595000000000006,
+10.765000000000015,
+13.825000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:27",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-11.08499999999998,
+19.925,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-11.33499999999998,
+19.425,
+53.595000000000006,
+-10.835000000000008,
+20.425,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:4",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+17.044999999999987,
+3.5549999999999997,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+16.245000000000033,
+1.955,
+53.595000000000006,
+17.845,
+5.155000000000001,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:28",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+12.974999999999994,
+-17.614999999999995,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+12.474999999999994,
+-17.865,
+53.595000000000006,
+13.474999999999994,
+-17.365,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:29",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-25.399999999999977,
+13.35,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-25.900000000000006,
+13.100000000000001,
+53.595000000000006,
+-24.899999999999977,
+13.599999999999998,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:30",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+8.825000000000017,
+-4.315,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+8.325000000000017,
+-4.565,
+53.595000000000006,
+9.325000000000017,
+-4.065,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:31",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-17.974999999999994,
+-2.8150000000000004,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-18.474999999999994,
+-3.0650000000000004,
+53.595000000000006,
+-17.474999999999994,
+-2.565,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:10",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+20.805000000000007,
+-17.405,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+20.305000000000007,
+-17.655,
+53.595000000000006,
+21.305000000000035,
+-17.155,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x03_P2.54mm_Vertical:2",
+"comp": "PinHeader_1x03_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05907332816000005,
+"c": [
+-26.599999999999994,
+2.1000000000000045,
+55.22090965762171
+],
+"grp": "chassis",
+"bb": [
+-27.869999999999976,
+-1.7100000000000004,
+50.595000000000006,
+-25.330000000000013,
+5.91,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:11",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-16.245000000000005,
+-3.255,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-16.494999999999976,
+-3.755,
+53.595000000000006,
+-15.995000000000033,
+-2.7550000000000003,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:32",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-16.87500000000003,
+9.085,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-17.375,
+8.835,
+53.595000000000006,
+-16.37499999999997,
+9.335,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0603_1608Metric:3",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+0.9749999999999943,
+-13.975,
+53.995000000000005
+],
+"grp": "chassis",
+"bb": [
+0.1750000000000398,
+-14.375,
+53.595000000000006,
+1.7750000000000057,
+-13.575,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:33",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+21.299999999999983,
+15.55,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+20.799999999999983,
+15.300000000000002,
+53.595000000000006,
+21.80000000000001,
+15.8,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:12",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-17.994999999999976,
+-5.205000000000001,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-18.494999999999976,
+-5.455000000000001,
+53.595000000000006,
+-17.494999999999976,
+-4.955,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:34",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-30.900000000000006,
+17.0,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-31.400000000000006,
+16.750000000000004,
+53.595000000000006,
+-30.399999999999977,
+17.25,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:5",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-19.299999999999983,
+-17.85,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-20.900000000000006,
+-18.650000000000002,
+53.595000000000006,
+-17.69999999999999,
+-17.05,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SOT-23:2",
+"comp": "SOT-23",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.004402523112082189,
+"c": [
+8.012956654438995,
+-12.345000000000002,
+54.225149579395186
+],
+"grp": "chassis",
+"bb": [
+6.775000000000006,
+-13.845,
+53.595000000000006,
+9.275000000000006,
+-10.845000000000002,
+54.79500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:13",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-0.549999999999983,
+2.4,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-0.799999999999983,
+1.9,
+53.595000000000006,
+-0.30000000000001137,
+2.9,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:35",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-16.87500000000003,
+11.485000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-17.375,
+11.235000000000001,
+53.595000000000006,
+-16.37499999999997,
+11.735,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:6",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-21.905,
+15.405,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-23.504999999999995,
+14.604999999999999,
+53.595000000000006,
+-20.30499999999998,
+16.205000000000002,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:36",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+12.885,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+12.635000000000002,
+53.595000000000006,
+17.325000000000017,
+13.134999999999998,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:3",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+5.7949999999999875,
+-4.825,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+4.7949999999999875,
+-5.45,
+53.595000000000006,
+6.795000000000016,
+-4.2,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:14",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-17.994999999999976,
+-4.005000000000001,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-18.494999999999976,
+-4.255000000000001,
+53.595000000000006,
+-17.494999999999976,
+-3.755,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:15",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+19.005000000000024,
+12.895000000000001,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+18.505000000000024,
+12.645000000000001,
+53.595000000000006,
+19.505000000000024,
+13.145,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:37",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+3.825000000000017,
+-13.715000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+3.325000000000017,
+-13.965,
+53.595000000000006,
+4.325000000000017,
+-13.465000000000003,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x03_P2.54mm_Vertical:3",
+"comp": "PinHeader_1x03_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05907332816000005,
+"c": [
+26.599999999999994,
+2.1000000000000045,
+55.22090965762171
+],
+"grp": "chassis",
+"bb": [
+25.330000000000013,
+-1.7100000000000004,
+50.595000000000006,
+27.870000000000005,
+5.91,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:38",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-14.424999999999983,
+-18.565,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-14.924999999999983,
+-18.815,
+53.595000000000006,
+-13.924999999999983,
+-18.315000000000005,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:4",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+31.475000000000023,
+11.655,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+30.850000000000023,
+10.655,
+53.595000000000006,
+32.10000000000002,
+12.655000000000001,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:39",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+6.025000000000006,
+-19.715,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+5.525000000000006,
+-19.965,
+53.595000000000006,
+6.525000000000006,
+-19.465,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:5",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+-10.800000000000011,
+5.1,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+-11.425000000000011,
+4.1000000000000005,
+53.595000000000006,
+-10.175000000000011,
+6.1,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW_SPST_SKQG_WithoutStem:2",
+"comp": "SW_SPST_SKQG_WithoutStem",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.019169679993052916,
+"c": [
+6.100000000004485,
+-0.6500000000000028,
+53.99476118582865
+],
+"grp": "chassis",
+"bb": [
+2.9000000000000057,
+-3.25,
+53.595000000000006,
+9.300000000000011,
+1.9500000000000002,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SW_SPST_SKQG_WithoutStem:3",
+"comp": "SW_SPST_SKQG_WithoutStem",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.019169679993052916,
+"c": [
+20.00000000000449,
+-13.800000000000004,
+53.99476118582865
+],
+"grp": "chassis",
+"bb": [
+16.80000000000001,
+-16.400000000000002,
+53.595000000000006,
+23.200000000000017,
+-11.200000000000001,
+54.39500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:40",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+6.725,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+6.225,
+53.595000000000006,
+10.765000000000015,
+7.2250000000000005,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:41",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+8.925,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+8.425,
+53.595000000000006,
+10.765000000000015,
+9.425,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:16",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-11.094999999999999,
+8.945,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-11.344999999999999,
+8.445,
+53.595000000000006,
+-10.844999999999999,
+9.445,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:17",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+0.5500000000000114,
+2.4,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+0.30000000000001137,
+1.9,
+53.595000000000006,
+0.799999999999983,
+2.9,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:42",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.765000000000015,
+-12.175000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.515000000000015,
+-12.675000000000002,
+53.595000000000006,
+11.014999999999986,
+-11.675000000000002,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+VSON-8_3.3x3.3mm_P0.65mm_NexFET:2",
+"comp": "VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.010345091566611767,
+"c": [
+-8.400259732682713,
+-17.799740223818397,
+54.08394564965529
+],
+"grp": "chassis",
+"bb": [
+-10.049999999999983,
+-19.440000000000005,
+53.595000000000006,
+-6.75,
+-16.16,
+54.56500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:43",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-25.399999999999977,
+7.35,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-25.900000000000006,
+7.1,
+53.595000000000006,
+-24.899999999999977,
+7.6,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinHeader_1x03_P2.54mm_Vertical:4",
+"comp": "PinHeader_1x03_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05907332816000005,
+"c": [
+-26.599999999999994,
+-6.649999999999996,
+55.22090965762171
+],
+"grp": "chassis",
+"bb": [
+-27.869999999999976,
+-10.46,
+50.595000000000006,
+-25.330000000000013,
+-2.8400000000000003,
+62.135000000000005
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:44",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-28.87500000000003,
+-16.165,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-29.375,
+-16.415,
+53.595000000000006,
+-28.37499999999997,
+-15.915000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:45",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+3.825000000000017,
+-19.715,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+3.325000000000017,
+-19.965,
+53.595000000000006,
+4.325000000000017,
+-19.465,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:46",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+12.974999999999994,
+-16.415,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+12.474999999999994,
+-16.665,
+53.595000000000006,
+13.474999999999994,
+-16.165,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:47",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+12.974999999999994,
+-18.815,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+12.474999999999994,
+-19.065,
+53.595000000000006,
+13.474999999999994,
+-18.565,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_1206_3216Metric:7",
+"comp": "C_1206_3216Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007588564954386384,
+"c": [
+-27.504999999999967,
+-18.845,
+54.39500000000001
+],
+"grp": "chassis",
+"bb": [
+-29.10499999999999,
+-19.645000000000003,
+53.595000000000006,
+-25.904999999999973,
+-18.045,
+55.19500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+LED_0603_1608Metric:5",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-31.499769667409026,
+7.35,
+54.08203071086969
+],
+"grp": "chassis",
+"bb": [
+-32.29999999999998,
+6.949999999999999,
+53.595000000000006,
+-30.700000000000017,
+7.75,
+54.69500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:48",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-16.87500000000003,
+12.685000000000002,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-17.375,
+12.435000000000002,
+53.595000000000006,
+-16.37499999999997,
+12.935,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:49",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-23.87499999999997,
+-18.165,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-24.375,
+-18.415,
+53.595000000000006,
+-23.37499999999997,
+-17.915,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:50",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+14.715000000000003,
+-16.875,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+14.465000000000003,
+-17.375,
+53.595000000000006,
+14.964999999999975,
+-16.375,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:51",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+-25.399999999999977,
+15.350000000000001,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+-25.900000000000006,
+15.100000000000001,
+53.595000000000006,
+-24.899999999999977,
+15.600000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+VSON-8_3.3x3.3mm_P0.65mm_NexFET:3",
+"comp": "VSON-8_3.3x3.3mm_P0.65mm_NexFET",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.010345091566611767,
+"c": [
+-3.6497402673172417,
+-17.800259776181612,
+54.08394564965529
+],
+"grp": "chassis",
+"bb": [
+-5.299999999999983,
+-19.44,
+53.595000000000006,
+-1.9999999999999716,
+-16.160000000000004,
+54.56500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+PinSocket_1x14_P2.54mm_Vertical:2",
+"comp": "PinSocket_1x14_P2.54mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.7229724133333233,
+"c": [
+-13.700000000000017,
+2.6499999999999746,
+57.83504652385911
+],
+"grp": "chassis",
+"bb": [
+-14.969999999999999,
+-15.13,
+50.495000000000005,
+-12.430000000000007,
+20.43,
+62.095
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:52",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+10.515000000000015,
+17.725,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+10.265000000000015,
+17.225,
+53.595000000000006,
+10.765000000000015,
+18.225,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:53",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+26.965000000000003,
+-14.475,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+26.715000000000032,
+-14.975000000000001,
+53.595000000000006,
+27.215000000000003,
+-13.975,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+SOT-23:3",
+"comp": "SOT-23",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.004402523112082189,
+"c": [
+17.61295665443899,
+-18.645,
+54.225149579395186
+],
+"grp": "chassis",
+"bb": [
+16.375,
+-20.145,
+53.595000000000006,
+18.875,
+-17.145000000000003,
+54.79500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0402_1005Metric:18",
+"comp": "C_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00022661663706143595,
+"c": [
+-16.894999999999982,
+7.895,
+53.84500000000001
+],
+"grp": "chassis",
+"bb": [
+-17.394999999999982,
+7.645,
+53.595000000000006,
+-16.394999999999982,
+8.145,
+54.095000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:6",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+25.474999999999994,
+-18.045,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+24.849999999999994,
+-19.045,
+53.595000000000006,
+26.099999999999994,
+-17.045,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+C_0805_2012Metric:7",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+28.39500000000001,
+12.375,
+54.22000000000001
+],
+"grp": "chassis",
+"bb": [
+27.39500000000001,
+11.75,
+53.595000000000006,
+29.39500000000004,
+13.0,
+54.845000000000006
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+RoboCore_V2:2+R_0402_1005Metric:54",
+"comp": "R_0402_1005Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.00016344845100064748,
+"c": [
+16.825000000000017,
+-2.015,
+53.780117868905315
+],
+"grp": "chassis",
+"bb": [
+16.325000000000017,
+-2.265,
+53.595000000000006,
+17.325000000000017,
+-1.7650000000000001,
+53.94500000000001
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):2",
+"comp": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+-34.1951559222903,
+-33.0,
+44.50000000040643
+],
+"grp": "chassis",
+"bb": [
+-39.31510516150993,
+-35.85,
+41.65,
+-27.799999999999983,
+-30.15,
+47.35
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):3",
+"comp": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+-34.1951559222903,
+-25.1,
+44.50000000040643
+],
+"grp": "chassis",
+"bb": [
+-39.31510516150993,
+-27.950000000000003,
+41.65,
+-27.799999999999983,
+-22.25,
+47.35
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):4",
+"comp": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+34.1951559222903,
+-33.0,
+44.49999999959357
+],
+"grp": "chassis",
+"bb": [
+27.799999999999983,
+-35.85,
+41.65,
+39.31510516150999,
+-30.15,
+47.35
+]
+},
+{
+"path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames):5",
+"comp": "Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to side frames)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+34.1951559222903,
+-25.1,
+44.49999999959357
+],
+"grp": "chassis",
+"bb": [
+27.799999999999983,
+-27.950000000000003,
+41.65,
+39.31510516150999,
+-22.25,
+47.35
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Srew M2.5x15mm:1",
+"comp": "Srew M2.5x15mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.046186387268377684,
+"c": [
+-52.399142110777774,
+-23.228327765658833,
+33.99971142633838
+],
+"grp": "chassis",
+"bb": [
+-58.51500000000661,
+-25.02500000000001,
+32.199999999999996,
+-44.01500000000661,
+-21.425000000000004,
+35.8
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12:1",
+"comp": "S3B-PH-SM4-TB v12",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653823,
+"c": [
+-40.36649821636925,
+-56.718683267058864,
+31.0
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+30.749999999999996,
+-35.86500000000663,
+-54.571000000000005,
+31.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Part 1:1",
+"comp": "Part 1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 6.347684108963469,
+"c": [
+-49.15221860978224,
+-39.12500000000001,
+27.999999999999993
+],
+"grp": "chassis",
+"bb": [
+-56.56500000000662,
+-51.12500000000001,
+18.049999999999994,
+-41.76500000000661,
+-27.125000000000004,
+37.94999999999999
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Part 3:1",
+"comp": "Part 3",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007499999999999984,
+"c": [
+-47.10915240046202,
+-53.27100000000001,
+20.514074846259724
+],
+"grp": "chassis",
+"bb": [
+-47.730193630422974,
+-55.77100000000001,
+19.451091878057206,
+-46.48811117050113,
+-50.77100000000001,
+21.577057814462236
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Hall Effect Snesor 2:1",
+"comp": "Hall Effect Snesor 2",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.02999999999999994,
+"c": [
+-49.841491535665426,
+-57.271,
+19.69616374990636
+],
+"grp": "chassis",
+"bb": [
+-51.900506655193766,
+-59.771,
+18.7603167618698,
+-47.846003268628664,
+-54.771,
+20.659273378433397
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Part 4:1",
+"comp": "Part 4",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.10431558778230682,
+"c": [
+-49.114999999800006,
+-45.5735419374956,
+28.000000000000004
+],
+"grp": "chassis",
+"bb": [
+-50.11500000000663,
+-62.271,
+26.999999999999996,
+-48.115000000006575,
+-28.971000000000004,
+29.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (1):1",
+"comp": "S3B-PH-SM4-TB v12 (1)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483654452,
+"c": [
+-40.36649821636925,
+-56.71868326705885,
+28.99999999999999
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+28.749999999999986,
+-35.86500000000663,
+-54.571000000000005,
+29.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (5):1",
+"comp": "S3B-PH-SM4-TB v12 (5)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653077,
+"c": [
+-40.366498216369195,
+-56.718683267058864,
+26.999999999999993
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+26.75,
+-35.86500000000663,
+-54.571000000000005,
+27.249999999999982
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Gear shaft:1",
+"comp": "Gear shaft",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.7908713184210592,
+"c": [
+-54.57274532110276,
+0.019471726735928365,
+27.999999999828567
+],
+"grp": "chassis",
+"bb": [
+-67.86500000000663,
+-7.836700606035035,
+20.099999999999998,
+-41.36500000000663,
+7.886700606035025,
+35.9
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Magnet:1",
+"comp": "Magnet",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.6031857894892135,
+"c": [
+-49.11500000149667,
+-58.571,
+28.0
+],
+"grp": "chassis",
+"bb": [
+-56.115000000006575,
+-60.571,
+20.999999999999996,
+-42.11500000000663,
+-56.571000000000005,
+35.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (7):1",
+"comp": "S3B-PH-SM4-TB v12 (7)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653823,
+"c": [
+-40.36649821636925,
+-56.718683267058864,
+25.0
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+24.749999999999996,
+-35.86500000000663,
+-54.571000000000005,
+25.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (2):1",
+"comp": "S3B-PH-SM4-TB v12 (2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0033000000000000065,
+"c": [
+-37.11500000000663,
+-55.571,
+20.7
+],
+"grp": "chassis",
+"bb": [
+-38.76500000000661,
+-56.571000000000005,
+20.45,
+-35.4650000000066,
+-54.571000000000005,
+20.949999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Hall Effect Sensor 1:1",
+"comp": "Hall Effect Sensor 1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.02999999999999993,
+"c": [
+-48.38850846434778,
+-57.271,
+36.30383625009364
+],
+"grp": "chassis",
+"bb": [
+-50.38399673138454,
+-59.771,
+35.340726621566596,
+-46.32949334481944,
+-54.771,
+37.2396832381302
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (8):1",
+"comp": "S3B-PH-SM4-TB v12 (8)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.16609799431999422,
+"c": [
+-39.18584384836319,
+-57.52912091320381,
+27.999999999942982
+],
+"grp": "chassis",
+"bb": [
+-43.06500000000662,
+-60.071000000000005,
+20.049999999999997,
+-35.4650000000066,
+-54.571000000000005,
+35.949999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (3):1",
+"comp": "S3B-PH-SM4-TB v12 (3)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.002637865748365386,
+"c": [
+-40.36649821636925,
+-56.718683267058864,
+23.0
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+22.75,
+-35.86500000000663,
+-54.571000000000005,
+23.249999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (4):1",
+"comp": "S3B-PH-SM4-TB v12 (4)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653862,
+"c": [
+-40.36649821636925,
+-56.718683267058864,
+33.0
+],
+"grp": "chassis",
+"bb": [
+-44.06500000000662,
+-57.92100000000001,
+32.75,
+-35.86500000000663,
+-54.571000000000005,
+33.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Part 2:1",
+"comp": "Part 2",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007500000000000033,
+"c": [
+-51.12084759955118,
+-53.27100000000001,
+35.48592515374027
+],
+"grp": "chassis",
+"bb": [
+-51.74188882951208,
+-55.77100000000001,
+34.42294218553776,
+-50.49980636959023,
+-50.77100000000001,
+36.54890812194279
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+S3B-PH-SM4-TB v12 (6):1",
+"comp": "S3B-PH-SM4-TB v12 (6)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0033000000000000065,
+"c": [
+-37.11500000000663,
+-55.571,
+35.3
+],
+"grp": "chassis",
+"bb": [
+-38.76500000000661,
+-56.571000000000005,
+35.05,
+-35.4650000000066,
+-54.571000000000005,
+35.55
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 31.6369706266451,
+"c": [
+-48.980850777842676,
+-27.411273352312165,
+27.999999077293268
+],
+"grp": "chassis",
+"bb": [
+-61.185000000006625,
+-63.925,
+15.499999999999998,
+-32.574999999993366,
+16.02499999999999,
+40.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body2",
+"mat": "Steel",
+"vol": 0.1257218401954487,
+"c": [
+-63.72429039832522,
+0.04999999980761061,
+28.0
+],
+"grp": "chassis",
+"bb": [
+-68.06500000000662,
+-2.6500000000000057,
+25.299999999999997,
+-59.415000000006586,
+2.7499999999999947,
+30.7
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.06531250000000001,
+"c": [
+-32.11499999999339,
+-55.650000000000006,
+28.0
+],
+"grp": "chassis",
+"bb": [
+-32.61499999999339,
+-58.025000000000006,
+21.125,
+-31.614999999993387,
+-53.275000000000006,
+34.875
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+DG01D-E motor with encoder (XRP type):1+92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw:1",
+"comp": "92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05720188141986266,
+"c": [
+-52.78383359089938,
+-22.549999999953243,
+21.874999999993282
+],
+"grp": "chassis",
+"bb": [
+-59.083400000006606,
+-24.632800000000003,
+19.792199999999998,
+-45.2150000000066,
+-20.467200000000005,
+23.9578
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+DG01D-E motor with encoder (XRP type):1+92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw:2",
+"comp": "92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05720188141986266,
+"c": [
+-52.78383359089938,
+-34.79999999995325,
+21.874999999993282
+],
+"grp": "chassis",
+"bb": [
+-59.083400000006606,
+-36.8828,
+19.792199999999998,
+-45.2150000000066,
+-32.717200000000005,
+23.9578
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:3+Srew M2.5x15mm:2",
+"comp": "Srew M2.5x15mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.046186387268377684,
+"c": [
+-52.399142110777774,
+-23.22167223434118,
+22.000288573661617
+],
+"grp": "chassis",
+"bb": [
+-58.51500000000661,
+-25.02500000000001,
+20.199999999999996,
+-44.01500000000661,
+-21.425000000000004,
+23.799999999999997
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Srew M2.5x15mm:1",
+"comp": "Srew M2.5x15mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.046186387268377684,
+"c": [
+52.399142110777774,
+-23.228327765658833,
+22.000288573661617
+],
+"grp": "chassis",
+"bb": [
+44.01500000000661,
+-25.02500000000001,
+20.199999999999996,
+58.51500000000661,
+-21.425000000000004,
+23.799999999999997
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12:1",
+"comp": "S3B-PH-SM4-TB v12",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653823,
+"c": [
+40.36649821636925,
+-56.718683267058864,
+25.0
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+24.749999999999996,
+44.06500000000662,
+-54.571000000000005,
+25.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Part 1:1",
+"comp": "Part 1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 6.347684108963469,
+"c": [
+49.15221860978221,
+-39.12500000000001,
+28.000000000000004
+],
+"grp": "chassis",
+"bb": [
+41.76500000000661,
+-51.12500000000001,
+18.050000000000004,
+56.56500000000662,
+-27.125000000000004,
+37.95
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Part 3:1",
+"comp": "Part 3",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007499999999999984,
+"c": [
+47.10915240046205,
+-53.27100000000001,
+35.48592515374027
+],
+"grp": "chassis",
+"bb": [
+46.48811117050113,
+-55.77100000000001,
+34.42294218553776,
+47.730193630422974,
+-50.77100000000001,
+36.54890812194279
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Hall Effect Snesor 2:1",
+"comp": "Hall Effect Snesor 2",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.02999999999999994,
+"c": [
+49.841491535665426,
+-57.271,
+36.30383625009364
+],
+"grp": "chassis",
+"bb": [
+47.84600326862869,
+-59.771,
+35.340726621566596,
+51.900506655193794,
+-54.771,
+37.2396832381302
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Part 4:1",
+"comp": "Part 4",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.10431558778230682,
+"c": [
+49.114999999800034,
+-45.5735419374956,
+28.000000000000004
+],
+"grp": "chassis",
+"bb": [
+48.1150000000066,
+-62.271,
+26.999999999999996,
+50.11500000000663,
+-28.971000000000004,
+29.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (1):1",
+"comp": "S3B-PH-SM4-TB v12 (1)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483654452,
+"c": [
+40.36649821636925,
+-56.71868326705885,
+27.000000000000007
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+26.75,
+44.06500000000662,
+-54.571000000000005,
+27.25000000000001
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (5):1",
+"comp": "S3B-PH-SM4-TB v12 (5)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653077,
+"c": [
+40.36649821636925,
+-56.718683267058864,
+29.000000000000004
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+28.750000000000014,
+44.06500000000662,
+-54.571000000000005,
+29.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Gear shaft:1",
+"comp": "Gear shaft",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.7908713184210592,
+"c": [
+54.57274532110276,
+0.019471726735928365,
+28.000000000171426
+],
+"grp": "chassis",
+"bb": [
+41.36500000000663,
+-7.836700606035035,
+20.099999999999998,
+67.86500000000663,
+7.886700606035025,
+35.9
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Magnet:1",
+"comp": "Magnet",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.6031857894892135,
+"c": [
+49.115000001496696,
+-58.571,
+28.0
+],
+"grp": "chassis",
+"bb": [
+42.11500000000663,
+-60.571,
+20.999999999999996,
+56.1150000000066,
+-56.571000000000005,
+35.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (7):1",
+"comp": "S3B-PH-SM4-TB v12 (7)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653823,
+"c": [
+40.36649821636925,
+-56.718683267058864,
+31.0
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+30.749999999999996,
+44.06500000000662,
+-54.571000000000005,
+31.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (2):1",
+"comp": "S3B-PH-SM4-TB v12 (2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0033000000000000065,
+"c": [
+37.11500000000663,
+-55.571,
+35.3
+],
+"grp": "chassis",
+"bb": [
+35.465000000006626,
+-56.571000000000005,
+35.05,
+38.76500000000661,
+-54.571000000000005,
+35.55
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Hall Effect Sensor 1:1",
+"comp": "Hall Effect Sensor 1",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.02999999999999993,
+"c": [
+48.38850846434781,
+-57.271,
+19.69616374990636
+],
+"grp": "chassis",
+"bb": [
+46.32949334481944,
+-59.771,
+18.7603167618698,
+50.38399673138454,
+-54.771,
+20.659273378433397
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (8):1",
+"comp": "S3B-PH-SM4-TB v12 (8)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.16609799431999422,
+"c": [
+39.18584384836322,
+-57.52912091320381,
+28.000000000057014
+],
+"grp": "chassis",
+"bb": [
+35.465000000006626,
+-60.071000000000005,
+20.049999999999997,
+43.06500000000662,
+-54.571000000000005,
+35.949999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (3):1",
+"comp": "S3B-PH-SM4-TB v12 (3)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.002637865748365386,
+"c": [
+40.36649821636925,
+-56.718683267058864,
+33.0
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+32.75,
+44.06500000000662,
+-54.571000000000005,
+33.25
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (4):1",
+"comp": "S3B-PH-SM4-TB v12 (4)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0026378657483653862,
+"c": [
+40.36649821636925,
+-56.718683267058864,
+23.0
+],
+"grp": "chassis",
+"bb": [
+35.86500000000663,
+-57.92100000000001,
+22.75,
+44.06500000000662,
+-54.571000000000005,
+23.249999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Part 2:1",
+"comp": "Part 2",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.007500000000000033,
+"c": [
+51.12084759955118,
+-53.27100000000001,
+20.514074846259724
+],
+"grp": "chassis",
+"bb": [
+50.49980636959023,
+-55.77100000000001,
+19.451091878057206,
+51.741888829512106,
+-50.77100000000001,
+21.577057814462236
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+S3B-PH-SM4-TB v12 (6):1",
+"comp": "S3B-PH-SM4-TB v12 (6)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0033000000000000065,
+"c": [
+37.11500000000663,
+-55.571,
+20.7
+],
+"grp": "chassis",
+"bb": [
+35.465000000006626,
+-56.571000000000005,
+20.45,
+38.76500000000661,
+-54.571000000000005,
+20.949999999999996
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 31.6369706266451,
+"c": [
+48.980850777842704,
+-27.411273352312165,
+28.000000922706725
+],
+"grp": "chassis",
+"bb": [
+32.574999999993395,
+-63.925,
+15.499999999999998,
+61.185000000006625,
+16.02499999999999,
+40.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body2",
+"mat": "Steel",
+"vol": 0.1257218401954487,
+"c": [
+63.72429039832522,
+0.04999999980761061,
+28.0
+],
+"grp": "chassis",
+"bb": [
+59.41500000000664,
+-2.6500000000000057,
+25.299999999999997,
+68.06500000000662,
+2.7499999999999947,
+30.7
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+DG01D-E motor with encoder (XRP type):1",
+"comp": "DG01D-E motor with encoder (XRP type)",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.06531250000000001,
+"c": [
+32.114999999993415,
+-55.650000000000006,
+28.0
+],
+"grp": "chassis",
+"bb": [
+31.614999999993387,
+-58.025000000000006,
+21.125,
+32.614999999993415,
+-53.275000000000006,
+34.875
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+DG01D-E motor with encoder (XRP type):1+92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw:1",
+"comp": "92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05720188141986266,
+"c": [
+52.783833590899405,
+-22.549999999953243,
+34.12500000000672
+],
+"grp": "chassis",
+"bb": [
+45.2150000000066,
+-24.632800000000003,
+32.0422,
+59.083400000006606,
+-20.467200000000005,
+36.2078
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+DG01D-E motor with encoder (XRP type):1+92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw:2",
+"comp": "92949A081_NO THREADS_18-8 Stainless Steel Button Head Hex Drive Screw",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05720188141986266,
+"c": [
+52.783833590899405,
+-34.79999999995325,
+34.12500000000672
+],
+"grp": "chassis",
+"bb": [
+45.2150000000066,
+-36.8828,
+32.0422,
+59.083400000006606,
+-32.717200000000005,
+36.2078
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+DG01D-E motor with encoder:4+Srew M2.5x15mm:2",
+"comp": "Srew M2.5x15mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.046186387268377684,
+"c": [
+52.399142110777774,
+-23.22167223434118,
+33.99971142633838
+],
+"grp": "chassis",
+"bb": [
+44.01500000000661,
+-25.02500000000001,
+32.199999999999996,
+58.51500000000661,
+-21.425000000000004,
+35.8
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Wheel (3):3",
+"comp": "Wheel (3)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 9.42849416311516,
+"c": [
+-67.23086163391045,
+4.315465532561679e-09,
+27.999999999999964
+],
+"grp": "chassis",
+"bb": [
+-76.79999999999998,
+-25.0,
+2.9999999999999982,
+-62.400000000000006,
+25.0,
+53.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Wheel (3):4",
+"comp": "Wheel (3)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 9.42849416311516,
+"c": [
+67.23086163391045,
+-4.315465532561679e-09,
+27.999999999999964
+],
+"grp": "chassis",
+"bb": [
+62.400000000000006,
+-25.0,
+2.9999999999999982,
+76.79999999999998,
+25.0,
+53.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Tyre (2):3",
+"comp": "Tyre (2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 7.452165187212477,
+"c": [
+-68.59997601162698,
+8.143725102067861e-06,
+28.00005184675105
+],
+"grp": "chassis",
+"bb": [
+-73.6,
+-27.98856909525744,
+0.011430904742559811,
+-63.599999999999994,
+27.98856909525744,
+55.98856909525743
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Tyre (2):4",
+"comp": "Tyre (2)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 7.452165187212477,
+"c": [
+68.59997601162692,
+8.143725102067861e-06,
+27.99994815324894
+],
+"grp": "chassis",
+"bb": [
+63.599999999999994,
+-27.98856909525744,
+0.011430904742559811,
+73.6,
+27.98856909525744,
+55.98856909525743
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Front caster bridge:2",
+"comp": "Front caster bridge",
+"body": "Front caster bridge",
+"mat": "Steel",
+"vol": 8.819208556295685,
+"c": [
+-1.901412360894028e-11,
+72.79248695956983,
+17.37449840584977
+],
+"grp": "chassis",
+"bb": [
+-49.00000000000003,
+63.00000000000001,
+4.2,
+49.00000000000003,
+83.0,
+21.0
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Rear caster saddle:2",
+"comp": "Rear caster saddle",
+"body": "Rear caster saddle",
+"mat": "Steel",
+"vol": 6.56852106215849,
+"c": [
+1.602984411874786e-11,
+-81.40478122595773,
+17.945862914385845
+],
+"grp": "chassis",
+"bb": [
+-21.49999999999997,
+-91.5,
+3.7,
+21.5,
+-73.5,
+24.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):11",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+17.00000000040643,
+-78.49999999999999,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+14.150000000000006,
+-81.35,
+8.98489483849,
+19.849999999999994,
+-75.64999999999999,
+20.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below):3",
+"comp": "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.04156806138719488,
+"c": [
+25.500000000236895,
+40.099999999999994,
+12.616205730457965
+],
+"grp": "chassis",
+"bb": [
+23.50000000000003,
+38.099999999999994,
+8.9,
+27.5,
+42.1,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):13",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+37.93539403745231,
+-19.999999999999996,
+19.099999999456795
+],
+"grp": "chassis",
+"bb": [
+35.44999999999999,
+-22.0,
+17.1,
+40.44999999999999,
+-18.0,
+21.1
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):14",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+37.93539403745231,
+-19.999999999999996,
+36.89999999945678
+],
+"grp": "chassis",
+"bb": [
+35.44999999999999,
+-22.0,
+34.89999999999999,
+40.44999999999999,
+-18.0,
+38.9
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):15",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+-37.93539403745231,
+-19.999999999999996,
+19.100000000543208
+],
+"grp": "chassis",
+"bb": [
+-40.44999999999996,
+-22.0,
+17.1,
+-35.44999999999996,
+-18.0,
+21.1
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):16",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+-37.93539403745231,
+-19.999999999999996,
+36.9000000005432
+],
+"grp": "chassis",
+"bb": [
+-40.44999999999996,
+-22.0,
+34.89999999999999,
+-35.44999999999996,
+-18.0,
+38.9
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads):9",
+"comp": "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07947650494542606,
+"c": [
+44.00000000042294,
+67.0,
+13.155122664443002
+],
+"grp": "chassis",
+"bb": [
+41.150000000000034,
+64.15,
+8.984894838489998,
+46.85000000000002,
+69.85000000000001,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads):10",
+"comp": "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07947650494542606,
+"c": [
+44.00000000042294,
+79.00000000000001,
+13.155122664443002
+],
+"grp": "chassis",
+"bb": [
+41.150000000000034,
+76.15,
+8.984894838489998,
+46.85000000000002,
+81.85000000000001,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads):11",
+"comp": "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07947650494542606,
+"c": [
+-43.99999999957706,
+67.0,
+13.155122664443002
+],
+"grp": "chassis",
+"bb": [
+-46.849999999999994,
+64.15,
+8.984894838489998,
+-41.150000000000006,
+69.85000000000001,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads):12",
+"comp": "Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.07947650494542606,
+"c": [
+-43.99999999957706,
+79.00000000000001,
+13.155122664443002
+],
+"grp": "chassis",
+"bb": [
+-46.849999999999994,
+76.15,
+8.984894838489998,
+-41.150000000000006,
+81.85000000000001,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below):12",
+"comp": "Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to rear saddle / battery cradle, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.09361367188657953,
+"c": [
+-16.999999999593513,
+-78.49999999999999,
+14.104844077709691
+],
+"grp": "chassis",
+"bb": [
+-19.849999999999994,
+-81.35,
+8.98489483849,
+-14.149999999999977,
+-75.64999999999999,
+20.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below):4",
+"comp": "Screw ISO 7045 M2x8 pan (STEP; line sensor to floor pilots, from below)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.04156806138719488,
+"c": [
+-25.499999999763105,
+40.099999999999994,
+12.616205730457965
+],
+"grp": "chassis",
+"bb": [
+-27.5,
+38.099999999999994,
+8.9,
+-23.5,
+42.1,
+18.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Ball steel 12.7 (1/2 inch, STEP; snaps into the caster sockets):3",
+"comp": "Ball steel 12.7 (1/2 inch, STEP; snaps into the caster sockets)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 1.0725308307563703,
+"c": [
+0.0,
+73.0,
+6.8500000000000005
+],
+"grp": "chassis",
+"bb": [
+-6.349999999999994,
+66.65,
+0.5,
+6.350000000000023,
+79.35,
+13.200000000000001
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Ball steel 12.7 (1/2 inch, STEP; snaps into the caster sockets):4",
+"comp": "Ball steel 12.7 (1/2 inch, STEP; snaps into the caster sockets)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 1.0725308307563703,
+"c": [
+0.0,
+-82.5,
+6.35
+],
+"grp": "chassis",
+"bb": [
+-6.349999999999994,
+-88.85,
+0.0,
+6.350000000000023,
+-76.15,
+12.7
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side):5",
+"comp": "Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19964242394523055,
+"c": [
+48.445273051763365,
+-20.0,
+19.09999999964282
+],
+"grp": "chassis",
+"bb": [
+34.400000000000006,
+-22.85,
+16.25,
+60.91510516151001,
+-17.15,
+21.950000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side):6",
+"comp": "Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19964242394523055,
+"c": [
+48.445273051763365,
+-20.0,
+36.899999999642816
+],
+"grp": "chassis",
+"bb": [
+34.400000000000006,
+-22.85,
+34.05,
+60.91510516151001,
+-17.15,
+39.75
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side):7",
+"comp": "Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19964242394523055,
+"c": [
+-48.44527305176328,
+-20.0,
+19.100000000357188
+],
+"grp": "chassis",
+"bb": [
+-60.91510516151001,
+-22.85,
+16.25,
+-34.400000000000006,
+-17.15,
+21.950000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side):8",
+"comp": "Screw ISO 7380 M3x25 button (STEP; motor gearbox to wall inserts, from the wheel side)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.19964242394523055,
+"c": [
+-48.44527305176328,
+-20.0,
+36.90000000035718
+],
+"grp": "chassis",
+"bb": [
+-60.91510516151001,
+-22.85,
+34.05,
+-34.400000000000006,
+-17.15,
+39.75
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):17",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+44.000000000543224,
+67.0,
+17.014605962547652
+],
+"grp": "chassis",
+"bb": [
+42.00000000000003,
+64.99999999999999,
+14.500000000000002,
+46.00000000000003,
+69.0,
+19.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):18",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+44.000000000543224,
+79.0,
+17.014605962547652
+],
+"grp": "chassis",
+"bb": [
+42.00000000000003,
+77.0,
+14.500000000000002,
+46.00000000000003,
+81.0,
+19.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):19",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+-43.99999999945683,
+67.0,
+17.014605962547652
+],
+"grp": "chassis",
+"bb": [
+-46.00000000000003,
+64.99999999999999,
+14.500000000000002,
+-42.00000000000003,
+69.0,
+19.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+Heat-set insert M3 4.0x5.0 (STEP; bridge pads):20",
+"comp": "Heat-set insert M3 4.0x5.0 (STEP; bridge pads)",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.03641136230634212,
+"c": [
+-43.99999999945683,
+79.0,
+17.014605962547652
+],
+"grp": "chassis",
+"bb": [
+-46.00000000000003,
+77.0,
+14.500000000000002,
+-42.00000000000003,
+81.0,
+19.5
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+C_0603_1608Metric:1",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+24.400000000000006,
+33.7,
+12.495000000000001
+],
+"grp": "chassis",
+"bb": [
+24.00000000000003,
+32.9,
+12.095,
+24.80000000000001,
+34.5,
+12.895000000000001
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:1",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+5.599999999999994,
+48.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+4.800000000000011,
+48.3,
+12.095,
+6.399999999999977,
+49.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+LED_0603_1608Metric:1",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-16.000230332590974,
+39.7,
+12.582030710869681
+],
+"grp": "chassis",
+"bb": [
+-16.799999999999983,
+39.300000000000004,
+12.095,
+-15.200000000000017,
+40.099999999999994,
+13.195
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical:1",
+"comp": "JST_SH_BM05B-SRSS-TB_1x05-1MP_P1.00mm_Vertical",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05023800000000026,
+"c": [
+9.644111280305736,
+33.9,
+13.82968358778879
+],
+"grp": "chassis",
+"bb": [
+8.200000000000017,
+30.4,
+12.095,
+11.800000000000011,
+37.400000000000006,
+16.415000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+C_0805_2012Metric:1",
+"comp": "C_0805_2012Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0028899330964914866,
+"c": [
+22.0,
+33.7,
+12.72
+],
+"grp": "chassis",
+"bb": [
+21.375,
+32.7,
+12.095,
+22.625,
+34.7,
+13.345
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+SOIC-14_3.9x8.7mm_P1.27mm:1",
+"comp": "SOIC-14_3.9x8.7mm_P1.27mm",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.05439836842126486,
+"c": [
+-4.999999999999972,
+33.49999999999956,
+12.994855204095172
+],
+"grp": "chassis",
+"bb": [
+-9.349999999999994,
+30.500000000000004,
+12.095,
+-0.6500000000000057,
+36.50000000000001,
+13.845
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+Vishay_TCRT5000:1",
+"comp": "Vishay_TCRT5000",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.24676728186249008,
+"c": [
+-16.00976750185592,
+46.92304768623997,
+7.996442742446542
+],
+"grp": "chassis",
+"bb": [
+-19.549999999999983,
+42.0,
+3.414999999999999,
+-12.44999999999996,
+52.21,
+13.915000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+RoboCore_LineSensor_PCB:1",
+"comp": "RoboCore_LineSensor_PCB",
+"body": "Body1",
+"mat": "Steel",
+"vol": 2.063689279473236,
+"c": [
+0.004223863351541013,
+40.81388667460664,
+11.255000000000003
+],
+"grp": "chassis",
+"bb": [
+-30.0,
+29.1,
+10.5,
+30.0,
+53.10000000000001,
+12.010000000000002
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+LED_0603_1608Metric:2",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+15.999769667409055,
+39.7,
+12.582030710869681
+],
+"grp": "chassis",
+"bb": [
+15.200000000000045,
+39.300000000000004,
+12.095,
+16.80000000000001,
+40.099999999999994,
+13.195
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:2",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+5.599999999999994,
+45.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+4.800000000000011,
+45.300000000000004,
+12.095,
+6.399999999999977,
+46.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:3",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+3.4000000000000057,
+39.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+2.6000000000000227,
+39.300000000000004,
+12.095,
+4.199999999999989,
+40.099999999999994,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:4",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+21.599999999999994,
+45.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+20.80000000000004,
+45.300000000000004,
+12.095,
+22.400000000000006,
+46.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:5",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+21.599999999999994,
+48.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+20.80000000000004,
+48.3,
+12.095,
+22.400000000000006,
+49.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:6",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+-10.399999999999977,
+48.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+-11.19999999999996,
+48.3,
+12.095,
+-9.599999999999994,
+49.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:7",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+-13.400000000000006,
+32.50000000000001,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+-14.19999999999996,
+32.1,
+12.095,
+-12.599999999999994,
+32.900000000000006,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+LED_0603_1608Metric:3",
+"comp": "LED_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0010669788367839498,
+"c": [
+-0.00023033259097360315,
+39.7,
+12.582030710869681
+],
+"grp": "chassis",
+"bb": [
+-0.799999999999983,
+39.300000000000004,
+12.095,
+0.799999999999983,
+40.099999999999994,
+13.195
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:8",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+-12.599999999999994,
+39.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+-13.400000000000006,
+39.300000000000004,
+12.095,
+-11.80000000000004,
+40.099999999999994,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:9",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+-13.400000000000006,
+34.300000000000004,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+-14.19999999999996,
+33.9,
+12.095,
+-12.599999999999994,
+34.7,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+C_0603_1608Metric:2",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+-12.199999999999989,
+36.5,
+12.495000000000001
+],
+"grp": "chassis",
+"bb": [
+-12.999999999999972,
+36.1,
+12.095,
+-11.400000000000006,
+36.900000000000006,
+12.895000000000001
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+C_0603_1608Metric:3",
+"comp": "C_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0009303638934211695,
+"c": [
+-13.400000000000006,
+30.700000000000003,
+12.495000000000001
+],
+"grp": "chassis",
+"bb": [
+-14.19999999999996,
+30.300000000000004,
+12.095,
+-12.599999999999994,
+31.1,
+12.895000000000001
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:10",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+-10.399999999999977,
+45.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+-11.19999999999996,
+45.300000000000004,
+12.095,
+-9.599999999999994,
+46.1,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+R_0603_1608Metric:11",
+"comp": "R_0603_1608Metric",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.0005372187601976311,
+"c": [
+19.400000000000006,
+39.7,
+12.333569890964565
+],
+"grp": "chassis",
+"bb": [
+18.60000000000005,
+39.300000000000004,
+12.095,
+20.200000000000017,
+40.099999999999994,
+12.545
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+Vishay_TCRT5000:2",
+"comp": "Vishay_TCRT5000",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.24676728186249008,
+"c": [
+15.990232498144081,
+46.92304768623997,
+7.996442742446542
+],
+"grp": "chassis",
+"bb": [
+12.450000000000017,
+42.0,
+3.414999999999999,
+19.55000000000004,
+52.21,
+13.915000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+RoboCore_LineSensor:2+Vishay_TCRT5000:3",
+"comp": "Vishay_TCRT5000",
+"body": "Body1",
+"mat": "Steel",
+"vol": 0.24676728186249008,
+"c": [
+-0.009767501855918681,
+46.92304768623997,
+7.996442742446542
+],
+"grp": "chassis",
+"bb": [
+-3.549999999999983,
+42.0,
+3.414999999999999,
+3.5500000000000114,
+52.21,
+13.915000000000003
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+HCSR04 Ultrasonic Sensor:2",
+"comp": "HCSR04 Ultrasonic Sensor",
+"body": "Body1",
+"mat": "Steel",
+"vol": 2.2793413828138753,
+"c": [
+13.000000000039591,
+79.67797407740488,
+33.49952685902225
+],
+"grp": "chassis",
+"bb": [
+5.0,
+66.48245903371271,
+19.91768608490156,
+20.99999999999997,
+93.38079993125078,
+47.05725649929599
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+HCSR04 Ultrasonic Sensor:2",
+"comp": "HCSR04 Ultrasonic Sensor",
+"body": "Body2",
+"mat": "Steel",
+"vol": 2.279341382813876,
+"c": [
+-12.999999999960409,
+79.67797407740488,
+33.49952685902225
+],
+"grp": "chassis",
+"bb": [
+-21.0,
+66.48245903371271,
+19.917686084901565,
+-5.0,
+93.38079993125078,
+47.057256499296
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+HCSR04 Ultrasonic Sensor:2",
+"comp": "HCSR04 Ultrasonic Sensor",
+"body": "Body3",
+"mat": "Steel",
+"vol": 0.09019021727297177,
+"c": [
+0.0,
+75.4141757829031,
+25.74952685902225
+],
+"grp": "chassis",
+"bb": [
+-5.249999999999972,
+72.12061475842816,
+22.584213800367788,
+5.25,
+78.2300261231845,
+28.72980959265258
+]
+},
+{
+"path": "Stage 12 Running gear + sensors (tray copy):1+HCSR04 Ultrasonic Sensor:2",
+"comp": "HCSR04 Ultrasonic Sensor",
+"body": "Body4",
+"mat": "Steel",
+"vol": 1.6265589254976907,
+"c": [
+-0.16770923984577735,
+72.93646187397655,
+33.950158255627485
+],
+"grp": "chassis",
+"bb": [
+-22.5,
+57.07606747605786,
+22.79475739343281,
+22.5,
+84.72181085051722,
+50.316582941546024
+]
+}
+]
+}

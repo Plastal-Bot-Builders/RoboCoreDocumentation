@@ -1,0 +1,5 @@
+  dx +0.00 dz  0.00: crop 0.0459 (0.41 s) faces 0.0459 (2.18 s) | case+tabs 0.0806 (0.03s) spline 2.2442 (3.10s) label_bottom 0.0459 (0.07s) label_top 6.2330 (0.03s) cable 13.8378 (0.00s)
+  dx -2.70 dz  0.00: crop 0.0459 (0.39 s) faces 0.0459 (1.99 s) | case+tabs 0.1459 (0.02s) spline 2.2444 (1.68s) label_bottom 0.0459 (0.07s) label_top 8.8601 (0.03s) cable 13.8378 (0.00s)
+  dx -2.70 dz  5.00: crop 0.0306 (0.20 s) faces 0.0306 (1.79 s) | case+tabs 0.3059 (0.02s) spline 0.0306 (0.13s) label_bottom 5.0459 (0.08s) label_top 9.2049 (0.03s) cable 16.1537 (0.00s)
+  dx -2.70 dz 10.00: crop 0.0306 (0.08 s) faces 0.0306 (0.43 s) | case+tabs 0.4809 (0.02s) spline 0.0306 (0.02s) label_bottom 8.8567 (0.03s) label_top 11.6056 (0.03s) cable 18.1829 (0.00s)
+  dx -1.35 dz  0.00: crop 0.0459 (0.40 s) faces 0.0459 (2.20 s) | case+tabs 0.1459 (0.03s) spline 2.2442 (2.09s) label_bottom 0.0459 (0.07s) label_top 7.5401 (0.03s) cable 13.8378 (0.00s)

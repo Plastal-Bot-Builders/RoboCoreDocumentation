@@ -1,0 +1,176 @@
+
+=== s18 front (frame18_after)  crop vol 1181.691
+  YZ section x 14.80: 9 line edges, 3 circle arcs
+     arc centre (14.800, 44.700, 77.000) r 0.8500 (d 1.700) sweep 6.8 deg
+     arc centre (14.800, 44.700, 77.000) r 0.8500 (d 1.700) sweep 186.8 deg
+     arc centre (14.800, 44.500, 77.000) r 0.8500 (d 1.700) sweep 193.5 deg
+  YZ section x 15.00: 9 line edges, 1 circle arcs
+     arc centre (15.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 17.00: 9 line edges, 1 circle arcs
+     arc centre (17.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 18.90: 8 line edges, 1 circle arcs
+     arc centre (18.900, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 20.00: 8 line edges, 1 circle arcs
+     arc centre (20.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 21.00: 8 line edges, 1 circle arcs
+     arc centre (21.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  XY section z 77.00 (line edges listed): 14 line edges, 0 circle arcs
+  XY z 77: 14 line edges, 0 circle arcs
+     line (14.750, 43.650) -> (14.750, 40.400)
+     line (21.200, 47.000) -> (21.200, 40.500)
+     line (18.700, 47.000) -> (21.200, 47.000)
+     line (18.700, 46.710) -> (18.700, 47.000)
+     line (14.750, 46.710) -> (14.750, 45.550)
+     line (14.750, 46.710) -> (18.700, 46.710)
+     line (14.750, 45.550) -> (21.100, 45.550)
+     line (14.750, 43.650) -> (14.900, 43.650)
+     line (21.100, 45.550) -> (21.100, 43.850)
+     line (14.900, 43.850) -> (21.100, 43.850)
+     line (14.900, 43.850) -> (14.900, 43.650)
+  s18 front faces near the tab hole: 2 cylinders, 5 planes
+     cyl axis (1 0 0) through (y 44.7000 z 77.0000) r 0.8500, bbox x 14.750..21.100 y 43.850..45.550 z 76.150..77.850
+     cyl axis (1 0 -0) through (y 44.5000 z 77.0000) r 0.8500, bbox x 14.750..14.900 y 43.650..44.600 z 76.150..77.850
+     plane n (1.00 0.00 -0.00) bbox x 18.750..18.750 y 40.400..52.000 z 64.000..84.100
+     plane n (1.00 0.00 -0.00) bbox x 14.750..14.750 y 40.400..47.600 z 64.000..85.500
+     plane n (1.00 0.00 0.00) bbox x 21.200..21.200 y 40.500..47.000 z 70.800..85.500
+     plane n (1.00 0.00 0.00) bbox x 21.100..21.100 y 43.850..45.550 z 76.150..77.850
+     plane n (1.00 0.00 0.00) bbox x 14.900..14.900 y 43.650..44.600 z 76.150..77.850
+  common(crop, shank as placed): vol 0.0000 solids 0 (done True section edges 5)
+  common(crop, shank) fuzzy 1e-4: vol 0.0000 solids 0 (done True section edges 5)
+  common(crop, shank moved +1e-04 in y): vol 0.0000 solids 0 (done True section edges 6)
+  common(crop, shank moved +1e-03 in y): vol 0.0000 solids 0 (done True section edges 6)
+  common(crop, shank moved +1e-02 in y): vol 0.0000 solids 0 (done True section edges 6)
+  common(crop, plain cylinder r1.0 x 12..19 at (y 44.7, z 77)): vol 0.0000 solids 0 (done True section edges 4)
+  analytic: ring r0.85..1.0 area 0.8718 mm2
+
+=== bc front (tray_after)  crop vol 1181.691
+  YZ section x 14.80: 9 line edges, 3 circle arcs
+     arc centre (14.800, 44.700, 77.000) r 0.8500 (d 1.700) sweep 6.8 deg
+     arc centre (14.800, 44.700, 77.000) r 0.8500 (d 1.700) sweep 186.8 deg
+     arc centre (14.800, 44.500, 77.000) r 0.8500 (d 1.700) sweep 193.5 deg
+  YZ section x 15.00: 9 line edges, 1 circle arcs
+     arc centre (15.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 17.00: 9 line edges, 1 circle arcs
+     arc centre (17.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 18.90: 8 line edges, 1 circle arcs
+     arc centre (18.900, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 20.00: 8 line edges, 1 circle arcs
+     arc centre (20.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 21.00: 8 line edges, 1 circle arcs
+     arc centre (21.000, 44.700, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  XY section z 77.00 (line edges listed): 14 line edges, 0 circle arcs
+  XY z 77: 14 line edges, 0 circle arcs
+     line (14.750, 43.650) -> (14.750, 40.400)
+     line (21.200, 47.000) -> (21.200, 40.500)
+     line (18.700, 47.000) -> (21.200, 47.000)
+     line (18.700, 46.710) -> (18.700, 47.000)
+     line (14.750, 46.710) -> (14.750, 45.550)
+     line (14.750, 46.710) -> (18.700, 46.710)
+     line (21.100, 45.550) -> (14.750, 45.550)
+     line (14.750, 43.650) -> (14.900, 43.650)
+     line (21.100, 43.850) -> (14.900, 43.850)
+     line (21.100, 43.850) -> (21.100, 45.550)
+     line (14.900, 43.650) -> (14.900, 43.850)
+  bc front faces near the tab hole: 2 cylinders, 5 planes
+     cyl axis (-1 0 -0) through (y 44.7000 z 77.0000) r 0.8500, bbox x 14.750..21.100 y 43.850..45.550 z 76.150..77.850
+     cyl axis (1 0 0) through (y 44.5000 z 77.0000) r 0.8500, bbox x 14.750..14.900 y 43.650..44.600 z 76.150..77.850
+     plane n (1.00 0.00 0.00) bbox x 18.750..18.750 y 40.400..52.000 z 64.000..84.100
+     plane n (1.00 0.00 0.00) bbox x 14.750..14.750 y 40.400..47.600 z 64.000..85.500
+     plane n (1.00 -0.00 0.00) bbox x 21.200..21.200 y 40.500..47.000 z 70.800..85.500
+     plane n (-1.00 0.00 -0.00) bbox x 14.900..14.900 y 43.650..44.600 z 76.150..77.850
+     plane n (-1.00 0.00 -0.00) bbox x 21.100..21.100 y 43.850..45.550 z 76.150..77.850
+  common(crop, shank as placed): vol 3.7587 solids 1 (done True section edges 7)
+  common(crop, shank) fuzzy 1e-4: vol 3.7587 solids 1 (done True section edges 7)
+  common(crop, shank moved +1e-04 in y): vol 3.7587 solids 1 (done True section edges 9)
+  common(crop, shank moved +1e-03 in y): vol 3.7589 solids 1 (done True section edges 9)
+  common(crop, shank moved +1e-02 in y): vol 3.7608 solids 1 (done True section edges 8)
+  common(crop, plain cylinder r1.0 x 12..19 at (y 44.7, z 77)): vol 3.6608 solids 1 (done True section edges 6)
+  analytic: ring r0.85..1.0 area 0.8718 mm2
+
+=== s18 rear (frame18_after)  crop vol 1052.512
+  YZ section x 14.80: 7 line edges, 1 circle arcs
+     arc centre (14.800, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 15.00: 7 line edges, 1 circle arcs
+     arc centre (15.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 17.00: 7 line edges, 1 circle arcs
+     arc centre (17.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 18.90: 4 line edges, 1 circle arcs
+     arc centre (18.900, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 20.00: 4 line edges, 1 circle arcs
+     arc centre (20.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 21.00: 4 line edges, 1 circle arcs
+     arc centre (21.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  XY section z 77.00 (line edges listed): 18 line edges, 0 circle arcs
+  XY z 77: 18 line edges, 0 circle arcs
+     line (14.900, 73.350) -> (21.100, 73.350)
+     line (14.750, 73.350) -> (14.900, 73.350)
+     line (21.100, 73.350) -> (21.100, 71.650)
+     line (14.900, 71.650) -> (21.100, 71.650)
+     line (14.750, 71.650) -> (14.900, 71.650)
+     line (14.750, 76.400) -> (14.750, 73.350)
+     line (14.750, 71.650) -> (14.750, 70.310)
+     line (14.750, 76.400) -> (18.750, 76.400)
+     line (18.700, 70.310) -> (14.750, 70.310)
+     line (18.700, 69.600) -> (18.700, 70.310)
+     line (18.750, 76.400) -> (18.750, 75.800)
+     line (18.750, 75.800) -> (21.200, 75.800)
+     line (18.700, 69.600) -> (21.200, 69.600)
+     line (21.200, 75.800) -> (21.200, 69.600)
+  s18 rear faces near the tab hole: 2 cylinders, 4 planes
+     cyl axis (1 0 0) through (y 72.5000 z 77.0000) r 0.8500, bbox x 14.900..21.100 y 71.650..73.350 z 76.150..77.850
+     cyl axis (1 0 -0) through (y 72.5000 z 77.0000) r 0.8500, bbox x 14.750..14.900 y 71.650..73.350 z 76.150..77.850
+     plane n (1.00 0.00 0.00) bbox x 21.100..21.100 y 71.650..73.350 z 76.150..77.850
+     plane n (1.00 0.00 -0.00) bbox x 14.750..14.750 y 66.000..76.400 z 64.000..85.500
+     plane n (1.00 0.00 -0.00) bbox x 18.750..18.750 y 66.000..76.400 z 64.000..84.600
+     plane n (1.00 0.00 0.00) bbox x 21.200..21.200 y 69.600..75.800 z 70.800..85.500
+  common(crop, shank as placed): vol 3.8030 solids 1 (done True section edges 3)
+  common(crop, shank) fuzzy 1e-4: vol 3.8030 solids 1 (done True section edges 3)
+  common(crop, shank moved +1e-04 in y): vol 3.8030 solids 1 (done True section edges 4)
+  common(crop, shank moved +1e-03 in y): vol 3.8030 solids 1 (done True section edges 4)
+  common(crop, shank moved +1e-02 in y): vol 3.8032 solids 1 (done True section edges 4)
+  common(crop, plain cylinder r1.0 x 12..19 at (y 72.5, z 77)): vol 3.7051 solids 1 (done True section edges 2)
+  analytic: ring r0.85..1.0 area 0.8718 mm2
+
+=== bc rear (tray_after)  crop vol 1052.512
+  YZ section x 14.80: 7 line edges, 1 circle arcs
+     arc centre (14.800, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 15.00: 7 line edges, 1 circle arcs
+     arc centre (15.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 17.00: 7 line edges, 1 circle arcs
+     arc centre (17.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 18.90: 4 line edges, 1 circle arcs
+     arc centre (18.900, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 20.00: 4 line edges, 1 circle arcs
+     arc centre (20.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  YZ section x 21.00: 4 line edges, 1 circle arcs
+     arc centre (21.000, 72.500, 77.000) r 0.8500 (d 1.700) sweep 360.0 deg
+  XY section z 77.00 (line edges listed): 18 line edges, 0 circle arcs
+  XY z 77: 18 line edges, 0 circle arcs
+     line (14.750, 76.400) -> (14.750, 73.350)
+     line (14.750, 76.400) -> (18.750, 76.400)
+     line (14.750, 73.350) -> (14.900, 73.350)
+     line (14.750, 71.650) -> (14.750, 70.310)
+     line (14.750, 71.650) -> (14.900, 71.650)
+     line (18.700, 70.310) -> (14.750, 70.310)
+     line (18.700, 69.600) -> (18.700, 70.310)
+     line (18.750, 76.400) -> (18.750, 75.800)
+     line (21.100, 73.350) -> (14.900, 73.350)
+     line (21.100, 71.650) -> (14.900, 71.650)
+     line (18.750, 75.800) -> (21.200, 75.800)
+     line (18.700, 69.600) -> (21.200, 69.600)
+     line (21.200, 75.800) -> (21.200, 69.600)
+     line (21.100, 71.650) -> (21.100, 73.350)
+  bc rear faces near the tab hole: 2 cylinders, 4 planes
+     cyl axis (1 0 0) through (y 72.5000 z 77.0000) r 0.8500, bbox x 14.750..14.900 y 71.650..73.350 z 76.150..77.850
+     cyl axis (-1 0 -0) through (y 72.5000 z 77.0000) r 0.8500, bbox x 14.900..21.100 y 71.650..73.350 z 76.150..77.850
+     plane n (1.00 0.00 0.00) bbox x 14.750..14.750 y 66.000..76.400 z 64.000..85.500
+     plane n (1.00 0.00 0.00) bbox x 18.750..18.750 y 66.000..76.400 z 64.000..84.600
+     plane n (1.00 -0.00 0.00) bbox x 21.200..21.200 y 69.600..75.800 z 70.800..85.500
+     plane n (-1.00 0.00 -0.00) bbox x 21.100..21.100 y 71.650..73.350 z 76.150..77.850
+  common(crop, shank as placed): vol 3.8030 solids 1 (done True section edges 3)
+  common(crop, shank) fuzzy 1e-4: vol 3.8030 solids 1 (done True section edges 3)
+  common(crop, shank moved +1e-04 in y): vol 3.8030 solids 1 (done True section edges 5)
+  common(crop, shank moved +1e-03 in y): vol 3.8030 solids 1 (done True section edges 5)
+  common(crop, shank moved +1e-02 in y): vol 3.8032 solids 1 (done True section edges 4)
+  common(crop, plain cylinder r1.0 x 12..19 at (y 72.5, z 77)): vol 3.7051 solids 1 (done True section edges 2)
+  analytic: ring r0.85..1.0 area 0.8718 mm2

@@ -1,0 +1,1541 @@
+[
+{
+"target": "arm_L",
+"group": "cut",
+"name": "arm L 683ZZ pocket d7.1 x 3.0 from the outer face",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 3.55
+}
+],
+"a": -32.2,
+"b": -29.0
+},
+{
+"target": "arm_L",
+"group": "cut",
+"name": "arm L web d5.6 (boss reaches the inner ring)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 2.8
+}
+],
+"a": -29.1,
+"b": -27.9
+},
+{
+"target": "tray",
+"group": "join",
+"name": "P1 left upright: MR85ZZ pocket and d5.3 bore filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 4.15
+}
+],
+"a": -27.5,
+"b": -23.5
+},
+{
+"target": "tray",
+"group": "join",
+"name": "P1 left upright: d5.0 boss to the 683ZZ inner ring (x -29.0)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 2.5
+}
+],
+"a": -29.0,
+"b": -27.4
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "P1 left upright: d3.4 for the M3x14 (nyloc inside)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 1.7
+}
+],
+"a": -29.1,
+"b": -23.4
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "P1 left upright: MR85ZZ pocket and d5.3 bore filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 4.15
+}
+],
+"a": -27.5,
+"b": -23.5
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "P1 left upright: d5.0 boss to the 683ZZ inner ring (x -29.0)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 2.5
+}
+],
+"a": -29.0,
+"b": -27.4
+},
+{
+"target": "frame18",
+"group": "cut",
+"name": "P1 left upright: d3.4 for the M3x14 (nyloc inside)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 1.7
+}
+],
+"a": -29.1,
+"b": -23.4
+},
+{
+"target": "head",
+"group": "join",
+"name": "jaw L lower stub: d3.3 hole in the bottom plate and seat filled",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.8
+],
+"r": 1.75
+}
+],
+"a": 84.8,
+"b": 86.79
+},
+{
+"target": "head",
+"group": "cut",
+"name": "jaw L lower stub: d2.5 pilot through the plate (head stays in the d6.2 counterbore)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.8
+],
+"r": 1.25
+}
+],
+"a": 84.7,
+"b": 86.9
+},
+{
+"target": "head",
+"group": "join",
+"name": "jaw R stub: d3.3 hole in the bottom plate and seat filled",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+141.8
+],
+"r": 1.75
+}
+],
+"a": 84.8,
+"b": 86.79
+},
+{
+"target": "head",
+"group": "cut",
+"name": "jaw R stub: d2.5 pilot through the plate (head stays in the d6.2 counterbore)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+141.8
+],
+"r": 1.25
+}
+],
+"a": 84.7,
+"b": 86.9
+},
+{
+"target": "head",
+"group": "join",
+"name": "jaw L upper stub: M3 nut pocket and d3.3 bore filled",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.8
+],
+"r": 3.35
+}
+],
+"a": 111.44,
+"b": 124.04
+},
+{
+"target": "head",
+"group": "cut",
+"name": "jaw L upper stub: d6.2 counterbore from the top to z 117.5",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.8
+],
+"r": 3.1
+}
+],
+"a": 117.5,
+"b": 124.2
+},
+{
+"target": "head",
+"group": "cut",
+"name": "jaw L upper stub: d2.5 pilot in the tube (6 mm thread)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.8
+],
+"r": 1.25
+}
+],
+"a": 111.1,
+"b": 117.6
+},
+{
+"target": "arm_R",
+"group": "cut",
+"name": "arm R: d5.2 counterbore for the kit M2.5x4 pan head (face x 27.4)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 2.6
+}
+],
+"a": 27.4,
+"b": 32.2
+},
+{
+"target": "arm_R",
+"group": "cut",
+"name": "arm R: d2.8 clearance through the 1.0 web",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 1.4
+}
+],
+"a": 26.3,
+"b": 27.5
+},
+{
+"target": "tray",
+"group": "join",
+"name": "lift servo post front extended to x 21.2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.3
+],
+[
+21.2,
+70.8
+],
+[
+21.2,
+85.5
+],
+[
+18.7,
+85.5
+]
+]
+}
+],
+"a": 40.5,
+"b": 47.0
+},
+{
+"target": "tray",
+"group": "join",
+"name": "lift servo post front: old pilot filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.45,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.9,
+"b": 18.8
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "lift servo post front: d1.7 pilot 6.4 deep on the tab hole",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.7,
+77.0
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "join",
+"name": "lift servo post rear extended to x 21.2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.3
+],
+[
+21.2,
+70.8
+],
+[
+21.2,
+85.5
+],
+[
+18.7,
+85.5
+]
+]
+}
+],
+"a": 69.6,
+"b": 75.8
+},
+{
+"target": "tray",
+"group": "join",
+"name": "lift servo post rear: old pilot filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.55,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.9,
+"b": 18.8
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "lift servo post rear: d1.7 pilot 6.4 deep on the tab hole",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.5,
+77.0
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "lift servo post front extended to x 21.2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.3
+],
+[
+21.2,
+70.8
+],
+[
+21.2,
+85.5
+],
+[
+18.7,
+85.5
+]
+]
+}
+],
+"a": 40.5,
+"b": 47.0
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "lift servo post front: old pilot filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.45,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.9,
+"b": 18.8
+},
+{
+"target": "frame18",
+"group": "cut",
+"name": "lift servo post front: d1.7 pilot 6.4 deep on the tab hole",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.7,
+77.0
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "lift servo post rear extended to x 21.2",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.3
+],
+[
+21.2,
+70.8
+],
+[
+21.2,
+85.5
+],
+[
+18.7,
+85.5
+]
+]
+}
+],
+"a": 69.6,
+"b": 75.8
+},
+{
+"target": "frame18",
+"group": "join",
+"name": "lift servo post rear: old pilot filled",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.55,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.9,
+"b": 18.8
+},
+{
+"target": "frame18",
+"group": "cut",
+"name": "lift servo post rear: d1.7 pilot 6.4 deep on the tab hole",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.5,
+77.0
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "head",
+"group": "join",
+"name": "gripper servo tab front: boss under the top plate (pilot 6 deep)",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+12.5,
+133.3
+],
+[
+12.4148,
+133.947
+],
+[
+12.1651,
+134.55
+],
+[
+11.7678,
+135.0678
+],
+[
+11.25,
+135.3
+],
+[
+10.647,
+135.3
+],
+[
+10.0,
+135.3
+],
+[
+9.353,
+135.3
+],
+[
+8.75,
+135.3
+],
+[
+8.2322,
+135.0678
+],
+[
+7.8349,
+134.55
+],
+[
+7.5852,
+133.947
+],
+[
+7.5,
+133.3
+],
+[
+7.5852,
+132.653
+],
+[
+7.8349,
+132.05
+],
+[
+8.2322,
+131.5322
+],
+[
+8.75,
+131.1349
+],
+[
+9.353,
+130.8852
+],
+[
+10.0,
+130.8
+],
+[
+10.647,
+130.8852
+],
+[
+11.25,
+131.1349
+],
+[
+11.7678,
+131.5322
+],
+[
+12.1651,
+132.05
+],
+[
+12.4148,
+132.653
+]
+]
+}
+],
+"a": 117.9,
+"b": 121.2
+},
+{
+"target": "head",
+"group": "cut",
+"name": "gripper servo tab front: d1.7 pilot to z 117.9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+133.3
+],
+"r": 0.85
+}
+],
+"a": 117.8,
+"b": 124.2
+},
+{
+"target": "head",
+"group": "join",
+"name": "gripper servo tab rear: boss under the top plate (pilot 6 deep)",
+"plane": "XY",
+"loops": [
+{
+"pts": [
+[
+12.5,
+161.1
+],
+[
+12.4148,
+161.747
+],
+[
+12.1651,
+162.35
+],
+[
+11.7678,
+162.8678
+],
+[
+11.25,
+163.2651
+],
+[
+10.647,
+163.5148
+],
+[
+10.0,
+163.6
+],
+[
+9.353,
+163.5148
+],
+[
+8.75,
+163.2651
+],
+[
+8.2322,
+162.8678
+],
+[
+7.8349,
+162.35
+],
+[
+7.5852,
+161.747
+],
+[
+7.5,
+161.1
+],
+[
+7.5852,
+160.453
+],
+[
+7.8349,
+159.85
+],
+[
+8.2322,
+159.3322
+],
+[
+8.75,
+159.0
+],
+[
+9.353,
+159.0
+],
+[
+10.0,
+159.0
+],
+[
+10.647,
+159.0
+],
+[
+11.25,
+159.0
+],
+[
+11.7678,
+159.3322
+],
+[
+12.1651,
+159.85
+],
+[
+12.4148,
+160.453
+]
+]
+}
+],
+"a": 117.9,
+"b": 121.2
+},
+{
+"target": "head",
+"group": "cut",
+"name": "gripper servo tab rear: d1.7 pilot to z 117.9",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+161.1
+],
+"r": 0.85
+}
+],
+"a": 117.8,
+"b": 124.2
+},
+{
+"target": "jaw_R",
+"group": "cut",
+"name": "jaw R horn screw pilot opened d1.5 -> d1.7 (15.66, 148.76)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+15.66,
+148.76
+],
+"r": 0.85
+}
+],
+"a": 105.0,
+"b": 111.3
+},
+{
+"target": "jaw_R",
+"group": "cut",
+"name": "jaw R horn screw pilot opened d1.5 -> d1.7 (18.18, 151.87)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+18.18,
+151.87
+],
+"r": 0.85
+}
+],
+"a": 105.0,
+"b": 111.3
+},
+{
+"target": "caster_bridge",
+"group": "cut",
+"name": "caster bridge: d3.4 through the cap above the insert (+44, 67) for the M3x10 tip",
+"plane": "XY",
+"loops": [
+{
+"c": [
+44.0,
+67.0
+],
+"r": 1.7
+}
+],
+"a": 19.4,
+"b": 20.7
+},
+{
+"target": "caster_bridge",
+"group": "cut",
+"name": "caster bridge: d3.4 through the cap above the insert (+44, 79) for the M3x10 tip",
+"plane": "XY",
+"loops": [
+{
+"c": [
+44.0,
+79.0
+],
+"r": 1.7
+}
+],
+"a": 19.4,
+"b": 20.7
+},
+{
+"target": "caster_bridge",
+"group": "cut",
+"name": "caster bridge: d3.4 through the cap above the insert (-44, 67) for the M3x10 tip",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-44.0,
+67.0
+],
+"r": 1.7
+}
+],
+"a": 19.4,
+"b": 20.7
+},
+{
+"target": "caster_bridge",
+"group": "cut",
+"name": "caster bridge: d3.4 through the cap above the insert (-44, 79) for the M3x10 tip",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-44.0,
+79.0
+],
+"r": 1.7
+}
+],
+"a": 19.4,
+"b": 20.7
+},
+{
+"target": "upper_bridge",
+"group": "cut",
+"name": "upper bridge pad: d2.2 tip room under the PCB rear tab (+30.85, -26.95)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+30.85,
+-26.95
+],
+"r": 1.1
+}
+],
+"a": 46.6,
+"b": 48.1
+},
+{
+"target": "upper_bridge",
+"group": "cut",
+"name": "upper bridge pad: d2.2 tip room under the PCB rear tab (-30.95, -26.80)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-30.95,
+-26.8
+],
+"r": 1.1
+}
+],
+"a": 46.6,
+"b": 48.1
+},
+{
+"target": "tray",
+"group": "join",
+"name": "line sensor post: old d1.7 pilot at +25.5 filled",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.5,
+40.1
+],
+"r": 1.0
+}
+],
+"a": 14.5,
+"b": 20.0
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "line sensor: floor hole at +25.8 opened to d3.4 (clearance)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.8,
+40.1
+],
+"r": 1.7
+}
+],
+"a": 12.0,
+"b": 14.55
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "line sensor post: d2.5 pilot at +25.8 to z 21.1 (6.0 thread)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+25.8,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 14.5,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "join",
+"name": "line sensor post: old d1.7 pilot at -25.5 filled",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.5,
+40.1
+],
+"r": 1.0
+}
+],
+"a": 14.5,
+"b": 20.0
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "line sensor: floor hole at -25.8 opened to d3.4 (clearance)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.8,
+40.1
+],
+"r": 1.7
+}
+],
+"a": 12.0,
+"b": 14.55
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "line sensor post: d2.5 pilot at -25.8 to z 21.1 (6.0 thread)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-25.8,
+40.1
+],
+"r": 1.25
+}
+],
+"a": 14.5,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "battery cradle screw clearance d3.4 through the floor (+10, -57.5)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+-57.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "battery cradle screw clearance d3.4 through the floor (+10, 22.5)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+22.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "battery cradle screw clearance d3.4 through the floor (-10, -57.5)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+-57.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6
+},
+{
+"target": "tray",
+"group": "cut",
+"name": "battery cradle screw clearance d3.4 through the floor (-10, 22.5)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+22.5
+],
+"r": 1.7
+}
+],
+"a": 10.4,
+"b": 14.6
+},
+{
+"target": "head",
+"group": "join_d",
+"name": "lower stub -10: counterbore 1.8 -> 0.75 deep (3.0 mm thread)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.765
+],
+"r": 3.1
+}
+],
+"a": 83.794,
+"b": 84.844
+},
+{
+"target": "head",
+"group": "cut_d",
+"name": "lower stub -10: d2.5 pilot through the new floor",
+"plane": "XY",
+"loops": [
+{
+"c": [
+-10.0,
+141.765
+],
+"r": 1.25
+}
+],
+"a": 83.69,
+"b": 86.9
+},
+{
+"target": "head",
+"group": "join_d",
+"name": "lower stub +10: counterbore 1.8 -> 0.75 deep (3.0 mm thread)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+141.765
+],
+"r": 3.1
+}
+],
+"a": 83.794,
+"b": 84.844
+},
+{
+"target": "head",
+"group": "cut_d",
+"name": "lower stub +10: d2.5 pilot through the new floor",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+141.765
+],
+"r": 1.25
+}
+],
+"a": 83.69,
+"b": 86.9
+},
+{
+"target": "head",
+"group": "join_d",
+"name": "gripper tab front: plug over the old pilots",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+133.28
+],
+"r": 1.2
+}
+],
+"a": 117.9,
+"b": 124.04
+},
+{
+"target": "head",
+"group": "cut_d",
+"name": "gripper tab front: d1.7 pilot on the servo hole (10.004, 133.211)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.004,
+133.211
+],
+"r": 0.85
+}
+],
+"a": 117.8,
+"b": 124.2
+},
+{
+"target": "head",
+"group": "join_d",
+"name": "gripper tab rear: plug over the old pilots",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.0,
+161.18
+],
+"r": 1.2
+}
+],
+"a": 117.9,
+"b": 124.04
+},
+{
+"target": "head",
+"group": "cut_d",
+"name": "gripper tab rear: d1.7 pilot on the servo hole (10.004, 161.211)",
+"plane": "XY",
+"loops": [
+{
+"c": [
+10.004,
+161.211
+],
+"r": 0.85
+}
+],
+"a": 117.8,
+"b": 124.2
+},
+{
+"target": "tray",
+"group": "join_d",
+"name": "lift servo post front: plug over the old pilots",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.65,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.75,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "cut_d",
+"name": "lift servo post front: d1.7 pilot on the servo hole (y 44.554)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.554,
+76.996
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "join_d",
+"name": "lift servo post rear: plug over the old pilots",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.525,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.75,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "cut_d",
+"name": "lift servo post rear: d1.7 pilot on the servo hole (y 72.554)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.554,
+76.996
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "join_d",
+"name": "lift servo post front: plug over the old pilots",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.65,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.75,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "cut_d",
+"name": "lift servo post front: d1.7 pilot on the servo hole (y 44.554)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+44.554,
+76.996
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "join_d",
+"name": "lift servo post rear: plug over the old pilots",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.525,
+77.0
+],
+"r": 1.0
+}
+],
+"a": 14.75,
+"b": 21.1
+},
+{
+"target": "frame18",
+"group": "cut_d",
+"name": "lift servo post rear: d1.7 pilot on the servo hole (y 72.554)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+72.554,
+76.996
+],
+"r": 0.85
+}
+],
+"a": 14.7,
+"b": 21.1
+},
+{
+"target": "tray",
+"group": "cut_e",
+"name": "P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.9,
+59.0
+],
+"r": 2.0
+}
+],
+"a": 17.4,
+"b": 18.9
+},
+{
+"target": "frame18",
+"group": "cut_e",
+"name": "P2 right: d4 tip relief in the cradle strut for the M3x14 (x 17.4..18.9)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.9,
+59.0
+],
+"r": 2.0
+}
+],
+"a": 17.4,
+"b": 18.9
+},
+{
+"target": "tray",
+"group": "cut_f",
+"name": "lift servo post rear: d13 relief about P1 for the servo output boss",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 6.5
+}
+],
+"a": 18.6,
+"b": 21.3
+},
+{
+"target": "frame18",
+"group": "cut_f",
+"name": "lift servo post rear: d13 relief about P1 for the servo output boss",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+64.0,
+77.0
+],
+"r": 6.5
+}
+],
+"a": 18.6,
+"b": 21.3
+},
+{
+"target": "tray",
+"group": "cut_g",
+"name": "lift servo post y 72.5: extension starts at y 70.5 (servo boss path on the way in)",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.25
+],
+[
+21.3,
+70.85
+],
+[
+21.3,
+85.6
+],
+[
+18.7,
+85.6
+]
+]
+}
+],
+"a": 69.5,
+"b": 70.5
+},
+{
+"target": "frame18",
+"group": "cut_g",
+"name": "lift servo post y 72.5: extension starts at y 70.5 (servo boss path on the way in)",
+"plane": "XZ",
+"loops": [
+{
+"pts": [
+[
+18.7,
+68.25
+],
+[
+21.3,
+70.85
+],
+[
+21.3,
+85.6
+],
+[
+18.7,
+85.6
+]
+]
+}
+],
+"a": 69.5,
+"b": 70.5
+},
+{
+"target": "upper_bridge",
+"group": "cut_g",
+"name": "upper bridge: d2.5 pilot on the front M3x10 axis (+x side)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-25.1,
+44.5
+],
+"r": 1.25
+}
+],
+"a": 27.5,
+"b": 34.1
+},
+{
+"target": "upper_bridge",
+"group": "cut_g",
+"name": "upper bridge: d2.5 pilot on the front M3x10 axis (-x side)",
+"plane": "YZ",
+"loops": [
+{
+"c": [
+-25.1,
+44.5
+],
+"r": 1.25
+}
+],
+"a": -34.1,
+"b": -27.5
+}
+]

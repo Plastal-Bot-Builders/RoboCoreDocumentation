@@ -1,0 +1,34 @@
+Section,Item,Spec / what to search for,Per robot,For 2 robots,Where it goes,Note
+Bearings & metal,683ZZ ball bearing,3 x 7 x 3 mm shielded,9,18,"Lift pivots P2/H1/H2 both sides (6), jaw L (2), jaw R (1)",Stage 13
+Bearings & metal,MR85ZZ ball bearing,5 x 8 x 2.5 mm shielded,1,2,Left lift-arm pivot (P1) in the upright,
+Bearings & metal,Dowel pin,"Ø5 m6 x 10 mm hardened steel (ISO 2338 / DIN 6325)",1,2,Pressed into the left lift arm (P1 shaft),
+Bearings & metal,Steel ball,"1/2 in (12.7 mm) chrome steel",2,4,Front and rear caster sockets,
+M3 screws,M3 x 8 button head,ISO 7380 hex socket,5,10,"Front caster bridge (4), jaw R stub axle (1)",
+M3 screws,M3 x 10 button head,ISO 7380 hex socket,10,20,"Upper bridge/handle to side frames (4), battery cradle to floor (4), rear caster saddle (2)",6 of them thread into printed pilots
+M3 screws,M3 x 14 button head,ISO 7380 hex socket,6,12,Lift pivots P2/H1/H2 both sides,Head clamps the 683ZZ inner ring
+M3 screws,M3 x 25 button head,ISO 7380 hex socket,4,8,Motor gearboxes to the wall inserts,
+M3 screws,M3 x 40 button head,ISO 7380 hex socket,1,2,Left jaw axle (from below),
+M3 nuts,M3 nyloc nut,ISO 10511,6,12,Lift pivots (inside the uprights/head),
+M3 nuts,M3 hex nut,ISO 4032,1,2,Left jaw axle (top pocket),
+Inserts,M3 heat-set insert,"for Ø4.0 holes, 4.0 x 5.0 mm",8,16,"Motor walls (4), front caster bridge ends (4)",
+M2 screws,M2 x 4 pan head,ISO 7045,2,4,Controller board rear corners (into the upper bridge),
+M2 screws,M2 x 6 pan head,ISO 7045,8,16,"Board front corners (2), gripper horn to jaw R (2), gripper servo tabs (2), lift servo tabs (2)",Several thread into printed pilots
+M2 screws,M2 x 8 pan head,ISO 7045,2,4,Line sensor to the floor (from below),
+M2 screws,M2 x 10 pan head,ISO 7045,1,2,Lift arm R onto the lift-servo spline,Check against the servo's own centre-screw thread
+M2 washers,M2 large washer,DIN 9021 (2.2 x 6 mm),1,2,Under the M2 x 10 on the lift servo,
+Electronics,Micro servo MG90S (metal gear),with horn kit,2,4,"Lift (1), gripper (1)",One horn from the kit goes on jaw R
+Electronics,Gearmotor with encoder (XRP / DG01D-E),SparkFun ROB-24053 (pair),1 pair,2 pairs,Drive wheels,Check whether encoder cables are included
+Electronics,RoboCore V2 controller board,PCBWay order YU1827457,1,2,Upper deck,Already ordered (2 boards shipped 29 Oct)
+Electronics,Ultrasonic sensor 3.3 V,HC-SR04P or RCWL-1601,1,2,Sonar housing,
+Electronics,RoboCore 3-channel line sensor,"custom PCB, 3 x TCRT5000, JST-SH 5-pin",1,2,Under the floor,NOT ordered yet (dropped from the PCBWay order) - order it or buy a 3-ch TCRT5000 module and recheck the mount
+Battery,18650 Li-ion cell,"branded (Samsung, LG, Molicel, EVE)",3,6,Printed battery cradle,Buy regionally (air-shipping limits); cells in parallel for the board charger
+Battery,18650 contacts,"3 spring + 3 flat, or salvage from one 3 x 18650 parallel holder",1 set,2 sets,Slots in the cradle end plates,Not modelled
+Battery,XT30 battery lead,"female, 10-15 cm, 16 AWG",1,2,Battery to board,Not modelled
+Cables,Motor encoder cable,"6-pin SH to PH, 120 mm",2,4,Motors to board,Not modelled; may come with the motors
+Cables,Ultrasonic cable,"4 x Dupont F-F (or 4-pin cable)",4,8,HC-SR04 to board,Not modelled
+Cables,Line sensor cable,"JST-SH 5-pin, 10-15 cm",1,2,Line sensor to board,Not modelled
+Cables,Servo extension (optional),15 cm,1,2,Gripper servo lead along the lift,Only if the 25 cm lead is too tight
+Cables,Cable ties,2.5 mm small,10,20,Tidy servo/motor leads,
+Wheels,Wheel retaining screw (check),M2 x 6 self-tapping pan head,2,4,Wheel onto the motor shaft,V2 used these; not in the V3 model - confirm the V3 wheel needs them
+Tools / one-off,M3 heat-set insert tip,for your soldering iron,0,1,,One-off
+Tools / one-off,CA glue (thin),,0,1,Only if a printed bearing pocket comes out loose,One-off

@@ -1,0 +1,16 @@
+thread ring area 2.15959 mm2 (exact 2.15984)
+mouth (new bore only): ring in material 1.7189 mm2 = 79.60 %
+old-bore zone (union): ring in material 1.6045 mm2 = 74.30 %; old bore beyond the new one, inside the part: 0.1145 mm2
+pad thread volume 9.684 mm3 -> 4.48 mm engaged (pc_check formula)
+tip room +x, 19e new bore y -25.1: wall 0.9799 mm
+tip room +x, 19d old bore y -25.0: wall 1.0155 mm
+tip room +x, M3 thread major (axis y -25.1): wall 0.7299 mm
+tip room -x, 19e new bore y -25.1: wall 0.9340 mm
+tip room -x, 19d old bore y -25.0: wall 0.9636 mm
+tip room -x, M3 thread major (axis y -25.1): wall 0.6840 mm
+frame pilot band dz 0.00: wall in y 19d 1.2040, 19e 1.2040, diff 0.0000
+frame pilot band dz 0.20: wall in y 19d 1.2311, 19e 1.2279, diff 0.0032
+frame pilot band dz 0.40: wall in y 19d 1.3166, 19e 1.3040, diff 0.0126
+frame pilot band dz 0.60: wall in y 19d 1.4800, 19e 1.4519, diff 0.0281
+frame pilot band dz 0.80: wall in y 19d 1.8167, 19e 1.7668, diff 0.0499
+frame pilot band dz 0.85: wall in y 19d 2.1103, 19e 2.0540, diff 0.0563

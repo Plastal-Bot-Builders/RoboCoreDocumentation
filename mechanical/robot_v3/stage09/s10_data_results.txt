@@ -1,0 +1,50 @@
+joints: root 0, asBuilt 0, rigidGroups 0; allComponents 122
+tie at x 30.5 z 24: y 39.2..42.9
+tie at x 30.5 z 42: y 39.2..42.9
+tie column at (30.5, 41): z runs [(14.0, 14.25), (21.75, 26.25), (39.5, 44.25)]
+tie/post extent in x at (y 41, z 24): x 23.0..35.0
+upright rear post at x 25.5 z 30: y 38.1..43.4
+side frame at x 36.2 z 49: solid y 20.0..28.0
+side frame at x 36.2 z 42: solid y 29.1..40.5
+side frame at x 36.2 z 30: solid y 20.0..32.5
+horn centre screw cylinders (dia, x0, x1): [(1.9, 11.6, 19.6), (3.8, 19.6, 20.32)]; box x 11.60..20.90
+horn box x 11.55..15.55; arm right cheek: 
+arm cheeks at (y 64, z 83): x solid [15.7, 19.7]
+arm left cheek at (y 64, z 83): x solid [-20.9, -19.0]
+arm bore at x 17.5: empty radius up to 1.2 (first solid at r 1.3)
+arm bore at x 20.0: empty radius up to 3.4 (first solid at r 2.2)
+right upright bore radius: 2.50
+line sensor bodies 10: x -30.0..30.0 y 29.1..53.1 z 3.4..16.4
+   parts above the floor top (z>14.5): [(8.2, 11.8, 30.4, 37.4, 12.1, 16.4)]
+interference pairs (mm3): 30 in 48 s
+   ('MG90S:1', 'Tray:1', 94.29)
+   ('MG90S:1', 'Arm:1', 94.29)
+   ('MG90S:1', 'Shoulder horn:1', 94.34)
+   ('MG90S:1', 'Screws M2x5 (boom to horn):1', 94.29)
+   ('MG90S:1', 'Screw M2x8 (shoulder horn centre):1', 94.29)
+   ('MG90S:1', 'Screws M2x8 (shoulder servo tabs):1', 102.82)
+   ('MG90S:1', 'Servo bridge:1', 94.29)
+   ('DG01D-E motor with encoder:1', 'Wheel (3):1', 8430.49)
+   ('DG01D-E motor with encoder:1', 'Tyre (2):1', 8428.22)
+   ('DG01D-E motor with encoder:1', 'Tray:1', 8428.22)
+   ('DG01D-E motor with encoder:2', 'Wheel (3):2', 8430.49)
+   ('DG01D-E motor with encoder:2', 'Tyre (2):2', 8428.22)
+   ('DG01D-E motor with encoder:2', 'Tray:1', 8428.22)
+   ('MG90S:2', 'Arm:1', 94.29)
+   ('MG90S:2', 'Jaw L:1', 94.29)
+   ('MG90S:2', 'Wrist horn:1', 97.11)
+   ('MG90S:2', 'Screws M2x4 (gripper horn):1', 94.72)
+   ('MG90S:2', 'Screws M2x8 (wrist servo tabs):1', 100.12)
+   ('Wheel (3):1', 'Tyre (2):1', 444.1)
+   ('Wheel (3):2', 'Tyre (2):2', 444.1)
+   ('Tray:1', 'Caster REF front (PROVISIONAL N20-type', 560.77)
+   ('Tray:1', 'Caster REF rear (PROVISIONAL N20-type,', 560.77)
+   ('Tray:1', 'Shoulder pivot pin 5x10 (REF, ISO 2338', 3.11)
+   ('Arm:1', 'Screw M3x8 (idle jaw pivot):1', 3.47)
+   ('Jaw L:1', 'Screws M2x4 (gripper horn):1', 3.71)
+   ('Shoulder horn:1', 'Screws M2x5 (boom to horn):1', 5.11)
+   ('Wrist horn:1', 'Screws M2x4 (gripper horn):1', 5.11)
+   ('Screws M2x8 (shoulder servo tabs):1', 'Servo bridge:1', 11.46)
+   ('Caster REF front (PROVISIONAL N20-type', 'Front caster bridge:1', 560.77)
+   ('Caster REF rear (PROVISIONAL N20-type,', 'Rear caster saddle:1', 560.77)
+modified True

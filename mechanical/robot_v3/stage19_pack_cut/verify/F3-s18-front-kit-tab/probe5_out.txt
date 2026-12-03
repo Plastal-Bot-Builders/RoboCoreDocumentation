@@ -1,0 +1,55 @@
+--- (a) grid classification, step 0.04 mm, x 14.50..20.02 (no booleans)
+  s18 front: shank AND frame = 3.897 mm3 (= 4.47 mm of r0.85..1.0 ring), first engaged x 14.76  [181 s]
+  s18 split boolean: common(frame, shank x>=14.95) 3.6286 + common(frame, shank x<14.95) 0.0000 mm3
+  bc front: shank AND frame = 3.897 mm3 (= 4.47 mm of r0.85..1.0 ring), first engaged x 14.76  [206 s]
+  bc split boolean: common(frame, shank x>=14.95) 3.6286 + common(frame, shank x<14.95) 0.1301 mm3
+
+--- (c) pre-change front post (frame18g = Stage 18 frame 18g, tray_before = ball-caster tray copy)
+  frame18g_before (crop vol 933.21): 12 faces in x 12..22 / y 40..48 / z 68..86
+     cyl r 0.850 axis-x at (y 44.500 z 77.000) x 14.750..18.750
+     plane oblique-normal x 14.750..18.750 y 40.400..41.900 z 84.000..85.500
+     plane oblique-normal x 17.750..18.750 y 47.600..48.600 z 70.700..70.750
+     plane oblique-normal x 18.750..26.000 y 46.982..52.000 z 64.000..70.818
+     plane x-normal x 14.750..14.750 y 40.400..47.600 z 64.000..85.500
+     plane x-normal x 18.750..18.750 y 40.400..52.000 z 64.000..85.500
+     plane y-normal x 14.750..18.750 y 40.400..40.400 z 64.000..84.000
+     plane y-normal x 14.750..18.750 y 46.710..46.710 z 70.700..85.500
+     plane y-normal x 8.000..17.750 y 47.600..47.600 z 64.733..70.750
+     plane z-normal x 14.750..18.750 y 41.900..46.710 z 85.500..85.500
+     plane z-normal x 14.750..18.750 y 46.710..48.600 z 70.700..70.700
+     plane z-normal x 8.000..18.750 y 47.600..52.000 z 70.750..70.750
+  tray_before (crop vol 933.21): 12 faces in x 12..22 / y 40..48 / z 68..86
+     cyl r 0.850 axis-x at (y 44.500 z 77.000) x 14.750..18.750
+     plane oblique-normal x 14.750..18.750 y 40.400..41.900 z 84.000..85.500
+     plane oblique-normal x 17.750..18.750 y 47.600..48.600 z 70.700..70.750
+     plane oblique-normal x 18.750..26.000 y 46.982..52.000 z 64.000..70.818
+     plane x-normal x 14.750..14.750 y 40.400..47.600 z 64.000..85.500
+     plane x-normal x 18.750..18.750 y 40.400..52.000 z 64.000..85.500
+     plane y-normal x 14.750..18.750 y 40.400..40.400 z 64.000..84.000
+     plane y-normal x 14.750..18.750 y 46.710..46.710 z 70.700..85.500
+     plane y-normal x 8.000..17.750 y 47.600..47.600 z 64.733..70.750
+     plane z-normal x 14.750..18.750 y 41.900..46.710 z 85.500..85.500
+     plane z-normal x 14.750..18.750 y 46.710..48.600 z 70.700..70.700
+     plane z-normal x 8.000..18.750 y 47.600..52.000 z 70.750..70.750
+  frame18_after (crop vol 1181.69): 21 faces in x 12..22 / y 40..48 / z 68..86
+     cyl r 0.850 axis-x at (y 44.500 z 77.000) x 14.750..14.900
+     cyl r 0.850 axis-x at (y 44.700 z 77.000) x 14.750..21.100
+     plane oblique-normal x 14.750..18.750 y 40.400..41.900 z 84.000..85.500
+     plane oblique-normal x 17.750..18.750 y 47.600..48.600 z 70.700..70.750
+     plane oblique-normal x 18.750..21.200 y 40.500..47.000 z 68.350..70.800
+     plane oblique-normal x 18.750..26.000 y 46.982..52.000 z 64.000..70.818
+     plane x-normal x 14.750..14.750 y 40.400..47.600 z 64.000..85.500
+     plane x-normal x 14.900..14.900 y 43.650..44.600 z 76.150..77.850
+     plane x-normal x 18.700..18.700 y 40.500..41.900 z 84.100..85.500
+     plane x-normal x 18.700..18.700 y 46.710..47.000 z 70.700..85.500
+     plane x-normal x 18.750..18.750 y 40.400..52.000 z 64.000..84.100
+     plane x-normal x 21.100..21.100 y 43.850..45.550 z 76.150..77.850
+     plane x-normal x 21.200..21.200 y 40.500..47.000 z 70.800..85.500
+     plane y-normal x 14.750..18.700 y 46.710..46.710 z 70.700..85.500
+     plane y-normal x 14.750..18.750 y 40.400..40.400 z 64.000..84.000
+     plane y-normal x 18.700..21.200 y 40.500..40.500 z 68.350..85.500
+     plane y-normal x 18.700..21.200 y 47.000..47.000 z 68.350..85.500
+     plane y-normal x 8.000..17.750 y 47.600..47.600 z 64.733..70.750
+     plane z-normal x 14.750..18.750 y 46.710..48.600 z 70.700..70.700
+     plane z-normal x 14.750..21.200 y 40.500..47.000 z 85.500..85.500
+     plane z-normal x 8.000..18.750 y 47.600..52.000 z 70.750..70.750

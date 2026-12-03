@@ -1,0 +1,16 @@
+timeline before 3594 modified False
+lift servo post y 72.5: extension starts at y 70.5 (servo boss path on the way in) -> 1 body, 41.7 mm3 (profile 41.7 mm2)
+tray/cut_g: bodies now 2; timeline 3596
+Stage 19e tray copy: lift servo post y 72.5 extension starts at y 70.5 (servo boss path on the way in): 1 tools, Ultrasonic housing(Mirror) 105691.4 -> 105665.6 mm3, bodies 1
+timeline 3597
+lift servo post y 72.5: extension starts at y 70.5 (servo boss path on the way in) -> 1 body, 41.7 mm3 (profile 41.7 mm2)
+frame18/cut_g: bodies now 2; timeline 3599
+Stage 19e Stage 18 frame: lift servo post y 72.5 extension starts at y 70.5 (servo boss path on the way in): 1 tools, Stage 18 Frame (V-wheel versio 128719.6 -> 128693.8 mm3, bodies 1
+timeline 3600
+upper bridge: d2.5 pilot on the front M3x10 axis (+x side) -> 1 body, 32.4 mm3 (profile 4.9 mm2)
+upper bridge: d2.5 pilot on the front M3x10 axis (-x side) -> 1 body, 32.4 mm3 (profile 4.9 mm2)
+upper_bridge/cut_g: bodies now 3; timeline 3604
+Stage 19e upper bridge: d2.5 pilots on the front M3x10 axes (y -25.1), through the 0.5 mm skin: 2 tools, Stage 11 Upper bridge + carry  12013.8 -> 12006.2 mm3, bodies 1
+timeline 3605
+timeline 3605 marker 3605 pending False; tail warnings []
+DONE

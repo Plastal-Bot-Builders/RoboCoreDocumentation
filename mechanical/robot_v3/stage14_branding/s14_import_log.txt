@@ -1,0 +1,2 @@
+imported C as Stage 14 branding tool C (tower rear slope: Geared Ring + RoboCore) - consumed:1 (body found: True)
+imported D as Stage 14 branding tool D (underside: lockup + designed and built in Zambia) - consumed:1 (body found: True)

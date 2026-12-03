@@ -1,0 +1,22 @@
+servo shaft axis now (dia, y, z): [(2.07, 64.0, 77.0), (2.52, 64.0, 77.0)]  [pivot bores / horn / arm / pin at (64.00, 77.00)]
+servo body <-> servo bridge 0.08 (flange on the plate = 0.08 expected); gear case in the slot: slot y 46.71..70.31 vs body 47.11..69.91
+horn <-> servo shaft 0.00 (on the spline), horn <-> arm 0.05, pin <-> arm 0.20 (runs in the d5.4 bore), pin <-> tray 0.00 (press fit in the d4.9 bore: overlap expected), pin <-> servo body 0.17
+driver envelope 4.5 x 4.5 along x from the right (x 20..40): to tray 0.00, to arm 0.00 (passes the d4.9 bore and the gap to the cheek)
+--- sweep about (64,77): min mm to each; lowest z
+    -45.0 deg: servo bridge 1.4, housing 7.4, sensor 11.3, tray 2.5, servo body 0.2, board 39.1, caster bridge 30.6, pin 0.2 | lowest z 7.0
+    -40.0 deg: servo bridge 1.2, housing 9.4, sensor 14.5, tray 2.5, servo body 0.2, board 39.1, caster bridge 34.4, pin 0.2 | lowest z 15.0
+    -35.7 deg: servo bridge 1.0, housing 11.1, sensor 17.2, tray 2.5, servo body 0.2, board 39.1, caster bridge 37.4, pin 0.2 | lowest z 22.3
+    -20.0 deg: servo bridge 3.5, housing 16.2, sensor 22.6, tray 2.5, servo body 0.2, board 39.1, caster bridge 46.2, pin 0.2 | lowest z 51.0
+      0.0 deg: servo bridge 5.6, housing 18.5, sensor 23.5, tray 2.5, servo body 0.2, board 39.1, caster bridge 49.0, pin 0.2 | lowest z 70.0
+     45.0 deg: servo bridge 5.6, housing 18.5, sensor 23.3, tray 2.5, servo body 0.2, board 39.1, caster bridge 49.0, pin 0.2 | lowest z 70.0
+     85.0 deg: servo bridge 5.6, housing 18.5, sensor 23.3, tray 2.5, servo body 0.2, board 38.9, caster bridge 49.0, pin 0.2 | lowest z 70.0
+     95.0 deg: servo bridge 4.0, housing 18.5, sensor 23.3, tray 2.5, servo body 0.2, board 35.3, caster bridge 49.0, pin 0.2 | lowest z 70.0
+wrist servo shaft axis dir (0.00 -0.22 0.98) through (-9.0, 142.9, 85.5); idle jaw pivot at (9.0, 143.1)
+   jaws opened 10 deg each: gap 0.2, R-jaw to arm 0.2, L-jaw to arm 0.2, L-jaw to wrist servo 0.8, R-jaw to wrist servo 2.2
+   jaws opened 20 deg each: gap 0.1, R-jaw to arm 0.0, L-jaw to arm 0.0, L-jaw to wrist servo 0.6, R-jaw to wrist servo 2.4
+   jaws opened 30 deg each: gap 0.1, R-jaw to arm 0.0, L-jaw to arm 0.0, L-jaw to wrist servo 0.4, R-jaw to wrist servo 2.9
+interference (18 pairs): MG90S:1/Body1  X  Shoulder horn:1/Body1  0.05 mm3 at (11.6,62.3,74.5)-(14.2,66.5,78.7) | MG90S:1/Body1  X  Screws M2x8 (shoulder servo tabs):1/Body1  6.35 mm3 at (-0.0,43.7,75.0)-(3.4,47.5,78.9) | MG90S:1/Body1  X  Screws M2x8 (shoulder servo tabs):1/Body2  2.19 mm3 at (-0.0,71.2,75.0)-(2.7,74.7,78.9) | Shoulder pivot pin 5x10 (REF, ISO 2338 dowel, press fit in the upright, runs in the arm):1/Dowel pin (ref)  X  Tray:1/Tray  3.11 mm3 at (-27.5,61.5,74.5)-(-23.5,66.5,79.5) | Screws M2x5 (boom to horn):1/Body1  X  Shoulder horn:1/Body1  2.56 mm3 at (14.1,71.8,78.0)-(15.6,73.7,79.9) | Screws M2x5 (boom to horn):1/Body2  X  Shoulder horn:1/Body1  2.56 mm3 at (14.1,75.7,78.9)-(15.6,77.6,80.8) | Screws M2x8 (shoulder servo tabs):1/Body1  X  Servo bridge:1/Servo bridge  5.33 mm3 at (2.8,43.7,75.0)-(3.7,46.7,78.9) | Screws M2x8 (shoulder servo tabs):1/Body2  X  Servo bridge:1/Servo bridge  6.63 mm3 at (2.8,71.2,75.0)-(3.7,75.0,78.9) | DG01D-E motor with encoder:1/Body2  X  Wheel (3):1/Body1  2.27 mm3 at (67.9,-2.7,26.1)-(68.1,2.7,29.8) | MG90S:1/Body1  X  Wrist horn:1/Body1  2.83 mm3 at (-11.4,142.6,83.9)-(-6.6,145.7,86.8) | MG90S:1/Body1  X  Screws M2x4 (gripper horn):1/Body2  0.43 mm3 at
+timeline 1515, non-healthy 7 (baseline 7)
+views saved, poses restored
+saved, modified False
+STAGE 07 ATTENTION

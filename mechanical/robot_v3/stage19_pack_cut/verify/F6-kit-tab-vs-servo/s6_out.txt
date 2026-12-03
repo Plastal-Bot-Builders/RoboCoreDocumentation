@@ -1,0 +1,41 @@
+s18 MG90S kit tab self-tapper 2.0x8 @(12.0,44.7,77.0)  shank x frame18: 0.000 mm3 (zone), min dist 0.0000, pc_check-style 0.0; shank x 12.00..20.00
+s18 MG90S kit tab self-tapper 2.0x8 @(12.0,72.5,77.0)  shank x frame18: 3.803 mm3 (zone), min dist 0.0000, pc_check-style 3.802990827688282; shank x 12.00..20.00
+bc MG90S kit tab self-tapper 2.0x8 @(12.0,44.7,77.0)  shank x tray: 3.759 mm3 (zone), min dist 0.0000, pc_check-style 3.7587007435099866; shank x 12.00..20.00
+bc MG90S kit tab self-tapper 2.0x8 @(12.0,72.5,77.0)  shank x tray: 3.803 mm3 (zone), min dist 0.0000, pc_check-style 3.8029884989990865; shank x 12.00..20.00
+tab section at xr 13.32 around y 44.5541: area 64.332 mm2
+   y -2.10 from the hole centre (z 77.0): void
+   y -1.60 from the hole centre (z 77.0): void
+   y -1.20 from the hole centre (z 77.0): void
+   y -1.05 from the hole centre (z 77.0): void
+   y +1.05 from the hole centre (z 77.0): material
+   y +1.20 from the hole centre (z 77.0): material
+   y +1.60 from the hole centre (z 77.0): material
+   y +2.10 from the hole centre (z 77.0): material
+   y +3.00 from the hole centre (z 77.0): material
+   z -1.05 from the hole centre: material
+   z -1.20 from the hole centre: material
+   z +1.05 from the hole centre: material
+   z +1.20 from the hole centre: material
+   z +3.00 from the hole centre: material
+   z +5.00 from the hole centre: material
+   z -3.00 from the hole centre: material
+   z -5.00 from the hole centre: material
+tab section at xr 13.32 around y 72.5541: area 64.332 mm2
+   y -2.10 from the hole centre (z 77.0): material
+   y -1.60 from the hole centre (z 77.0): material
+   y -1.20 from the hole centre (z 77.0): material
+   y -1.05 from the hole centre (z 77.0): material
+   y +1.05 from the hole centre (z 77.0): void
+   y +1.20 from the hole centre (z 77.0): void
+   y +1.60 from the hole centre (z 77.0): void
+   y +2.10 from the hole centre (z 77.0): void
+   y +3.00 from the hole centre (z 77.0): void
+   z -1.05 from the hole centre: material
+   z -1.20 from the hole centre: material
+   z +1.05 from the hole centre: material
+   z +1.20 from the hole centre: material
+   z +3.00 from the hole centre: material
+   z +5.00 from the hole centre: material
+   z -3.00 from the hole centre: material
+   z -5.00 from the hole centre: material
+done

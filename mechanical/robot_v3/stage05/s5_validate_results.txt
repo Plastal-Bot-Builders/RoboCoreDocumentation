@@ -1,0 +1,33 @@
+timeline 1441, tray 82.603 (1 bodies), board visible True
+   tab FL: PCB hole open at pilot centre True, pilot empty True, tab solid around True, tab top under the PCB True
+   tab FR: PCB hole open at pilot centre True, pilot empty True, tab solid around True, tab top under the PCB True
+   tab RL: PCB hole open at pilot centre True, pilot empty True, tab solid around True, tab top under the PCB True
+   tab RR: PCB hole open at pilot centre True, pilot empty True, tab solid around True, tab top under the PCB True
+   tab bottoms: FL (-32,24) at z 46.5 solid True; RL at z 49 solid True, at z 48 empty True (above the bridge pad)
+   slots empty: FL True, RR True
+   PCB <-> tray min distance 0.000 (0 = resting on the tabs)
+   PinSocket_1x14_P2.54mm_Vertical  x   12.4..  15.0 -> clearance to tray 12.63
+   PinHeader_1x03_P2.54mm_Vertical  x   25.3..  27.9 -> clearance to tray 6.53
+   PinHeader_1x05_P2.54mm_Vertical  x   13.9..  26.6 -> clearance to tray 2.46
+   PinHeader_1x04_P2.54mm_Vertical  x  -28.1.. -17.9 -> clearance to tray 1.38
+   CONN-TH_XT30UPB-M                x  -16.5..  -6.3 -> clearance to tray 12.11
+   PinHeader_1x03_P2.54mm_Vertical  x  -27.9.. -25.3 -> clearance to tray 6.53
+   PinHeader_1x03_P2.54mm_Vertical  x   25.3..  27.9 -> clearance to tray 6.53
+   PinHeader_1x03_P2.54mm_Vertical  x  -27.9.. -25.3 -> clearance to tray 6.53
+   PinSocket_1x14_P2.54mm_Vertical  x  -15.0.. -12.4 -> clearance to tray 12.63
+   upper bridge <-> tray min distance 0.20 (pads under the rear tabs; 0.5 expected)
+   USB-C plug envelope (x +-6, y -52..-30, z 50.5..58.5) hits: none
+   cell tilt 30 deg about the front-bottom edge (bridge off): (to PCB, to tray, to bridge-if-still-fitted) per cell [(21.1, 0.7, 13.2), (21.1, 2.3, 14.0), (21.1, 0.7, 13.2)]
+   cell tilt 45 deg about the front-bottom edge (bridge off): (to PCB, to tray, to bridge-if-still-fitted) per cell [(24.0, 0.7, 16.3), (24.0, 2.1, 18.1), (24.0, 0.7, 16.3)]
+   cell tilt 60 deg about the front-bottom edge (bridge off): (to PCB, to tray, to bridge-if-still-fitted) per cell [(27.8, 0.7, 17.4), (27.8, 2.0, 19.8), (27.8, 0.7, 17.4)]
+   arm at  -35.7 deg: min distance to the PCB 35.3
+   arm at    0.0 deg: min distance to the PCB 35.3
+   arm at   45.0 deg: min distance to the PCB 35.3
+   arm at   85.0 deg: min distance to the PCB 35.3
+   line sensor floor hole near (-26, 40): empty y 39..41, x -27.0..-22.5
+   line sensor floor hole near (26, 40): empty y 39..41, x 22.5..27.0
+interference (1 pairs): DG01D-E motor with encoder:1/Body2  X  Wheel (3):1/Body1  2.27 mm3 at (67.9,-2.7,26.1)-(68.1,2.7,29.8)
+timeline 1441, non-healthy 7 (baseline 7)
+views saved
+saved, modified False
+STAGE 05 PASS

@@ -1,0 +1,10 @@
+timeline 3594, duplicate set at 3588..3593 recognised: True
+delete 3593 Stage 19d Stage 18 frame: P2 right d4 tip relief in the merged cradle : True
+delete 3592 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x: True
+delete 3591 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x: True
+delete 3590 Stage 19d tray copy: P2 right d4 tip relief in the merged cradle strut: True
+delete 3589 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x: True
+delete 3588 PC cut_e: P2 right: d4 tip relief in the cradle strut for the M3x14 (x: True
+tray 105701.6 -> 105701.6, frame18 128729.8 -> 128729.8; bodies 1 / 1
+timeline 3588 marker 3588 pending False; tail [(3581, 'RG Stage 19 head hardware (3 x M3x10 jaw', 0), (3582, 'PC cut_e: P2 right: d4 tip relief in the', 0), (3583, 'PC cut_e: P2 right: d4 tip relief in the', 0), (3584, 'Stage 19d tray copy: P2 right d4 tip rel', 0), (3585, 'PC cut_e: P2 right: d4 tip relief in the', 0), (3586, 'PC cut_e: P2 right: d4 tip relief in the', 0), (3587, 'Stage 19d Stage 18 frame: P2 right d4 ti', 0)]
+DONE

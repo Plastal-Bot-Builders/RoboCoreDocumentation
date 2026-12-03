@@ -1,0 +1,5 @@
+solid plate (before 01B)                   elements  1792 nodes  3846 connected parts 1 | torsion compliance 1.000 x baseline | bending 1.000 x baseline
+current: S1 + S2 + S3                      elements  1666 nodes  3706 connected parts 1 | torsion compliance 1.129 x baseline | bending 1.162 x baseline
++ BAY (01A.3)                              elements  1444 nodes  3320 connected parts 1 | torsion compliance 1.248 x baseline | bending 1.452 x baseline
++ BAY + one crossmember y -31.5..-23.5     elements  1476 nodes  3406 connected parts 1 | torsion compliance 1.233 x baseline | bending 1.450 x baseline
++ BAY + upper bridge between the walls (z 34..42) elements  1516 nodes  3473 connected parts 1 | torsion compliance 1.047 x baseline | bending 1.437 x baseline

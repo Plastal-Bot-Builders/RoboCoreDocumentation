@@ -1,0 +1,47 @@
+before: {'M2x4': 10, 'M2x8': 9, 'M3x8': 12, 'MR85ZZ': 6, 'Dowel': 5, 'M2x6': 34, 'M2x10': 5, 'M3x10': 53, 'M3x14': 21, 'nyloc': 21, 'M3x40': 3, 'ISO 4032 M3': 3, 'Washer': 3, '683ZZ': 30, 'MG90S kit': 15}
+P2 left bearing template Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):1 (1.50 mm off): xr -29.00 y 64.90 z 59.00 | z-axis (-1 0 -0)
+P2 left screw template Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 / H1 left / H2):2 (0.00): xr -32.00 y 64.90 z 59.00 | z-axis (-1 0 0)
+P2 left nyloc template Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):2 (0.00): xr -23.50 y 64.90 z 59.00 | z-axis (1 0 0)
+old jaw R stub: xr 10.00 y 141.77 z 84.84 | z-axis (0 -0 -1)
+683ZZ P1 left (arm L pocket)                       <- Bearing 683ZZ 3x7x3 (STEP; Stage 13 pivots):10
+M3x14 P1 left                                      <- Screw ISO 7380 M3x14 button (STEP; Stage 10: lift pivots P2 
+nyloc P1 left                                      <- Nut ISO 10511 M3 nyloc (STEP; Stage 10 pivots):8
+M3x10 jaw L lower stub                             <- Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to
+M3x10 jaw R stub                                   <- Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to
+M3x10 jaw L upper stub (from the top)              <- Screw ISO 7380 M3x10 button (STEP; Stage 11: upper bridge to
+kit M2.5x4 arm R onto the spline                   <- Screw MG90S kit horn PM2.5x4 pan (comes with the servo; Pack
+kit tab lift servo front                           <- Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the se
+kit tab lift servo rear                            <- Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the se
+kit tab gripper servo front                        <- Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the se
+kit tab gripper servo rear                         <- Screw MG90S kit tab PWA2.0x8 self-tapping (comes with the se
+M2x6 jaw R horn screw 1 (salvaged 2 mm self-tapper) <- Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo 
+M2x6 jaw R horn screw 2 (salvaged 2 mm self-tapper) <- Screw ISO 7045 M2x6 pan (STEP; Stage 10: horn screws, servo 
+delete (newest first): [('Screw ISO 7045 M2x10 pan (STEP; Stage 10', 2319), ('Washer DIN 9021 M2 (STEP; Stage 10: driv', 2293), ('Nut ISO 4032 M3 (STEP; Stage 10: left ja', 2267), ('Screw ISO 7380 M3x40 button (STEP; Stage', 2266), ('Screw ISO 7045 M2x6 pan (STEP; Stage 10:', 2265), ('Screw ISO 7045 M2x6 pan (STEP; Stage 10:', 2264), ('Screw ISO 7045 M2x4 pan (STEP; Stage 10:', 2263), ('Screw ISO 7045 M2x6 pan (STEP; Stage 10:', 2262), ('Screw ISO 7045 M2x6 pan (STEP; Stage 10:', 2261), ('Dowel ISO 2338 5 m6 x 10 (STEP; pressed ', 2245), ('Bearing MR85ZZ 5x8x2.5 (STEP):4', 2244), ('Screw ISO 7380 M3x8 button (STEP; Stage ', -1)]
+lift children 59 -> 47; timeline 3527
+  683ZZ P1 left (arm L pocket)                       xr -29.00 y 64.00 z 77.00 | z-axis (-1 0 -0)
+  M3x14 P1 left                                      xr -32.00 y 64.00 z 77.00 | z-axis (-1 0 0)
+  nyloc P1 left                                      xr -23.50 y 64.00 z 77.00 | z-axis (1 0 0)
+  M3x10 jaw L lower stub                             xr -10.00 y 141.77 z 84.84 | z-axis (0 -0 -1)
+  M3x10 jaw R stub                                   xr 10.00 y 141.77 z 84.84 | z-axis (0 -0 -1)
+  M3x10 jaw L upper stub (from the top)              xr -10.00 y 141.80 z 117.50 | z-axis (0 0 1)
+  kit M2.5x4 arm R onto the spline                   xr 27.40 y 64.00 z 77.00 | z-axis (1 0 0)
+  kit tab lift servo front                           xr 12.00 y 44.70 z 77.00 | z-axis (-1 0 0)
+  kit tab lift servo rear                            xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+  kit tab gripper servo front                        xr 10.00 y 133.30 z 126.70 | z-axis (0 0 1)
+  kit tab gripper servo rear                         xr 10.00 y 161.10 z 126.70 | z-axis (0 0 1)
+  M2x6 jaw R horn screw 1 (salvaged 2 mm self-tapper) xr 12.00 y 44.50 z 77.00 | z-axis (-1 0 0)
+  M2x6 jaw R horn screw 2 (salvaged 2 mm self-tapper) xr 12.00 y 72.50 z 77.00 | z-axis (-1 0 0)
+Screw ISO 7045 M2x6 pan (STEP; servo tab -> (30.85, -26.95, 53.50)
+Screw ISO 7045 M2x6 pan (STEP; servo tab -> (-30.95, -26.80, 53.50)
+  delete ['Screw ISO 7045 M2x4 pan (STEP; controlle', 'Screw ISO 7045 M2x4 pan (STEP; controlle']
+Screw ISO 7380 M3x10 button (STEP; threa -> (25.80, 40.10, 10.50)
+Screw ISO 7380 M3x10 button (STEP; threa -> (-25.80, 40.10, 10.50)
+  delete ['Screw ISO 7045 M2x8 pan (STEP; line sens', 'Screw ISO 7045 M2x8 pan (STEP; line sens']
+Screw ISO 7380 M3x10 button (STEP; threa -> (44.00, 67.00, 10.50)
+Screw ISO 7380 M3x10 button (STEP; threa -> (44.00, 79.00, 10.50)
+Screw ISO 7380 M3x10 button (STEP; threa -> (-44.00, 67.00, 10.50)
+Screw ISO 7380 M3x10 button (STEP; threa -> (-44.00, 79.00, 10.50)
+  delete ['Screw ISO 7380 M3x8 button (STEP; uprigh', 'Screw ISO 7380 M3x8 button (STEP; uprigh', 'Screw ISO 7380 M3x8 button (STEP; uprigh', 'Screw ISO 7380 M3x8 button (STEP; uprigh']
+timeline 3520
+after: {'M2x4': 3, 'M2x8': 7, 'M3x8': 5, 'MR85ZZ': 3, 'Dowel': 2, 'M2x6': 22, 'M2x10': 2, 'M3x10': 53, 'M3x14': 21, 'nyloc': 21, '683ZZ': 30, 'MG90S kit': 15}
+timeline 3520 unhealthy []

@@ -1,0 +1,37 @@
+--- step_import
+deleted rigid group RG Stage 15 V-wheel version
+imported Stage 16 Frame with wheel wells (V-wheel version, PETG):1 (bodies 1); timeline 3027
+--- step_place_frame
+snapshot: 3 : Has no pending snapshot
+appearance RoboCore PETG navy (brand #1B2A41, shown #243A5C, printed, textured)
+frame at xr -72.48..72.48 y -90.81..86.01 z 10.49..85.51
+--- step_delete
+Ultrasonic housing(Mirror)                                   instances 2 -> 1
+Screw ISO 7380 M3x10 button (STEP; thread-forming, floor to  instances 18 -> 16
+Screw ISO 7380 M3x8 button (STEP; uprights to bridge pads)   instances 12 -> 8
+Heat-set insert M3 4.0x5.0 (STEP; bridge pads)               instances 24 -> 20
+FAILED Traceback (most recent call last):
+  File "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage16_wheel_wells/s16_build.py", line 127, in step_delete
+    out.append('%-60s instances %d -> %d' % (k[:60], cnt0[k], root.allOccurrencesByComponent(c).count))
+                                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b43a07003c01dd54425db484d23b1c5e6248a21d/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 96977, in allOccurrencesByComponent
+    return _fusion.Component_allOccurrencesByComponent(self, component)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+RuntimeError: 4 : An API Object refers to a deleted Object
+
+--- step_move_hw
+moved 12 hardware occurrences
+--- step_rigid
+FAILED Traceback (most recent call last):
+  File "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage16_wheel_wells/s16_build.py", line 233, in step_rigid
+    fo.isGrounded = True
+    ^^^^^^^^^^^^^
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b43a07003c01dd54425db484d23b1c5e6248a21d/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 57601, in _set_isGrounded
+    return _fusion.Occurrence__set_isGrounded(self, value)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : isGrounded property is not available for the occurence of a sub component.
+
+--- step_rigid
+grounded frame; rigid group of 32 occurrences
+--- step_rigid
+grounded frame; rigid group of 32 occurrences

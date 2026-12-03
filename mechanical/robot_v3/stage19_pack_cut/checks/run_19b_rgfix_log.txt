@@ -1,0 +1,12 @@
+RigidGroup.setOccurrences available: True
+chassis extras found: ['ft pivots P2 / H1 left / H2):8', 'yloc (STEP; Stage 10 pivots):8', 'servo; Pack cut: servo tabs):1', 'servo; Pack cut: servo tabs):2']
+delete 3274 Position45: True
+delete 2308 Position20: True
+warned rigid groups: [(2319, 'RG Stage 10 chassis (tray copy, lift ser'), (2320, 'RG Stage 10 arms (lift arms L+R, dowel, '), (2322, 'RG Stage 10 head (gripper head, gripper '), (2323, 'RG Stage 10 jawR (jaw R, pad, gripper ho'), (2688, 'RG Stage 12 chassis (tray copy, Stage 11'), (2988, 'RG Stage 17 V-wheel version (skeleton fr'), (3090, 'RG Stage 18 iteration (frame, bridge, ba')]
+FAILED Traceback (most recent call last):
+  File "<string>", line 79, in run
+  File "/Users/fred/Library/Application Support/Autodesk/webdeploy/production/b43a07003c01dd54425db484d23b1c5e6248a21d/Autodesk Fusion.app/Contents/Api/Python/packages/adsk/fusion.py", line 68656, in setOccurrences
+    return _fusion.RigidGroup_setOccurrences(self, occurrences, includeChildren)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 3 : Cannot be edited before rolling back
+

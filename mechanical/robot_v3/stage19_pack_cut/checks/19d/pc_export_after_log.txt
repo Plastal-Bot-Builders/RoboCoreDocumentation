@@ -1,0 +1,29 @@
+bc tray           True Ultrasonic housing(Mirror)                               bodies 1 children 0 vol 105691.4
+bc arm_L          True Stage 10 Lift arm L (driven, PETG)                       bodies 1 children 0 vol 1692.2
+bc arm_R          True Stage 10 Lift arm R (driven, PETG)                       bodies 1 children 0 vol 2016.8
+bc link_L         True Stage 10 Lift link L (follower, PETG)                    bodies 1 children 0 vol 1692.2
+bc link_R         True Stage 10 Lift link R (follower, PETG)                    bodies 1 children 0 vol 1692.2
+bc head           True Stage 10 Gripper head (PETG)                             bodies 1 children 0 vol 13339.7
+bc jaw_L          True Stage 10 Jaw L (PETG; gear m1.25 z16, M3 pivot)          bodies 1 children 0 vol 7271.9
+bc jaw_R          True Stage 10 Jaw R (PETG; gear m1.25 z16, horn-driven)       bodies 1 children 0 vol 7278.8
+bc pad_L          True Stage 10 Jaw pad L (TPU 95A)                             bodies 1 children 0 vol 1499.0
+bc pad_R          True Stage 10 Jaw pad R (TPU 95A)                             bodies 1 children 0 vol 1499.0
+bc caster_bridge  True Stage 12 Front caster bridge (lift robot copy: ball touc bodies 1 children 0 vol 8562.9
+bc upper_bridge   True Stage 11 Upper bridge + carry handle (tray copy, PETG)   bodies 1 children 0 vol 12013.8
+bc servo_lift     True MG90S                                                    bodies 0 children 10 vol 0.0
+bc servo_grip     True MG90S                                                    bodies 0 children 10 vol 0.0
+bc horn_shoulder  True Shoulder horn                                            bodies 1 children 0 vol 150.3
+s18 frame18        True Stage 18 Frame (V-wheel version, PETG)                   bodies 1 children 0 vol 128719.6
+s18 arm_L          True Stage 10 Lift arm L (driven, PETG)                       bodies 1 children 0 vol 1692.2
+s18 arm_R          True Stage 10 Lift arm R (driven, PETG)                       bodies 1 children 0 vol 2016.8
+s18 link_L         True Stage 10 Lift link L (follower, PETG)                    bodies 1 children 0 vol 1692.2
+s18 link_R         True Stage 10 Lift link R (follower, PETG)                    bodies 1 children 0 vol 1692.2
+s18 head           True Stage 10 Gripper head (PETG)                             bodies 1 children 0 vol 13339.7
+s18 jaw_L          True Stage 10 Jaw L (PETG; gear m1.25 z16, M3 pivot)          bodies 1 children 0 vol 7271.9
+s18 jaw_R          True Stage 10 Jaw R (PETG; gear m1.25 z16, horn-driven)       bodies 1 children 0 vol 7278.8
+s18 pad_L          True Stage 10 Jaw pad L (TPU 95A)                             bodies 1 children 0 vol 1499.0
+s18 pad_R          True Stage 10 Jaw pad R (TPU 95A)                             bodies 1 children 0 vol 1499.0
+s18 servo_lift     True MG90S                                                    bodies 0 children 10 vol 0.0
+s18 servo_grip     True MG90S                                                    bodies 0 children 10 vol 0.0
+s18 horn_shoulder  True Shoulder horn                                            bodies 1 children 0 vol 150.3
+hardware occurrences 263; timeline 3594; modified True

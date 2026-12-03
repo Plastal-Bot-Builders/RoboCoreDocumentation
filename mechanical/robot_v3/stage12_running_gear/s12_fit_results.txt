@@ -1,0 +1,54 @@
+CLASH DG01D-E motor with encoder:3             x Wheel (3):3                              2.27 mm3 (1)
+CLASH DG01D-E motor with encoder:3             x Screw ISO 7380 M3x25 button (STEP; motor 25.99 mm3 (3)
+CLASH DG01D-E motor with encoder:3             x Screw ISO 7380 M3x25 button (STEP; motor 25.99 mm3 (3)
+checked DG01D-E motor with encoder:3
+CLASH DG01D-E motor with encoder:4             x Wheel (3):4                              2.27 mm3 (1)
+CLASH DG01D-E motor with encoder:4             x Screw ISO 7380 M3x25 button (STEP; motor 25.99 mm3 (3)
+CLASH DG01D-E motor with encoder:4             x Screw ISO 7380 M3x25 button (STEP; motor 25.99 mm3 (3)
+checked DG01D-E motor with encoder:4
+CLASH Wheel (3):3                              x Tyre (2):3                               444.10 mm3 (1)
+checked Wheel (3):3
+CLASH Wheel (3):4                              x Tyre (2):4                               444.10 mm3 (1)
+checked Wheel (3):4
+checked Tyre (2):3
+checked Tyre (2):4
+checked Front caster bridge:2
+CLASH Rear caster saddle:2                     x Screw ISO 7380 M3x10 button (STEP; threa 12.57 mm3 (1)
+CLASH Rear caster saddle:2                     x Screw ISO 7380 M3x10 button (STEP; threa 12.57 mm3 (1)
+checked Rear caster saddle:2
+checked Screw ISO 7380 M3x10 button (STEP; threa
+CLASH Screw ISO 7045 M2x8 pan (STEP; line sens x tray copy                                3.48 mm3 (1)
+checked Screw ISO 7045 M2x8 pan (STEP; line sens
+CLASH Heat-set insert M3 4.0x5.0 (STEP; bridge x Screw ISO 7380 M3x25 button (STEP; motor 10.80 mm3 (1)
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+CLASH Heat-set insert M3 4.0x5.0 (STEP; bridge x Screw ISO 7380 M3x25 button (STEP; motor 10.80 mm3 (1)
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+CLASH Heat-set insert M3 4.0x5.0 (STEP; bridge x Screw ISO 7380 M3x25 button (STEP; motor 10.80 mm3 (1)
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+CLASH Heat-set insert M3 4.0x5.0 (STEP; bridge x Screw ISO 7380 M3x25 button (STEP; motor 10.80 mm3 (1)
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+CLASH Screw ISO 7380 M3x8 button (STEP; uprigh x Heat-set insert M3 4.0x5.0 (STEP; bridge 8.25 mm3 (1)
+checked Screw ISO 7380 M3x8 button (STEP; uprigh
+CLASH Screw ISO 7380 M3x8 button (STEP; uprigh x Heat-set insert M3 4.0x5.0 (STEP; bridge 8.25 mm3 (1)
+checked Screw ISO 7380 M3x8 button (STEP; uprigh
+CLASH Screw ISO 7380 M3x8 button (STEP; uprigh x Heat-set insert M3 4.0x5.0 (STEP; bridge 8.25 mm3 (1)
+checked Screw ISO 7380 M3x8 button (STEP; uprigh
+CLASH Screw ISO 7380 M3x8 button (STEP; uprigh x Heat-set insert M3 4.0x5.0 (STEP; bridge 8.25 mm3 (1)
+checked Screw ISO 7380 M3x8 button (STEP; uprigh
+checked Screw ISO 7380 M3x10 button (STEP; threa
+CLASH Screw ISO 7045 M2x8 pan (STEP; line sens x tray copy                                3.48 mm3 (1)
+checked Screw ISO 7045 M2x8 pan (STEP; line sens
+checked Ball steel 12.7 (1/2 inch, STEP; snaps i
+checked Ball steel 12.7 (1/2 inch, STEP; snaps i
+checked Screw ISO 7380 M3x25 button (STEP; motor
+checked Screw ISO 7380 M3x25 button (STEP; motor
+checked Screw ISO 7380 M3x25 button (STEP; motor
+checked Screw ISO 7380 M3x25 button (STEP; motor
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+checked Heat-set insert M3 4.0x5.0 (STEP; bridge
+checked RoboCore_LineSensor:2
+CLASH HCSR04 Ultrasonic Sensor:2               x tray copy                                96.85 mm3 (2)
+checked HCSR04 Ultrasonic Sensor:2
+DONE

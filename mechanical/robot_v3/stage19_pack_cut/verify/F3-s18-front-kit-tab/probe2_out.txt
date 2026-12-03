@@ -1,0 +1,38 @@
+tab screw native bbox x -2.250..2.250 y -2.250..2.250 z -8.000..1.400 vol 39.286
+shank native bbox x -1.000..1.000 y -1.000..1.000 z -8.000..0.000 vol 23.533 (cyl r1 x 8.00 = 25.133)
+shank radius by native z: z -0.2 r 1.00, z -1.0 r 1.00, z -2.0 r 1.00, z -3.0 r 1.00, z -4.0 r 1.00, z -5.0 r 1.00, z -6.0 r 1.00, z -7.0 r 1.00, z -7.5 r 0.67, z -7.9 r 0.41
+frames loaded + transformed in 6.4 s
+frame18 valid True, solids 1, vol 128741.9
+tray valid True, solids 1, vol 105711.5
+
+[s18] MG90S kit tab self-tapper 2.0x8 @(12.0,44.7,77.0)  shank bbox x 12.000..20.000 y 43.700..45.700 z 76.000..78.000, scale 0.99999999999999800 form gp_TrsfForm.gp_CompoundTrsf
+   pc_check method: crop(frame, shank bbox+1) vol 85.763 -> shank common 0.000 mm3
+   orthonormalised screw transform: crop 85.763 -> common 0.000 mm3
+   crop-first (x 9..23, y +-5, z 70..84) vol 585.095 -> common 0.000 mm3
+   ring sample (axis y 44.700 z 77.000, r 0.88/0.94/0.99): 1563 / 2376 points in frame material
+   per x (72 pts each): 12.10:0 12.35:0 12.60:0 12.85:0 13.10:0 13.35:0 13.60:0 13.85:0 14.10:0 14.35:0 14.60:0 14.85:51 15.10:72 15.35:72 15.60:72 15.85:72 16.10:72 16.35:72 16.60:72 16.85:72 17.10:72 17.35:72 17.60:72 17.85:72 18.10:72 18.35:72 18.60:72 18.85:72 19.10:72 19.35:72 19.60:72 19.85:72 20.10:72
+   distance shank-frame 0.0000, head-frame 2.7500
+
+[s18] MG90S kit tab self-tapper 2.0x8 @(12.0,72.5,77.0)  shank bbox x 12.000..20.000 y 71.500..73.500 z 76.000..78.000, scale 0.99999999999999811 form gp_TrsfForm.gp_CompoundTrsf
+   pc_check method: crop(frame, shank bbox+1) vol 85.814 -> shank common 3.803 mm3
+   orthonormalised screw transform: crop 85.814 -> common 3.803 mm3
+   crop-first (x 9..23, y +-5, z 70..84) vol 548.443 -> common 3.803 mm3
+   ring sample (axis y 72.500 z 77.000, r 0.88/0.94/0.99): 1584 / 2376 points in frame material
+   per x (72 pts each): 12.10:0 12.35:0 12.60:0 12.85:0 13.10:0 13.35:0 13.60:0 13.85:0 14.10:0 14.35:0 14.60:0 14.85:72 15.10:72 15.35:72 15.60:72 15.85:72 16.10:72 16.35:72 16.60:72 16.85:72 17.10:72 17.35:72 17.60:72 17.85:72 18.10:72 18.35:72 18.60:72 18.85:72 19.10:72 19.35:72 19.60:72 19.85:72 20.10:72
+   distance shank-frame 0.0000, head-frame 2.7500
+
+[bc] MG90S kit tab self-tapper 2.0x8 @(12.0,44.7,77.0)  shank bbox x 12.000..20.000 y 43.700..45.700 z 76.000..78.000, scale 0.99999999999999989 form gp_TrsfForm.gp_CompoundTrsf
+   pc_check method: crop(frame, shank bbox+1) vol 85.763 -> shank common 3.759 mm3
+   orthonormalised screw transform: crop 85.763 -> common 3.759 mm3
+   crop-first (x 9..23, y +-5, z 70..84) vol 585.094 -> common 3.759 mm3
+   ring sample (axis y 44.700 z 77.000, r 0.88/0.94/0.99): 1563 / 2376 points in frame material
+   per x (72 pts each): 12.10:0 12.35:0 12.60:0 12.85:0 13.10:0 13.35:0 13.60:0 13.85:0 14.10:0 14.35:0 14.60:0 14.85:51 15.10:72 15.35:72 15.60:72 15.85:72 16.10:72 16.35:72 16.60:72 16.85:72 17.10:72 17.35:72 17.60:72 17.85:72 18.10:72 18.35:72 18.60:72 18.85:72 19.10:72 19.35:72 19.60:72 19.85:72 20.10:72
+   distance shank-frame 0.0000, head-frame 2.7500
+
+[bc] MG90S kit tab self-tapper 2.0x8 @(12.0,72.5,77.0)  shank bbox x 12.000..20.000 y 71.500..73.500 z 76.000..78.000, scale 1.00000000000000000 form gp_TrsfForm.gp_CompoundTrsf
+   pc_check method: crop(frame, shank bbox+1) vol 85.814 -> shank common 3.803 mm3
+   orthonormalised screw transform: crop 85.814 -> common 3.803 mm3
+   crop-first (x 9..23, y +-5, z 70..84) vol 548.443 -> common 3.803 mm3
+   ring sample (axis y 72.500 z 77.000, r 0.88/0.94/0.99): 1584 / 2376 points in frame material
+   per x (72 pts each): 12.10:0 12.35:0 12.60:0 12.85:0 13.10:0 13.35:0 13.60:0 13.85:0 14.10:0 14.35:0 14.60:0 14.85:72 15.10:72 15.35:72 15.60:72 15.85:72 16.10:72 16.35:72 16.60:72 16.85:72 17.10:72 17.35:72 17.60:72 17.85:72 18.10:72 18.35:72 18.60:72 18.85:72 19.10:72 19.35:72 19.60:72 19.85:72 20.10:72
+   distance shank-frame 0.0000, head-frame 2.7500

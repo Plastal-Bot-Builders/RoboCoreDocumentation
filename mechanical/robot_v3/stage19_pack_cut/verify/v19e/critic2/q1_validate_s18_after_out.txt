@@ -1,0 +1,5 @@
+s18 after frame18: whole vol 128693.777 x -72.472..72.472 y -90.800..86.000 z 10.500..85.500  [9 s]
+crop servo: vol 4567.818 solids 1 x -10.130..24.070 y 40.400..76.400 z 62.030..85.500
+  region post       (14.0, 22.5, 67.0, 77.0, 66.0, 86.5): 250 pts, whole IN 107, ON 0, mismatches 0  [7 s]
+  region strip+0.3  (18.4, 21.6, 69.2, 70.8, 67.9, 85.9): 250 pts, whole IN 41, ON 0, mismatches 0  [5 s]
+done 22 s

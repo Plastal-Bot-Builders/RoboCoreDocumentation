@@ -1,0 +1,59 @@
+=== bc tray  crop box x 13.750..22.300 y 39.400..77.400 z 51.000..86.600
+  whole part: V19d 105689.2880 V19e 105663.4319 diff(19d-19e) 25.8561
+  crop: V19d 4244.9082 (ok) V19e 4219.0520 (ok) diff 25.8561; outside the box 19d 101444.3798 19e 101444.3798 (diff 1.74e-05)
+  [plain] removed = 19d - 19e: 25.8561 mm3 (ok), 2 solid(s), area 107.2315, bbox x 18.700..21.200 y 69.500..70.500 z 68.250..85.500
+      removed solid 0: 11.7540 mm3, centroid (19.849, 70.087, 72.163), bbox x 18.700..21.200 y 69.500..70.500 z 68.250..77.000, valid True
+      removed solid 1: 14.1021 mm3, centroid (19.950, 70.081, 82.319), bbox x 18.700..21.200 y 69.600..70.500 z 77.000..85.500, valid True
+  [plain] added = 19e - 19d: 0.000000 mm3 (ok), 1 solid(s), bbox x 18.700..21.200 y 70.500..70.500 z 76.998..77.002
+      added solid 0: 0.000000 mm3, centroid (20.054, 70.500, 77.000), bbox x 18.700..21.200 y 70.500..70.500 z 76.998..77.002
+  [fuzzy 1e-4] removed = 19d - 19e: 25.8561 mm3 (ok), 2 solid(s), area 107.2562, bbox x 18.700..21.200 y 69.500..70.500 z 68.250..85.500
+      removed solid 0: 11.7540 mm3, centroid (19.849, 70.087, 72.163), bbox x 18.700..21.200 y 69.500..70.500 z 68.250..77.000, valid True
+      removed solid 1: 14.1025 mm3, centroid (19.950, 70.081, 82.319), bbox x 18.700..21.200 y 69.600..70.500 z 77.000..85.500, valid True
+  [fuzzy 1e-4] added = 19e - 19d: 0.000000 mm3 (ok), 0 solid(s), bbox void
+  removed inside region(+0.01): 25.8561 mm3; removed OUTSIDE region(+0.01): 0.000000 mm3 (all removed material inside the cut_g region(s))
+  region 0 "lift servo post y 72.5: extension starts at y 70.5 (servo " (volume 41.7300): removed material inside it 25.8561 mm3
+      [as given] 19d & region 25.8561 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+  expected = crop19d - region(s): V 4219.0520 area 2933.2619 (ok) | crop19e: V 4219.0520 area 2933.2619 | diff V -1.76e-05 area -3.54e-06 | expected-19e 0.000000 mm3, 19e-expected 0.000000 mm3
+=== s18 frame18  crop box x 13.750..22.300 y 39.400..77.400 z 51.000..86.600
+  whole part: V19d 128719.6327 V19e 128693.7765 diff(19d-19e) 25.8562
+  crop: V19d 4244.9091 (ok) V19e 4219.0530 (ok) diff 25.8561; outside the box 19d 124474.7236 19e 124474.7236 (diff 2.43e-05)
+  [plain] removed = 19d - 19e: 25.8561 mm3 (ok), 2 solid(s), area 107.2538, bbox x 18.700..21.200 y 69.500..70.500 z 68.250..85.500
+      removed solid 0: 11.7540 mm3, centroid (19.849, 70.087, 72.163), bbox x 18.700..21.200 y 69.500..70.500 z 68.250..77.000, valid True
+      removed solid 1: 14.1021 mm3, centroid (19.950, 70.081, 82.319), bbox x 18.700..21.200 y 69.600..70.500 z 77.000..85.500, valid True
+  [plain] added = 19e - 19d: 0.000000 mm3 (ok), 0 solid(s), bbox void
+  [fuzzy 1e-4] removed = 19d - 19e: 25.8561 mm3 (ok), 2 solid(s), area 107.2538, bbox x 18.700..21.200 y 69.500..70.500 z 68.250..85.500
+      removed solid 0: 11.7540 mm3, centroid (19.849, 70.087, 72.163), bbox x 18.700..21.200 y 69.500..70.500 z 68.250..77.000, valid True
+      removed solid 1: 14.1021 mm3, centroid (19.950, 70.081, 82.319), bbox x 18.700..21.200 y 69.600..70.500 z 77.000..85.500, valid True
+  [fuzzy 1e-4] added = 19e - 19d: 0.000000 mm3 (ok), 0 solid(s), bbox void
+  removed inside region(+0.01): 25.8561 mm3; removed OUTSIDE region(+0.01): 0.000000 mm3 (all removed material inside the cut_g region(s))
+  region 0 "lift servo post y 72.5: extension starts at y 70.5 (servo " (volume 41.7300): removed material inside it 25.8561 mm3
+      [as given] 19d & region 25.8561 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+  expected = crop19d - region(s): V 4219.0530 area 2933.2624 (ok) | crop19e: V 4219.0530 area 2933.2624 | diff V 6.76e-07 area 1.66e-06 | expected-19e 0.000000 mm3, 19e-expected 0.000000 mm3
+=== bc upper_bridge  crop box x -35.100..35.100 y -37.000..-22.850 z 32.000..49.000
+  whole part: V19d 12013.7813 V19e 12006.2435 diff(19d-19e) 7.5378
+  crop: V19d 6483.7813 (ok) V19e 6476.2435 (ok) diff 7.5378; outside the box 19d 5530.0000 19e 5530.0000 (diff -7.28e-12)
+  [plain] removed = 19d - 19e: 6505.0525 mm3 (ok), 3 solid(s), area 4575.5212, bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+      removed solid 0: 6497.5147 mm3, centroid (0.088, -31.723, 40.326), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000, valid False
+      removed solid 1: 3.7689 mm3, centroid (-32.656, -25.458, 44.500), bbox x -34.000..-28.000 y -26.350..-24.000 z 43.250..45.750, valid True
+      removed solid 2: 3.7689 mm3, centroid (32.656, -25.458, 44.500), bbox x 28.000..34.000 y -26.350..-24.000 z 43.250..45.750, valid True
+  [plain] added = 19e - 19d: 6479.791431 mm3 (ok), 1 solid(s), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+      added solid 0: 6479.791431 mm3, centroid (-0.007, -31.716, 40.315), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+  [fuzzy 1e-4] removed = 19d - 19e: 6483.7812 mm3 (ok), 4 solid(s), area 4626.2435, bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+      removed solid 0: 6497.5147 mm3, centroid (0.088, -31.723, 40.326), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000, valid False
+      removed solid 1: 3.7689 mm3, centroid (-32.656, -25.458, 44.500), bbox x -34.000..-28.000 y -26.350..-24.000 z 43.250..45.750, valid True
+      removed solid 2: 3.7689 mm3, centroid (32.656, -25.458, 44.500), bbox x 28.000..34.000 y -26.350..-24.000 z 43.250..45.750, valid True
+      removed solid 3: -21.2712 mm3, centroid (25.294, -32.817, 44.525), bbox x -3.668..34.000 y -35.500..-31.750 z 43.250..45.750, valid False
+  [fuzzy 1e-4] added = 19e - 19d: 6476.243486 mm3 (ok), 2 solid(s), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+      added solid 0: 6479.791391 mm3, centroid (-0.007, -31.716, 40.315), bbox x -34.000..34.000 y -36.000..-24.000 z 33.000..49.000
+      added solid 1: -3.547905 mm3, centroid (-33.318, -26.100, 46.680), bbox x -32.050..-0.300 y -35.500..-25.700 z 43.376..48.000
+  removed inside region(+0.01): 8.0625 mm3; removed OUTSIDE region(+0.01): -28.367011 mm3 (all removed material inside the cut_g region(s))
+  region 0 "upper bridge: d2.5 pilot on the front M3x10 axis (+x side)" (volume 32.3977): removed material inside it 4.0313 mm3
+      [as given] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+      [turned 17 deg] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+      [turned 90 deg] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+  region 1 "upper bridge: d2.5 pilot on the front M3x10 axis (-x side)" (volume 32.3977): removed material inside it 4.0313 mm3
+      [as given] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+      [turned 17 deg] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+      [turned 90 deg] 19d & region 3.7689 mm3 (what the cut must remove) | 19e & region(-0.01) 0.000000 | 19e & region 0.000000
+  expected = crop19d - region(s): V 6476.2435 area 4513.2202 (ok) | crop19e: V 6476.2435 area 4513.2202 | diff V 4.55e-12 area 0.00e+00 | expected-19e 6497.514726 mm3, 19e-expected 6479.791431 mm3
+done 63.1s

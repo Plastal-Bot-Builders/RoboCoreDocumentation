@@ -1,0 +1,7 @@
+== bc_19e tray: read+xf 4.9 s, vol 105663.432 (json 105665.569), faces 5839, x -72.482..72.482 y -84.010..86.010 z 9.476..85.510, valid True
+  crop (-34.0, 34.0, 34.0, 83.0, 62.0, 90.0): done True, 1.9 s, solids 1, vol 7390.901, faces 117, x -29.000..27.500 y 40.400..76.400 z 62.000..85.500, valid True
+  face subset (no boolean): 110 faces
+== s18_19e frame18: read+xf 5.8 s, vol 128693.777 (json 128693.769), faces 7777, x -72.474..72.474 y -90.803..86.003 z 10.493..85.503, valid True
+  crop (-34.0, 34.0, 34.0, 83.0, 62.0, 90.0): done True, 2.5 s, solids 1, vol 7390.901, faces 117, x -29.000..27.500 y 40.400..76.400 z 62.000..85.500, valid True
+  face subset (no boolean): 110 faces
+done

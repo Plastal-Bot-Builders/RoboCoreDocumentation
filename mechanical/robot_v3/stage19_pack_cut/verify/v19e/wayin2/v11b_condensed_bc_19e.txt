@@ -1,0 +1,515 @@
+== bc_19e pose dx -2.70 dz 0.00: 582 face pairs tested (16 s); pairs under 0.6 mm:
+   0.0459  label_bot                                            | plane z=70.7500 n+z
+   0.0459  label_bot                                            | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                             | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1459  case plane z=70.8959 n-z                             | plane x=-9.0000 n-x
+   0.1459  case plane z=70.8959 n-z                             | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.1459  case plane y=48.4541 n+y                             | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                              | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=47.6000 n-y
+   0.1491  case plane x=-6.3306 n-x                             | plane z=70.7500 n+z
+   0.1491  case plane x=-6.3306 n-x                             | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1491  case plane x=-6.3306 n-x                             | plane x=-9.0000 n-x
+   0.1491  case plane x=-6.3306 n-x                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3459  case plane y=53.0896 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                            | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                             | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                             | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                              | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                             | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                              | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                             | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                             | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                             | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                             | plane y=47.6000 n-y
+   0.4219  case plane y=47.2041 n-y                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4418  case plane y=56.0251 n+y                             | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.5459  case plane z=71.2959 n-z                             | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                             | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                             | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                             | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -1.00 dz 0.00: 631 face pairs tested (28 s); pairs under 0.6 mm:
+   0.0459  label_bot                                            | plane z=70.7500 n+z
+   0.0459  label_bot                                            | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                             | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                             | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane z=70.7500 n+z
+   0.1459  case plane y=48.4541 n+y                             | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                              | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=-6.3306 n-x                             | plane y=47.6000 n-y
+   0.1459  case plane x=16.4694 n+x                             | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                             | plane y=47.6000 n-y
+   0.1959  case plane y=69.9041 n+y                             | plane z=70.7000 n+z
+   0.1959  case plane y=69.9041 n+y                             | plane x=14.7500 n-x
+   0.1959  case plane z=70.8959 n-z                             | plane z=70.7000 n+z
+   0.1959  case plane z=70.8959 n-z                             | plane x=14.7500 n-x
+   0.1959  case plane x=16.4694 n+x                             | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                             | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                             | plane x=14.7500 n-x
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case plane x=16.4694 n-x                             | plane y=70.3100 n-y
+   0.3459  case plane y=53.0896 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                            | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                             | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                             | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                              | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                             | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                              | plane y=56.3000 n+y
+   0.4059  case plane y=69.9041 n+y                             | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                             | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                             | plane y=70.3100 n-y
+   0.4059  case plane z=70.8959 n-z                             | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                             | plane x=14.7500 n-x
+   0.4215  case plane y=56.5408 n+y                             | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                             | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                             | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                             | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                             | plane y=47.6000 n-y
+   0.4418  case plane y=56.0251 n+y                             | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4941  case plane y=47.2041 n-y                             | plane y=46.7100 n+y
+   0.4941  case plane z=70.8959 n-z                             | plane y=46.7100 n+y
+   0.4941  case plane z=83.0959 n+z                             | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                             | plane y=46.7100 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=21.2000 n+x
+   0.4968  case plane x=22.1694 n+x                             | plane x=21.2000 n+x
+   0.5459  case plane z=71.2959 n-z                             | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                             | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                             | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                             | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx +0.00 dz 0.00: 675 face pairs tested (32 s); pairs under 0.6 mm:
+   0.0459  label_bot                                            | plane z=70.7500 n+z
+   0.0459  label_bot                                            | plane y=56.3000 n+y
+   0.0806  case plane x=14.6694 n+x                             | plane y=70.3100 n-y
+   0.0806  case plane x=14.6694 n+x                             | plane x=14.7500 n-x
+   0.0806  case plane z=70.8959 n-z                             | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                             | plane x=14.7500 n-x
+   0.0806  case plane z=83.0959 n+z                             | plane y=70.3100 n-y
+   0.0806  case plane z=83.0959 n+z                             | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                             | plane y=46.7100 n+y
+   0.0806  case plane z=70.8959 n-z                             | plane y=46.7100 n+y
+   0.0806  case plane z=83.0959 n+z                             | plane y=46.7100 n+y
+   0.0806  case plane z=77.5959 n-z                             | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole) | plane x=14.7500 n-x
+   0.0806  case plane y=74.7041 n+y                             | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                             | plane x=14.7500 n-x
+   0.0806  case plane y=42.4041 n-y                             | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole) | plane x=14.7500 n-x
+   0.1459  case plane x=-6.3306 n-x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-6.3306 n-x                             | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                             | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane z=70.7500 n+z
+   0.1459  case plane y=48.4541 n+y                             | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                              | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=-6.3306 n-x                             | plane y=47.6000 n-y
+   0.1459  case plane x=16.4694 n+x                             | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                             | plane y=47.6000 n-y
+   0.1702  case plane x=14.6694 n+x                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole) | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case plane z=77.5959 n-z                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1702  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole) | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1702  case plane x=14.6694 n+x                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1703  case plane z=76.3959 n+z                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.1703  case plane z=77.5959 n-z                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1704  case plane z=76.3959 n+z                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.1959  case plane y=69.9041 n+y                             | plane z=70.7000 n+z
+   0.1959  case plane y=69.9041 n+y                             | plane x=14.7500 n-x
+   0.1959  case plane z=70.8959 n-z                             | plane z=70.7000 n+z
+   0.1959  case plane x=16.4694 n+x                             | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                             | plane z=70.7000 n+z
+   0.1959  case plane y=47.2041 n-y                             | plane x=14.7500 n-x
+   0.2118  case plane x=14.6694 n+x                             | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case plane x=16.4694 n-x                             | plane y=70.3100 n-y
+   0.3459  case plane y=53.0896 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                            | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                             | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                             | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                              | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                             | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                              | plane y=56.3000 n+y
+   0.4059  case plane y=69.9041 n+y                             | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                             | plane y=70.3100 n-y
+   0.4215  case plane y=56.5408 n+y                             | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                             | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                             | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                             | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                             | plane y=47.6000 n-y
+   0.4418  case plane y=56.0251 n+y                             | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4941  case plane y=47.2041 n-y                             | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                             | plane y=46.7100 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7500 n+x
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=21.2000 n+x
+   0.5459  case plane z=71.2959 n-z                             | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                             | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                             | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                             | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -1.00 dz 0.50: 522 face pairs tested (19 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case plane x=16.4694 n-x                             | plane y=70.3100 n-y
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4059  case plane y=69.9041 n+y                             | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                             | plane y=70.3100 n-y
+   0.4059  case plane z=83.0959 n+z                             | plane y=70.3100 n-y
+   0.4059  case plane z=70.8959 n-z                             | plane y=70.3100 n-y
+   0.4059  case plane y=69.9041 n+y                             | plane x=14.7500 n-x
+   0.4059  case plane z=83.0959 n+z                             | plane x=14.7500 n-x
+   0.4059  case plane z=70.8959 n-z                             | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                             | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                             | plane y=46.7100 n+y
+   0.4941  case plane z=70.8959 n-z                             | plane y=46.7100 n+y
+   0.4941  case plane z=83.0959 n+z                             | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                             | plane y=46.7100 n+y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=21.2000 n+x
+   0.4968  case plane x=22.1694 n+x                             | plane x=21.2000 n+x
+   0.5459  label_bot                                            | plane z=70.7500 n+z
+   0.5459  label_bot                                            | plane y=56.3000 n+y
+== bc_19e pose dx +0.00 dz 0.50: 573 face pairs tested (22 s); pairs under 0.6 mm:
+   0.0806  case plane x=14.6694 n+x                             | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.0806  case plane x=14.6694 n+x                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole) | plane x=14.7500 n-x
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole) | plane x=14.7500 n-x
+   0.0806  case plane x=14.6694 n+x                             | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                             | plane y=70.3100 n-y
+   0.0806  case plane z=70.8959 n-z                             | plane x=14.7500 n-x
+   0.0806  case plane z=83.0959 n+z                             | plane y=70.3100 n-y
+   0.0806  case plane z=83.0959 n+z                             | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                             | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.0806  case plane x=14.6694 n+x                             | plane y=46.7100 n+y
+   0.0806  case plane z=70.8959 n-z                             | plane y=46.7100 n+y
+   0.0806  case plane z=83.0959 n+z                             | plane y=46.7100 n+y
+   0.0806  case plane z=77.5959 n-z                             | plane x=14.7500 n-x
+   0.0806  case plane y=74.7041 n+y                             | plane x=14.7500 n-x
+   0.0806  case plane y=42.4041 n-y                             | plane x=14.7500 n-x
+   0.0806  case plane z=76.3959 n+z                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 44.5541, z 76.9959) (hole) | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.0806  case cyl r1.0000 axis x at (y 72.5541, z 76.9959) (hole) | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case plane x=16.4694 n-x                             | plane y=70.3100 n-y
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4059  case plane y=69.9041 n+y                             | plane y=70.3100 n-y
+   0.4059  case plane x=16.4694 n+x                             | plane y=70.3100 n-y
+   0.4059  case plane y=69.9041 n+y                             | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                             | plane x=14.7500 n-x
+   0.4941  case plane y=47.2041 n-y                             | plane y=46.7100 n+y
+   0.4941  case plane x=16.4694 n+x                             | plane y=46.7100 n+y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=21.2000 n+x
+   0.5163  case plane z=77.5959 n-z                             | cyl r0.8500 axis x at (y 44.5540, z 76.9960) (hole)
+   0.5165  case plane z=77.5959 n-z                             | cyl r0.8500 axis x at (y 72.5540, z 76.9960) (hole)
+   0.5459  label_bot                                            | plane z=70.7500 n+z
+   0.5459  label_bot                                            | plane y=56.3000 n+y
+== bc_19e pose dx -2.70 dz 0.30: 557 face pairs tested (12 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.3459  label_bot                                            | plane z=70.7500 n+z
+   0.3459  label_bot                                            | plane y=56.3000 n+y
+   0.4314  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.4314  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4459  case plane z=70.8959 n-z                             | plane y=56.3000 n+y
+   0.4459  case plane z=70.8959 n-z                             | plane z=70.7500 n+z
+   0.4459  case plane z=70.8959 n-z                             | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.4459  case plane z=70.8959 n-z                             | plane x=-9.0000 n-x
+   0.4459  case plane z=70.8959 n-z                             | plane y=47.6000 n-y
+   0.4459  case plane z=70.8959 n-z                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4459  case plane y=48.4541 n+y                             | plane z=70.7500 n+z
+   0.4459  case plane x=-1.3306 n+x                             | plane z=70.7500 n+z
+   0.4459  case plane x=8.8694 n-x                              | plane y=56.3000 n+y
+   0.4459  case plane x=8.8694 n-x                              | plane z=70.7500 n+z
+   0.4459  case plane x=16.4694 n+x                             | plane y=56.3000 n+y
+   0.4459  case plane x=16.4694 n+x                             | plane z=70.7500 n+z
+   0.4459  case plane x=-1.3306 n+x                             | plane y=56.3000 n+y
+   0.4459  case plane x=16.4694 n+x                             | plane y=47.6000 n-y
+   0.4470  case plane x=-6.3306 n-x                             | plane z=70.7500 n+z
+   0.4470  case plane x=-6.3306 n-x                             | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.4470  case plane x=-6.3306 n-x                             | plane x=-9.0000 n-x
+   0.4470  case plane x=-6.3306 n-x                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.5959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=70.7000 n+z
+   0.5963  case plane y=47.2041 n-y                             | plane z=70.7500 n+z
+   0.5963  case plane y=47.2041 n-y                             | plane y=47.6000 n-y
+   0.5963  case plane x=11.9694 n-x                             | plane z=70.7500 n+z
+   0.5963  case plane x=11.9694 n-x                             | plane y=47.6000 n-y
+   0.5963  case plane x=14.6694 n+x                             | plane z=70.7500 n+z
+   0.5963  case plane x=14.6694 n+x                             | plane y=47.6000 n-y
+   0.5963  case plane y=47.2041 n-y                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+== bc_19e pose dx -2.70 dz 2.30: 255 face pairs tested (7 s); pairs under 0.6 mm:
+   0.0306  spline                                               | plane x=23.5000 n-x
+   0.0306  spline                                               | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.3487  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3487  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+== bc_19e pose dx -2.70 dz 5.00: 228 face pairs tested (4 s); pairs under 0.6 mm:
+   0.0306  spline                                               | plane x=23.5000 n-x
+   0.0306  spline                                               | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.5568  spline                                               | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+== bc_19e pose dx -2.70 dz 8.50: 125 face pairs tested (2 s); pairs under 0.6 mm:
+   0.0306  spline                                               | plane x=23.5000 n-x
+   0.0306  spline                                               | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=85.5000 n+z
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane z=85.5000 n+z
+== bc_19e pose dx -2.70 dz 10.40: 49 face pairs tested (1 s); pairs under 0.6 mm:
+   0.0306  spline                                               | plane x=23.5000 n-x
+   0.0306  spline                                               | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=85.5000 n+z
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.5847  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+== bc_19e pose dx -2.70 dz 11.00: 27 face pairs tested (1 s); pairs under 0.6 mm:
+   0.5504  spline                                               | plane x=23.5000 n-x
+   0.5504  spline                                               | cyl r8.0000 axis x at (y 64.0000, z 77.0000)
+== bc_19e pose dx -2.70 dz 12.00: 9 face pairs tested (1 s); pairs under 0.6 mm:
+== bc_19e pose dx -3.50 dz 5.00: 49 face pairs tested (2 s); pairs under 0.6 mm:
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.3059  case plane x=22.1694 n+x                             | plane y=70.3100 n-y
+   0.3074  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3074  case plane x=22.1694 n+x                             | plane x=18.7000 n+x
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4968  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+== bc_19e pose dx -3.50 dz 0.00: 379 face pairs tested (4 s); pairs under 0.6 mm:
+   0.0459  label_bot                                            | plane z=70.7500 n+z
+   0.0459  label_bot                                            | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane y=56.3000 n+y
+   0.1459  case plane z=70.8959 n-z                             | plane z=70.7500 n+z
+   0.1459  case plane z=70.8959 n-z                             | plane n(-0.707 0.707 0.000) through (-8.000 56.300 64.750)
+   0.1459  case plane z=70.8959 n-z                             | plane x=-9.0000 n-x
+   0.1459  case plane z=70.8959 n-z                             | plane y=47.6000 n-y
+   0.1459  case plane z=70.8959 n-z                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.1459  case plane y=48.4541 n+y                             | plane z=70.7500 n+z
+   0.1459  case plane x=-1.3306 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=-1.3306 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=8.8694 n-x                              | plane y=56.3000 n+y
+   0.1459  case plane x=8.8694 n-x                              | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=56.3000 n+y
+   0.1459  case plane x=16.4694 n+x                             | plane z=70.7500 n+z
+   0.1459  case plane x=16.4694 n+x                             | plane y=47.6000 n-y
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane z=70.7000 n+z
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.2959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.6000 n+x
+   0.3039  case plane x=22.1694 n+x                             | plane z=70.7000 n+z
+   0.3039  case plane x=22.1694 n+x                             | plane x=18.6000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3137  case plane x=22.1694 n+x                             | plane y=70.3100 n-y
+   0.3459  case plane y=53.0896 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane x=7.1373 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane y=53.2881 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=5.6373 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=56.0251 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=56.2154 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.2240 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane z=70.7500 n+z
+   0.3459  case plane y=55.0337 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane n(0.353 0.936 0.000) through (6.253 54.415 70.7 | plane z=70.7500 n+z
+   0.3459  case bspl                                            | plane z=70.7500 n+z
+   0.3459  case plane n(-0.379 -0.925 -0.000) through (7.137 54.263 7 | plane z=70.7500 n+z
+   0.3459  case plane n(0.359 0.933 0.000) through (5.637 54.651 70.7 | plane z=70.7500 n+z
+   0.3459  case plane x=6.0916 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane x=6.2532 n-x                              | plane z=70.7500 n+z
+   0.3459  case plane n(0.351 -0.937 -0.000) through (6.693 54.071 70 | plane z=70.7500 n+z
+   0.3459  case plane n(0.341 -0.940 -0.000) through (6.092 53.849 70 | plane z=70.7500 n+z
+   0.3459  case plane n(-0.359 0.934 0.000) through (5.637 53.473 70. | plane z=70.7500 n+z
+   0.3459  case plane y=51.6633 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.8522 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane x=6.9602 n+x                              | plane z=70.7500 n+z
+   0.3459  case plane y=52.3560 n-y                             | plane z=70.7500 n+z
+   0.3459  case plane y=52.1575 n+y                             | plane z=70.7500 n+z
+   0.3459  case plane z=71.0959 n-z                             | plane y=56.3000 n+y
+   0.3459  case plane z=71.0959 n-z                             | plane z=70.7500 n+z
+   0.3561  case plane x=7.1373 n-x                              | plane y=56.3000 n+y
+   0.3561  case plane y=56.2154 n-y                             | plane y=56.3000 n+y
+   0.3561  case plane x=5.6373 n+x                              | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane y=56.3000 n+y
+   0.4215  case plane y=56.5408 n+y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane z=70.7500 n+z
+   0.4219  case plane y=47.2041 n-y                             | plane y=47.6000 n-y
+   0.4219  case plane x=11.9694 n-x                             | plane z=70.7500 n+z
+   0.4219  case plane x=11.9694 n-x                             | plane y=47.6000 n-y
+   0.4219  case plane x=14.6694 n+x                             | plane z=70.7500 n+z
+   0.4219  case plane x=14.6694 n+x                             | plane y=47.6000 n-y
+   0.4219  case plane y=47.2041 n-y                             | plane n(-0.707 -0.707 0.000) through (-9.000 48.600 64.750)
+   0.4418  case plane y=56.0251 n+y                             | plane y=56.3000 n+y
+   0.4418  case plane n(-0.556 -0.831 -0.000) through (7.137 55.237 7 | plane y=56.3000 n+y
+   0.4502  case plane n(0.556 0.831 0.000) through (5.637 56.012 70.7 | plane y=56.3000 n+y
+   0.4950  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4950  case plane x=22.1694 n+x                             | cyl r6.5000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.4960  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.4960  case plane x=22.1694 n+x                             | plane x=18.7000 n+x
+   0.4968  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4968  case plane x=22.1694 n+x                             | plane y=70.5000 n-y
+   0.5015  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7500 n+x
+   0.5015  case plane x=22.1694 n+x                             | plane x=18.7500 n+x
+   0.5459  case plane z=71.2959 n-z                             | plane z=70.7500 n+z
+   0.5524  case plane z=71.2959 n-z                             | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane y=56.3000 n+y
+   0.5592  case plane n(0.716 -0.698 -0.000) through (6.396 56.985 70 | plane z=70.7500 n+z
+   0.5592  case plane y=56.7393 n-y                             | plane y=56.3000 n+y
+   0.5592  case plane y=56.7393 n-y                             | plane z=70.7500 n+z
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane y=56.3000 n+y
+   0.5592  case plane n(-0.708 0.707 0.000) through (6.393 56.739 70. | plane z=70.7500 n+z
+== bc_19e pose dx -2.90 dz 5.00: 228 face pairs tested (3 s); pairs under 0.6 mm:
+   0.2306  spline                                               | plane x=23.5000 n-x
+   0.2306  spline                                               | cyl r4.7000 axis x at (y 64.0000, z 77.0000) (hole)
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.3100 n-y
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=18.7000 n+x
+   0.3059  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane x=14.7500 n-x
+   0.4959  case cyl r6.0000 axis x at (y 64.0041, z 76.9959)    | plane y=70.5000 n-y
+   0.4959  case plane x=22.1694 n+x                             | plane y=70.5000 n-y

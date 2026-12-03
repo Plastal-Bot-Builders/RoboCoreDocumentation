@@ -1,0 +1,29 @@
+servo_grip world [-0.0, -1.0, -0.0, -21.315, -1.0, 0.0, -0.0, 14.7055, 0.0, 0.0, -1.0, 15.0994, 0.0, 0.0, 0.0, 1.0]
+horn world [0.0, 0.4449, 0.8956, -31.3033, -0.0, 0.8956, -0.4449, 11.8704, -1.0, -0.0, 0.0, 12.6694, 0.0, 0.0, 0.0, 1.0]
+servo_grip spline axis (x, y, dir): [10.0041, 141.7611, 0.0, 0.0, 1.0]
+servo_grip planes normal to z near the axis: z = [112.525, 115.533, 116.525, 116.533, 121.725, 126.725]
+horn bbox x 6.500..20.286 y 138.265..154.205 z 111.144..115.144 vol 150.32
+   horn face on the axis: 1.1 z 111.144..112.144 x1
+   horn face on the axis: 2.45 z 112.144..115.144 x1
+   horn face on the axis: 3.5 z 111.144..115.144 x1
+   horn face on the axis: plane z 112.144..112.144 x1
+   horn face on the axis: plane z 115.144..115.144 x1
+horn radial profile (first material radius from the axis):
+   z 111.19: r <= 1.1
+   z 111.44: r <= 1.1
+   z 111.69: r <= 1.1
+   z 111.94: r <= 1.1
+   z 112.19: r <= 2.5
+   z 112.44: r <= 2.5
+   z 112.69: r <= 2.5
+   z 112.94: r <= 2.5
+   z 113.19: r <= 2.5
+   z 113.44: r <= 2.5
+   z 113.69: r <= 2.5
+   z 113.94: r <= 2.5
+   z 114.19: r <= 2.5
+   z 114.44: r <= 2.5
+   z 114.69: r <= 2.5
+   z 114.94: r <= 2.5
+horn to servo_grip distance 0.000; overlap 0.052 mm3
+servo_grip shaft material r<2.6 in z 110.144..116.144: z 112.525..116.144

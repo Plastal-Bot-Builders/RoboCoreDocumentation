@@ -1,0 +1,2 @@
++ BAY + one crossmember y -31.5..-23.5     elements  1476 nodes  3406 connected parts 1 | torsion compliance 1.233 x baseline | bending 1.450 x baseline
++ BAY + upper bridge between the walls (z 34..42) elements  1536 nodes  3494 connected parts 1 | torsion compliance 0.968 x baseline | bending 1.457 x baseline

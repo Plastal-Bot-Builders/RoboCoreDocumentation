@@ -1,0 +1,21 @@
+=== bc_before caster bridge
+  insert (+44, 67): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5)]
+  insert (+44, 79): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5)]
+  insert (-44, 67): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5)]
+  insert (-44, 79): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5)]
+=== bc_before tray motor-wall inserts (axis x)
+  insert (+40.4, -20.0, 19.1): hole faces (type, r, x0, x1) [('cyl', 2.0, 36.7, 40.45)]
+  insert (+40.4, -20.0, 36.9): hole faces (type, r, x0, x1) [('cyl', 2.0, 36.7, 40.45)]
+  insert (-40.4, -20.0, 19.1): hole faces (type, r, x0, x1) [('cyl', 2.0, -40.45, -36.7)]
+  insert (-40.4, -20.0, 36.9): hole faces (type, r, x0, x1) [('cyl', 2.0, -40.45, -36.7)]
+=== bc_after caster bridge
+  insert (+44, 67): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5), ('cyl', 1.7, 19.5, 20.5)]
+  insert (+44, 79): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5), ('cyl', 1.7, 19.5, 20.5)]
+  insert (-44, 67): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5), ('cyl', 1.7, 19.5, 20.5)]
+  insert (-44, 79): hole faces (type, r, z0, z1) [('cyl', 2.0, 14.5, 19.5), ('cyl', 1.7, 19.5, 20.5)]
+=== bc_after tray motor-wall inserts (axis x)
+  insert (+40.4, -20.0, 19.1): hole faces (type, r, x0, x1) [('cyl', 2.0, 36.7, 40.45)]
+  insert (+40.4, -20.0, 36.9): hole faces (type, r, x0, x1) [('cyl', 2.0, 36.7, 40.45)]
+  insert (-40.4, -20.0, 19.1): hole faces (type, r, x0, x1) [('cyl', 2.0, -40.45, -36.7)]
+  insert (-40.4, -20.0, 36.9): hole faces (type, r, x0, x1) [('cyl', 2.0, -40.45, -36.7)]
+done

@@ -1,0 +1,3 @@
+bc tray           in the driver lane x 32..140 r 2.6: 0.000 mm3
+s18 frame18        in the driver lane x 32..140 r 2.6: 0.000 mm3
+done

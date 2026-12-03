@@ -1,0 +1,4 @@
+s18 tab y 44.7, full frame, pc_check inter():   0 deg 0.000 (0.0 mm) |  15 deg 3.759 (4.3 mm) |  45 deg 3.759 (4.3 mm) |  90 deg 3.759 (4.3 mm) | 180 deg 0.000 (0.0 mm)
+s18 tab y 72.5, full frame, pc_check inter():   0 deg 3.803 (4.4 mm) |  15 deg 3.803 (4.4 mm) |  45 deg 3.803 (4.4 mm) |  90 deg 3.803 (4.4 mm) | 180 deg 3.803 (4.4 mm)
+bc tab y 44.7, full frame, pc_check inter():   0 deg 3.759 (4.3 mm) |  15 deg 3.759 (4.3 mm) |  45 deg 3.759 (4.3 mm) |  90 deg 3.759 (4.3 mm) | 180 deg 3.759 (4.3 mm)
+bc tab y 72.5, full frame, pc_check inter():   0 deg 3.803 (4.4 mm) |  15 deg 3.803 (4.4 mm) |  45 deg 3.803 (4.4 mm) |  90 deg 3.803 (4.4 mm) | 180 deg 3.803 (4.4 mm)

@@ -1,0 +1,40 @@
+start: version 39 timeline 1319
+tray: bodies 1, 82.067 cm3; bridge 7.234 cm3 (9.2 g); saddle 2.636 cm3 (3.3 g)
+   prong hole (44,67,12.5) empty                        ok
+   prong hole (-44,79,12.5) empty                       ok
+   prong solid beside the hole (44,72,12.5)             ok
+   rear hole (17,-78.5,12.5) empty                      ok
+   rear hole (-17,-78.5,12.5) empty                     ok
+   notch floor (0,-80,12.5) empty                       ok
+   notch lip (0,-82.5,20) empty                         ok
+   lip kept beside the notch (16,-82.5,20)              ok
+   floor kept under the cradle edge (0,-72,12.5)        ok
+   notch reaches the cradle edge (0,-73.4,12.5) empty   FAIL
+   bridge clear of the prong curb (49.5,72,17) empty    ok
+   floor kept at the lug (17,-76,12.5)                  ok
+   bridge pad on the prong (44,72,15)                   ok
+   bridge insert hole (44,67,16) empty                  ok
+   bridge insert ceiling (44,67,20.5) solid             ok
+   bridge span (0,73,18) solid                          ok
+   bridge caster hole (7.5,73,17) empty                 ok
+   bridge nut pocket (7.5,73,20) empty                  ok
+   bridge window (22,73,18) empty                       ok
+   saddle lug on the floor (17,-78.5,15) -> hole, empty ok
+   saddle lug solid (20,-80,15)                         ok
+   saddle span (0,-82.5,18) solid                       ok
+   saddle caster hole (7.5,-82.5,17) empty              ok
+   saddle web (0,-78,18) solid                          ok
+   saddle not below the floor top (0,-78,14) empty      ok
+--- clearances (mm, min distance): bridge-tray 0.00 (pads rest on the prongs), saddle-tray 0.00 (lugs rest on the floor), saddle-cradle 0.50, rear caster block-tray 1.00, rear block-cradle 1.50, front block-tray 5.00, front block-bridge 0.00, rear block-saddle 0.00
+--- lowest points above the ground plane z 0 (mm): tyres 0.0, rear ball 0.0, front ball 0.5, rear caster block 5.0, front caster block 5.5, tray floor 10.5, battery cradle 11.0, bridge 14.5, saddle 14.5, line sensor TCRT5000 3.4
+   rear ball: z 0.00..12.00, centre y -82.5
+   front ball: z 0.50..12.50, centre y 73.0
+--- interference (2 pairs):
+   DG01D-E motor with encoder:1/Body2  X  Wheel (3):1/Body1  2.27 mm3 at (67.9,-2.7,26.1)-(68.1,2.7,29.8)
+   Front caster bridge:1/Front caster bridge  X  Tray:1/Tray  16.15 mm3 at (-27.5,64.0,18.9)-(27.5,65.9,21.0)
+timeline 1319, non-healthy 7 (baseline 7)
+tray left/right symmetry (2 mm grid, 3 levels): True
+views saved
+saved version 39
+STAGE 03 ATTENTION
+

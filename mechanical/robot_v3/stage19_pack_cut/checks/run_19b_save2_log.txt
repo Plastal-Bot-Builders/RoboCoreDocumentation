@@ -1,0 +1,15 @@
+tray_copy        max diff 0.00000 (mm / rotation)
+arm_L            max diff 0.00000 (mm / rotation)
+arm_R            max diff 0.00000 (mm / rotation)
+link_L           max diff 0.00000 (mm / rotation)
+link_R           max diff 0.00000 (mm / rotation)
+head             max diff 0.00000 (mm / rotation)
+jaw_L            max diff 0.00000 (mm / rotation)
+jaw_R            max diff 0.00000 (mm / rotation)
+caster_bridge_bc max diff 0.00000 (mm / rotation)
+upper_bridge_bc  max diff 0.00000 (mm / rotation)
+frame17          max diff 0.00000 (mm / rotation)
+worst 0.00000; timeline 3523 marker 3523 pending False
+save: True
+modified after save: False
+DONE

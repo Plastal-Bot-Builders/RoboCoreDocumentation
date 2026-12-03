@@ -1,0 +1,12 @@
+tray 81.145 -> 83.208 cm3 (pads + pockets)
+right: pad <-> gearbox 0.22 (interference 0.00), pad <-> motor parts min 0.02
+   screw x 57.9..84.4 z 19.1: gearbox d 0.00 i 11.76, wheel d 0.00, tray d 1.75 i 0.00
+   screw x 57.9..84.4 z 36.9: gearbox d 0.00 i 11.76, wheel d 0.00, tray d 15.11 i 0.00
+   insert x 40.5..45.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.00
+   insert x 40.5..45.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.00
+left: pad <-> gearbox 0.22 (interference 0.00), pad <-> motor parts min 0.02
+   screw x -84.4..-57.9 z 19.1: gearbox d 0.00 i 11.76, wheel d 0.00, tray d 1.75 i 0.00
+   screw x -84.4..-57.9 z 36.9: gearbox d 0.00 i 11.76, wheel d 0.00, tray d 15.11 i 0.00
+   insert x -45.5..-40.5 z 19.1: tray d 0.00 i 0.00, gearbox d 0.00
+   insert x -45.5..-40.5 z 36.9: tray d 0.00 i 0.00, gearbox d 0.00
+tray STL re-exported; timeline 2004; modified False; 61 s

@@ -1,0 +1,56 @@
+--- section x = 23.00 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  arm_R before                             r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  crop_bc_after.step                       -
+  crop_bc_before.step                      -
+  crop_s18_after.step                      -
+  crop_s18_before_frame18g_native.step     -
+  crop_s18_before_frame18g2_native.step    -
+--- section x = 23.60 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  arm_R before                             r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  crop_bc_after.step                       r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_bc_before.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_after.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g_native.step     r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g2_native.step    r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+--- section x = 25.50 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  arm_R before                             r 2.300 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  crop_bc_after.step                       r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_bc_before.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_after.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g_native.step     r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g2_native.step    r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+--- section x = 27.45 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.600 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  arm_R before                             r 1.100 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  crop_bc_after.step                       r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_bc_before.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_after.step                      r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g_native.step     r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+  crop_s18_before_frame18g2_native.step    r 4.700 @(64.000,77.000) 360 deg, r 8.000 @(64.000,77.000) 228 deg
+--- section x = 27.70 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.600 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  arm_R before                             r 1.100 @(64.000,77.000) 360 deg, r 4.500 @(64.000,77.000) 360 deg
+  crop_bc_after.step                       -
+  crop_bc_before.step                      -
+  crop_s18_after.step                      -
+  crop_s18_before_frame18g_native.step     -
+  crop_s18_before_frame18g2_native.step    -
+--- section x = 28.50 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.600 @(64.000,77.000) 360 deg, r 5.500 @(64.000,77.000) 267 deg
+  arm_R before                             r 1.100 @(64.000,77.000) 360 deg, r 5.500 @(64.000,77.000) 267 deg
+  crop_bc_after.step                       -
+  crop_bc_before.step                      -
+  crop_s18_after.step                      -
+  crop_s18_before_frame18g_native.step     -
+  crop_s18_before_frame18g2_native.step    -
+--- section x = 30.00 (circles centred within 6 mm of P1: r, y, z, arc deg)
+  arm_R after                              r 2.600 @(64.000,77.000) 360 deg, r 5.500 @(64.000,77.000) 267 deg
+  arm_R before                             r 1.100 @(64.000,77.000) 360 deg, r 5.500 @(64.000,77.000) 267 deg
+  crop_bc_after.step                       -
+  crop_bc_before.step                      -
+  crop_s18_after.step                      -
+  crop_s18_before_frame18g_native.step     -
+  crop_s18_before_frame18g2_native.step    -

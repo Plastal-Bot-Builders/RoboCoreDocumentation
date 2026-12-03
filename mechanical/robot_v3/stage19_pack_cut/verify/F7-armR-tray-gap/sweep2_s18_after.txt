@@ -1,0 +1,32 @@
+case s18_after, pose TH0 27.0786 deg
+boss vol 265.76, rest vol 1751.06, sum 2016.82 vs arm 2016.82
+posts crop vol 1902.00 bbox x 14.00..21.20 y 40.40..76.40 z 66.00..85.50
+lift  -50.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,69.49,76.68) frame (27.50,69.49,76.68) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  -40.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,69.46,77.64) frame (27.50,69.46,77.64) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  -30.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,69.27,78.58) frame (27.50,69.27,78.58) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  -25.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,69.11,79.03) frame (27.50,69.11,79.03) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  -20.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,68.92,79.47) frame (27.50,68.92,79.47) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  -10.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,68.41,80.28) frame (27.50,68.41,80.28) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift   +0.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,67.77,81.00) frame (27.50,67.77,81.00) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  +10.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,67.02,81.59) frame (27.50,67.02,81.59) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  +20.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,66.18,82.05) frame (27.50,66.18,82.05) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  +27.08: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,65.54,82.28) frame (27.50,65.54,82.28) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+  per-face (arm faces within 1.0 mm of the frame at the pose):
+   0.2000  arm CYL r 4.500 (d 9.000) axis (1.000,-0.000,0.000) through (22.500,64.000,77.000) bbox x 22.50..28.00 y 59.50..68.50 z 72.50..81.50 area 155.51
+           frame pt (23.500,68.700,77.000)
+   0.5000  arm PLANE n(0.000,0.455,-0.890) through (28.000,69.182,75.157) bbox x 28.00..32.00 y 69.18..121.22 z 75.16..101.76 area 233.80
+           frame pt (27.500,69.182,75.157)
+   0.5000  arm CYL r 5.500 (d 11.000) axis (1.000,-0.000,0.000) through (28.000,64.000,77.000) bbox x 28.00..32.00 y 58.50..69.18 z 71.50..82.50 area 102.40
+           frame pt (27.500,65.540,82.280)
+   0.5000  arm PLANE n(-0.000,-0.455,0.890) through (28.000,117.583,108.887) bbox x 28.00..32.00 y 65.54..117.58 z 82.28..108.89 area 233.80
+           frame pt (27.500,65.540,82.280)
+   0.5000  arm PLANE n(1.000,-0.000,0.000) through (28.000,93.383,92.022) bbox x 28.00..28.00 y 58.50..128.27 z 71.50..112.54 area 406.50
+           frame pt (27.500,69.182,75.157)
+  per-face (frame faces within 1.0 mm of arm_R at the pose):
+   0.2000  frame PLANE n(-1.000,0.000,0.000) through (23.500,53.000,9.500) bbox x 23.50..23.50 y 57.00..72.00 z 70.00..85.00 area 126.49
+   0.5000  frame CYL r 8.000 (d 16.000) axis (1.000,0.000,0.000) through (23.500,64.000,77.000) bbox x 23.50..27.50 y 57.00..72.00 z 71.52..85.00 area 108.51
+   0.2000  frame CYL r 4.700 (d 9.400) axis (1.000,0.000,0.000) through (23.300,64.000,77.000) bbox x 23.50..27.50 y 59.30..68.70 z 72.30..81.70 area 118.12
+   0.2000  frame PLANE n(-1.000,0.000,0.000) through (27.500,54.929,49.750) bbox x 27.50..27.50 y 57.00..72.00 z 70.00..85.00 area 121.20
+lift  +30.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,65.27,82.35) frame (27.50,65.27,82.35) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+lift  +40.00: boss x frame 0.2000 | rest x frame 0.5000 at arm (28.00,64.32,82.49) frame (27.50,64.32,82.49) | arm x posts 1.703 at arm (22.50,68.50,77.00) post (21.20,69.60,77.00)
+done

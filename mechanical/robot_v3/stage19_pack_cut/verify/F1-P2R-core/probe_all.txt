@@ -1,0 +1,155 @@
+screw placement check (json vs mine): x 18.000..33.515 / 18.000..33.515  y 62.050..67.750 / 62.050..67.750  z 56.150..61.850 / 56.150..61.850
+shank bbox x 18.00..32.50; nut bbox x 19.50..23.50 y 62.15..67.65 z 56.03..61.97; bearing x 29.00..32.00
+==================== s18_after
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis ON
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== bc_before
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,-0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.80  r_clear 0.000  axis IN material
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== s18g
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis free
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== s18g2
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis free
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== s18_0
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis free
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== s18f
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis free
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free
+==================== f17
+  shank      x material: 4.106 mm3  bbox x 18.000..18.750 y 63.400..66.374 z 57.500..60.456
+      face: plane n(1.000,0.000,0.000) x 18.75..18.75 y 63.40..66.37 z 57.50..60.46 area 5.843
+      face: plane n(0.000,0.687,0.727) x 18.00..18.75 y 64.54..66.37 z 58.72..60.46 area 1.782
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 64.90..66.37 z 57.50..58.72 area 0.935
+      face: cyl r 1.500 axis x, centre (y 64.900 z 59.000) off 0.000 x 18.30..18.75 y 63.40..64.90 z 57.50..60.46 area 1.957
+      face: type 2 x 18.00..18.30 y 63.40..64.90 z 57.50..60.46 area 1.703
+      face: plane n(1.000,0.000,0.000) x 18.00..18.00 y 63.70..66.10 z 57.80..60.20 area 4.048
+      face: type 2 x 18.00..18.30 y 64.90..66.37 z 57.50..58.98 area 0.835
+  core r1.2  x material: 2.631 mm3  bbox x 18.100..18.750 y 63.700..66.100 z 57.800..60.197
+  head       x material: 0.0000 mm3
+  nyloc      x material: 0.0000 mm3
+  683ZZ      x material: 0.0000 mm3
+  nyloc      distance to material 0.000
+  683ZZ      distance to material 0.000
+  head       distance to material 3.000
+  radial clearance from the P2 axis (y 64.9, z 59) to material, slab x..x+0.1:
+    x  15.00.. 18.70  r_clear 0.000  axis IN material
+    x  18.70.. 18.80  r_clear 0.000  axis free
+    x  18.80.. 23.50  r_clear 8.242  axis free
+    x  23.50.. 29.00  r_clear 1.700  axis free
+    x  29.00.. 33.00  r_clear no material within 15  axis free

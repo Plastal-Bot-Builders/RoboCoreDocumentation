@@ -1,0 +1,162 @@
+timeline 1657, modified True
+checkpoint saved: True
+BROKEN occurrence 3 BatteryHolder3S: 3 : The occurrence's referenced component is unavailable (broken or missing exte
+--- features since 1544 (op, faces bbox in world mm, bodies):
+   1544 Extrude192 CUT       Tray               ext -0.14  faces  7 bbox x 23.5..33.5 y 37.9..38.0 z 39.5..51.6 bodies ['Tray']
+   1547 Extrude193 JOIN      Tray               ext -4.00  faces  1 bbox x -71.4..71.4 y -83.5..85.5 z 10.5..10.5 bodies ['Tray']
+   1549 Extrude58  JOIN      Battery cradle     ext 16.50  faces  3 bbox x -29.0..29.0 y 14.3..28.7 z 11.0..33.0 bodies ['Battery cradle']
+   1550 Extrude59  JOIN      Battery cradle     ext 13.00  faces  0 bbox None bodies ['Battery cradle']
+   1551 Extrude60  JOIN      Battery cradle     ext 1.70   faces  0 bbox None bodies ['Battery cradle']
+   1552 Extrude61  JOIN      Battery cradle     ext 1.70   faces  0 bbox None bodies ['Battery cradle']
+   1553 Extrude62  JOIN      Battery cradle     ext 8.00   faces  0 bbox None bodies ['Battery cradle']
+   1554 Extrude63  JOIN      Battery cradle     ext 8.00   faces  0 bbox None bodies ['Battery cradle']
+   1555 Extrude64  JOIN      Battery cradle     ext 1.00   faces  0 bbox None bodies ['Battery cradle']
+   1556 Extrude65  JOIN      Battery cradle     ext 1.00   faces  0 bbox None bodies ['Battery cradle']
+   1558 Extrude66  JOIN      Battery cradle     ext 16.50  faces  5 bbox x -29.0..29.0 y -63.0..-49.3 z 11.0..33.0 bodies ['Battery cradle']
+   1559 Extrude67  JOIN      Battery cradle     ext 1.40   faces  3 bbox x -11.9..11.9 y 6.0..15.4 z 15.5..20.0 bodies ['Battery cradle']
+   1560 Extrude68  JOIN      Battery cradle     ext 1.40   faces  0 bbox None bodies ['Battery cradle']
+   1562 Extrude69  JOIN      Battery cradle     ext 10.30  faces  2 bbox x -16.2..16.2 y 15.4..26.7 z 16.0..33.0 bodies ['Battery cradle']
+   1563 Extrude70  JOIN      Battery cradle     ext 2.00   faces  0 bbox None bodies ['Battery cradle']
+   1564 Extrude71  JOIN      Battery cradle     ext 2.50   faces  0 bbox None bodies ['Battery cradle']
+   1565 Extrude72  JOIN      Battery cradle     ext 2.50   faces  0 bbox None bodies ['Battery cradle']
+   1566 Extrude73  JOIN      Battery cradle     ext 14.00  faces  0 bbox None bodies ['Battery cradle']
+   1568 Extrude74  CUT       Battery cradle     ext 12.00  faces  1 bbox x 6.5..13.5 y 19.0..26.0 z 21.0..21.0 bodies ['Battery cradle']
+   1569 Extrude75  JOIN      Battery cradle     ext 14.00  faces  1 bbox x 6.5..13.5 y 19.0..26.0 z 21.0..33.0 bodies ['Battery cradle']
+   1570 Extrude76  JOIN      Battery cradle     ext 2.00   faces  2 bbox x -3.6..3.6 y 15.4..26.7 z 14.5..33.0 bodies ['Battery cradle']
+   1571 Extrude77  JOIN      Battery cradle     ext 14.00  faces  0 bbox None bodies ['Battery cradle']
+   1573 Extrude78  CUT       Battery cradle     ext 12.00  faces  1 bbox x -13.5..-6.5 y 19.0..26.0 z 21.0..21.0 bodies ['Battery cradle']
+   1574 Extrude79  JOIN      Battery cradle     ext 14.00  faces  1 bbox x -13.5..-6.5 y 19.0..26.0 z 21.0..33.0 bodies ['Battery cradle']
+   1575 Extrude80  JOIN      Battery cradle     ext 10.00  faces  2 bbox x -25.5..25.5 y 18.0..24.0 z 16.5..16.5 bodies ['Battery cradle']
+   1576 Extrude81  JOIN      Battery cradle     ext 2.00   faces  0 bbox None bodies ['Battery cradle']
+   1577 Extrude82  JOIN      Battery cradle     ext 2.00   faces  1 bbox x -28.0..28.0 y 15.4..28.7 z 33.0..33.0 bodies ['Battery cradle']
+   1579 Extrude83  CUT       Battery cradle     ext -8.00  faces  2 bbox x -29.0..29.0 y -34.0..6.0 z 16.5..16.5 bodies ['Battery cradle']
+   1582 Extrude84  CUT       Battery cradle     ext -13.00 faces  0 bbox None bodies ['Battery cradle']
+   1583 Extrude85  CUT       Battery cradle     ext -1.40  faces  1 bbox x -27.7..-11.9 y 6.0..15.4 z 15.5..20.0 bodies ['Battery cradle']
+   1584 Extrude86  JOIN      Battery cradle     ext 8.00   faces  1 bbox x -29.0..-29.0 y -49.3..14.3 z 11.0..20.0 bodies ['Battery cradle']
+   1586 Extrude87  CUT       Battery cradle     ext -13.00 faces  0 bbox None bodies ['Battery cradle']
+   1587 Extrude88  CUT       Battery cradle     ext -1.40  faces  2 bbox x -28.0..28.0 y 6.0..15.4 z 15.5..33.0 bodies ['Battery cradle']
+   1588 Extrude89  JOIN      Battery cradle     ext 8.00   faces  1 bbox x 29.0..29.0 y -49.3..14.3 z 11.0..20.0 bodies ['Battery cradle']
+   1590 Extrude90  JOIN      Battery cradle     ext 1.00   faces  6 bbox x -29.0..29.0 y 6.0..28.7 z 14.5..33.0 bodies ['Battery cradle']
+   1591 Extrude91  CUT       Battery cradle     ext -1.00  faces  5 bbox x -23.8..23.8 y 15.4..26.7 z 16.0..33.0 bodies ['Battery cradle']
+   1592 Extrude92  JOIN      Battery cradle     ext 0.50   faces  2 bbox x -3.6..23.8 y 15.4..26.7 z 16.5..16.5 bodies ['Battery cradle']
+   1594 Extrude93  JOIN      Battery cradle     ext 2.00   faces  0 bbox None bodies ['Battery cradle']
+   1596 Extrude94  JOIN      Battery cradle     ext 14.50  faces  2 bbox x -3.6..3.6 y -59.5..-53.5 z 14.5..16.5 bodies ['Battery cradle']
+   1597 Extrude95  JOIN      Battery cradle     ext 0.50   faces  0 bbox None bodies ['Battery cradle']
+   1598 Extrude96  JOIN      Battery cradle     ext 2.00   faces  0 bbox None bodies ['Battery cradle']
+   1599 Extrude97  JOIN      Battery cradle     ext 0.30   faces  0 bbox None bodies ['Battery cradle']
+   1600 Extrude98  JOIN      Battery cradle     ext 9.50   faces  0 bbox None bodies ['Battery cradle']
+   1601 Extrude99  JOIN      Battery cradle     ext 0.40   faces  0 bbox None bodies ['Battery cradle']
+   1602 Extrude100 JOIN      Battery cradle     ext 8.00   faces  0 bbox None bodies ['Battery cradle']
+   1603 Extrude101 JOIN      Battery cradle     ext 0.50   faces  1 bbox x -3.6..3.6 y -61.7..-59.5 z 16.5..16.5 bodies ['Battery cradle']
+   1604 Extrude102 JOIN      Battery cradle     ext 0.50   faces  0 bbox None bodies ['Battery cradle']
+   1606 Extrude103 JOIN      Battery cradle     ext 9.00   faces  0 bbox None bodies ['Battery cradle']
+   1607 Extrude104 JOIN      Battery cradle     ext 0.30   faces  0 bbox None bodies ['Battery cradle']
+   1609 Extrude105 JOIN      Battery cradle     ext 12.00  faces  0 bbox None bodies ['Battery cradle']
+   1610 Extrude106 CUT       Battery cradle     ext 12.00  faces  1 bbox x 6.5..13.5 y -61.0..-54.0 z 21.0..21.0 bodies ['Battery cradle']
+   1611 Extrude107 JOIN      Battery cradle     ext 2.00   faces  1 bbox x 6.5..13.5 y -61.0..-54.0 z 21.0..33.0 bodies ['Battery cradle']
+   1612 Extrude108 JOIN      Battery cradle     ext 14.00  faces  0 bbox None bodies ['Battery cradle']
+   1613 Extrude109 CUT       Battery cradle     ext 12.00  faces  1 bbox x -13.5..-6.5 y -61.0..-54.0 z 21.0..21.0 bodies ['Battery cradle']
+   1614 Extrude110 JOIN      Battery cradle     ext 2.00   faces  1 bbox x -13.5..-6.5 y -61.0..-54.0 z 21.0..33.0 bodies ['Battery cradle']
+   1615 Extrude111 JOIN      Battery cradle     ext 2.00   faces  0 bbox None bodies ['Battery cradle']
+   1617 Extrude112 CUT       Battery cradle     ext -13.00 faces  0 bbox None bodies ['Battery cradle']
+   1618 Extrude113 JOIN      Battery cradle     ext 0.20   faces  8 bbox x -28.0..28.0 y -63.0..-50.5 z 14.5..33.0 bodies ['Battery cradle']
+   1619 Extrude114 CUT       Battery cradle     ext -8.30  faces  0 bbox None bodies ['Battery cradle']
+   1620 Extrude115 JOIN      Battery cradle     ext 8.30   faces  0 bbox None bodies ['Battery cradle']
+   1621 Extrude116 CUT       Battery cradle     ext -1.00  faces  1 bbox x -29.0..29.0 y -34.0..-34.0 z 11.0..20.0 bodies ['Battery cradle']
+   1622 Extrude117 CUT       Battery cradle     ext -1.00  faces  5 bbox x -29.0..29.0 y -34.0..6.0 z 11.0..20.0 bodies ['Battery cradle']
+   1623 Extrude118 JOIN      Battery cradle     ext 1.90   faces  3 bbox x -29.0..29.0 y -51.3..16.3 z 11.0..16.5 bodies ['Battery cradle']
+   1624 Extrude119 CUT       Battery cradle     ext -0.20  faces  8 bbox x -29.0..29.0 y -50.5..-34.0 z 15.5..33.0 bodies ['Battery cradle']
+   1625 Extrude120 JOIN      Battery cradle     ext 2.00   faces  3 bbox x -28.0..28.0 y -63.0..-50.3 z 14.5..33.0 bodies ['Battery cradle']
+   1627 Extrude194 CUT       Tray               ext -30.00 faces  0 bbox None bodies ['Tray']
+   1629 Extrude195 CUT       Tray               ext -8.00  faces  4 bbox x -11.2..11.2 y -58.8..23.8 z 10.5..14.5 bodies ['Tray']
+   1631 Extrude196 CUT       Tray               ext -4.00  faces  8 bbox x -29.3..29.3 y -51.6..16.6 z 10.5..14.5 bodies ['Tray']
+   1632 Extrude197 JOIN      Tray               ext 1.00   faces  2 bbox x -38.1..-34.2 y -41.2..-40.9 z 21.0..21.5 bodies ['Tray']
+   1633 Extrude198 JOIN      Tray               ext 2.00   faces  1 bbox x 62.0..62.0 y -70.8..-36.0 z 11.0..24.5 bodies ['Tray']
+   1634 Extrude15  JOIN      Front caster bridg ext 1.00   faces  9 bbox x -49.0..49.0 y 63.0..83.0 z 14.5..21.0 bodies ['Front caster bridge']
+   1635 Extrude14  CUT       Servo bridge       ext -22.75 faces  2 bbox x -23.5..2.8 y 40.0..76.0 z 54.0..80.5 bodies ['Servo bridge']
+   1636 Extrude19  CUT       Ultrasonic housing ext -4.00  faces  2 bbox x -24.9..24.9 y 69.8..76.5 z 21.5..25.5 bodies ['Ultrasonic housing']
+   1638 Extrude199 CUT       Tray               ext -27.00 faces  6 bbox x -33.5..-27.5 y 37.9..39.2 z 17.5..44.5 bodies ['Tray']
+   1639 Mirror8    MIRROR    Tray               ext        faces  6 bbox x 27.5..33.5 y 37.9..39.2 z 17.5..44.5 bodies ['Tray']
+   1642 Extrude200 CUT       Tray               ext -10.00 faces  1 bbox x 37.8..38.2 y 32.6..32.6 z 21.5..21.5 bodies ['Tray']
+   1643 Extrude201 CUT       Tray               ext -3.00  faces  0 bbox None bodies ['Tray']
+   1644 Extrude202 CUT       Tray               ext -6.50  faces  2 bbox x -65.0..65.0 y -81.5..83.5 z 14.5..21.0 bodies ['Tray']
+   1645 Mirror9    MIRROR    Tray               ext        faces  5 bbox x -65.0..65.0 y -81.5..83.5 z 14.5..21.5 bodies ['Tray']
+   1646 Extrude203 CUT       Tray               ext -2.00  faces  0 bbox None bodies ['Tray']
+   1647 Extrude204 CUT       Tray               ext -2.00  faces  1 bbox x -37.8..-34.2 y -13.0..-13.0 z 26.0..46.0 bodies ['Tray']
+   1649 Extrude205 CUT       Tray               ext -15.00 faces  2 bbox x -37.8..37.8 y -50.0..32.6 z 14.5..52.0 bodies ['Tray']
+   1651 Extrude206 CUT       Tray               ext -22.96 faces  8 bbox x 27.5..38.2 y 32.6..72.0 z 14.5..85.0 bodies ['Tray']
+   1652 Mirror10   MIRROR    Tray               ext        faces  8 bbox x -38.2..-27.5 y 32.6..72.0 z 14.5..85.0 bodies ['Tray']
+   1654 Extrude207 CUT       Tray               ext -3.60  faces  3 bbox x 34.2..37.8 y -45.0..-30.6 z 24.4..46.0 bodies ['Tray']
+   1655 Extrude208 JOIN      Tray               ext -3.60  faces  3 bbox x 34.2..37.8 y -50.0..32.6 z 14.5..52.0 bodies ['Tray']
+   1656 Mirror11   MIRROR    Tray               ext        faces  6 bbox x -37.8..-34.2 y -50.0..32.6 z 14.5..52.0 bodies ['Tray']
+bridge-tray contact at (-23.5, 53.2, 56.9) / (-23.5, 53.2, 56.9)
+--- servo bridge slice at y 50 (x cols -30..30 step 1, z rows 82..52 step 2):
+z 82 |.............................................................|
+z 80 |.............................................................|
+z 78 |.............................................................|
+z 76 |.............................................................|
+z 74 |.............................................................|
+z 72 |.............................................................|
+z 70 |.................................BBBB........................|
+z 68 |...####..........................BBBB.................####...|
+z 66 |...####..........................BBBB.................####...|
+z 64 |...####BBBBBB....................BBBB...........BBBBBB####...|
+z 62 |............BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB............|
+z 60 |...####BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB####...|
+z 58 |...####BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB####...|
+z 56 |...####BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB####...|
+z 54 |...####...............................................####...|
+z 52 |...####...............................................####...|
+--- shoulder slice at y 64 (x -32..32 step 1, z 92..50 step 2): T tray, B bridge, S servo, A arm, H horn, P pin
+z 92 |.................................................................|
+z 90 |.................................................................|
+z 88 |.................................................................|
+z 86 |.................................................................|
+z 84 |.....TTTT...AA..................................AAA.....TTTT.....|
+z 82 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.....AAAA....TTTT.....|
+z 80 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.HHHHAAAA....TTTT.....|
+z 78 |....PPPPPPPPPPSSSSSSSSSSSSSSSSSSSSSSSSSSS........................|
+z 76 |....PPPPPPPPPPSSSSSSSSSSSSSSSSSSSSSSSSSSS........................|
+z 74 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.HHHHAAAA....TTTT.....|
+z 72 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.....AAAA....TTTT.....|
+z 70 |.....TTTT..........................BBBB.................TTTT.....|
+z 68 |.....TTTT...............................................TTTT.....|
+z 66 |.....TTTT...............................................TTTT.....|
+z 64 |.....TTTT...............................................TTTT.....|
+z 62 |.....TTTT...............................................TTTT.....|
+z 60 |.....TTTT...............................................TTTT.....|
+z 58 |.....TTTT..........................BBBB.................TTTT.....|
+z 56 |.....TTTT..........................BBBB.................TTTT.....|
+z 54 |.....TTTT...............................................TTTT.....|
+z 52 |.....TTTT...............................................TTTT.....|
+z 50 |.....TTTT...............................................TTTT.....|
+--- top slice at z 77 (x -32..32, y 40..92 step 1): same legend
+y 92 |............AA..................................AAA..............|
+y 90 |............AA..................................AAA..............|
+y 88 |............AA..................................AAA..............|
+y 86 |.................................................................|
+y 84 |.................................................................|
+y 82 |.................................................................|
+y 80 |............AA..................................AAA..............|
+y 78 |............AA..................................AAA..............|
+y 76 |............AA..................................AAA..............|
+y 74 |............AA.....................BBBB.........AAA..............|
+y 72 |............AA.....S............................AAA..............|
+y 70 |.....TTTT...AA.....S............SSS..SSSSSS....HAAA.....TTTT.....|
+y 68 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS....HAAAA....TTTT.....|
+y 66 |....PPPPPPPPPPSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSHAAAA.............|
+y 64 |....PPPPPPPPPPSSSSSSSSSSSSSSSSSSSSSSSSSS.........................|
+y 62 |....PPPPPPPPPPSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSHAAAA.............|
+y 60 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.....AAAA....TTTT.....|
+y 58 |.....TTTT...AASSSSSSSSSSSSSSSSSSSSSSSSSSSSS.....AAAA....TTTT.....|
+y 56 |..............SSSSSSSSSSSSSSSSSSSSSSSSSSSSS......................|
+y 54 |..............SSSSSSSSSSSSSSSSSSSSSSS............................|
+y 52 |..............SSSSSSSSSSSSSSSSSSSSSSS............................|
+y 50 |..............SSSSSSSSSSSSSSSSSSSSSSS............................|
+y 48 |..............SSSSSSSSSSSSSSSSSSSSSSS............................|
+y 46 |................................SSSBBBB..........................|
+y 44 |.................................................................|
+y 42 |...................................BBBB..........................|
+y 40 |.................................................................|
+sketches hidden for views: 0
+views saved; modified False

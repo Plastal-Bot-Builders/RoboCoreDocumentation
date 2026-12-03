@@ -1,0 +1,73 @@
+=== a. world matrices / metadata (pc_after_transforms*.json)
+pc_after_transforms.json: keys 19d 15, 19e 15, same key set True
+  tray           world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 105691.4255 19e 105665.5694 diff -25.8561
+  arm_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  arm_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 2016.8206 19e 2016.8206 diff +0.0000
+  link_L         world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  link_R         world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  head           world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 13339.6587 19e 13339.6587 diff +0.0000
+  jaw_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 7271.8785 19e 7271.8785 diff +0.0000
+  jaw_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 7278.8106 19e 7278.8106 diff +0.0000
+  pad_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1499.0000 19e 1499.0000 diff +0.0000
+  pad_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1499.0000 19e 1499.0000 diff +0.0000
+  caster_bridge  world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 8562.8917 19e 8562.8917 diff +0.0000
+  upper_bridge   world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 12013.7813 19e 12006.2435 diff -7.5378
+  servo_lift     world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 0.0000 19e 0.0000 diff +0.0000
+  servo_grip     world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 0.0000 19e 0.0000 diff +0.0000
+  horn_shoulder  world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 150.3152 19e 150.3152 diff +0.0000
+pc_after_transforms_s18.json: keys 19d 13, 19e 13, same key set True
+  frame18        world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 128719.6251 19e 128693.7690 diff -25.8561
+  arm_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  arm_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 2016.8206 19e 2016.8206 diff +0.0000
+  link_L         world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  link_R         world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1692.1826 19e 1692.1826 diff +0.0000
+  head           world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 13339.6587 19e 13339.6587 diff +0.0000
+  jaw_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 7271.8785 19e 7271.8785 diff +0.0000
+  jaw_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 7278.8106 19e 7278.8106 diff +0.0000
+  pad_L          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1499.0000 19e 1499.0000 diff +0.0000
+  pad_R          world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 1499.0000 19e 1499.0000 diff +0.0000
+  servo_lift     world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 0.0000 19e 0.0000 diff +0.0000
+  servo_grip     world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 0.0000 19e 0.0000 diff +0.0000
+  horn_shoulder  world identical True (max |diff| 0)  path True comp True bodies True children True  vol 19d 150.3152 19e 150.3152 diff +0.0000
+
+=== b. STEP DATA sections with export time stamps blanked
+  step_after       arm_L_native.step              19d eb27cf8d30de 19e eb27cf8d30de IDENTICAL
+  step_after       arm_R_native.step              19d 4e375e73e529 19e 4e375e73e529 IDENTICAL
+  step_after       caster_bridge_native.step      19d ccba022a862b 19e ccba022a862b IDENTICAL
+  step_after       head_native.step               19d b7a26836d46f 19e b7a26836d46f IDENTICAL
+  step_after       horn_shoulder_native.step      19d 958006dc462b 19e 958006dc462b IDENTICAL
+  step_after       jaw_L_native.step              19d 4e03cafaf6be 19e 4e03cafaf6be IDENTICAL
+  step_after       jaw_R_native.step              19d 9769c7c94669 19e 9769c7c94669 IDENTICAL
+  step_after       link_L_native.step             19d e00e0f76ee7b 19e e00e0f76ee7b IDENTICAL
+  step_after       link_R_native.step             19d c0477ff7ecce 19e c0477ff7ecce IDENTICAL
+  step_after       pad_L_native.step              19d 0c355c668fbd 19e 0c355c668fbd IDENTICAL
+  step_after       pad_R_native.step              19d 4849c88dd597 19e 4849c88dd597 IDENTICAL
+  step_after       servo_grip_native.step         19d 0948a3e39b81 19e 0948a3e39b81 IDENTICAL
+  step_after       servo_lift_native.step         19d 0948a3e39b81 19e 0948a3e39b81 IDENTICAL
+  step_after       tray_native.step               19d c9f7b67f3843 19e 1b4f83c4c7b2 DIFFERENT | entities 19d 191838 19e 191861; texts only in 19d 69711, only in 19e 69751
+  step_after       upper_bridge_native.step       19d 51f314f40695 19e 8b2ee6264a23 DIFFERENT | entities 19d 44015 19e 44291; texts only in 19d 17329, only in 19e 17537
+  step_after_s18   arm_L_native.step              19d eb27cf8d30de 19e eb27cf8d30de IDENTICAL
+  step_after_s18   arm_R_native.step              19d 4e375e73e529 19e 4e375e73e529 IDENTICAL
+  step_after_s18   frame18_native.step            19d d1dd906d78d4 19e acce186b06e6 DIFFERENT | entities 19d 255302 19e 255325; texts only in 19d 101725, only in 19e 101757
+  step_after_s18   head_native.step               19d b7a26836d46f 19e b7a26836d46f IDENTICAL
+  step_after_s18   horn_shoulder_native.step      19d 958006dc462b 19e 958006dc462b IDENTICAL
+  step_after_s18   jaw_L_native.step              19d 4e03cafaf6be 19e 4e03cafaf6be IDENTICAL
+  step_after_s18   jaw_R_native.step              19d 9769c7c94669 19e 9769c7c94669 IDENTICAL
+  step_after_s18   link_L_native.step             19d e00e0f76ee7b 19e e00e0f76ee7b IDENTICAL
+  step_after_s18   link_R_native.step             19d c0477ff7ecce 19e c0477ff7ecce IDENTICAL
+  step_after_s18   pad_L_native.step              19d 0c355c668fbd 19e 0c355c668fbd IDENTICAL
+  step_after_s18   pad_R_native.step              19d 4849c88dd597 19e 4849c88dd597 IDENTICAL
+  step_after_s18   servo_grip_native.step         19d 0948a3e39b81 19e 0948a3e39b81 IDENTICAL
+  step_after_s18   servo_lift_native.step         19d 0948a3e39b81 19e 0948a3e39b81 IDENTICAL
+
+=== c. hardware dumps
+pc_hw_dump.json: bytes 19d 105599 19e 105599, sha256 19d 0b1da70224ac8b15 19e 0b1da70224ac8b15, byte-identical True; mtime 19d 04:42:12 19e 11:24:03
+pc_hw.json: bytes 19d 41215 19e 41215, sha256 19d 96cfae79bdc04140 19e 96cfae79bdc04140, byte-identical True; mtime 19d 04:42:13 19e 11:25:01
+pc_hw_s18.json: bytes 19d 26460 19e 26460, sha256 19d b4f5fd18face7f98 19e b4f5fd18face7f98, byte-identical True; mtime 19d 04:42:13 19e 11:25:01
+pc_counts.json: bytes 19d 1985 19e 1985, sha256 19d f5864c63c7f76c54 19e f5864c63c7f76c54, byte-identical True; mtime 19d 04:42:13 19e 11:25:01
+pc_hw_dump entries 19d 263 19e 263
+  unique paths 19d 263 19e 263; only in 19d 0; only in 19e 0
+  same path: 263; matrices differing 0 (max |diff| 0, translation in cm); component differs 0; visibility differs 0
+  order identical True; visible 19e 263 / hidden 0
+pc_hw.json: hw 19d 68 19e 68, labels equal True, max world |diff| 0, pose equal True, groups equal True, contact_ok equal True
+pc_hw_s18.json: hw 19d 34 19e 34, labels equal True, max world |diff| 0, pose equal True, groups equal True, contact_ok equal True

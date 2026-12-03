@@ -1,0 +1,170 @@
+{
+ "tray_bc": {
+  "path": "Ultrasonic housing(Mirror):1",
+  "component": "Ultrasonic housing(Mirror)",
+  "offset": [
+   -225.6,
+   0,
+   0
+  ],
+  "matrix": [
+   -0.9999999999999997,
+   2.2459720789521386e-08,
+   1.2246467991473535e-16,
+   -22.559999901177232,
+   2.2459720789521386e-08,
+   0.9999999999999997,
+   -6.876306293657659e-25,
+   2.533456492370689e-07,
+   -1.2246467991473535e-16,
+   6.876306293657659e-25,
+   -0.9999999999999999,
+   -1.3322676295501878e-15,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage20_protection_board/step/tray_bc_native.step"
+ },
+ "cradle_bc": {
+  "path": "Stage 11 Back: battery, controller PCB, upper bridge (tray copy):1+Stage 11 Battery cradle (tray copy, PETG):1",
+  "component": "Stage 11 Battery cradle (tray copy, PETG)",
+  "offset": [
+   -225.6,
+   0,
+   0
+  ],
+  "matrix": [
+   0.9999999999999987,
+   0.0,
+   -6.10622663543835e-16,
+   -22.56,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   6.10622663543835e-16,
+   0.0,
+   0.9999999999999987,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage20_protection_board/step/cradle_bc_native.step"
+ },
+ "saddle_bc": {
+  "path": "Stage 12 Running gear + sensors (tray copy):1+Stage 12 Rear caster saddle (lift robot copy: ball 0.5 up, backstop):1",
+  "component": "Stage 12 Rear caster saddle (lift robot copy: ball 0.5 up, backstop)",
+  "offset": [
+   -225.6,
+   0,
+   0
+  ],
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   -22.56,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.05,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage20_protection_board/step/saddle_bc_native.step"
+ },
+ "frame_s18": {
+  "path": "RoboCore V3 \u2013 Stage 18 iteration (V-wheel version):1+Stage 18 Frame (V-wheel version, PETG):1",
+  "component": "Stage 18 Frame (V-wheel version, PETG)",
+  "offset": [
+   -676.8,
+   0,
+   -4.5
+  ],
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   -45.12,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -0.45,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage20_protection_board/step/frame_s18_native.step"
+ },
+ "cradle_s18": {
+  "path": "RoboCore V3 \u2013 Stage 18 iteration (V-wheel version):1+Stage 11 Battery cradle (tray copy, PETG):2",
+  "component": "Stage 11 Battery cradle (tray copy, PETG)",
+  "offset": [
+   -676.8,
+   0,
+   -4.5
+  ],
+  "matrix": [
+   0.9999999999999987,
+   0.0,
+   -6.10622663543835e-16,
+   -67.67999999999998,
+   0.0,
+   1.0,
+   0.0,
+   1.0,
+   6.10622663543835e-16,
+   0.0,
+   0.9999999999999987,
+   -0.45,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "shared with an earlier export"
+ },
+ "deck_s18": {
+  "path": "RoboCore V3 \u2013 Stage 18 iteration (V-wheel version):1+Stage 18 Rear deck (PETG) - Technic/M4 grid, bolted on the rear box ledges:1",
+  "component": "Stage 18 Rear deck (PETG) - Technic/M4 grid, bolted on the rear box ledges",
+  "offset": [
+   -676.8,
+   0,
+   -4.5
+  ],
+  "matrix": [
+   1.0,
+   0.0,
+   0.0,
+   -45.12,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   -0.45,
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "step": "/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage20_protection_board/step/deck_s18_native.step"
+ }
+}
