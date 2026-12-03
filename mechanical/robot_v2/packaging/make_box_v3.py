@@ -181,7 +181,8 @@ IMG = {k: art(v) for k, v in {
     'vwheel': 'vwheel.png', 'lift': 'lift.png', 'deck': 'deck.png', 'handle': 'handle.png'}.items()}
 SITE = 'https://www.plastalbotbuilders.com'
 COPY = {
-    'tag': 'Build. Code. Create.',
+    # Headline since 2026-11-25. "Build. Code. Create." was retired: the XRP robot (SparkFun) uses the same words.
+    'tag': 'Robotics that Zambian classrooms can own.',
     'meet': 'A classroom robot designed and built in Zambia. Its RoboCore V2 controller puts an ESP32-S3 with Wi-Fi and Bluetooth, '
             'two encoder motor drives, four servo ports, a motion sensor and sockets for line and ultrasonic sensing on one board, '
             'running from 1S lithium cells with USB-C charging. The robot arrives assembled, with its lift and gripper fitted.',
@@ -323,7 +324,8 @@ def back_outside(F):
 def front_outside(F):
     w, h = F.w, F.h
     F.image(12, 10, 86, 36, IMG['logo'])
-    F.text(12, h - 12, 'BUILD  |  CODE  |  CREATE', 11, 'h')
+    F.text(12, h - 23.5, 'ROBOTICS THAT ZAMBIAN', 11, 'h')
+    F.text(12, h - 12, 'CLASSROOMS CAN OWN.', 11, 'h')
     F.text(12, h - 6, 'A robot a class can build, program and repair', 3.2, 'i')
     F.image(w * 0.46, 8, w - 12, h - 8, IMG['top'])
 
@@ -413,7 +415,7 @@ def floor_inside(F):
 
 def front_inside(F):
     w, h = F.w, F.h
-    F.text(w / 2, h / 2 - 2, 'ROBOCORE  ·  BUILD. CODE. CREATE.', 7, 'h', NAVY, 'center')
+    F.text(w / 2, h / 2 - 2, 'ROBOCORE  ·  ' + COPY['tag'].upper(), 7, 'h', NAVY, 'center')
     F.text(w / 2, h / 2 + 5, 'Designed and built in Zambia by Plastal-Bot Builders, Lusaka', 3.0, 'i', NAVY, 'center')
 
 

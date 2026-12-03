@@ -309,7 +309,8 @@ def artwork(sh, guide=False):
     # ---------------- deck: hero (front strip), wordmarks (side strips), information (rear strip)
     sh.image(64, 45, 136, 69, os.path.join(ART, 'logo_robocore_navy.png'))
     sh.text(52, 135, 'ROBOCORE V2', 11, 'h', NAVY, 'left', 90)
-    sh.text(58.5, 135, 'CLASSROOM ROBOT  ·  BUILD. CODE. CREATE.', 2.8, 'b', NAVY, 'left', 90)
+    # headline since 2026-11-25 ("Build. Code. Create." retired: the XRP robot uses the same words)
+    sh.text(58.5, 135, 'ROBOTICS THAT ZAMBIAN CLASSROOMS CAN OWN.', 2.5, 'b', NAVY, 'left', 90)
     sh.text(62.5, 135, 'ESP32-S3  ·  2 MOTORS  ·  4 SERVOS  ·  LINE + ULTRASONIC  ·  IMU', 2.2, 'r', NAVY, 'left', 90)
     motif(sh, 49, 79, 90)
     sh.text(148, 77, 'DESIGNED IN ZAMBIA', 8, 'h', NAVY, 'left', 270)
@@ -336,7 +337,7 @@ def artwork(sh, guide=False):
     sh.text(92, 187.3, 'REV 2.0  ·  2026', 2.0, 'b', NAVY)   # Fred's wording (Figma, 2026-10-10)
     # ---------------- front flap (hangs down, so everything here is drawn upside down)
     sh.text(100, 39.5, 'ROBOCORE V2', 10, 'h', NAVY, 'center', 180)
-    sh.text(100, 31.3, 'BUILD. CODE. CREATE.', 3, 'b', NAVY, 'center', 180)
+    sh.text(100, 31.3, 'ROBOTICS THAT ZAMBIAN CLASSROOMS CAN OWN.', 3, 'b', NAVY, 'center', 180)
     hc = os.path.join(ART, 'hcsr04_geom.json')
     if os.path.exists(hc):   # Fred's HC-SR04 front view at 1:1, its drawn cans on the real can holes
         hg = json.load(open(hc))
