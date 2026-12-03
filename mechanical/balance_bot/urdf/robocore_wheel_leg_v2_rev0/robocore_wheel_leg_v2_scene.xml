@@ -1,0 +1,119 @@
+<mujoco model="robocore_wheel_leg_v2">
+  <compiler angle="radian"/>
+
+  <option timestep="0.001"/>
+
+  <size nkey="4"/>
+
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+  </visual>
+
+  <asset>
+    <texture type="2d" colorspace="auto" name="grid" builtin="checker" rgb1="0.82 0.84 0.86" rgb2="0.72 0.74 0.77" width="300" height="300"/>
+    <material name="grid" texture="grid" texrepeat="8 8" reflectance="0.05"/>
+    <mesh name="base_link_visual" content_type="model/stl" file="meshes/base_link.stl"/>
+    <mesh name="crank_r_visual" content_type="model/stl" file="meshes/crank_r.stl"/>
+    <mesh name="rocker_r_visual" content_type="model/stl" file="meshes/rocker_r.stl"/>
+    <mesh name="shin_r_visual" content_type="model/stl" file="meshes/shin_r.stl"/>
+    <mesh name="wheel_r_visual" content_type="model/stl" file="meshes/wheel_r.stl"/>
+    <mesh name="crank_l_visual" content_type="model/stl" file="meshes/crank_l.stl"/>
+    <mesh name="rocker_l_visual" content_type="model/stl" file="meshes/rocker_l.stl"/>
+    <mesh name="shin_l_visual" content_type="model/stl" file="meshes/shin_l.stl"/>
+    <mesh name="wheel_l_visual" content_type="model/stl" file="meshes/wheel_l.stl"/>
+  </asset>
+
+  <worldbody>
+    <geom name="floor" size="2 2 0.05" type="plane" material="grid"/>
+    <light name="sun" pos="0 0 1.5" type="directional"/>
+    <body name="base_link" pos="0 0 0.0665">
+      <inertial pos="-0.00220093 1.37379e-05 0.0139454" quat="-0.00272442 0.686894 -0.00399693 0.726741" mass="0.362663" diaginertia="0.000428758 0.000409122 0.000277258"/>
+      <joint name="root" type="free"/>
+      <geom size="0.0525 0.03525 0.034" pos="0 0 0.0025" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+      <geom size="0.03 0.03475 0.00615" pos="0 -0.00074 0.04765" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+      <geom size="0.004 0.018 0.00415" pos="0.043 0 -0.03565" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+      <geom size="0.004 0.018 0.00415" pos="-0.043 0 -0.03565" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+      <geom name="base_link_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.2 0.21 0.23 1" mesh="base_link_visual"/>
+      <site name="imu" pos="0 0 0.0423"/>
+      <body name="crank_r" pos="-0.025 -0.03505 0">
+        <inertial pos="0.00929776 -0.00438349 0" quat="0.0282941 0.70654 -0.0282941 0.70654" mass="0.00563213" diaginertia="1.77465e-06 1.77302e-06 7.61083e-08"/>
+        <joint name="hip_r" range="-0.959931 0.994838" actuatorfrcrange="-0.2 0.2" damping="0.01" frictionloss="0.005" axis="0 1 0"/>
+        <geom name="crank_r_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="crank_r_visual"/>
+        <body name="shin_r" pos="0.032 -0.00825 0">
+          <inertial pos="1.36141e-05 -0.0159669 -0.000450717" quat="0.985508 -0.0116514 0.0020466 0.169218" mass="0.049954" diaginertia="2.97447e-05 2.97302e-05 7.05321e-06"/>
+          <joint name="knee_r" range="-0.994838 0.959931" damping="0.002" axis="0 1 0"/>
+          <geom size="0.0152 0.01525 0.043" pos="0 -0.014 -0.002" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+          <geom name="shin_r_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.2 0.21 0.23 1" mesh="shin_r_visual"/>
+          <body name="wheel_r" pos="0 -0.0327 -0.026">
+            <inertial pos="0 -0.00383702 0" quat="0.5 0.5 0.5 0.5" mass="0.0310248" diaginertia="3.19648e-05 1.61774e-05 1.61773e-05"/>
+            <joint name="wheel_r_joint" actuatorfrcrange="-0.14 0.14" armature="0.0003" damping="0.0005" frictionloss="0.002" axis="0 1 0" limited="false"/>
+            <geom size="0.04 0.00425" quat="0.707105 0.707108 0 0" type="cylinder" conaffinity="0" group="3" rgba="0.91 0.53 0.16 1"/>
+            <geom name="wheel_r_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="wheel_r_visual"/>
+          </body>
+        </body>
+      </body>
+      <body name="rocker_r" pos="-0.025 -0.0333 -0.022">
+        <inertial pos="0.0156871 -0.0046638 0" quat="0.0912946 0.701188 -0.0912946 0.701188" mass="0.00428006" diaginertia="9.89812e-07 9.58839e-07 6.85919e-08"/>
+        <joint name="rocker_r_joint" range="-0.959931 0.994838" damping="0.002" axis="0 1 0"/>
+        <geom name="rocker_r_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="rocker_r_visual"/>
+      </body>
+      <body name="crank_l" pos="-0.025 0.03505 0">
+        <inertial pos="0.00929776 0.00438349 0" quat="-0.0282941 0.70654 0.0282941 0.70654" mass="0.00563213" diaginertia="1.77465e-06 1.77302e-06 7.61083e-08"/>
+        <joint name="hip_l" range="-0.959931 0.994838" actuatorfrcrange="-0.2 0.2" damping="0.01" frictionloss="0.005" axis="0 1 0"/>
+        <geom name="crank_l_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="crank_l_visual"/>
+        <body name="shin_l" pos="0.032 0.00825 0">
+          <inertial pos="-1.36141e-05 0.0159669 -0.000450717" quat="0.985508 0.0116514 -0.0020466 0.169218" mass="0.049954" diaginertia="2.97447e-05 2.97302e-05 7.05321e-06"/>
+          <joint name="knee_l" range="-0.994838 0.959931" damping="0.002" axis="0 1 0"/>
+          <geom size="0.0152 0.01525 0.043" pos="0 0.014 -0.002" type="box" conaffinity="0" group="3" rgba="0.2 0.21 0.23 1"/>
+          <geom name="shin_l_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.2 0.21 0.23 1" mesh="shin_l_visual"/>
+          <body name="wheel_l" pos="0 0.0327 -0.026">
+            <inertial pos="0 0.00383702 0" quat="0.5 0.5 0.5 0.5" mass="0.0310248" diaginertia="3.19648e-05 1.61774e-05 1.61773e-05"/>
+            <joint name="wheel_l_joint" actuatorfrcrange="-0.14 0.14" armature="0.0003" damping="0.0005" frictionloss="0.002" axis="0 1 0" limited="false"/>
+            <geom size="0.04 0.00425" quat="0.707105 0.707108 0 0" type="cylinder" conaffinity="0" group="3" rgba="0.91 0.53 0.16 1"/>
+            <geom name="wheel_l_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="wheel_l_visual"/>
+          </body>
+        </body>
+      </body>
+      <body name="rocker_l" pos="-0.025 0.0333 -0.022">
+        <inertial pos="0.0156871 0.0046638 0" quat="-0.0912946 0.701188 0.0912946 0.701188" mass="0.00428006" diaginertia="9.89812e-07 9.58839e-07 6.85919e-08"/>
+        <joint name="rocker_l_joint" range="-0.959931 0.994838" damping="0.002" axis="0 1 0"/>
+        <geom name="rocker_l_visual" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="2" rgba="0.91 0.53 0.16 1" mesh="rocker_l_visual"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <equality>
+    <joint joint1="rocker_r_joint" joint2="hip_r" solref="0.005"/>
+    <joint joint1="knee_r" joint2="hip_r" polycoef="0 -1 0 0 0" solref="0.005"/>
+    <joint joint1="rocker_l_joint" joint2="hip_l" solref="0.005"/>
+    <joint joint1="knee_l" joint2="hip_l" polycoef="0 -1 0 0 0" solref="0.005"/>
+  </equality>
+
+  <actuator>
+    <general name="hip_r_servo" joint="hip_r" ctrlrange="-0.959931 0.994838" ctrllimited="true" forcelimited="true" forcerange="-0.2 0.2" input="pos" biastype="affine" gainprm="2.5" biasprm="0 -2.5 -0.02"/>
+    <general name="hip_l_servo" joint="hip_l" ctrlrange="-0.959931 0.994838" ctrllimited="true" forcelimited="true" forcerange="-0.2 0.2" input="pos" biastype="affine" gainprm="2.5" biasprm="0 -2.5 -0.02"/>
+    <general name="wheel_r_motor" joint="wheel_r_joint" ctrlrange="-1 1" ctrllimited="true" forcelimited="true" forcerange="-0.2 0.2" biastype="affine" gainprm="0.14" biasprm="0 0 -0.00777778"/>
+    <general name="wheel_l_motor" joint="wheel_l_joint" ctrlrange="-1 1" ctrllimited="true" forcelimited="true" forcerange="-0.2 0.2" biastype="affine" gainprm="0.14" biasprm="0 0 -0.00777778"/>
+  </actuator>
+
+  <sensor>
+    <gyro site="imu" name="imu_gyro"/>
+    <accelerometer site="imu" name="imu_accel"/>
+    <framequat objtype="site" objname="imu" name="imu_quat"/>
+    <jointpos joint="hip_r" name="hip_r_pos"/>
+    <jointvel joint="hip_r" name="hip_r_vel"/>
+    <jointpos joint="hip_l" name="hip_l_pos"/>
+    <jointvel joint="hip_l" name="hip_l_vel"/>
+    <jointpos joint="wheel_r_joint" name="wheel_r_joint_pos"/>
+    <jointvel joint="wheel_r_joint" name="wheel_r_joint_vel"/>
+    <jointpos joint="wheel_l_joint" name="wheel_l_joint_pos"/>
+    <jointvel joint="wheel_l_joint" name="wheel_l_joint_vel"/>
+  </sensor>
+
+  <keyframe>
+    <key name="stand" qpos="0 0 0.086708 0.999781 0 0.0209424 0 0.698132 -0.698132 0 0.698132 0.698132 -0.698132 0 0.698132" ctrl="0.698132 0.698132 0 0"/>
+    <key name="mid" qpos="0 0 0.0670872 0.994522 0 0.104528 0 0 0 0 0 0 0 0 0"/>
+    <key name="high" qpos="0 0 0.092653 0.999762 0 -0.0218149 0 0.959931 -0.959931 0 0.959931 0.959931 -0.959931 0 0.959931" ctrl="0.959931 0.959931 0 0"/>
+    <key name="sit" qpos="0 0 0.0399871 1 0 0 0 -0.959931 0.959931 0 -0.959931 -0.959931 0.959931 0 -0.959931" ctrl="-0.959931 -0.959931 0 0"/>
+  </keyframe>
+</mujoco>
