@@ -121,18 +121,37 @@ mechanical/        Mechanical design
   robot_v2/          The Fusion 360 robot: model, Python generator (fusion/), print files (print/),
                      component STEP exports (export/), mailer box (packaging/), cardboard version
                      (cardboard/), vendor models (vendor/), renders
+  robot_v3/          The V3 flat-pack, snap-fit robot (Fusion document "RoboCore V3 Robot"): Python
+                     generator (fusion/) and one folder per design stage (stageNN/), design notes (docs/),
+                     bought parts (hardware/), exports (export/), renders
+  sensor_housing/    Parametric snap-fit housing for the HC-SR04 ultrasonic sensor: script, STLs, renders
+  balance_bot/       Self-balancing / wheel-leg robot, a test rig for the V2 controller: Fusion scripts,
+                     URDF model (urdf/), print set (print/), exports, docs
   board_step/        STEP models of the boards, for mechanical integration
   reference/         Motor and XRP reference pictures and models
   chassis_v1_spec/   Specification and script of the V1 chassis
 software/          Software
   ide_design/        RoboCore IDE screens (Figma plugin), app icon, block catalogue, behaviour spec
   architecture/      UML + C4 system architecture (Figma plugin)
+  board_twin/        Board test page (digital twin): the on-screen board follows a real V2 controller
+                     live over USB or Wi-Fi; web page (web/) and its firmware (firmware/)
+  play_app/          RoboCore Play phone app concept: concept.md, Figma plugin, review screens
   firmware/motion/   Arm-aware braking limiter (C, with tests)
+  firmware/v2_bringup/  V2 bring-up test program (serial protocol: docs/RoboCore_V2_twin_protocol.md)
 design/            Brand
   event_branding/    Roll-up, banner, flyer, tri-fold and brand kit (Figma plugin), topographic maps
+  brand_kit/         Social media kit: pictures and words for RoboCore's own pages
+  v3_renders/        Where every V3 robot picture in the publications comes from: render tools, cards,
+                     overview sheet, box rev 2
 docs/              Specification, costing and sourcing, component lists and supplier quote requests,
                    wrong-plug check and errata, schematic PDFs, part photos, A4 technical-reference
                    posters, progress renders, hand-off notes, PCBWay sponsorship request
+  manuals/           User and instruction manuals (quick start, build guide, controller, IDE, safety,
+                     missions, kit prep, teacher's guide, troubleshooting): designed in Figma, PDF drafts
+  build_list/        Robot parts list and shopping list for testers (PDFs and the scripts that build them)
+  v3_metal_parts/    V3 metal parts and wheels sheet (PDF)
+  progress_tracker/  Project progress tracker page and its seed data
+  board_tests/       V2 board test checklist page and probe-point picture
 tools/             sync_from_sources.sh: copies the working sources into this repo
 ```
 
