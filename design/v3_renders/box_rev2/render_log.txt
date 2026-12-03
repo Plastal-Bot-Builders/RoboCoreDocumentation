@@ -1,0 +1,6 @@
+RENDERED /Users/fred/RoboCoreProjects/RoboCore_V3_Renders/box_rev2/raw/box_closed_iso_fl.png 2376 x 1855 95.0 s
+RENDERED /Users/fred/RoboCoreProjects/RoboCore_V3_Renders/box_rev2/raw/box_closed_front.png 2376 x 714 42.4 s
+RENDERED /Users/fred/RoboCoreProjects/RoboCore_V3_Renders/box_rev2/raw/box_closed_top.png 2376 x 1671 65.5 s
+RENDERED /Users/fred/RoboCoreProjects/RoboCore_V3_Renders/box_rev2/raw/box_open_iso_fl.png 2012 x 2376 90.7 s
+RENDERED /Users/fred/RoboCoreProjects/RoboCore_V3_Renders/box_rev2/raw/box_open_front.png 2299 x 2376 98.8 s
+BOX REV2 DONE
