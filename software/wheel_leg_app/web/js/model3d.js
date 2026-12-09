@@ -416,16 +416,19 @@ let scene = null, sceneFailed = false;
  * Returns { element, draw(pose, floor) }; pose is as for linkMatrices, with `travel` (m) for the sketch.
  */
 export function robotPicture({ label, height = 170, turn = -150, tilt = 14, shift = 0 }) {
+  // height and shift may be functions, for a picture whose box changes with the layout (a phone turned sideways).
   const sketch = document.createElement('canvas');
   sketch.setAttribute('aria-label', label);
   const element = document.createElement('div');
   element.className = 'robot-picture';
   element.append(sketch);
-  const look = { turn, tilt, shift }, home = { turn, tilt };
+  const look = { turn, tilt, shift: 0 }, home = { turn, tilt };
+  const tall = () => Math.max(60, Math.round(typeof height === 'function' ? height(element) : height));
   let last = null;
 
   function draw(pose, floor) {
     last = [pose, floor];
+    look.shift = typeof shift === 'function' ? shift() : shift;
     if (state === 'idle') load();
     if (state === 'loading') waiting.add(() => { if (element.isConnected && last) draw(...last); });
     if (state === 'ready' && !scene && !sceneFailed) {
@@ -436,7 +439,7 @@ export function robotPicture({ label, height = 170, turn = -150, tilt = 14, shif
       if (scene?.canvas.parentNode === element) scene.canvas.remove();
       drawSide(sketch, {
         pitch: pose.pitch, hip: pose.hip?.[0], onStand: pose.onStand, turn: pose.wheel?.[0] ?? 0, travel: pose.travel ?? 0,
-      }, height);
+      }, tall());
       return;
     }
     if (scene.canvas.parentNode !== element) {
@@ -445,7 +448,7 @@ export function robotPicture({ label, height = 170, turn = -150, tilt = 14, shif
       scene.owner = { look, home, again: () => last && draw(...last) };
     }
     sketch.hidden = true;
-    scene.draw(element.clientWidth || 300, height, pose, look, floor);
+    scene.draw(element.clientWidth || 300, tall(), pose, look, floor);
   }
   return { element, draw };
 }

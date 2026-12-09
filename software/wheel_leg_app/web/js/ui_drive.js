@@ -1,7 +1,7 @@
 // The Drive screen: stand the robot up, drive it with a stick, change its height, and watch how it copes.
 // It needs a robot that understands the drive commands. Today that is only the simulated robot.
 
-import { el, fmt, signed, clamp } from './util.js';
+import { el, fmt, signed, clamp, sideways } from './util.js';
 import { drawPath } from './drawing.js';
 import { robotPicture } from './model3d.js';
 import { Strip } from './charts.js';
@@ -81,7 +81,11 @@ export function driveTab(root, app) {
       if (mode === 'balancing') robot.balance(false);
       else if ((mode === 'idle' || mode === 'fallen') && app.safe()) robot.balance(true);
     });
-    const side = robotPicture({ label: 'The robot, seen from behind as it drives', height: 210, turn: -24, tilt: 15, shift: -0.16 });
+    // Upright the picture is a band across the card; sideways it fills the middle of the cockpit, top to bottom.
+    const side = robotPicture({
+      label: 'The robot, seen from behind as it drives', turn: -24, tilt: 15,
+      height: (box) => (sideways() ? box.clientHeight || 210 : 210), shift: () => (sideways() ? 0 : -0.16),
+    });
     const map = el('canvas', { 'aria-label': 'Where the robot has driven, from above' });
     const value = (key, unit) => {
       const b = el('b', {}, '–');
@@ -123,28 +127,29 @@ export function driveTab(root, app) {
       { series: [{ colour: 'info' }, { colour: 'deep' }], min: -100, max: 100, digits: 0 });
 
     Object.assign(p, { dot, word, main, side, map, speed, tilt, height, effort, effortTile, tiltChart, speedChart, effortChart });
+    root.classList.add('cockpit');
     root.replaceChildren(
-      el('div', { class: 'card' },
-        el('div', { class: 'row between' },
+      el('div', { class: 'card cockpit-view' },
+        el('div', { class: 'row between drive-head' },
           el('span', { class: 'mode' }, dot, word, robot.simulated ? el('span', { class: 'tag sim' }, 'Simulated') : null),
           main),
         el('div', { class: 'views' },
           el('figure', { class: 'stagebox' }, side.element, el('figcaption', {}, 'Drag to look round it')),
           el('figure', { class: 'inset' }, map, el('figcaption', {}, 'From above'))),
         el('div', { class: 'tiles four' }, speedTile, tiltTile, heightTile, effortTile)),
-      el('div', { class: 'card' },
+      el('div', { class: 'card cockpit-pad' },
         el('div', { class: 'pad-row' },
-          el('div', { class: 'stack' },
+          el('div', { class: 'stack drive-set' },
             el('div', { class: 'field' }, el('span', {}, 'Top speed, m/s'), top),
             el('div', { class: 'field' }, el('span', {}, 'Height'), heightSlider,
               el('div', { class: 'row between' }, tall,
                 el('button', { type: 'button', class: 'quiet', onclick: () => setHeight(MODEL.standHip) }, 'Standing height')))),
           stickPad()),
-        el('small', {}, 'Stick up drives forward, sideways turns. Let go and the robot stops where it is.')),
+        el('small', { class: 'hint' }, 'Stick up drives forward, sideways turns. Let go and the robot stops where it is.')),
       robot.simulated ? el('div', { class: 'card' },
         el('header', {}, el('h2', {}, 'Try to tip it'), el('span', { class: 'tag sim' }, 'Simulator only')),
         el('div', { class: 'row' }, shove('Push from behind', 1.5), shove('Push from the front', -1.5), shove('Knock it over', 5, 3))) : null,
-      el('div', { class: 'card' },
+      el('div', { class: 'card charts' },
         el('header', {}, el('h2', {}, 'Last 10 seconds'),
           el('button', { type: 'button', class: 'quiet', onclick: () => robot.clearPath() }, 'Clear the path')),
         tiltBox, speedBox, effortBox),
@@ -153,6 +158,7 @@ export function driveTab(root, app) {
 
   function message(title, text, ...buttons) {
     p = null;
+    root.classList.remove('cockpit');
     root.replaceChildren(el('div', { class: 'card' }, el('h2', {}, title), el('p', {}, text), el('div', { class: 'row' }, buttons)));
   }
 

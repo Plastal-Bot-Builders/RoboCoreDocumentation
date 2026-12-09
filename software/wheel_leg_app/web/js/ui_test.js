@@ -1,7 +1,7 @@
 // The Test screen: check the robot part by part before it is asked to balance.
 // Health, tilt, wheels (hold to run), hips (the leg servos) and the bench checks from the leg report.
 
-import { el, fmt, signed, batteryLevel, clamp } from './util.js';
+import { el, fmt, signed, batteryLevel, clamp, sideways } from './util.js';
 import { robotPicture } from './model3d.js';
 
 const SIDES = ['left', 'right'];
@@ -52,14 +52,18 @@ export function testTab(root, app) {
     p.health = { bat, driver, rate, temp, meter, meterBox: el('div', { class: 'meter' }, meter) };
     p.health.batTile = tile('Battery', batV, p.health.meterBox);
     p.health.driverTile = tile('Motor driver', driverV);
-    return el('div', { class: 'card' },
+    return el('div', { class: 'card health-card' },
       el('h2', {}, 'Health'),
       el('div', { class: 'tiles auto4' }, p.health.batTile, p.health.driverTile, tile('Readings', rateV), tile('Board', tempV)));
   }
 
   function tiltCard() {
     const [pitchV, pitch] = big('°'), [rollV, roll] = big('°');
-    const picture = robotPicture({ label: 'The robot, moving as the tilt sensor and the legs do', height: 200, turn: -142, tilt: 12 });
+    // Sideways the picture stays in view beside the tests, as tall as the screen allows.
+    const picture = robotPicture({
+      label: 'The robot, moving as the tilt sensor and the legs do', turn: -142, tilt: 12,
+      height: (box) => (sideways() ? box.clientHeight || 200 : 200),
+    });
     const level = el('button', { type: 'button', class: 'quiet' }, 'Set level here');
     level.addEventListener('click', () => {
       const v = robot.view;
@@ -68,7 +72,7 @@ export function testTab(root, app) {
       app.save();
     });
     p.tilt = { pitch, roll, picture, level, word: el('small', {}) };
-    return el('div', { class: 'card' },
+    return el('div', { class: 'card tilt-card' },
       el('header', {}, el('h2', {}, 'Tilt'), level),
       el('figure', { class: 'stagebox' }, picture.element, el('figcaption', {}, 'Drag to look round it')),
       el('div', { class: 'tiles' },
@@ -406,12 +410,18 @@ export function testTab(root, app) {
   function rebuild() {
     p = { for: robot.link, holds: [], sets: [], wheel: {}, hip: {}, timers: {} };
     p.busy = el('p', { class: 'callout', hidden: true }, 'The robot is balancing. Park it on the Drive screen to use these tests.');
-    root.replaceChildren(p.busy, healthCard(), tiltCard(), wheelsCard(), hipsCard(), checksCard());
+    // Upright the cards run down the page (Health, Tilt, Wheels, Hips, Bench checks; the style sheet orders them).
+    // Sideways the Tilt card with the robot stays on the left while the other cards scroll on the right.
+    root.classList.add('bench');
+    root.replaceChildren(p.busy,
+      el('div', { class: 'bench-side' }, tiltCard()),
+      el('div', { class: 'bench-main' }, healthCard(), wheelsCard(), hipsCard(), checksCard()));
   }
 
   function render() {
     if (robot.status !== 'live') {
       p = null;
+      root.classList.remove('bench');
       root.replaceChildren(el('div', { class: 'card' },
         el('h2', {}, 'Test'),
         el('p', {}, 'Connect a robot to test its battery, tilt sensor, wheels and leg servos one at a time.'),

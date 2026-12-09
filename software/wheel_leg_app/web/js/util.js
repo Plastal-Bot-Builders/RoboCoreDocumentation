@@ -2,6 +2,10 @@
 
 export const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
+/** A phone held sideways: wide and not tall. The style sheet lays the screens out for it with the same test. */
+export const SIDEWAYS = '(orientation: landscape) and (max-height: 540px)';
+export const sideways = () => typeof matchMedia === 'function' && matchMedia(SIDEWAYS).matches;
+
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
 

@@ -1,6 +1,6 @@
 // The app: one robot session, four screens, and a Stop button that is always in reach.
 
-import { $, $$, fmt } from './util.js';
+import { $, $$, fmt, SIDEWAYS } from './util.js';
 import { loadSettings, saveSettings } from './store.js';
 import { Robot } from './robot.js';
 import { WifiLink, SimLink } from './link.js';
@@ -129,6 +129,9 @@ document.addEventListener('visibilitychange', () => {
   robot.setDrive(0, 0);
 });
 window.addEventListener('pagehide', () => robot.disconnect());
+// The pictures and charts are drawn to fit their boxes, so draw again when the boxes change.
+window.addEventListener('resize', () => { dirty = true; });
+matchMedia(SIDEWAYS).addEventListener('change', () => { $('#main').scrollTop = 0; dirty = true; });
 
 window.wheelLeg = { robot, settings };           // for looking around from the browser console
 header();
