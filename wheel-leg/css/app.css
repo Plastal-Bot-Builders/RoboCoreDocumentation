@@ -173,6 +173,9 @@ dl.facts dd { text-align: right; overflow-wrap: anywhere; }
 .tile .k { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tile .v { font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tile .v small { font-size: 12px; font-weight: 400; }
+.tile .note::before { content: " ("; }
+.tile .note::after { content: ")"; }
+.turning span { white-space: nowrap; }
 .tiles.four { gap: 6px; }
 .tiles.four .tile { padding: 7px 6px; text-align: center; }
 .tiles.four .k { font-size: 11px; }
@@ -298,7 +301,7 @@ table.scale tr.key td { font-weight: 600; }
   .dock { grid-area: 2 / 1; display: flex; flex-direction: column; min-height: 0; border-top: 0; }
   .tabs { order: 1; flex: 1; flex-direction: column; justify-content: center; max-width: none; margin: 0; min-height: 0; }
   .tabs button {
-    flex: 1 1 0; min-height: 38px; max-height: 60px; padding: 2px; gap: 1px;
+    flex: 1 1 0; justify-content: center; min-height: 38px; max-height: 60px; padding: 2px; gap: 1px;
     border-top: 0; border-left: 3px solid transparent; color: rgba(247, 241, 227, 0.66); font-size: 11px;
   }
   .tabs button[aria-selected=true] { color: var(--cream); border-left-color: var(--yellow); background: rgba(247, 241, 227, 0.09); }
@@ -322,48 +325,96 @@ table.scale tr.key td { font-weight: 600; }
   #tab-robot, #tab-log { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
   #tab-robot > :not(.card), #tab-robot > .card:only-child, #tab-log > .card:only-child { grid-column: 1 / -1; }
 
-  /* Drive, as a cockpit: state and settings under the left thumb, the robot in the middle from top to bottom,
-     the readings and the stick under the right thumb. The other cards follow below. */
+  /* Drive, as a cockpit: state and settings under the left thumb, the robot in the middle with its readings under
+     it, the stick under the right thumb. All of it fits one screen; the other cards follow below. */
   .tab.cockpit {
     display: grid; grid-template-columns: minmax(150px, 22%) minmax(0, 1fr) minmax(150px, 22%);
-    grid-template-rows: auto minmax(0, 1fr); align-items: start;
+    grid-template-rows: auto minmax(0, 1fr) auto; align-items: start;
   }
   .cockpit > .cockpit-view, .cockpit > .cockpit-pad, .cockpit .pad-row { display: contents; }
   .cockpit .drive-head { grid-area: 1 / 1; flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
   .cockpit .mode { flex-wrap: wrap; min-height: 24px; }
-  .cockpit .drive-set { grid-area: 2 / 1; align-self: end; }
+  .cockpit .drive-set { grid-area: 2 / 1 / 4 / 2; align-self: end; }
   .cockpit .seg { display: flex; align-self: stretch; }
   .cockpit .seg button { flex: 1; }
-  .cockpit .views { grid-area: 1 / 2 / 3 / 3; height: var(--deck); min-height: 230px; }
+  .cockpit .views { grid-area: 1 / 2 / 3 / 3; height: calc(var(--deck) - 52px); min-height: 140px; }
   .cockpit .views .stagebox { height: 100%; }
   .cockpit .robot-picture, .bench .tilt-card .robot-picture { position: absolute; inset: 0; }
-  .cockpit .tiles.four { grid-area: 1 / 3; grid-template-columns: repeat(2, 1fr); }
+  .cockpit .tiles.four { grid-area: 3 / 2; height: 42px; }
+  .cockpit .tiles.four .tile { display: flex; flex-direction: column; justify-content: center; padding: 2px 4px; }
+  .cockpit .tiles.four .k { font-size: 10.5px; line-height: 1.2; }
+  .cockpit .tiles.four .v { font-size: 16px; line-height: 1.2; }
   .cockpit .stick {
-    grid-area: 2 / 3; align-self: end; justify-self: center; margin-bottom: 4px;
-    width: min(100%, 168px, var(--deck) - 124px); height: auto; aspect-ratio: 1;
+    grid-area: 1 / 3 / 4 / 4; align-self: center; justify-self: center;
+    width: min(100%, 168px, var(--deck) - 16px); height: auto; aspect-ratio: 1;
   }
   .cockpit .hint { display: none; }
   .cockpit > .card:not(.cockpit-view):not(.cockpit-pad) { grid-column: 1 / -1; }
   .cockpit .charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 14px; }
   .cockpit .charts > header { grid-column: 1 / -1; }
 
-  /* Test: the robot stays in view on the left while the tests scroll on the right. */
-  .tab.bench { display: grid; grid-template-columns: minmax(220px, 40%) minmax(0, 1fr); align-items: start; }
-  .bench > .callout { grid-column: 1 / -1; }
+  /* Test: the robot stays in view on the left while the tests scroll on the right. In the Tilt card the numbers
+     stand beside the picture, never on top of it. */
+  .tab.bench { display: grid; grid-template-columns: minmax(250px, 48%) minmax(0, 1fr); align-items: start; }
   .bench-side { display: block; grid-column: 1; position: sticky; top: 10px; min-width: 0; }
   .bench-main { display: flex; flex-direction: column; gap: 10px; grid-column: 2; min-width: 0; }
-  .bench .tilt-card { position: relative; height: var(--deck); min-height: 230px; padding: 10px; gap: 8px; }
-  .bench .tilt-card .stagebox { flex: 1; min-height: 0; }
+  .bench .tilt-card {
+    display: grid; grid-template-columns: minmax(120px, 36%) minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 6px 8px; min-height: var(--deck); padding: 10px;
+  }
+  .bench .tilt-card > header { display: contents; }
+  .bench .tilt-card h2 { grid-area: 1 / 1; }
+  .bench .tilt-card .tiles { grid-area: 2 / 1; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .bench .tilt-card .tile { padding: 4px 8px; }
+  .bench .tilt-card .tile .k { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 4px; font-size: 11px; line-height: 1.2; }
+  .bench .tilt-card .tile .note { font-size: 9.5px; white-space: nowrap; }
+  .bench .tilt-card .tile .note::before, .bench .tilt-card .tile .note::after { content: none; }
+  .bench .tilt-card .tile .v { font-size: 17px; line-height: 1.2; }
+  .bench .tilt-card .turning { grid-area: 3 / 1; padding: 0 2px; font-size: 10.5px; line-height: 1.3; }
+  .bench .tilt-card .turning span { display: block; }
+  .bench .tilt-card .turning .sep { display: none; }
+  .bench .tilt-card > header > button { grid-area: 4 / 1; min-height: 32px; padding: 4px 6px; font-size: 12px; }
+  .bench .tilt-card .stagebox { grid-area: 1 / 2 / 5 / 3; min-height: 0; }
   .bench .tilt-card figcaption { display: none; }
-  .bench .tilt-card .tiles { position: absolute; left: 16px; right: 16px; bottom: 16px; gap: 6px; }
-  .bench .tilt-card .tile { padding: 4px 8px; background: var(--surface); box-shadow: 0 0 0 1px var(--line); opacity: 0.94; }
-  .bench .tilt-card .tile .k { font-size: 11px; white-space: normal; line-height: 1.15; }
-  .bench .tilt-card .tile .v { font-size: 17px; }
-  .bench .tilt-card > small { position: absolute; left: 18px; right: 18px; top: 60px; font-size: 11px; line-height: 1.25; pointer-events: none; }
+  /* Health: a long name may take two lines; the tiles share their rows, so the numbers still stand in one line. */
+  .bench .auto4 { grid-template-rows: auto auto auto; gap: 0 6px; }
+  .bench .auto4 .tile { display: grid; grid-template-rows: subgrid; grid-row: span 3; padding: 7px 6px; }
+  .bench .auto4 .k { font-size: 11px; white-space: normal; line-height: 1.2; }
 }
 @supports (height: 100dvh) {
   @media (orientation: landscape) and (max-height: 540px) {
     .tab { --deck: calc(100dvh - 20px - env(safe-area-inset-bottom)); }
     dialog { max-height: 94dvh; }
   }
+}
+
+/* Sideways inside a browser, whose bars leave only about 260 to 300 px of height: everything gets tighter, so the
+   rail never overlaps and Drive still fits one screen. */
+@media (orientation: landscape) and (max-height: 350px) {
+  .bar { gap: 4px; padding-top: calc(5px + env(safe-area-inset-top)); padding-bottom: 4px; }
+  .brand { gap: 2px; }
+  .brand img { width: 56px; }
+  .app-name { font-size: 11px; }
+  .status { position: relative; overflow: visible; min-height: 30px; padding: 4px 2px; font-size: 10.5px; line-height: 1.1; }
+  .status .dot { position: absolute; top: -3px; right: -3px; box-shadow: 0 0 0 2px var(--navy); }
+  .tabs { overflow: hidden; }
+  .tabs button { min-height: 0; gap: 0; font-size: 10.5px; line-height: 1.15; }
+  .tabs svg { width: 19px; height: 19px; }
+  .stop { min-height: 40px; margin: 3px 6px 5px; font-size: 19px; }
+
+  .cockpit .drive-head { gap: 6px; }
+  .cockpit .mode .tag { display: none; }                      /* the rail already says it */
+  .cockpit .drive-head button { min-height: 40px; }
+  .cockpit .drive-set { gap: 6px; }
+  .cockpit .field { gap: 2px; }
+  .cockpit .seg button { min-height: 34px; padding: 4px 6px; }
+  /* Height: the name and "Standing height" on one line, the slider under them; the mm are in the readings. */
+  .cockpit .drive-set .field + .field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 6px; }
+  .cockpit .drive-set .field + .field > .row { display: contents; }
+  .cockpit .drive-set .field + .field > input { grid-area: 2 / 1 / 3 / 3; height: 30px; }
+  .cockpit .drive-set .field + .field output { display: none; }
+  .cockpit .drive-set .field + .field button { grid-area: 1 / 2; min-height: 28px; padding: 2px 7px; font-size: 11.5px; white-space: nowrap; }
+}
+@media (orientation: landscape) and (max-height: 255px) {
+  .app-name, .bench .tilt-card h2 { display: none; }
 }
