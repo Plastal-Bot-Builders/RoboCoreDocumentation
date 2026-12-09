@@ -14,8 +14,9 @@ export function defaultHost(loc = globalThis.location) {
 /** Why this page can't reach a robot over Wi-Fi, or '' when it can. */
 export function wifiBlocked(loc = globalThis.location) {
   if (loc?.protocol === 'https:') {
-    return 'A secure (https) page isn’t allowed to talk to the robot. Join the robot’s hotspot and open ' +
-      `http://${ROBOT_ADDRESS} instead.`;
+    return 'This copy of the app came from the internet (https), and a phone won’t let such a page talk to the ' +
+      'robot’s hotspot. Use the simulated robot here. For the real robot, join the robot’s hotspot and open ' +
+      `http://${ROBOT_ADDRESS}.`;
   }
   return '';
 }

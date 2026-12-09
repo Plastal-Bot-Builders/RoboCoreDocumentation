@@ -72,6 +72,9 @@ def build():
     css = re.sub(r"/\*.*?\*/", "", css, flags=re.S)
 
     html = (WEB / "index.html").read_text()
+    html, cut = re.subn(r"<!-- web-only.*?<!-- /web-only -->\n", "", html, flags=re.S)
+    if cut != 1:
+        sys.exit("index.html should have exactly one web-only block (the lines a web server copy adds)")
     swaps = {
         '<link rel="stylesheet" href="css/app.css">': f"<style>\n{css}</style>",
         '<script type="module" src="js/main.js"></script>': f"<script>\n{script}\n</script>",

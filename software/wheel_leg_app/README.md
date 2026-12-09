@@ -24,6 +24,43 @@ python3 tools/serve.py
 Open http://localhost:8703, press **Use the simulated robot**, then look at Test and Drive. On a computer the arrow
 keys drive too.
 
+### On a phone, on the same Wi-Fi as this computer
+
+```bash
+python3 tools/serve.py --lan
+```
+
+It prints an address such as `http://192.168.1.125:8703`, and a code to scan. Open that on the phone. It works while
+the command runs and the phone is on the same Wi-Fi. The address is this computer's and can change when the router
+restarts; the command prints the current one each time.
+
+### On a phone, anywhere (simulated robot only)
+
+**https://plastal-bot-builders.github.io/RoboCoreDocumentation/wheel-leg/**
+
+The same app, published with GitHub Pages. A page from the internet cannot talk to the real robot: phone browsers
+do not let an https page reach the robot's hotspot. So this copy runs the simulated robot, and the real robot is
+reached from the page it serves itself (next section). In the browser's menu, **Add to Home Screen** gives an app
+icon that opens full screen (on Android it also opens sideways).
+
+To publish a new version:
+
+```bash
+python3 tools/publish_pages.py --push
+```
+
+Without `--push` it only lists what would change. Only `web/` goes up, to the `gh-pages` branch. GitHub Pages
+publishes that branch and nothing else of the private repository, and the page asks search engines not to list it.
+
+### Held sideways
+
+Turn the phone sideways and every screen changes to a landscape layout: the name, the four screens and Stop move to
+a rail on the left; Drive becomes a cockpit with the settings under the left thumb, the robot in the middle and the
+stick under the right thumb; on Test the robot stays in view on the left while the tests scroll on the right.
+Upright still works as before.
+
+![Drive, held sideways](docs/screens/landscape-drive.jpeg)
+
 ## With the real robot
 
 The robot serves the app itself, because a phone on the robot's hotspot has no internet.
@@ -136,6 +173,8 @@ whatever the leg height.
 | `web/js/model3d.js`, `web/model.bin` | The 3D view and the robot's shape |
 | `web/js/drawing.js`, `charts.js` | The robot sketch (stand-in for the 3D view), the path map, the moving charts |
 | `tools/fusion/`, `tools/make_model.py`, `model_src/` | From Fusion to `web/model.bin` |
+| `tools/serve.py`, `tools/publish_pages.py` | Serve it on this computer (`--lan`: also to a phone on the same Wi-Fi); publish `web/` with GitHub Pages |
+| `web/manifest.webmanifest`, `web/brand/icon*.png` | What a phone needs to add the app to its home screen (web copy only) |
 | `firmware/v2_bringup/` | The board's test program 1.4 = 1.3 + `app_server.h` + `app_page.h` + `app_model.h` (1.45 MB, 43% of the space) |
 
 The copy on GitHub leaves out `dist/` and `model_src/`. `python3 tools/build.py` makes `dist/` again; the two
