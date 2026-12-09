@@ -38,7 +38,9 @@ export function testTab(root, app) {
   let linked = true;                  // move both legs together
   const timers = {};                  // check id -> time the 10 minutes end
 
-  const tile = (key, value, extra) => el('div', { class: 'tile' }, el('div', { class: 'k' }, key), value, extra);
+  // note: a short remark after the name (upright in brackets, sideways small beside it).
+  const tile = (key, value, extra, note) => el('div', { class: 'tile' },
+    el('div', { class: 'k' }, key, note ? el('span', { class: 'note' }, note) : null), value, extra);
   const big = (unit) => {
     const b = el('b', {}, '–');
     return [el('div', { class: 'v' }, b, unit ? el('small', {}, ` ${unit}`) : null), b];
@@ -71,13 +73,16 @@ export function testTab(root, app) {
       settings.level = zeroed || !v ? { pitch: 0, roll: 0 } : { pitch: v.pitch, roll: v.roll };
       app.save();
     });
-    p.tilt = { pitch, roll, picture, level, word: el('small', {}) };
+    // Three short pieces, so that sideways they can stand under each other beside the picture.
+    const rates = [el('span', {}), el('span', {}), el('span', {})];
+    const comma = () => el('span', { class: 'sep' }, ', ');
+    p.tilt = { pitch, roll, picture, level, rates };
     return el('div', { class: 'card tilt-card' },
       el('header', {}, el('h2', {}, 'Tilt'), level),
       el('figure', { class: 'stagebox' }, picture.element, el('figcaption', {}, 'Drag to look round it')),
       el('div', { class: 'tiles' },
-        tile('Pitch (nose down is +)', pitchV), tile('Roll (left side up is +)', rollV)),
-      p.tilt.word);
+        tile('Pitch', pitchV, null, 'nose down is +'), tile('Roll', rollV, null, 'left side up is +')),
+      el('small', { class: 'turning' }, el('span', {}, 'Turning: '), rates[0], comma(), rates[1], comma(), rates[2]));
   }
 
   // ------------------------------------------------------------------ wheels
@@ -413,9 +418,10 @@ export function testTab(root, app) {
     // Upright the cards run down the page (Health, Tilt, Wheels, Hips, Bench checks; the style sheet orders them).
     // Sideways the Tilt card with the robot stays on the left while the other cards scroll on the right.
     root.classList.add('bench');
-    root.replaceChildren(p.busy,
+    // The "robot is balancing" note leads the tests: upright it is first on the page, sideways it tops the right column.
+    root.replaceChildren(
       el('div', { class: 'bench-side' }, tiltCard()),
-      el('div', { class: 'bench-main' }, healthCard(), wheelsCard(), hipsCard(), checksCard()));
+      el('div', { class: 'bench-main' }, p.busy, healthCard(), wheelsCard(), hipsCard(), checksCard()));
   }
 
   function render() {
@@ -451,7 +457,9 @@ export function testTab(root, app) {
     p.tilt.pitch.textContent = signed(pitch, 1);
     p.tilt.roll.textContent = signed(roll, 1);
     p.tilt.level.textContent = zero.pitch || zero.roll ? 'Clear level' : 'Set level here';
-    p.tilt.word.textContent = `Turning: ${signed(view.gyr[1], 0)}°/s nose, ${signed(view.gyr[0], 0)}°/s side, ${signed(view.gyr[2], 0)}°/s spin`;
+    p.tilt.rates[0].textContent = `${signed(view.gyr[1], 0)}°/s nose`;
+    p.tilt.rates[1].textContent = `${signed(view.gyr[0], 0)}°/s side`;
+    p.tilt.rates[2].textContent = `${signed(view.gyr[2], 0)}°/s spin`;
     const resting = view.mode === 'test' || ((view.mode === 'idle' || view.mode === 'fallen') && Math.abs(view.pitch) < 8);
     const turns = 2 * Math.PI / settings.wheels.countsPerTurn;
     p.tilt.picture.draw({

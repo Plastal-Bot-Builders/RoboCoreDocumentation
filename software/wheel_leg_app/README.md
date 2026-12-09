@@ -55,11 +55,17 @@ publishes that branch and nothing else of the private repository, and the page a
 ### Held sideways
 
 Turn the phone sideways and every screen changes to a landscape layout: the name, the four screens and Stop move to
-a rail on the left; Drive becomes a cockpit with the settings under the left thumb, the robot in the middle and the
-stick under the right thumb; on Test the robot stays in view on the left while the tests scroll on the right.
-Upright still works as before.
+a rail on the left; Drive becomes a cockpit with the settings under the left thumb, the robot in the middle with its
+readings under it, and the stick under the right thumb; on Test the robot stays in view on the left, with its tilt
+numbers beside it, while the tests scroll on the right. Upright still works as before.
+
+Inside a phone browser the address and tab bars leave only about 260 to 300 px of height. Below 350 px everything
+gets tighter so that Drive still fits one screen and Stop is always in view (checked down to 240 px). Added to the
+home screen, the app opens without those bars and has the full height.
 
 ![Drive, held sideways](docs/screens/landscape-drive.jpeg)
+
+![Test, held sideways inside a phone browser](docs/screens/landscape-test-in-browser.jpeg)
 
 ## With the real robot
 
