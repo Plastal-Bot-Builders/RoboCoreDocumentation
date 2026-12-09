@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B2A41">
+<meta name="robots" content="noindex">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Wheel-Leg">
+<title>RoboCore Wheel-Leg</title>
+<link rel="icon" href="data:,">
+<!-- web-only: for a copy on a web server (home-screen icon, opens full screen and sideways). The robot serves the
+     page as one file, so tools/build.py leaves these lines out. -->
+<link rel="icon" type="image/png" href="brand/icon-192.png">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!-- /web-only -->
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <img src="brand/robocore.svg" alt="RoboCore" width="74" height="24">
+    <span class="app-name">Wheel-Leg</span>
+  </div>
+  <button id="status" class="status" type="button" aria-label="Connection">
+    <span class="dot" id="status-dot"></span><span id="status-text">Not connected</span>
+  </button>
+</header>
+
+<main id="main">
+  <section class="tab" id="tab-robot" aria-labelledby="tabbtn-robot"></section>
+  <section class="tab" id="tab-test" aria-labelledby="tabbtn-test" hidden></section>
+  <section class="tab" id="tab-drive" aria-labelledby="tabbtn-drive" hidden></section>
+  <section class="tab" id="tab-log" aria-labelledby="tabbtn-log" hidden></section>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<footer class="dock">
+  <button id="stop" class="stop" type="button" hidden>Stop</button>
+  <nav class="tabs" role="tablist" aria-label="Screens">
+    <button role="tab" id="tabbtn-robot" data-tab="robot" aria-selected="true" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 0 1 14 0M8.5 12a3.5 3.5 0 0 1 7 0"/><circle cx="12" cy="12" r="1"/><path d="M12 13v7"/></svg>
+      <span>Robot</span>
+    </button>
+    <button role="tab" id="tabbtn-test" data-tab="test" aria-selected="false" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h3M11 12h9M4 18h9M17 18h3"/><circle cx="16" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="18" r="2"/></svg>
+      <span>Test</span>
+    </button>
+    <button role="tab" id="tabbtn-drive" data-tab="drive" aria-selected="false" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3"/><path d="M12 5.5v2M12 16.5v2M5.5 12h2M16.5 12h2"/></svg>
+      <span>Drive</span>
+    </button>
+    <button role="tab" id="tabbtn-log" data-tab="log" aria-selected="false" type="button">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l4-6 4 3 4-8 4 5"/><path d="M4 21h16"/></svg>
+      <span>Log</span>
+    </button>
+  </nav>
+</footer>
+
+<dialog id="arm" aria-labelledby="arm-title">
+  <h2 id="arm-title">Before anything moves</h2>
+  <ul>
+    <li>Put the robot on a stand, with both <b>wheels off the table</b>.</li>
+    <li>Keep fingers, hair and cables away from the wheels and the legs.</li>
+    <li>The red <b>Stop</b> button turns the motors and servos off at once.</li>
+  </ul>
+  <div class="row end">
+    <button type="button" id="arm-no">Not yet</button>
+    <button type="button" id="arm-yes" class="primary">It’s safe, go on</button>
+  </div>
+</dialog>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

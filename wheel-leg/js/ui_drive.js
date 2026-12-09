@@ -1,0 +1,257 @@
+// The Drive screen: stand the robot up, drive it with a stick, change its height, and watch how it copes.
+// It needs a robot that understands the drive commands. Today that is only the simulated robot.
+
+import { el, fmt, signed, clamp, sideways } from './util.js';
+import { drawPath } from './drawing.js';
+import { robotPicture } from './model3d.js';
+import { Strip } from './charts.js';
+import { MODEL, baseHeight } from './physics.js';
+
+const MODES = {
+  idle: ['Resting', ''], starting: ['Standing up…', 'busy'], balancing: ['Balancing', 'live'],
+  parking: ['Parking…', 'busy'], fallen: ['Fallen. Motors off', 'bad'],
+};
+const SPEEDS = [0.1, 0.2, 0.3];
+const DEAD = 0.12;                    // the middle of the stick does nothing
+
+export function driveTab(root, app) {
+  const { robot, settings } = app;
+  let p = null;
+  const stick = { x: 0, y: 0 };       // -1..1: x right, y up
+  const keys = new Set();
+
+  function applyStick() {
+    const shape = (v) => (Math.abs(v) < DEAD ? 0 : Math.sign(v) * (Math.abs(v) - DEAD) / (1 - DEAD));
+    // Right on the stick turns right, which is a negative turn rate (left is +).
+    robot.setDrive(shape(stick.y) * settings.driveSpeed, -shape(stick.x) * MODEL.maxTurn);
+    if (p) p.knob.style.transform = `translate(${stick.x * p.reach}px, ${-stick.y * p.reach}px)`;
+  }
+
+  function stickPad() {
+    const knob = el('div', { class: 'knob' });
+    const pad = el('div', { class: 'stick off', role: 'application', tabindex: 0,
+      'aria-label': 'Drive stick. Up is forward, sideways turns. Arrow keys work too.' }, knob);
+    const move = (e) => {
+      const box = pad.getBoundingClientRect();
+      p.reach = box.width / 2 - 34;
+      let x = (e.clientX - box.left - box.width / 2) / p.reach, y = -(e.clientY - box.top - box.height / 2) / p.reach;
+      const far = Math.hypot(x, y);
+      if (far > 1) { x /= far; y /= far; }
+      stick.x = x; stick.y = y;
+      applyStick();
+    };
+    const centre = () => {
+      pad.dataset.held = '';
+      stick.x = stick.y = 0;
+      applyStick();
+    };
+    pad.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      if (robot.view?.mode !== 'balancing') return app.toast('Start balancing first.');
+      pad.setPointerCapture?.(e.pointerId);
+      pad.dataset.held = '1';
+      move(e);
+    });
+    pad.addEventListener('pointermove', (e) => { if (pad.dataset.held) move(e); });
+    for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) pad.addEventListener(type, centre);
+    pad.addEventListener('contextmenu', (e) => e.preventDefault());
+    p.knob = knob;
+    p.pad = pad;
+    p.reach = 50;
+    return pad;
+  }
+
+  function chart(title, legend, options) {
+    const canvas = el('canvas', { 'aria-label': `${title}, last 10 seconds` });
+    const strip = new Strip(canvas, options);
+    p.charts.push(strip);
+    return [strip, el('div', { class: 'chart' },
+      el('div', { class: 'legend' }, el('b', {}, title),
+        el('span', {}, legend.map(([text, colour, dash]) =>
+          el('span', {}, el('i', { class: dash ? 'dash' : '', style: `border-color: var(--${colour}); margin-left: 10px` }), text)))),
+      canvas)];
+  }
+
+  function build() {
+    p = { for: robot.link, charts: [] };
+    const dot = el('span', { class: 'dot' }), word = el('span', {}, 'Resting');
+    const main = el('button', { type: 'button', class: 'primary' }, 'Start balancing');
+    main.addEventListener('click', () => {
+      const mode = robot.view?.mode;
+      if (mode === 'balancing') robot.balance(false);
+      else if ((mode === 'idle' || mode === 'fallen') && app.safe()) robot.balance(true);
+    });
+    // Upright the picture is a band across the card; sideways it fills the middle of the cockpit, top to bottom.
+    const side = robotPicture({
+      label: 'The robot, seen from behind as it drives', turn: -24, tilt: 15,
+      height: (box) => (sideways() ? box.clientHeight || 210 : 210), shift: () => (sideways() ? 0 : -0.16),
+    });
+    const map = el('canvas', { 'aria-label': 'Where the robot has driven, from above' });
+    const value = (key, unit) => {
+      const b = el('b', {}, '–');
+      return [b, el('div', { class: 'tile' }, el('div', { class: 'k' }, `${key} ${unit}`), el('div', { class: 'v' }, b))];
+    };
+    const [speed, speedTile] = value('Speed', 'm/s'), [tilt, tiltTile] = value('Tilt', '°');
+    const [height, heightTile] = value('Height', 'mm'), [effort, effortTile] = value('Motors', '%');
+
+    const top = el('div', { class: 'seg', role: 'group', 'aria-label': 'Top speed' },
+      SPEEDS.map((v) => {
+        const b = el('button', { type: 'button', 'aria-pressed': String(v === settings.driveSpeed) }, v.toFixed(1));
+        b.addEventListener('click', () => {
+          settings.driveSpeed = v;
+          app.save();
+          for (const other of top.children) other.setAttribute('aria-pressed', String(other === b));
+        });
+        return b;
+      }));
+    const h = settings.hips;
+    const tall = el('output', { class: 'num' });
+    const heightSlider = el('input', { type: 'range', min: h.min, max: h.max, step: 1, value: robot.drive.hip, 'aria-label': 'Body height' });
+    const setHeight = (degrees) => {
+      robot.setHeight(clamp(degrees, h.min, h.max));
+      heightSlider.value = robot.drive.hip;
+      tall.textContent = `${fmt(baseHeight(robot.drive.hip))} mm`;
+    };
+    heightSlider.addEventListener('input', () => setHeight(Number(heightSlider.value)));
+    setHeight(robot.drive.hip);
+
+    const shove = (text, force, times = 1) => el('button', { type: 'button', onclick: () => {
+      if (robot.view?.mode !== 'balancing') return app.toast('Start balancing first.');
+      for (let i = 0; i < times; i++) setTimeout(() => robot.send(`push ${force}`), i * 90);
+    } }, text);
+
+    const [tiltChart, tiltBox] = chart('Tilt, °', [['tilt', 'info']], { series: [{ colour: 'info' }], min: -10, max: 10 });
+    const [speedChart, speedBox] = chart('Speed, m/s', [['speed', 'info'], ['asked', 'muted', true]],
+      { series: [{ colour: 'info' }, { colour: 'muted', dash: true }], min: -0.35, max: 0.35, digits: 2 });
+    const [effortChart, effortBox] = chart('Motors, %', [['left', 'info'], ['right', 'yellow-deep']],
+      { series: [{ colour: 'info' }, { colour: 'deep' }], min: -100, max: 100, digits: 0 });
+
+    Object.assign(p, { dot, word, main, side, map, speed, tilt, height, effort, effortTile, tiltChart, speedChart, effortChart });
+    root.classList.add('cockpit');
+    root.replaceChildren(
+      el('div', { class: 'card cockpit-view' },
+        el('div', { class: 'row between drive-head' },
+          el('span', { class: 'mode' }, dot, word, robot.simulated ? el('span', { class: 'tag sim' }, 'Simulated') : null),
+          main),
+        el('div', { class: 'views' },
+          el('figure', { class: 'stagebox' }, side.element, el('figcaption', {}, 'Drag to look round it')),
+          el('figure', { class: 'inset' }, map, el('figcaption', {}, 'From above'))),
+        el('div', { class: 'tiles four' }, speedTile, tiltTile, heightTile, effortTile)),
+      el('div', { class: 'card cockpit-pad' },
+        el('div', { class: 'pad-row' },
+          el('div', { class: 'stack drive-set' },
+            el('div', { class: 'field' }, el('span', {}, 'Top speed, m/s'), top),
+            el('div', { class: 'field' }, el('span', {}, 'Height'), heightSlider,
+              el('div', { class: 'row between' }, tall,
+                el('button', { type: 'button', class: 'quiet', onclick: () => setHeight(MODEL.standHip) }, 'Standing height')))),
+          stickPad()),
+        el('small', { class: 'hint' }, 'Stick up drives forward, sideways turns. Let go and the robot stops where it is.')),
+      robot.simulated ? el('div', { class: 'card' },
+        el('header', {}, el('h2', {}, 'Try to tip it'), el('span', { class: 'tag sim' }, 'Simulator only')),
+        el('div', { class: 'row' }, shove('Push from behind', 1.5), shove('Push from the front', -1.5), shove('Knock it over', 5, 3))) : null,
+      el('div', { class: 'card charts' },
+        el('header', {}, el('h2', {}, 'Last 10 seconds'),
+          el('button', { type: 'button', class: 'quiet', onclick: () => robot.clearPath() }, 'Clear the path')),
+        tiltBox, speedBox, effortBox),
+    );
+  }
+
+  function message(title, text, ...buttons) {
+    p = null;
+    root.classList.remove('cockpit');
+    root.replaceChildren(el('div', { class: 'card' }, el('h2', {}, title), el('p', {}, text), el('div', { class: 'row' }, buttons)));
+  }
+
+  const useSim = (label, primary) => el('button', { type: 'button', class: primary ? 'primary' : '', onclick: async () => {
+    if (robot.status !== 'off') robot.disconnect();
+    await app.connect('sim');
+  } }, label);
+
+  function render() {
+    if (robot.status !== 'live') {
+      message('Drive',
+        'Stand the robot up, drive it with a stick and change its height. The real robot can’t balance yet, so for now ' +
+        'this screen works with the simulated robot.',
+        useSim('Use the simulated robot', true),
+        el('button', { type: 'button', onclick: () => app.go('robot') }, 'Connect a robot'));
+    } else if (!robot.canDrive) {
+      message('This robot can’t balance yet',
+        `Its board runs the test program (${robot.hello?.fw ?? 'v2_bringup'}), which has no balance control. ` +
+        'Use the Test screen with it now. The Drive screen will work with it once the balance program is on the board.',
+        el('button', { type: 'button', class: 'primary', onclick: () => app.go('test') }, 'Go to Test'),
+        useSim('Switch to the simulated robot'));
+    } else if (!p || p.for !== robot.link) build();
+  }
+
+  // Arrow keys and W A S D drive too, for a computer.
+  const KEYS = { ArrowUp: [0, 1], w: [0, 1], ArrowDown: [0, -1], s: [0, -1], ArrowLeft: [-1, 0], a: [-1, 0], ArrowRight: [1, 0], d: [1, 0] };
+  const fromKeys = () => {
+    let x = 0, y = 0;
+    for (const k of keys) { x += KEYS[k][0]; y += KEYS[k][1]; }
+    stick.x = clamp(x, -1, 1); stick.y = clamp(y, -1, 1);
+    applyStick();
+  };
+  document.addEventListener('keydown', (e) => {
+    if (!p || root.hidden || !KEYS[e.key] || /^(INPUT|SELECT|TEXTAREA)$/.test(e.target.tagName)) return;
+    e.preventDefault();
+    if (robot.view?.mode !== 'balancing') return;
+    keys.add(e.key);
+    fromKeys();
+  });
+  document.addEventListener('keyup', (e) => {
+    if (keys.delete(e.key)) fromKeys();
+  });
+  robot.on('stop', () => { keys.clear(); stick.x = stick.y = 0; if (p) applyStick(); });
+
+  // Every reading goes into the charts, also while the screen is slow to redraw.
+  robot.on('state', (view) => {
+    if (!p || view.speed == null) return;
+    const t = view.t / 1000, duty = view.duty ?? [0, 0];
+    p.tiltChart.push(t, [view.pitch]);
+    p.speedChart.push(t, [view.speed, view.ask?.[0] ?? null]);
+    p.effortChart.push(t, [duty[0] * 100, duty[1] * 100]);
+  });
+
+  const follow = { heading: 0, t: null };     // where the 3D camera is looking from, turning after the robot
+
+  function update(view) {
+    if (!p || !view || view.speed == null) return;
+    const [text, kind] = MODES[view.mode] ?? [view.mode, ''];
+    p.word.textContent = text;
+    p.dot.className = `dot ${kind}`;
+    const m = view.mode;
+    p.main.textContent = m === 'balancing' ? 'Park' : m === 'fallen' ? 'Stand it up again' : m === 'idle' ? 'Start balancing' : 'Wait…';
+    p.main.disabled = m === 'starting' || m === 'parking';
+    p.main.classList.toggle('primary', m !== 'balancing');
+    p.pad.classList.toggle('off', m !== 'balancing');
+    if (m !== 'balancing' && (stick.x || stick.y)) { keys.clear(); stick.x = stick.y = 0; applyStick(); }
+
+    const perTurn = settings.wheels.countsPerTurn;
+    const counts = (view.left.counts + robot.zero.left + view.right.counts + robot.zero.right) / 2;
+    // The camera stays behind the robot but comes round slowly, so a turn shows before the view catches up.
+    const at = robot.pose, dt = clamp((view.t - (follow.t ?? view.t)) / 1000, 0, 0.25);
+    let gap = (at.heading - follow.heading) % (2 * Math.PI);
+    if (gap > Math.PI) gap -= 2 * Math.PI; else if (gap < -Math.PI) gap += 2 * Math.PI;
+    follow.heading = Math.abs(gap) > 2.5 ? at.heading : follow.heading + gap * (1 - Math.exp(-dt / 0.5));
+    follow.t = view.t;
+    const turns = 2 * Math.PI / perTurn;
+    p.side.draw({
+      pitch: view.pitch, hip: [view.hip[0] ?? MODEL.standHip, view.hip[1] ?? view.hip[0] ?? MODEL.standHip],
+      onStand: (m === 'idle' || m === 'fallen') && Math.abs(view.pitch) < 8,
+      wheel: [(view.left.counts + robot.zero.left) * turns, (view.right.counts + robot.zero.right) * turns],
+      heading: at.heading - follow.heading, travel: counts / perTurn * 2 * Math.PI * MODEL.wheelRadius,
+    }, [at.x * 1000, at.y * 1000, Math.PI / 2 - follow.heading]);
+    drawPath(p.map, { path: robot.path, pose: robot.pose }, 92);
+
+    const duty = view.duty ?? [0, 0], hard = Math.max(Math.abs(duty[0]), Math.abs(duty[1]));
+    p.speed.textContent = signed(view.speed, 2);
+    p.tilt.textContent = signed(view.pitch, 1);
+    p.height.textContent = fmt(baseHeight(view.hip[0] ?? MODEL.standHip));
+    p.effort.textContent = fmt(hard * 100);
+    p.effortTile.classList.toggle('alert', hard > 0.95);
+
+    for (const c of p.charts) c.draw();
+  }
+
+  return { render, update };
+}
