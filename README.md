@@ -136,6 +136,8 @@ software/          Software
   board_twin/        Board test page (digital twin): the on-screen board follows a real V2 controller
                      live over USB or Wi-Fi; web page (web/) and its firmware (firmware/)
   play_app/          RoboCore Play phone app concept: concept.md, Figma plugin, review screens
+  wheel_leg_app/     Phone web app to test (real board) and drive (simulated) the wheel-leg robot, with the
+                     robot's CAD model in 3D; web page (web/), tests, and the firmware that serves it
   firmware/motion/   Arm-aware braking limiter (C, with tests)
   firmware/v2_bringup/  V2 bring-up test program (serial protocol: docs/RoboCore_V2_twin_protocol.md)
 design/            Brand

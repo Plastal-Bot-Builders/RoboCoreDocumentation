@@ -62,5 +62,7 @@ sync $RCP/RoboCore_Progress/ docs/progress_tracker/
 # software: board twin (web page + firmware, not build output), RoboCore Play app concept
 sync $RCP/RoboCore_Board_Twin/ software/board_twin/ --exclude build/ --exclude .pio/
 sync $RCP/RoboCore_Play_App/ software/play_app/
+# wheel-leg robot phone app (web page + bring-up firmware that serves it): no build output, no Fusion mesh export
+sync $RCP/RoboCore_WheelLeg_App/ software/wheel_leg_app/ --exclude dist/ --exclude model_src/
 # not synced: community posts (Community_Updates_*), social posts, business cards, grant applications, crowdfunding
 # answers, pitch decks (MineTech), pitch and other videos, EO Robotics work
