@@ -31,6 +31,8 @@ ap.add_argument('--parts', action='store_true', help='write <shot>_parts.json: e
 ap.add_argument('--no-render', action='store_true', help='with --parts: only write the part maps')
 ap.add_argument('--exposure', type=float, default=0.15)
 ap.add_argument('--light', type=float, default=1.0, help='multiplier on all softbox energies')
+ap.add_argument('--board', default='controller', choices=['controller', 'line_sensor', 'ultrasonic'],
+                help='which RoboCore board: its GLB materials and shot list (the sensor boards were added 2026-12-10)')
 A = ap.parse_args(sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else [])
 SCALE = 10.0          # work at 10x size: 68 mm board = 0.68 m (healthier light and DOF numbers)
 
@@ -87,6 +89,46 @@ MATERIALS = {
     'mat_38': SILK, 'mat_39': SILK,
     'mat_40': MASK, 'mat_41': MASK,
 }
+
+# The two sensor boards (sensors/line_sensor, sensors/ultrasonic; designed 2026-10-05, not made). KiCad numbers the GLB
+# materials per board, so each has its own map; the board layers are mat_12..18 on both (18 = substrate -> fr4()).
+TCRT_BLUE = dict(base=(0.015, 0.06, 0.42), metal=0, rough=0.18, coat=0.5)    # TCRT5000 emitter (tinted LED dome)
+ALU = dict(base=(0.80, 0.80, 0.81), metal=1, rough=0.34)                      # 16 mm transducer cans, satin aluminium
+BOARD_LAYERS = {'mat_12': COPPER, 'mat_13': ENIG, 'mat_14': SILK, 'mat_15': SILK, 'mat_16': MASK, 'mat_17': MASK}
+LINE_MATERIALS = {
+    'mat_0': TIN,        # MLCC / resistor terminations
+    'mat_1': MLCC,       # capacitor bodies
+    'mat_2': BLACK,      # TCRT5000 housings, LM339 body
+    'mat_3': TIN,        # leads, JST pins
+    'mat_4': MARK,       # LM339 pin-1 dot
+    'mat_5': CERAMIC,    # resistor and LED bodies
+    'mat_6': GOLD,       # LED terminals
+    'mat_7': LEDDIE,     # LED dies (green)
+    'mat_8': EPOXY,      # resistor top coat
+    'mat_9': NYLON,      # JST SH housing (and the TCRT5000's tiny moulded lettering)
+    'mat_10': TCRT_BLUE, # TCRT5000 emitter
+    'mat_11': BLACK,     # TCRT5000 detector
+    **BOARD_LAYERS,
+}
+ULTRA_MATERIALS = {
+    'mat_0': TIN,        # terminations, transducer pins
+    'mat_1': SHIELD,     # 8 MHz crystal lid
+    'mat_2': BLACK,      # crystal base
+    'mat_3': CERAMIC, 'mat_4': EPOXY,   # resistors
+    'mat_5': MLCC,       # capacitors
+    'mat_6': NYLON,      # JST SH housing
+    'mat_7': TIN,        # JST pins, CS100A leads
+    'mat_8': BLACK,      # CS100A body
+    'mat_9': MARK,       # CS100A pin-1 dot
+    'mat_10': ALU,       # transducer cans and faces
+    'mat_11': BLACK,     # transducer centre
+    **BOARD_LAYERS,
+}
+BOARD = {
+    'controller': dict(materials=MATERIALS, fr4='mat_42', pcb='RoboCore_V2_PCB'),
+    'line_sensor': dict(materials=LINE_MATERIALS, fr4='mat_18', pcb='RoboCore_LineSensor_PCB'),
+    'ultrasonic': dict(materials=ULTRA_MATERIALS, fr4='mat_18', pcb='RoboCore_Ultrasonic_PCB'),
+}[A.board]
 
 
 def principled(m):
@@ -152,9 +194,9 @@ def load_board(sc):
     bpy.ops.import_scene.gltf(filepath=A.glb)
     objs = [o for o in bpy.data.objects if o not in before]
     for m in bpy.data.materials:
-        if m.name in MATERIALS:
-            apply(m, MATERIALS[m.name])
-        elif m.name == 'mat_42':
+        if m.name in BOARD['materials']:
+            apply(m, BOARD['materials'][m.name])
+        elif m.name == BOARD['fr4']:
             fr4(m)
     mn, mx = world_bbox(objs)
     root = bpy.data.objects.new('Board', None); sc.collection.objects.link(root)
@@ -312,6 +354,22 @@ SHOTS = {
     'top': dict(flip=False, ortho=0.80, res=(3200, 2880)),
     'bottom': dict(flip=True, ortho=0.80, res=(3200, 2880)),
 }
+# Sensor boards: top = the parts side (F), bottom = the sensor side (B: TCRT5000s / transducers). flip=True puts the
+# sensor side up. Line sensor 60 x 24 mm, ultrasonic 46 x 22 mm (SCALE 10 -> 0.60 / 0.46 m).
+LINE_SHOTS = {
+    'hero_sensors': dict(flip=True, az=-28, el=32, dist=1.75, lens=70, fstop=11, look=(0, 0, 0.09), res=(3600, 2400)),
+    'hero_top': dict(flip=False, az=-28, el=34, dist=1.75, lens=70, fstop=11, look=(0, 0, 0.09), res=(3600, 2400)),
+    'edge_low': dict(flip=True, az=-12, el=10, dist=1.7, lens=85, fstop=8, look=(0, 0, 0.10), res=(3600, 2400)),
+    'top': dict(flip=False, ortho=0.70, res=(3200, 1500)),
+    'bottom': dict(flip=True, ortho=0.70, res=(3200, 1500)),
+}
+ULTRA_SHOTS = {
+    'hero_front': dict(flip=True, az=-28, el=30, dist=1.5, lens=70, fstop=11, look=(0, 0, 0.10), res=(3600, 2400)),
+    'hero_rear': dict(flip=False, az=-28, el=34, dist=1.5, lens=70, fstop=11, look=(0, 0, 0.13), res=(3600, 2400)),
+    'top': dict(flip=False, ortho=0.56, res=(3200, 1700)),
+    'bottom': dict(flip=True, ortho=0.56, res=(3200, 1700)),
+}
+SHOTS = {'controller': SHOTS, 'line_sensor': LINE_SHOTS, 'ultrasonic': ULTRA_SHOTS}[A.board]
 
 
 def part_map(sc, name, flip):
@@ -334,7 +392,7 @@ def part_map(sc, name, flip):
             b = box([o] + list(o.children_recursive))
             if b:
                 parts[o.name] = b
-    pcb = [o for o in bpy.data.objects if o.type == 'MESH' and o.data and o.data.name.startswith('RoboCore_V2_PCB')]
+    pcb = [o for o in bpy.data.objects if o.type == 'MESH' and o.data and o.data.name.startswith(BOARD['pcb'])]
     board = box(pcb)
     board_top = board['top_z'] if board else 0
     for b in parts.values():          # parts on the far side of the board are hidden in that view

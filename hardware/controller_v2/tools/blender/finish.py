@@ -7,9 +7,14 @@ DIR holds <shot>.png (transparent, with shadow). Writes <shot>_white.jpg next to
 import os, sys
 from PIL import Image, ImageDraw, ImageFont
 
-ORDER = ['hero_front', 'hero_rear', 'edge_low', 'macro_esp32', 'top', 'bottom']
+ORDER = ['hero_front', 'hero_sensors', 'hero_top', 'hero_rear', 'edge_low', 'macro_esp32', 'top', 'bottom']
 TITLES = {'hero_front': 'Front three-quarter', 'hero_rear': 'Rear three-quarter', 'edge_low': 'Connector edge',
-          'macro_esp32': 'ESP32-S3 module', 'top': 'Top (orthographic)', 'bottom': 'Bottom (orthographic)'}
+          'macro_esp32': 'ESP32-S3 module', 'top': 'Top (orthographic)', 'bottom': 'Bottom (orthographic)',
+          'hero_sensors': 'Sensor side three-quarter', 'hero_top': 'Parts side three-quarter'}
+if 'ultrasonic' in os.path.abspath(sys.argv[1]):
+    TITLES.update(hero_front='Transducer side three-quarter', hero_rear='Parts side three-quarter')
+elif 'line_sensor' in os.path.abspath(sys.argv[1]):
+    TITLES.update(edge_low='Low view of the sensors')
 d = sys.argv[1]
 shots = [s for s in ORDER if os.path.exists(os.path.join(d, s + '.png'))]
 whites = []

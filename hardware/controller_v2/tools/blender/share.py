@@ -16,7 +16,8 @@ import json, os, shutil, sys
 from PIL import Image
 
 SRC, DST = sys.argv[1], sys.argv[2]
-ORDER = ['hero_front', 'hero_rear', 'edge_low', 'macro_esp32', 'top', 'bottom']
+PREFIX = sys.argv[3] if len(sys.argv) > 3 else 'robocore-controller'   # sensor boards: robocore-line-sensor, robocore-ultrasonic-sensor
+ORDER = ['hero_front', 'hero_sensors', 'hero_top', 'hero_rear', 'edge_low', 'macro_esp32', 'top', 'bottom']
 WEB = 1600
 os.makedirs(os.path.join(DST, 'full'), exist_ok=True)
 os.makedirs(os.path.join(DST, 'web'), exist_ok=True)
@@ -24,7 +25,7 @@ for s in ORDER:
     png = os.path.join(SRC, s + '.png')
     if not os.path.exists(png):
         continue
-    name = 'robocore-controller-' + s.replace('_', '-')
+    name = PREFIX + '-' + s.replace('_', '-')
     shutil.copy2(png, os.path.join(DST, 'full', name + '.png'))
     white = os.path.join(SRC, s + '_white.jpg')
     if os.path.exists(white):
@@ -46,4 +47,4 @@ for s in ORDER:
     print('shared', name)
 cs = os.path.join(SRC, 'contact_sheet.jpg')
 if os.path.exists(cs):
-    shutil.copy2(cs, os.path.join(DST, 'robocore-controller-contact-sheet.jpg'))
+    shutil.copy2(cs, os.path.join(DST, PREFIX + '-contact-sheet.jpg'))
