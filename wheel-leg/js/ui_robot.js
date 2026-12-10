@@ -9,6 +9,7 @@ export function robotTab(root, app) {
   const typed = { host: defaultHost(), key: settings.wifiKey, remember: !!settings.wifiKey };   // kept while the page is open
 
   function connectCard() {
+    const device = app.layout()?.desk ? 'computer' : 'phone';      // the words follow what the app runs on
     const blocked = wifiBlocked();
     if (blocked) {
       return el('div', { class: 'card' }, el('h2', {}, 'Connect over Wi-Fi'), el('p', { class: 'callout' }, blocked));
@@ -21,8 +22,8 @@ export function robotTab(root, app) {
     const remember = el('input', { type: 'checkbox' });
     remember.checked = typed.remember;
     const form = el('form', { class: 'stack' },
-      el('label', { class: 'field' }, el('span', {}, 'Robot Wi-Fi password (the same one the phone used to join)'), key),
-      el('label', { class: 'check' }, remember, 'Remember it on this phone'),
+      el('label', { class: 'field' }, el('span', {}, `Robot Wi-Fi password (the same one the ${device} used to join)`), key),
+      el('label', { class: 'check' }, remember, `Remember it on this ${device}`),
       el('div', { class: 'row' }, el('button', { class: 'primary', type: 'submit' }, 'Connect')),
       el('details', {}, el('summary', {}, 'Robot address'),
         el('div', { class: 'stack' }, host, el('small', {}, 'Leave this alone unless the robot is on another network.'))),
@@ -38,8 +39,8 @@ export function robotTab(root, app) {
       el('h2', {}, 'Connect over Wi-Fi'),
       el('ol', {},
         el('li', {}, 'Switch the robot on. Its board must be running the test program (v2_bringup 1.3 or newer). Keep the robot still while it connects.'),
-        el('li', {}, 'In this phone’s Wi-Fi settings, join the network ', el('b', {}, 'RoboCore-XXXX'), '.'),
-        el('li', {}, 'If the phone says the network has no internet, choose to stay connected.'),
+        el('li', {}, `In this ${device}’s Wi-Fi settings, join the network `, el('b', {}, 'RoboCore-XXXX'), '.'),
+        el('li', {}, `If the ${device} says the network has no internet, choose to stay connected.`),
       ),
       form,
       el('small', {}, 'To see the network name and password, plug the board into a computer and type wifi in the serial monitor.'),
@@ -99,14 +100,29 @@ export function robotTab(root, app) {
     );
   }
 
+  /** On a phone: which way the app is drawn. The usual is sideways, whichever way the phone is held. */
+  function screenCard() {
+    if (!app.layout()?.phone) return null;
+    const follow = !!settings.followPhone;
+    const pick = (value, text) => el('button', {
+      type: 'button', 'aria-pressed': String(follow === value), onclick: () => app.followPhone(value),
+    }, text);
+    return el('div', { class: 'card' },
+      el('h2', {}, 'Screen'),
+      el('div', { class: 'seg', role: 'group', 'aria-label': 'Which way the app is drawn' },
+        pick(false, 'Always sideways'), pick(true, 'Follow the phone')),
+      el('small', {}, follow
+        ? 'The app stands upright while the phone is upright, and goes sideways when the phone turns it.'
+        : 'Hold the phone on its side, with its top to the left. It works with the phone’s rotation locked too.'));
+  }
+
   function render() {
     live = {};
-    if (robot.status === 'off') {
-      root.replaceChildren(
-        ...(robot.problem ? [el('p', { class: 'callout bad', role: 'alert' }, robot.problem)] : []),
-        connectCard(), simCard());
-    } else if (robot.status === 'live') root.replaceChildren(liveCard(), extrasCard());
-    else root.replaceChildren(waitingCard());
+    const screen = screenCard();
+    const cards = robot.status === 'off'
+      ? [...(robot.problem ? [el('p', { class: 'callout bad', role: 'alert' }, robot.problem)] : []), connectCard(), simCard()]
+      : robot.status === 'live' ? [liveCard(), extrasCard()] : [waitingCard()];
+    root.replaceChildren(...cards, ...(screen ? [screen] : []));
   }
 
   function update(view) {

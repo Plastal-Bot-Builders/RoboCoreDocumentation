@@ -14,7 +14,7 @@ export function defaultHost(loc = globalThis.location) {
 /** Why this page can't reach a robot over Wi-Fi, or '' when it can. */
 export function wifiBlocked(loc = globalThis.location) {
   if (loc?.protocol === 'https:') {
-    return 'This copy of the app came from the internet (https), and a phone won’t let such a page talk to the ' +
+    return 'This copy of the app came from the internet (https), and a browser won’t let such a page talk to the ' +
       'robot’s hotspot. Use the simulated robot here. For the real robot, join the robot’s hotspot and open ' +
       `http://${ROBOT_ADDRESS}.`;
   }
@@ -47,7 +47,7 @@ export class WifiLink {
     await new Promise((resolve, reject) => {
       const timer = setTimeout(() => {
         this.close();
-        reject(new Error('No answer from the robot. Is this phone on the robot’s hotspot?'));
+        reject(new Error('No answer from the robot. Is this phone or computer on the robot’s hotspot?'));
       }, 5000);
       socket.onopen = () => socket.send(`auth ${key}`);
       socket.onmessage = ({ data }) => {

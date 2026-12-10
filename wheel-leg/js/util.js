@@ -2,9 +2,23 @@
 
 export const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
-/** A phone held sideways: wide and not tall. The style sheet lays the screens out for it with the same test. */
-export const SIDEWAYS = '(orientation: landscape) and (max-height: 540px)';
-export const sideways = () => typeof matchMedia === 'function' && matchMedia(SIDEWAYS).matches;
+const marked = (name) => typeof document !== 'undefined' && document.documentElement.classList.contains(name);
+/** The rail layout is showing: a phone sideways, or a computer. layout.js decides; main.js marks <html>. */
+export const wide = () => marked('wide');
+/** The page is drawn a quarter turn clockwise (a phone held upright): the app's x runs DOWN the screen. */
+export const turned = () => marked('turned');
+
+/** Where a pointer is inside an element, in the element's own pixels, also while the page is drawn turned. */
+export function pointIn(node, event) {
+  const box = node.getBoundingClientRect();
+  if (!turned()) return { x: event.clientX - box.left, y: event.clientY - box.top, w: box.width, h: box.height };
+  return { x: event.clientY - box.top, y: box.right - event.clientX, w: box.height, h: box.width };
+}
+
+/** How far a pointer moved, as the app sees it: [right, down], also while the page is drawn turned. */
+export function moved(dx, dy) {
+  return turned() ? [dy, -dx] : [dx, dy];
+}
 
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];

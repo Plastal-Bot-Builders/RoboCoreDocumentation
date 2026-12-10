@@ -1,6 +1,7 @@
 // The app: one robot session, four screens, and a Stop button that is always in reach.
 
-import { $, $$, fmt, SIDEWAYS } from './util.js';
+import { $, $$, fmt } from './util.js';
+import { layoutFor, LAYOUT_CLASSES } from './layout.js';
 import { loadSettings, saveSettings } from './store.js';
 import { Robot } from './robot.js';
 import { WifiLink, SimLink } from './link.js';
@@ -15,6 +16,41 @@ const NAMES = ['robot', 'test', 'drive', 'log'];
 let active = 'robot';
 let dirty = true;
 let toastTimer = 0;
+
+// ---------------------------------------------------------------- which way up, and how wide (js/layout.js)
+let layout = null;
+let typing = false;        // a text box has the keyboard, so a turned page stands upright until the typing is done
+let typingIdle = 0;        // since when no text box has had the keyboard (ms), while `typing`
+let fingers = 0;           // pointers that are down now
+
+const KEYBOARD = /^(text|password|number|search|email|tel|url)$/;
+const wantsKeyboard = (node) => node?.tagName === 'TEXTAREA' || (node?.tagName === 'INPUT' && KEYBOARD.test(node.type));
+
+/** A phone (or a small tablet): a finger is the pointer and the screen's short side is a phone's. */
+function fingerScreen() {
+  const coarse = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+  return coarse && Math.min(screen.width, screen.height) <= 540;
+}
+
+function applyLayout() {
+  const html = document.documentElement;
+  const next = layoutFor({
+    width: window.innerWidth, height: window.innerHeight, touch: fingerScreen(), follow: settings.followPhone || typing,
+  });
+  const changed = !layout || LAYOUT_CLASSES.some((k) => next[k] !== layout[k]);
+  layout = next;
+  for (const k of LAYOUT_CLASSES) html.classList.toggle(k, next[k]);
+  // Turned, the style sheet cannot ask the window for the app's width and height (they are swapped), so it is told.
+  if (next.turned) {
+    html.style.setProperty('--app-w', `${next.width}px`);
+    html.style.setProperty('--app-h', `${next.height}px`);
+  } else {
+    html.style.removeProperty('--app-w');
+    html.style.removeProperty('--app-h');
+  }
+  if (changed) $('#main').scrollTop = 0;
+  dirty = true;
+}
 
 function toast(text, kind = '') {
   const box = $('#toast');
@@ -59,6 +95,14 @@ function go(name) {
 const app = {
   robot, settings, toast, safe, go,
   save: () => saveSettings(settings),
+  layout: () => layout,
+  /** On a phone: true shows the app upright while the phone is upright; false (the usual) always sideways. */
+  followPhone(follow) {
+    settings.followPhone = !!follow;
+    saveSettings(settings);
+    applyLayout();
+    tabs.robot.render();
+  },
   /** Connects, and gives back '' or the reason it failed. */
   async connect(kind, host, key) {
     try {
@@ -100,6 +144,13 @@ robot.on('message', (m) => {
 });
 
 function frame() {
+  // Typing is done when no text box has had the keyboard for a moment and no finger is down (a tap on Connect must
+  // land before the page turns back under it). A box that was taken off the page fires no blur, hence the polling.
+  if (typing) {
+    if (fingers || wantsKeyboard(document.activeElement)) typingIdle = 0;
+    else if (!typingIdle) typingIdle = performance.now();
+    else if (performance.now() - typingIdle > 350) { typing = false; applyLayout(); }
+  }
   if (dirty) {
     dirty = false;
     header();
@@ -129,11 +180,23 @@ document.addEventListener('visibilitychange', () => {
   robot.setDrive(0, 0);
 });
 window.addEventListener('pagehide', () => robot.disconnect());
-// The pictures and charts are drawn to fit their boxes, so draw again when the boxes change.
-window.addEventListener('resize', () => { dirty = true; });
-matchMedia(SIDEWAYS).addEventListener('change', () => { $('#main').scrollTop = 0; dirty = true; });
+// The pictures and charts are drawn to fit their boxes, so draw again when the boxes change. While someone types,
+// the layout holds still: on some phones the keyboard makes the window short, which would look like "sideways".
+window.addEventListener('resize', () => { if (typing) dirty = true; else applyLayout(); });
+// The keyboard comes up the way the phone is held, not the way the page is turned: stand the page upright to type.
+document.addEventListener('focusin', (e) => {
+  if (!layout.turned || !wantsKeyboard(e.target)) return;
+  typing = true;
+  typingIdle = 0;
+  applyLayout();
+  e.target.scrollIntoView({ block: 'center' });
+});
+for (const [type, step] of [['pointerdown', 1], ['pointerup', -1], ['pointercancel', -1]]) {
+  document.addEventListener(type, () => { fingers = Math.max(0, fingers + step); }, true);
+}
 
-window.wheelLeg = { robot, settings };           // for looking around from the browser console
+window.wheelLeg = { robot, settings, layout: () => layout };   // for looking around from the browser console
+applyLayout();
 header();
 go(NAMES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'robot');
 requestAnimationFrame(frame);
