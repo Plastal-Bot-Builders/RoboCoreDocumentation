@@ -27,7 +27,14 @@
   --stop: #C81E2B;
   --radius: 10px;
   color-scheme: light;
+  /* The app's own width and height, and the screen's unsafe edges as the app sees them. They are the window's,
+     except while the page is drawn turned (below): then main.js gives the first two in px and the edges turn too. */
+  --app-w: 100vw; --app-h: 100vh;
+  --inset-t: env(safe-area-inset-top, 0px); --inset-r: env(safe-area-inset-right, 0px);
+  --inset-b: env(safe-area-inset-bottom, 0px); --inset-l: env(safe-area-inset-left, 0px);
+  --rail: 78px;                                 /* the rail down the left, in the wide layout */
 }
+@supports (height: 100dvh) { :root { --app-h: 100dvh; } }
 @media (prefers-color-scheme: dark) {
   :root {
     --bg: #151D27;
@@ -52,7 +59,7 @@
 [hidden] { display: none !important; }
 html { height: 100%; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; height: 100vh; height: 100dvh;
+  margin: 0; height: var(--app-h);
   display: flex; flex-direction: column;
   background: var(--bg); color: var(--ink);
   font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -92,7 +99,7 @@ small, .note { color: var(--muted); font-size: 13px; }
 /* ---------------------------------------------------------------- frame */
 .bar {
   flex: none; display: flex; align-items: center; justify-content: space-between; gap: 10px;
-  padding: calc(8px + env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) 8px max(14px, env(safe-area-inset-left));
+  padding: calc(8px + var(--inset-t)) max(14px, var(--inset-r)) 8px max(14px, var(--inset-l));
   background: var(--navy); color: var(--cream); border-bottom: 2px solid var(--yellow);
 }
 .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
@@ -111,10 +118,10 @@ small, .note { color: var(--muted); font-size: 13px; }
 main { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; }
 .tab {
   display: flex; flex-direction: column; gap: 12px; max-width: 560px; margin: 0 auto;
-  padding: 12px max(12px, env(safe-area-inset-right)) 16px max(12px, env(safe-area-inset-left));
+  padding: 12px max(12px, var(--inset-r)) 16px max(12px, var(--inset-l));
 }
 
-.dock { flex: none; background: var(--surface); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+.dock { flex: none; background: var(--surface); border-top: 1px solid var(--line); padding-bottom: var(--inset-b); }
 .stop {
   display: block; width: min(64%, 300px); min-height: 52px; margin: 8px auto 2px;
   border: 0; border-radius: 26px; background: var(--stop); color: #fff;
@@ -131,15 +138,15 @@ main { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: tou
 .tabs svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
 .toast {
-  position: fixed; left: 50%; bottom: calc(132px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 20;
-  max-width: min(92vw, 480px); padding: 10px 14px; border-radius: 8px;
+  position: fixed; left: 50%; bottom: calc(132px + var(--inset-b)); transform: translateX(-50%); z-index: 20;
+  max-width: min(calc(var(--app-w) * 0.92), 480px); padding: 10px 14px; border-radius: 8px;
   background: var(--navy); color: var(--cream); border: 1px solid var(--yellow); font-size: 14px; text-align: center;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
 }
 .toast.warn { border-color: #ff6369; }
 
 dialog {
-  width: min(92vw, 420px); padding: 18px; border: 1px solid var(--line); border-radius: 12px;
+  width: min(calc(var(--app-w) * 0.92), 420px); padding: 18px; border: 1px solid var(--line); border-radius: 12px;
   background: var(--surface); color: var(--ink);
 }
 dialog::backdrop { background: rgba(10, 16, 24, 0.6); }
@@ -277,144 +284,218 @@ table.scale tr.key td { font-weight: 600; }
 @media (max-width: 350px) { .stick { width: 144px; height: 144px; } .app-name { display: none; } }
 @media (prefers-reduced-motion: no-preference) { .hold, .stop { transition: transform 0.05s; } }
 
-/* ---------------------------------------------------------------- a phone held sideways
-   Wide and not tall, so nothing may cost height: the top bar and the bottom dock become one rail down the left
-   (name, connection, the four screens, Stop), and each screen uses the width.
-   util.js (SIDEWAYS) tests for the same thing: keep the two alike. */
-@media (orientation: landscape) and (max-height: 540px) {
-  body { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
-  .bar, .dock {
-    width: calc(78px + env(safe-area-inset-left)); padding-left: env(safe-area-inset-left);
-    background: var(--navy); border-right: 2px solid var(--yellow);
-  }
-  .bar {
-    grid-area: 1 / 1; flex-direction: column; justify-content: flex-start; gap: 6px;
-    padding-top: calc(8px + env(safe-area-inset-top)); padding-right: 0; padding-bottom: 6px; border-bottom: 0;
-  }
-  .brand { flex-direction: column; gap: 3px; }
-  .brand img { width: 60px; height: auto; }
-  .app-name { display: block; font-size: 12px; letter-spacing: 0.06em; }
-  .status {
-    flex-direction: column; gap: 3px; width: 68px; max-width: none; min-height: 36px; padding: 5px 2px;
-    border-radius: 10px; font-size: 11px; line-height: 1.15; white-space: normal; text-align: center;
-  }
-  .dock { grid-area: 2 / 1; display: flex; flex-direction: column; min-height: 0; border-top: 0; }
-  .tabs { order: 1; flex: 1; flex-direction: column; justify-content: center; max-width: none; margin: 0; min-height: 0; }
-  .tabs button {
-    flex: 1 1 0; justify-content: center; min-height: 38px; max-height: 60px; padding: 2px; gap: 1px;
-    border-top: 0; border-left: 3px solid transparent; color: rgba(247, 241, 227, 0.66); font-size: 11px;
-  }
-  .tabs button[aria-selected=true] { color: var(--cream); border-left-color: var(--yellow); background: rgba(247, 241, 227, 0.09); }
-  .tabs svg { width: 22px; height: 22px; }
-  .stop {
-    order: 2; width: auto; min-height: 46px; margin: 4px 6px 6px; padding: 4px 0;
-    border-radius: 12px; font-size: 21px; letter-spacing: 0.1em;
-  }
-
-  main { grid-area: 1 / 2 / 3 / 3; }
-  .tab {
-    --deck: calc(100vh - 20px);                 /* what one screenful leaves for a picture */
-    max-width: none; margin: 0; gap: 10px;
-    padding: 10px max(12px, env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) 12px;
-  }
-  .tab > .card:only-child { width: 100%; max-width: 560px; align-self: center; justify-self: center; }
-  .toast { left: calc(50% + 39px); bottom: calc(14px + env(safe-area-inset-bottom)); }
-  dialog { max-height: 94vh; overflow-y: auto; padding: 14px; }
-
-  /* Robot and Log: two cards side by side. */
-  #tab-robot, #tab-log { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
-  #tab-robot > :not(.card), #tab-robot > .card:only-child, #tab-log > .card:only-child { grid-column: 1 / -1; }
-
-  /* Drive, as a cockpit: state and settings under the left thumb, the robot in the middle with its readings under
-     it, the stick under the right thumb. All of it fits one screen; the other cards follow below. */
-  .tab.cockpit {
-    display: grid; grid-template-columns: minmax(150px, 22%) minmax(0, 1fr) minmax(150px, 22%);
-    grid-template-rows: auto minmax(0, 1fr) auto; align-items: start;
-  }
-  .cockpit > .cockpit-view, .cockpit > .cockpit-pad, .cockpit .pad-row { display: contents; }
-  .cockpit .drive-head { grid-area: 1 / 1; flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
-  .cockpit .mode { flex-wrap: wrap; min-height: 24px; }
-  .cockpit .drive-set { grid-area: 2 / 1 / 4 / 2; align-self: end; }
-  .cockpit .seg { display: flex; align-self: stretch; }
-  .cockpit .seg button { flex: 1; }
-  .cockpit .views { grid-area: 1 / 2 / 3 / 3; height: calc(var(--deck) - 52px); min-height: 140px; }
-  .cockpit .views .stagebox { height: 100%; }
-  .cockpit .robot-picture, .bench .tilt-card .robot-picture { position: absolute; inset: 0; }
-  .cockpit .tiles.four { grid-area: 3 / 2; height: 42px; }
-  .cockpit .tiles.four .tile { display: flex; flex-direction: column; justify-content: center; padding: 2px 4px; }
-  .cockpit .tiles.four .k { font-size: 10.5px; line-height: 1.2; }
-  .cockpit .tiles.four .v { font-size: 16px; line-height: 1.2; }
-  .cockpit .stick {
-    grid-area: 1 / 3 / 4 / 4; align-self: center; justify-self: center;
-    width: min(100%, 168px, var(--deck) - 16px); height: auto; aspect-ratio: 1;
-  }
-  .cockpit .hint { display: none; }
-  .cockpit > .card:not(.cockpit-view):not(.cockpit-pad) { grid-column: 1 / -1; }
-  .cockpit .charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 14px; }
-  .cockpit .charts > header { grid-column: 1 / -1; }
-
-  /* Test: the robot stays in view on the left while the tests scroll on the right. In the Tilt card the numbers
-     stand beside the picture, never on top of it. */
-  .tab.bench { display: grid; grid-template-columns: minmax(250px, 48%) minmax(0, 1fr); align-items: start; }
-  .bench-side { display: block; grid-column: 1; position: sticky; top: 10px; min-width: 0; }
-  .bench-main { display: flex; flex-direction: column; gap: 10px; grid-column: 2; min-width: 0; }
-  .bench .tilt-card {
-    display: grid; grid-template-columns: minmax(120px, 36%) minmax(0, 1fr);
-    grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 6px 8px; min-height: var(--deck); padding: 10px;
-  }
-  .bench .tilt-card > header { display: contents; }
-  .bench .tilt-card h2 { grid-area: 1 / 1; }
-  .bench .tilt-card .tiles { grid-area: 2 / 1; grid-template-columns: minmax(0, 1fr); gap: 6px; }
-  .bench .tilt-card .tile { padding: 4px 8px; }
-  .bench .tilt-card .tile .k { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 4px; font-size: 11px; line-height: 1.2; }
-  .bench .tilt-card .tile .note { font-size: 9.5px; white-space: nowrap; }
-  .bench .tilt-card .tile .note::before, .bench .tilt-card .tile .note::after { content: none; }
-  .bench .tilt-card .tile .v { font-size: 17px; line-height: 1.2; }
-  .bench .tilt-card .turning { grid-area: 3 / 1; padding: 0 2px; font-size: 10.5px; line-height: 1.3; }
-  .bench .tilt-card .turning span { display: block; }
-  .bench .tilt-card .turning .sep { display: none; }
-  .bench .tilt-card > header > button { grid-area: 4 / 1; min-height: 32px; padding: 4px 6px; font-size: 12px; }
-  .bench .tilt-card .stagebox { grid-area: 1 / 2 / 5 / 3; min-height: 0; }
-  .bench .tilt-card figcaption { display: none; }
-  /* Health: a long name may take two lines; the tiles share their rows, so the numbers still stand in one line. */
-  .bench .auto4 { grid-template-rows: auto auto auto; gap: 0 6px; }
-  .bench .auto4 .tile { display: grid; grid-template-rows: subgrid; grid-row: span 3; padding: 7px 6px; }
-  .bench .auto4 .k { font-size: 11px; white-space: normal; line-height: 1.2; }
+/* ---------------------------------------------------------------- a phone held upright: the page is turned
+   The app is made for a phone on its side. Held upright (its rotation locked, say) the page is drawn a quarter turn
+   clockwise, so it reads right with the phone on its side, top to the left. main.js gives the app's width and
+   height in px; the screen's unsafe edges turn with the page. Pointer positions: pointIn and moved in util.js. */
+html.turned {
+  overflow: hidden;
+  --inset-t: env(safe-area-inset-right, 0px); --inset-r: env(safe-area-inset-bottom, 0px);
+  --inset-b: env(safe-area-inset-left, 0px); --inset-l: env(safe-area-inset-top, 0px);
 }
-@supports (height: 100dvh) {
-  @media (orientation: landscape) and (max-height: 540px) {
-    .tab { --deck: calc(100dvh - 20px - env(safe-area-inset-bottom)); }
-    dialog { max-height: 94dvh; }
-  }
+html.turned body {
+  position: fixed; top: 0; left: 100%; width: var(--app-w); height: var(--app-h);
+  transform-origin: 0 0; transform: rotate(90deg);
 }
+/* A browser reads pan-x and pan-y against the screen, so what scrolls the page here is a drag ACROSS the screen. */
+html.turned input[type=range], html.turned canvas.robot3d { touch-action: pan-x; }
+/* A dialog is drawn above the page, so it has to turn by itself. */
+html.turned dialog { transform: rotate(90deg); max-width: none; }
+
+/* ---------------------------------------------------------------- the wide layout: a phone sideways, or a computer
+   js/layout.js decides which layout a window gets and main.js marks <html> with it (wide, turned, short, tiny, desk).
+   A phone sideways is wide and not tall, so nothing may cost height: the top bar and the bottom dock become one rail
+   down the left (name, connection, the four screens, Stop), and each screen uses the width. A computer gets the same
+   arrangement with room to spare (html.desk, further down). */
+html.wide body { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+html.wide .bar, html.wide .dock {
+  width: calc(var(--rail) + var(--inset-l)); padding-left: var(--inset-l);
+  background: var(--navy); border-right: 2px solid var(--yellow);
+}
+html.wide .bar {
+  grid-area: 1 / 1; flex-direction: column; justify-content: flex-start; gap: 6px;
+  padding-top: calc(8px + var(--inset-t)); padding-right: 0; padding-bottom: 6px; border-bottom: 0;
+}
+html.wide .brand { flex-direction: column; gap: 3px; }
+html.wide .brand img { width: 60px; height: auto; }
+html.wide .app-name { display: block; font-size: 12px; letter-spacing: 0.06em; }
+html.wide .status {
+  flex-direction: column; gap: 3px; width: 68px; max-width: none; min-height: 36px; padding: 5px 2px;
+  border-radius: 10px; font-size: 11px; line-height: 1.15; white-space: normal; text-align: center;
+}
+html.wide .dock { grid-area: 2 / 1; display: flex; flex-direction: column; min-height: 0; border-top: 0; }
+html.wide .tabs { order: 1; flex: 1; flex-direction: column; justify-content: center; max-width: none; margin: 0; min-height: 0; }
+html.wide .tabs button {
+  flex: 1 1 0; justify-content: center; min-height: 38px; max-height: 60px; padding: 2px; gap: 1px;
+  border-top: 0; border-left: 3px solid transparent; color: rgba(247, 241, 227, 0.66); font-size: 11px;
+}
+html.wide .tabs button[aria-selected=true] { color: var(--cream); border-left-color: var(--yellow); background: rgba(247, 241, 227, 0.09); }
+html.wide .tabs svg { width: 22px; height: 22px; }
+html.wide .stop {
+  order: 2; width: auto; min-height: 46px; margin: 4px 6px 6px; padding: 4px 0;
+  border-radius: 12px; font-size: 21px; letter-spacing: 0.1em;
+}
+
+html.wide main { grid-area: 1 / 2 / 3 / 3; }
+html.wide .tiles.auto4 { grid-template-columns: repeat(4, 1fr); }
+html.wide .tab {
+  --deck: calc(var(--app-h) - 20px - var(--inset-b));   /* what one screenful leaves for a picture */
+  max-width: none; margin: 0; gap: 10px;
+  padding: 10px max(12px, var(--inset-r)) calc(10px + var(--inset-b)) 12px;
+}
+html.wide .tab > .card:only-child { width: 100%; max-width: 560px; align-self: center; justify-self: center; }
+html.wide .toast { left: calc(50% + var(--rail) / 2); bottom: calc(14px + var(--inset-b)); }
+html.wide dialog { max-height: calc(var(--app-h) * 0.94); overflow-y: auto; padding: 14px; }
+
+/* Robot and Log: two cards side by side. */
+html.wide #tab-robot, html.wide #tab-log { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+html.wide #tab-robot > :not(.card), html.wide #tab-robot > .card:only-child, html.wide #tab-log > .card:only-child { grid-column: 1 / -1; }
+
+/* Drive, as a cockpit: state and settings under the left thumb, the robot in the middle with its readings under
+   it, the stick under the right thumb. All of it fits one screen; the other cards follow below. */
+html.wide .tab.cockpit {
+  display: grid; grid-template-columns: minmax(150px, 22%) minmax(0, 1fr) minmax(150px, 22%);
+  grid-template-rows: auto minmax(0, 1fr) auto; align-items: start;
+}
+html.wide .cockpit > .cockpit-view, html.wide .cockpit > .cockpit-pad, html.wide .cockpit .pad-row { display: contents; }
+html.wide .cockpit .drive-head { grid-area: 1 / 1; flex-direction: column; align-items: stretch; flex-wrap: nowrap; }
+html.wide .cockpit .mode { flex-wrap: wrap; min-height: 24px; }
+html.wide .cockpit .drive-set { grid-area: 2 / 1 / 4 / 2; align-self: end; }
+html.wide .cockpit .seg { display: flex; align-self: stretch; }
+html.wide .cockpit .seg button { flex: 1; }
+html.wide .cockpit .views { grid-area: 1 / 2 / 3 / 3; height: calc(var(--deck) - 52px); min-height: 140px; }
+html.wide .cockpit .views .stagebox { height: 100%; }
+html.wide .cockpit .robot-picture, html.wide .bench .tilt-card .robot-picture { position: absolute; inset: 0; }
+html.wide .cockpit .tiles.four { grid-area: 3 / 2; height: 42px; }
+html.wide .cockpit .tiles.four .tile { display: flex; flex-direction: column; justify-content: center; padding: 2px 1px; }
+html.wide .cockpit .tiles.four .k { font-size: 10px; line-height: 1.2; overflow: visible; letter-spacing: -0.01em; }
+html.wide .cockpit .tiles.four .v { font-size: 16px; line-height: 1.2; }
+html.wide .cockpit .stick {
+  grid-area: 1 / 3 / 4 / 4; align-self: center; justify-self: center;
+  width: min(100%, 168px, var(--deck) - 16px); height: auto; aspect-ratio: 1;
+}
+html.wide .cockpit .hint { display: none; }
+html.wide .cockpit > .card:not(.cockpit-view):not(.cockpit-pad) { grid-column: 1 / -1; }
+html.wide .cockpit .charts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 14px; }
+html.wide .cockpit .charts > header { grid-column: 1 / -1; }
+
+/* Test: the robot stays in view on the left while the tests scroll on the right. In the Tilt card the numbers
+   stand beside the picture, never on top of it. */
+html.wide .tab.bench { display: grid; grid-template-columns: minmax(250px, 48%) minmax(0, 1fr); align-items: start; }
+html.wide .bench-side { display: block; grid-column: 1; position: sticky; top: 10px; min-width: 0; }
+html.wide .bench-main { display: flex; flex-direction: column; gap: 10px; grid-column: 2; min-width: 0; }
+html.wide .bench .tilt-card {
+  display: grid; grid-template-columns: minmax(120px, 36%) minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr) auto; gap: 6px 8px; min-height: var(--deck); padding: 10px;
+}
+html.wide .bench .tilt-card > header { display: contents; }
+html.wide .bench .tilt-card h2 { grid-area: 1 / 1; }
+html.wide .bench .tilt-card .tiles { grid-area: 2 / 1; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+html.wide .bench .tilt-card .tile { padding: 4px 8px; }
+html.wide .bench .tilt-card .tile .k { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 4px; font-size: 11px; line-height: 1.2; }
+html.wide .bench .tilt-card .tile .note { font-size: 9.5px; white-space: nowrap; }
+html.wide .bench .tilt-card .tile .note::before, html.wide .bench .tilt-card .tile .note::after { content: none; }
+html.wide .bench .tilt-card .tile .v { font-size: 17px; line-height: 1.2; }
+html.wide .bench .tilt-card .turning { grid-area: 3 / 1; padding: 0 2px; font-size: 10.5px; line-height: 1.3; }
+html.wide .bench .tilt-card .turning span { display: block; }
+html.wide .bench .tilt-card .turning .sep { display: none; }
+html.wide .bench .tilt-card > header > button { grid-area: 4 / 1; min-height: 32px; padding: 4px 6px; font-size: 12px; }
+html.wide .bench .tilt-card .stagebox { grid-area: 1 / 2 / 5 / 3; min-height: 0; }
+html.wide .bench .tilt-card figcaption { display: none; }
+/* Health: a long name may take two lines; the tiles share their rows, so the numbers still stand in one line. */
+html.wide .bench .auto4 { grid-template-rows: auto auto auto; gap: 0 6px; }
+html.wide .bench .auto4 .tile { display: grid; grid-template-rows: subgrid; grid-row: span 3; padding: 7px 6px; }
+html.wide .bench .auto4 .k { font-size: 11px; white-space: normal; line-height: 1.2; }
+
+
 
 /* Sideways inside a browser, whose bars leave only about 260 to 300 px of height: everything gets tighter, so the
    rail never overlaps and Drive still fits one screen. */
-@media (orientation: landscape) and (max-height: 350px) {
-  .bar { gap: 4px; padding-top: calc(5px + env(safe-area-inset-top)); padding-bottom: 4px; }
-  .brand { gap: 2px; }
-  .brand img { width: 56px; }
-  .app-name { font-size: 11px; }
-  .status { position: relative; overflow: visible; min-height: 30px; padding: 4px 2px; font-size: 10.5px; line-height: 1.1; }
-  .status .dot { position: absolute; top: -3px; right: -3px; box-shadow: 0 0 0 2px var(--navy); }
-  .tabs { overflow: hidden; }
-  .tabs button { min-height: 0; gap: 0; font-size: 10.5px; line-height: 1.15; }
-  .tabs svg { width: 19px; height: 19px; }
-  .stop { min-height: 40px; margin: 3px 6px 5px; font-size: 19px; }
+html.short .bar { gap: 4px; padding-top: calc(5px + var(--inset-t)); padding-bottom: 4px; }
+html.short .brand { gap: 2px; }
+html.short .brand img { width: 56px; }
+html.short .app-name { font-size: 11px; }
+html.short .status { position: relative; overflow: visible; min-height: 30px; padding: 4px 2px; font-size: 10.5px; line-height: 1.1; }
+html.short .status .dot { position: absolute; top: -3px; right: -3px; box-shadow: 0 0 0 2px var(--navy); }
+html.short .tabs { overflow: hidden; }
+html.short .tabs button { min-height: 0; gap: 0; font-size: 10.5px; line-height: 1.15; }
+html.short .tabs svg { width: 19px; height: 19px; }
+html.short .stop { min-height: 40px; margin: 3px 6px 5px; font-size: 19px; }
 
-  .cockpit .drive-head { gap: 6px; }
-  .cockpit .mode .tag { display: none; }                      /* the rail already says it */
-  .cockpit .drive-head button { min-height: 40px; }
-  .cockpit .drive-set { gap: 6px; }
-  .cockpit .field { gap: 2px; }
-  .cockpit .seg button { min-height: 34px; padding: 4px 6px; }
-  /* Height: the name and "Standing height" on one line, the slider under them; the mm are in the readings. */
-  .cockpit .drive-set .field + .field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 6px; }
-  .cockpit .drive-set .field + .field > .row { display: contents; }
-  .cockpit .drive-set .field + .field > input { grid-area: 2 / 1 / 3 / 3; height: 30px; }
-  .cockpit .drive-set .field + .field output { display: none; }
-  .cockpit .drive-set .field + .field button { grid-area: 1 / 2; min-height: 28px; padding: 2px 7px; font-size: 11.5px; white-space: nowrap; }
+html.short .cockpit .drive-head { gap: 6px; }
+html.short .cockpit .mode .tag { display: none; }                      /* the rail already says it */
+html.short .cockpit .drive-head button { min-height: 40px; }
+html.short .cockpit .drive-set { gap: 6px; }
+html.short .cockpit .field { gap: 2px; }
+html.short .cockpit .seg button { min-height: 34px; padding: 4px 6px; }
+/* Height: the name and "Standing height" on one line, the slider under them; the mm are in the readings. */
+html.short .cockpit .drive-set .field + .field { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 6px; }
+html.short .cockpit .drive-set .field + .field > .row { display: contents; }
+html.short .cockpit .drive-set .field + .field > input { grid-area: 2 / 1 / 3 / 3; height: 30px; }
+html.short .cockpit .drive-set .field + .field output { display: none; }
+html.short .cockpit .drive-set .field + .field button { grid-area: 1 / 2; min-height: 28px; padding: 2px 7px; font-size: 11.5px; white-space: nowrap; }
+
+html.tiny .app-name, html.tiny .bench .tilt-card h2 { display: none; }
+
+/* ---------------------------------------------------------------- a computer's window
+   The wide layout with room to spare: the rail names each screen beside its picture, the screens sit in the middle
+   of the window, and the pictures are as big as the window lets them be. */
+html.desk { --rail: 212px; }
+html.desk .bar { align-items: stretch; gap: 16px; padding: 22px 16px 14px; }
+html.desk .brand { align-items: flex-start; gap: 8px; }
+html.desk .brand img { width: 138px; }
+html.desk .app-name { font-size: 17px; letter-spacing: 0.1em; }
+html.desk .status {
+  flex-direction: row; justify-content: flex-start; gap: 9px; width: auto; min-height: 40px; padding: 8px 12px;
+  font-size: 13px; line-height: 1.2; white-space: nowrap; text-align: left;
 }
-@media (orientation: landscape) and (max-height: 255px) {
-  .app-name, .bench .tilt-card h2 { display: none; }
+html.desk .tabs { justify-content: flex-start; gap: 2px; padding-top: 6px; }
+html.desk .tabs button {
+  flex: none; flex-direction: row; justify-content: flex-start; gap: 13px; min-height: 46px; max-height: none;
+  padding: 0 16px 0 15px; font-size: 15px;
 }
+html.desk .stop { min-height: 54px; margin: 10px 16px 18px; font-size: 25px; letter-spacing: 0.14em; }
+
+html.desk .tab {
+  --deck: calc(var(--app-h) - 56px);
+  max-width: 1280px; margin: 0 auto; gap: 16px; padding: 28px clamp(18px, 2.4vw, 32px);
+}
+html.desk .tab > .card:only-child { max-width: 620px; }
+html.desk .card { padding: 18px; }
+html.desk .toast { bottom: 28px; }
+.desk-only { display: none; }
+html.desk .desk-only { display: inline; }
+
+/* Drive: the same cockpit, with a big picture and the stick's keys named under it. */
+html.desk .tab.cockpit {
+  grid-template-columns: minmax(190px, min(26%, 280px)) minmax(0, 1fr) minmax(170px, min(22%, 260px));
+  column-gap: clamp(14px, 2vw, 24px);
+}
+html.desk .cockpit .views { height: clamp(300px, calc(var(--deck) - 96px), 620px); }
+html.desk .cockpit .drive-head { gap: 12px; }
+html.desk .cockpit .drive-set { grid-area: 2 / 1; align-self: start; gap: 14px; margin-top: 10px; }
+html.desk .cockpit .views .inset { width: 132px; right: 10px; top: 10px; }
+html.desk .cockpit .tiles.four { height: 62px; gap: clamp(5px, 0.7vw, 10px); }
+html.desk .cockpit .tiles.four .k { font-size: clamp(10px, 0.95vw, 12px); }
+html.desk .cockpit .tiles.four .v { font-size: clamp(15px, 1.6vw, 21px); }
+html.desk .cockpit .stick { grid-area: 1 / 3 / 3 / 4; width: min(100%, 230px); }
+html.desk .cockpit .hint { display: block; grid-area: 3 / 3; align-self: start; text-align: center; }
+html.desk .cockpit .charts { column-gap: 22px; }
+
+/* Test: the robot stays in view on the left, with numbers big enough to read from the bench. */
+html.desk .tab.bench { grid-template-columns: minmax(330px, 45%) minmax(0, 1fr); column-gap: clamp(14px, 1.6vw, 20px); }
+html.desk .bench-side { top: 28px; }
+html.desk .bench-main { gap: 16px; }
+html.desk .bench .tilt-card {
+  grid-template-columns: minmax(150px, 30%) minmax(0, 1fr); gap: 10px 14px; padding: 18px;
+  min-height: min(var(--deck), 600px);
+}
+html.desk .bench .tilt-card .tiles { gap: 8px; }
+html.desk .bench .tilt-card .tile { padding: 8px 10px; }
+html.desk .bench .tilt-card .tile .k { font-size: 12px; }
+html.desk .bench .tilt-card .tile .note { font-size: 11px; }
+html.desk .bench .tilt-card .tile .v { font-size: 22px; }
+html.desk .bench .tilt-card .turning { font-size: 12.5px; }
+html.desk .bench .tilt-card > header > button { min-height: 38px; font-size: 13px; }
+html.desk .bench .auto4 { gap: 0 8px; }
+html.desk .bench .auto4 .k { font-size: 12px; }

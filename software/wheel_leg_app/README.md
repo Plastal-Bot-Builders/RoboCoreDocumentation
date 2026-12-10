@@ -1,6 +1,7 @@
 # RoboCore Wheel-Leg: test and drive app
 
-A phone web app for the RoboCore wheel-leg robot (working name). It does two jobs:
+A web app for the RoboCore wheel-leg robot (working name), made for a phone held on its side and for a computer.
+It does two jobs:
 
 1. **Test** the real robot part by part over its own Wi-Fi: battery, tilt sensor, each wheel with its encoder, the two
    hip servos, and the seven bench checks from the leg report. This works **today**, with the test program
@@ -52,16 +53,38 @@ python3 tools/publish_pages.py --push
 Without `--push` it only lists what would change. Only `web/` goes up, to the `gh-pages` branch. GitHub Pages
 publishes that branch and nothing else of the private repository, and the page asks search engines not to list it.
 
-### Held sideways
+### Sideways, whichever way the phone is held
 
-Turn the phone sideways and every screen changes to a landscape layout: the name, the four screens and Stop move to
-a rail on the left; Drive becomes a cockpit with the settings under the left thumb, the robot in the middle with its
-readings under it, and the stick under the right thumb; on Test the robot stays in view on the left, with its tilt
-numbers beside it, while the tests scroll on the right. Upright still works as before.
+The app is made for a phone on its side: the name, the four screens and Stop sit on a rail on the left; Drive is a
+cockpit with the settings under the left thumb, the robot in the middle with its readings under it, and the stick
+under the right thumb; on Test the robot stays in view on the left, with its tilt numbers beside it, while the tests
+scroll on the right.
+
+The phone does **not** need its auto-rotate switched on. Held upright, or with rotation locked, the app draws itself a
+quarter turn round, so it reads right with the phone on its side and its top to the left. While you type (the Wi-Fi
+password, the robot's address) the page stands upright, because the keyboard comes up the way the phone is held, and
+turns back when you are done.
+
+Someone who wants the old behaviour (upright while the phone is upright) can choose it on the Robot screen, under
+**Screen**: *Always sideways* (the usual) or *Follow the phone*. The app remembers the choice.
 
 Inside a phone browser the address and tab bars leave only about 260 to 300 px of height. Below 350 px everything
 gets tighter so that Drive still fits one screen and Stop is always in view (checked down to 240 px). Added to the
 home screen, the app opens without those bars and has the full height.
+
+### On a computer
+
+Open the same address in a browser on a PC or a Mac. From a window 900 px wide the app lays itself out for a
+computer: a wider rail with the names of the screens, a big 3D view, the stick on the right. The arrow keys or
+W A S D drive; the mouse works on the stick, the sliders and the 3D view. A narrower window shows the upright column,
+and a computer's window is never turned. A tablet is treated like a computer.
+
+How the layout is chosen is in `web/js/layout.js` (one function, with tests): the app puts `wide`, `turned`, `short`,
+`tiny` or `desk` on the page, and the style sheet follows those names, not the phone's own idea of which way is up.
+
+![Drive on a computer](docs/screens/desktop-drive.jpeg)
+
+![Drive on a phone held upright with rotation locked: the app has turned itself](docs/screens/upright-phone-drive.jpeg)
 
 ![Drive, held sideways](docs/screens/landscape-drive.jpeg)
 
@@ -120,8 +143,11 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
   1305, the R5 open frame). It does not follow later CAD changes by itself: export again (see The 3D robot).
   Left out to keep the file small: heat-set inserts, the silkscreen, board parts smaller than 2.2 mm, the insides of
   the servos, the wiring and the knee bearings. Where a phone has no WebGL, the old side sketch shows instead.
-- Checked so far: 40 automated tests, the screens in a browser at phone size against the simulator, and the Wi-Fi
-  path against a pretend board on this computer. **Not yet tried on a phone or on the real board.**
+- **The turned page (phone upright) is checked only in a desktop browser pretending to be a phone.** The stick, the
+  3D view, the sliders, the Stop dialog and typing all answer correctly there, but how a real iPhone or Android
+  phone scrolls a turned page with a finger has not been tried yet.
+- Checked so far: 51 automated tests, the screens in a browser at phone and computer sizes against the simulator, and
+  the Wi-Fi path against a pretend board on this computer.
 
 ## Working on it
 

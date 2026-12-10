@@ -21,6 +21,7 @@ export const DEFAULTS = {
   level: { pitch: 0, roll: 0 },   // what the board reads when the robot sits level, taken off the tilt shown
   motorSpeed: 40,              // % for the wheel tests
   driveSpeed: 0.2,             // m/s at full stick
+  followPhone: false,          // false: a phone shows the app sideways however it is held. true: upright when held upright
   checks: {},                  // bench checks: id -> { result: 'pass' | 'fail', note, at }
   scale: {},                   // T1 kitchen-scale readings: 'off' and '-40'..'40' -> grams
 };

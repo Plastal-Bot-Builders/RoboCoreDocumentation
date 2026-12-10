@@ -5,6 +5,7 @@
 // No library: a small WebGL 1 renderer. While the model loads, or where WebGL is missing, the 2D sketch is shown.
 
 import { theme, drawSide } from './drawing.js';
+import { moved } from './util.js';
 
 const MODEL_URL = 'model.bin';
 const RAD = Math.PI / 180;
@@ -463,8 +464,9 @@ function hookDrag(canvas) {
   canvas.addEventListener('pointermove', (event) => {
     if (!from || event.pointerId !== from.id || !scene.owner) return;
     const { look, again } = scene.owner;
-    look.turn -= (event.clientX - from.x) * 0.6;
-    look.tilt = Math.max(-4, Math.min(70, look.tilt + (event.clientY - from.y) * 0.4));
+    const [right, down] = moved(event.clientX - from.x, event.clientY - from.y);
+    look.turn -= right * 0.6;
+    look.tilt = Math.max(-4, Math.min(70, look.tilt + down * 0.4));
     from.x = event.clientX; from.y = event.clientY;
     again();
   });

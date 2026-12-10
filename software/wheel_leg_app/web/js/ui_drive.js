@@ -1,7 +1,7 @@
 // The Drive screen: stand the robot up, drive it with a stick, change its height, and watch how it copes.
 // It needs a robot that understands the drive commands. Today that is only the simulated robot.
 
-import { el, fmt, signed, clamp, sideways } from './util.js';
+import { el, fmt, signed, clamp, wide, pointIn } from './util.js';
 import { drawPath } from './drawing.js';
 import { robotPicture } from './model3d.js';
 import { Strip } from './charts.js';
@@ -32,9 +32,9 @@ export function driveTab(root, app) {
     const pad = el('div', { class: 'stick off', role: 'application', tabindex: 0,
       'aria-label': 'Drive stick. Up is forward, sideways turns. Arrow keys work too.' }, knob);
     const move = (e) => {
-      const box = pad.getBoundingClientRect();
-      p.reach = box.width / 2 - 34;
-      let x = (e.clientX - box.left - box.width / 2) / p.reach, y = -(e.clientY - box.top - box.height / 2) / p.reach;
+      const at = pointIn(pad, e);
+      p.reach = at.w / 2 - 34;
+      let x = (at.x - at.w / 2) / p.reach, y = -(at.y - at.h / 2) / p.reach;
       const far = Math.hypot(x, y);
       if (far > 1) { x /= far; y /= far; }
       stick.x = x; stick.y = y;
@@ -81,10 +81,10 @@ export function driveTab(root, app) {
       if (mode === 'balancing') robot.balance(false);
       else if ((mode === 'idle' || mode === 'fallen') && app.safe()) robot.balance(true);
     });
-    // Upright the picture is a band across the card; sideways it fills the middle of the cockpit, top to bottom.
+    // Upright the picture is a band across the card; in the rail layout it fills the middle of the cockpit.
     const side = robotPicture({
       label: 'The robot, seen from behind as it drives', turn: -24, tilt: 15,
-      height: (box) => (sideways() ? box.clientHeight || 210 : 210), shift: () => (sideways() ? 0 : -0.16),
+      height: (box) => (wide() ? box.clientHeight || 210 : 210), shift: () => (wide() ? 0 : -0.16),
     });
     const map = el('canvas', { 'aria-label': 'Where the robot has driven, from above' });
     const value = (key, unit) => {
@@ -145,7 +145,8 @@ export function driveTab(root, app) {
               el('div', { class: 'row between' }, tall,
                 el('button', { type: 'button', class: 'quiet', onclick: () => setHeight(MODEL.standHip) }, 'Standing height')))),
           stickPad()),
-        el('small', { class: 'hint' }, 'Stick up drives forward, sideways turns. Let go and the robot stops where it is.')),
+        el('small', { class: 'hint' }, 'Stick up drives forward, sideways turns. Let go and the robot stops where it is.',
+          el('span', { class: 'desk-only' }, ' On the keyboard: the arrow keys, or W A S D.'))),
       robot.simulated ? el('div', { class: 'card' },
         el('header', {}, el('h2', {}, 'Try to tip it'), el('span', { class: 'tag sim' }, 'Simulator only')),
         el('div', { class: 'row' }, shove('Push from behind', 1.5), shove('Push from the front', -1.5), shove('Knock it over', 5, 3))) : null,

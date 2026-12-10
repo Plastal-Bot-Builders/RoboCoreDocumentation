@@ -1,7 +1,7 @@
 // The Test screen: check the robot part by part before it is asked to balance.
 // Health, tilt, wheels (hold to run), hips (the leg servos) and the bench checks from the leg report.
 
-import { el, fmt, signed, batteryLevel, clamp, sideways } from './util.js';
+import { el, fmt, signed, batteryLevel, clamp, wide } from './util.js';
 import { robotPicture } from './model3d.js';
 
 const SIDES = ['left', 'right'];
@@ -64,7 +64,7 @@ export function testTab(root, app) {
     // Sideways the picture stays in view beside the tests, as tall as the screen allows.
     const picture = robotPicture({
       label: 'The robot, moving as the tilt sensor and the legs do', turn: -142, tilt: 12,
-      height: (box) => (sideways() ? box.clientHeight || 200 : 200),
+      height: (box) => (wide() ? box.clientHeight || 200 : 200),
     });
     const level = el('button', { type: 'button', class: 'quiet' }, 'Set level here');
     level.addEventListener('click', () => {
@@ -194,7 +194,7 @@ export function testTab(root, app) {
           el('div', { class: 'row' }, use, byHand))),
       el('details', {}, el('summary', {}, 'Wiring'),
         el('div', { class: 'stack' },
-          el('small', {}, 'Which motor is on which side, and which way round. The app remembers this on this phone.'),
+          el('small', {}, 'Which motor is on which side, and which way round. The app remembers this in this browser.'),
           wiringRow('left'), wiringRow('right'))));
     p.sets.push(set);
     return el('div', { class: 'card' },
@@ -318,7 +318,7 @@ export function testTab(root, app) {
     }
     if (check.tool === 'hold0') {
       return el('div', { class: 'stack' }, el('div', { class: 'row' }, hold(0)), timer(),
-        el('small', {}, 'Keep this screen on. If the phone sleeps, the robot stops holding.'));
+        el('small', {}, 'Keep this screen on. If it sleeps, the robot stops holding.'));
     }
     if (check.tool === 'hold20') return el('div', { class: 'row' }, hold(20));
     if (check.tool === 'scale') {
@@ -366,7 +366,7 @@ export function testTab(root, app) {
         el('div', { class: 'row' }, count, 'moves', b, out),
         el('small', {}, `Both legs go between ${signed(settings.hips.min, 0)}° and ${signed(settings.hips.max, 0)}°, about ` +
           `${Math.round(2 * (settings.hips.max - settings.hips.min) / 25)} s for each move down and up. ` +
-          'Keep this screen on. If the phone sleeps, the cycling stops.'));
+          'Keep this screen on. If it sleeps, the cycling stops.'));
     }
     return null;
   }
@@ -406,7 +406,7 @@ export function testTab(root, app) {
     p.sets.push(set);
     return el('div', { class: 'card' },
       el('h2', {}, 'Bench checks'),
-      el('p', { class: 'note' }, 'The seven leg checks from the design report, in order. T0 and T1 need only one leg and one side plate. Results stay on this phone.'),
+      el('p', { class: 'note' }, 'The seven leg checks from the design report, in order. T0 and T1 need only one leg and one side plate. Results stay in this browser.'),
       set);
   }
 
