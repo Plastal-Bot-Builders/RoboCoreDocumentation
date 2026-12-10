@@ -1,0 +1,23 @@
+{
+ "shot": "hero_rear",
+ "width": 3600,
+ "height": 2400,
+ "board": {
+  "x0": 601,
+  "y0": 696,
+  "x1": 2984,
+  "y1": 1840,
+  "cx": 1793,
+  "cy": 1268
+ },
+ "parts": {},
+ "note": "Pixel boxes at full resolution; origin top-left. Parts are all on the top side, so the bottom view marks them visible=false.",
+ "image": "full/robocore-ultrasonic-sensor-hero-rear.png",
+ "web": {
+  "image": "web/robocore-ultrasonic-sensor-hero-rear.png",
+  "width": 1600,
+  "height": 1067,
+  "scale": 0.444444,
+  "note": "multiply the pixel boxes by scale for the web images"
+ }
+}

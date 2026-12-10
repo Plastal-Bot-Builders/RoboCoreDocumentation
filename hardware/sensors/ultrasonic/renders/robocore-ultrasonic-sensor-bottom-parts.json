@@ -1,0 +1,24 @@
+{
+ "shot": "bottom",
+ "width": 3200,
+ "height": 1700,
+ "board": {
+  "x0": 286,
+  "y0": 221,
+  "x1": 2914,
+  "y1": 1479,
+  "cx": 1600,
+  "cy": 850
+ },
+ "parts": {},
+ "note": "Pixel boxes at full resolution; origin top-left. Parts are all on the top side, so the bottom view marks them visible=false.",
+ "px_per_mm": 57.143,
+ "image": "full/robocore-ultrasonic-sensor-bottom.png",
+ "web": {
+  "image": "web/robocore-ultrasonic-sensor-bottom.png",
+  "width": 1600,
+  "height": 850,
+  "scale": 0.5,
+  "note": "multiply the pixel boxes by scale for the web images"
+ }
+}

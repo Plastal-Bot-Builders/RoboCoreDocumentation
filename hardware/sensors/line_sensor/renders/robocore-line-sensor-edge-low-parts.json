@@ -1,0 +1,44 @@
+{
+ "shot": "edge_low",
+ "width": 3600,
+ "height": 2400,
+ "board": {
+  "x0": 263,
+  "y0": 1241,
+  "x1": 3437,
+  "y1": 1679,
+  "cx": 1850,
+  "cy": 1460
+ },
+ "parts": {
+  "R10": {
+   "x0": 1604,
+   "y0": 1494,
+   "x1": 1691,
+   "y1": 1528,
+   "cx": 1647,
+   "cy": 1511,
+   "visible": false,
+   "in_frame": true
+  },
+  "R11": {
+   "x0": 798,
+   "y0": 1529,
+   "x1": 885,
+   "y1": 1564,
+   "cx": 842,
+   "cy": 1546,
+   "visible": false,
+   "in_frame": true
+  }
+ },
+ "note": "Pixel boxes at full resolution; origin top-left. Parts are all on the top side, so the bottom view marks them visible=false.",
+ "image": "full/robocore-line-sensor-edge-low.png",
+ "web": {
+  "image": "web/robocore-line-sensor-edge-low.png",
+  "width": 1600,
+  "height": 1067,
+  "scale": 0.444444,
+  "note": "multiply the pixel boxes by scale for the web images"
+ }
+}

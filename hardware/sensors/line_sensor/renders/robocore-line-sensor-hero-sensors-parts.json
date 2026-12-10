@@ -1,0 +1,44 @@
+{
+ "shot": "hero_sensors",
+ "width": 3600,
+ "height": 2400,
+ "board": {
+  "x0": 505,
+  "y0": 829,
+  "x1": 3052,
+  "y1": 1959,
+  "cx": 1779,
+  "cy": 1394
+ },
+ "parts": {
+  "R10": {
+   "x0": 1670,
+   "y0": 1403,
+   "x1": 1742,
+   "y1": 1450,
+   "cx": 1706,
+   "cy": 1426,
+   "visible": false,
+   "in_frame": true
+  },
+  "R11": {
+   "x0": 1079,
+   "y0": 1575,
+   "x1": 1155,
+   "y1": 1625,
+   "cx": 1117,
+   "cy": 1600,
+   "visible": false,
+   "in_frame": true
+  }
+ },
+ "note": "Pixel boxes at full resolution; origin top-left. Parts are all on the top side, so the bottom view marks them visible=false.",
+ "image": "full/robocore-line-sensor-hero-sensors.png",
+ "web": {
+  "image": "web/robocore-line-sensor-hero-sensors.png",
+  "width": 1600,
+  "height": 1067,
+  "scale": 0.444444,
+  "note": "multiply the pixel boxes by scale for the web images"
+ }
+}
