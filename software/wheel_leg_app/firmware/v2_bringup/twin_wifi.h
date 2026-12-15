@@ -21,7 +21,7 @@ struct Command {
 struct Reply {
   uint32_t session;
   bool state;
-  char text[512];
+  char text[768];   // 1.6: state lines carry the drive fields too (512 in the Board Twin's copy)
 };
 
 inline QueueHandle_t commands = nullptr;

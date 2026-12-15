@@ -52,6 +52,7 @@ export class Robot {
     this.stamps = [];               // arrival times, for the stream rate
     this.drive = { speed: 0, turn: 0, hip: 20 };
     this.driveAt = 0;
+    this.wiringSent = '';           // the wiring commands last sent to a board that takes them (v2_bringup 1.6)
     this.path = [];
     this.pose = { x: 0, y: 0, heading: 0, t: null };
     this.recording = null;
@@ -75,6 +76,21 @@ export class Robot {
 
   get canDrive() {
     return !!this.hello?.caps?.includes('drive');
+  }
+
+  /** Wheels in the air: the stick turns the wheels and the height slider moves the legs, with no balancing. */
+  get canBench() {
+    return !!this.hello?.caps?.includes('bench');
+  }
+
+  /** The board runs the balance loop itself, so it needs this app's wiring settings. */
+  get takesWiring() {
+    return !!this.hello?.caps?.includes('wiring');
+  }
+
+  /** True while the board drives the motors and servos itself: the Test screen's outputs are refused then. */
+  get driving() {
+    return ['starting', 'balancing', 'parking', 'bench'].includes(this.view?.mode);
   }
 
   get simulated() {
@@ -153,15 +169,18 @@ export class Robot {
         break;
       case 'ack':
         if (!msg.ok) this.say('warn', `The robot refused “${msg.cmd}”${msg.msg ? `: ${msg.msg}` : ''}`);
+        else if (msg.msg) this.say('info', msg.msg);
         break;
       case 'error':
         this.say('error', msg.msg || 'The robot reported an error');
         break;
-      case 'event':
-        this.say(msg.event === 'fell' ? 'warn' : 'info', msg.msg || msg.event);
-        if (msg.event === 'fell') this.setDrive(0, 0);
+      case 'event': {
+        const bad = ['fell', 'stopped', 'fault'].includes(msg.event);
+        this.say(bad ? 'warn' : 'info', msg.msg || msg.event);
+        if (bad) this.setDrive(0, 0);
         this.emit('event', msg);
         break;
+      }
       default:
     }
   }
@@ -256,11 +275,30 @@ export class Robot {
       if (now - this.heldAt[side] >= MOTOR_RESEND_MS) this.sendWheel(side, this.held[side]);
     }
     this.moveHips(now, dt);
-    if (this.view?.mode === 'balancing' && now - this.driveAt >= DRIVE_SEND_MS) {
+    this.syncWiring();
+    if ((this.view?.mode === 'balancing' || this.view?.mode === 'bench') && now - this.driveAt >= DRIVE_SEND_MS) {
       this.driveAt = now;
       const d = this.drive;
       this.send(`drive ${d.speed.toFixed(3)} ${d.turn.toFixed(3)} ${d.hip.toFixed(1)}`);
     }
+  }
+
+  /** Sends the wiring settings to a board that balances by itself, once, and again after they change. */
+  syncWiring() {
+    if (!this.takesWiring || this.driving) return;
+    const { wheels: w, hips: h, level } = this.settings, bit = (v) => (v ? 1 : 0);
+    const lines = [
+      `wheels ${w.left.motor} ${bit(w.left.reversed)} ${bit(w.left.encoderFlipped)} ` +
+        `${w.right.motor} ${bit(w.right.reversed)} ${bit(w.right.encoderFlipped)} ${w.countsPerTurn}`,
+      `hips ${h.left.servo} ${bit(h.left.reversed)} ${Math.round(h.left.centre)} ` +
+        `${h.right.servo} ${bit(h.right.reversed)} ${Math.round(h.right.centre)} ${h.usPerDeg}`,
+      `level ${(level?.pitch ?? 0).toFixed(1)}`,
+    ];
+    const all = lines.join('\n');
+    if (all === this.wiringSent) return;
+    const before = this.wiringSent.split('\n');
+    for (const line of lines) if (!before.includes(line)) this.send(line);
+    this.wiringSent = all;
   }
 
   // ---------------------------------------------------------------- wheels (test)
@@ -402,6 +440,23 @@ export class Robot {
     }
     this.drive.speed = this.drive.turn = 0;
     this.send(on ? 'balance on' : 'balance off');
+    return true;
+  }
+
+  /** Wheels in the air (a real robot on 1.6 or later): the stick turns the wheels, the height slider moves the legs. */
+  bench(on) {
+    if (this.status !== 'live' || !this.canBench) return false;
+    if (on && !this.armed) return false;
+    if (on) {
+      this.held = {};
+      this.cycle = null;
+      this.hipTarget = { left: null, right: null };
+      this.hipNow = { left: null, right: null };
+      this.hipSent = { left: null, right: null };
+      this.syncWiring();
+    }
+    this.drive.speed = this.drive.turn = 0;
+    this.send(on ? 'bench on' : 'bench off');
     return true;
   }
 

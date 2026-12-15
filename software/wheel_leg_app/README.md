@@ -6,9 +6,10 @@ It does two jobs:
 1. **Test** the real robot part by part over its own Wi-Fi: battery, tilt sensor, each wheel with its encoder, the two
    hip servos, and the seven bench checks from the leg report. This works **today**, with the test program
    (`v2_bringup`) that is already on the V2 board.
-2. **Drive** a balancing robot with a stick. The real robot cannot balance yet (no balance firmware), so today this
-   screen runs against a **simulated robot** inside the page. When the balance firmware exists and speaks the lines in
-   [docs/DRIVE_PROTOCOL_proposal.md](docs/DRIVE_PROTOCOL_proposal.md), the same screen drives the real robot.
+2. **Drive** a balancing robot with a stick, against a **simulated robot** inside the page, or the real robot once
+   its board runs `v2_bringup 1.6` (lines in [docs/DRIVE_PROTOCOL_proposal.md](docs/DRIVE_PROTOCOL_proposal.md)).
+   1.6 runs the MuJoCo simulation's reference balance controller on the board itself, and adds **Wheels in the air**
+   (the stick turns the wheels and the height slider moves both legs, with no balancing) for the first checks.
 
 The robot on the screens is the real design in 3D: the R5 model read from Fusion, moving at its real joints.
 
@@ -94,8 +95,10 @@ How the layout is chosen is in `web/js/layout.js` (one function, with tests): th
 
 The robot serves the app itself, because a phone on the robot's hotspot has no internet.
 
-1. Upload `firmware/v2_bringup` to the board (this is `v2_bringup 1.4`: the 1.3 test program plus the app page and
-   the 3D model; the commands are unchanged). **Not uploaded yet.**
+1. Upload `firmware/v2_bringup` to the board. This is `v2_bringup 1.6`: the Board Twin's 1.5 test program, the app
+   page and the 3D model, and the balance and drive code (`wheel_leg.h`). Every 1.5 command still works, so the Board
+   Twin works with it too. **Built 2026-12-14, not uploaded yet.** Build:
+   `arduino-cli compile -b esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=enabled --output-dir firmware/v2_bringup/build/v1.6 firmware/v2_bringup`
 2. Switch the robot on and keep it still. In the phone's Wi-Fi settings join `RoboCore-XXXX`. If the phone says the
    network has no internet, choose to stay connected.
 3. Open **http://192.168.4.1** in the phone's browser. Type the hotspot password and press Connect.
@@ -104,6 +107,21 @@ The robot serves the app itself, because a phone on the robot's hotspot has no i
 
 Only one phone or computer can be on the hotspot at a time, and only one app can hold the board (close the Board Twin
 first).
+
+### First drive of the real robot (1.6)
+
+1. **Test screen first**, wheels in the air: each wheel button turns its wheel forward, the counts go up, and one hand
+   turn of a wheel gives the counts per turn (set it under Wiring; 585 is the red XRP motor's figure, not yet measured
+   on the blue DG01D-E). Each hip at 0° puts its links level (set the centres). **Set level here** with the body flat.
+   The board takes these settings from the app whenever they change.
+2. **Drive screen, Wheels in the air**: stick up turns both wheels forward, stick right turns the left wheel forward
+   and the right one back, the height slider moves both legs.
+3. **Hold-and-tilt**, still in the air: Start balancing, hold the body upright, tip it a little. Both wheels should
+   spin the way it leans. It stops itself after half a second of fast wheels, which is right in the air.
+4. Only then on the floor, a hand ready: hold it upright, Start balancing, let go gently once it holds.
+
+The gains are the simulation's, for the simulation's motor (0.14 N·m stall, 18 rad/s). The real motors are not yet
+measured, so expect tuning (`tune` over USB serial, or a later app screen).
 
 ## The screens
 
@@ -133,7 +151,9 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
 
 ## Limits (true today)
 
-- **The real robot cannot be driven yet.** Drive is simulated until there is balance firmware.
+- **Driving the real robot is untried.** Firmware 1.6 has passed 12 checks on the computer against a simple model of
+  the robot (balance, drive, turn, height change, a 1.5 N push, park, fall, wheels in the air, a wrong encoder
+  setting), but it has not been loaded or tried on the robot.
 - **The simulator is a simple model**, not the MuJoCo one. It is for learning the controls, not for tuning.
 - **Opened from the robot the page is plain `http`.** So no install to the home screen as an offline app, the screen
   cannot be kept awake by the page (set the phone's auto-lock to Never for the long checks), and no Bluetooth.
@@ -146,7 +166,7 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
 - **The turned page (phone upright) is checked only in a desktop browser pretending to be a phone.** The stick, the
   3D view, the sliders, the Stop dialog and typing all answer correctly there, but how a real iPhone or Android
   phone scrolls a turned page with a finger has not been tried yet.
-- Checked so far: 51 automated tests, the screens in a browser at phone and computer sizes against the simulator, and
+- Checked so far: 54 automated tests, the screens in a browser at phone and computer sizes against the simulator, and
   the Wi-Fi path against a pretend board on this computer.
 
 ## Working on it
@@ -207,13 +227,14 @@ whatever the leg height.
 | `tools/fusion/`, `tools/make_model.py`, `model_src/` | From Fusion to `web/model.bin` |
 | `tools/serve.py`, `tools/publish_pages.py` | Serve it on this computer (`--lan`: also to a phone on the same Wi-Fi); publish `web/` with GitHub Pages |
 | `web/manifest.webmanifest`, `web/brand/icon*.png` | What a phone needs to add the app to its home screen (web copy only) |
-| `firmware/v2_bringup/` | The board's test program 1.4 = 1.3 + `app_server.h` + `app_page.h` + `app_model.h` (1.45 MB, 43% of the space) |
+| `firmware/v2_bringup/` | The board's program 1.6 = the Board Twin's 1.5 + `app_server.h` + `app_page.h` + `app_model.h` + `wheel_leg.h` (balance and drive) (1.47 MB, 44% of the space) |
 
 The copy on GitHub leaves out `dist/` and `model_src/`. `python3 tools/build.py` makes `dist/` again; the two
 Fusion scripts make `model_src/` again (about 11 MB).
 
 ## Next
 
-1. Upload the firmware and run the Test screen on the real robot; fix what the first contact shows.
-2. Balance firmware on the board that speaks the drive lines (with the ML & AI chat's controller).
+1. Upload 1.6 and do the first drive steps above; fix what the first contact shows.
+2. Measure the motors (counts per turn, speed, torque) and tune; the ML & AI chat's trained controller can later
+   replace the LQR in `wheel_leg.h`.
 3. Bluetooth.

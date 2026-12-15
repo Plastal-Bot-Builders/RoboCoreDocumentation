@@ -10,10 +10,15 @@
 // For apps (the digital twin): "stream on" sends one JSON object per line, 50 times a second
 // (lines starting with '{'; ignore anything else), and "rgb R G B", "beep HZ MS", "servo N US",
 // "motor N PCT" set outputs without blocking. Motor commands expire after 1 s unless repeated.
+// "decay slow|fast" picks what the motors do between PWM pulses (slow = brake, the default; fast = coast).
 // Protocol: docs/RoboCore_V2_twin_protocol.md.
 //
-// 1.4 adds one thing to 1.3: the board serves the wheel-leg phone app at http://192.168.4.1 (app_server.h and
-// app_page.h, both from RoboCore_WheelLeg_App). The commands and messages are the same as in 1.3.
+// This copy is the wheel-leg app's (RoboCore_WheelLeg_App/firmware). 1.6 = the Board Twin's 1.5 plus:
+//  - the board serves the wheel-leg phone app at http://192.168.4.1 (app_server.h, app_page.h; as 1.4 did);
+//  - the drive commands of docs/DRIVE_PROTOCOL_proposal.md: balance on|off, bench on|off, drive V W H, and the
+//    robot's wiring from the app (wheels, hips, level), with the MuJoCo simulation's balance controller running on
+//    the board 100 times a second (wheel_leg.h); `tune` changes its numbers while it runs.
+// The Board Twin still works with it: every 1.5 command and state field is unchanged; state lines gain drive fields.
 //
 // Pin map checked against the U201 pads in RoboCore_V2.kicad_pcb on 2026-11-06.
 
@@ -53,11 +58,14 @@ constexpr uint8_t IMU_ID = 0x6C;
 constexpr uint32_t MOT_PWM_HZ = 20000, MOT_PWM_BITS = 10;
 constexpr uint32_t SERVO_HZ = 50, SERVO_BITS = 14;
 
-constexpr const char* FW_VERSION = "v2_bringup 1.4";  // 1.3: motor commands over Wi-Fi as well. 1.4: serves the phone app
+// 1.3: motor commands over Wi-Fi as well. 1.4: serves the phone app. 1.5: slow-decay motor drive, averaged motor
+// current, `decay slow|fast`. 1.6: balance and drive for the wheel-leg robot (wheel_leg.h).
+constexpr const char* FW_VERSION = "v2_bringup 1.6";
 constexpr uint32_t MOTOR_TIMEOUT_MS = 1000;  // app motor commands stop the motor unless repeated
 
 int passCount = 0, failCount = 0;
 bool motorAttached[2] = {false, false};
+bool motorSlowDecay = true;  // between PWM pulses: true = brake (slow decay), false = coast (fast decay, as up to 1.3)
 bool servoOn[4] = {false, false, false, false};
 bool buzzerAttached = false;
 bool imuReady = false;
@@ -105,20 +113,43 @@ void motorStop(int m) {
   pinMode(PIN_MOT_IN2[m], OUTPUT); digitalWrite(PIN_MOT_IN2[m], LOW);
 }
 
-// duty -1..1: positive drives IN1 (forward), negative drives IN2 (reverse); the other input stays low.
+// duty -1..1: positive = forward (IN1), negative = reverse (IN2).
+//
+// Slow decay, the default since 1.5: the driven side's input stays HIGH and the other input carries the PWM, so the
+// driver switches between drive and brake (DRV8411A datasheet, table 8-3: "Forward PWM, slow decay" = IN1 1, IN2 PWM;
+// reverse = IN1 PWM, IN2 1). The motor is driven while the PWM input is LOW, so that input gets 1 - duty. The current
+// keeps flowing between pulses, so the push follows the duty, and the current output (IPROPI) stays valid throughout.
+//
+// Fast decay, as up to 1.3 (`decay fast`): PWM on the driven input, the other LOW, so the motor coasts between
+// pulses. On V2-01 that gave no start below about 60 % (9-10 Dec 2026), and the datasheet says the current cannot be
+// sensed while coasting, which fits the low, jumpy mot_ma readings of that session.
 void motorDrive(int m, float duty) {
   if (!motorAttached[m]) {
     ledcAttach(PIN_MOT_IN1[m], MOT_PWM_HZ, MOT_PWM_BITS);
     ledcAttach(PIN_MOT_IN2[m], MOT_PWM_HZ, MOT_PWM_BITS);
     motorAttached[m] = true;
   }
-  uint32_t d = fabsf(duty) * ((1 << MOT_PWM_BITS) - 1);
-  ledcWrite(PIN_MOT_IN1[m], duty > 0 ? d : 0);
-  ledcWrite(PIN_MOT_IN2[m], duty < 0 ? d : 0);
+  const uint32_t top = (1 << MOT_PWM_BITS) - 1;  // ledcWrite(top) = constant HIGH (the core makes it "full on")
+  uint32_t d = constrain(fabsf(duty), 0.0f, 1.0f) * top + 0.5f;
+  uint32_t in1, in2;
+  if (d == 0) in1 = in2 = 0;  // no drive: coast, as motorStop
+  else if (motorSlowDecay) { in1 = duty > 0 ? top : top - d; in2 = duty > 0 ? top - d : top; }
+  else { in1 = duty > 0 ? d : 0; in2 = duty > 0 ? 0 : d; }
+  ledcWrite(PIN_MOT_IN1[m], in1);
+  ledcWrite(PIN_MOT_IN2[m], in2);
 }
 
+// Motor current in amps (IPROPI: 200 uA/A into 16.5k = 3.3 V/A). The mean of several samples with uneven gaps, so
+// they fall on different points of the 50 us PWM cycle: the sense line's filter is only 16.5 us (16.5k, 1 nF), so a
+// single sample catches one point of the ripple. About 0.5 ms a reading.
+constexpr int MOT_ISENSE_SAMPLES = 8;
 float motorAmps(int m) {
-  return analogReadMilliVolts(PIN_MOT_ISENSE[m]) / 3300.0f;
+  uint32_t mv = 0;
+  for (int i = 0; i < MOT_ISENSE_SAMPLES; i++) {
+    mv += analogReadMilliVolts(PIN_MOT_ISENSE[m]);
+    delayMicroseconds(7 + 3 * i);
+  }
+  return mv / (float)MOT_ISENSE_SAMPLES / 3300.0f;
 }
 
 void servoAttach(int s) {
@@ -158,7 +189,10 @@ void beep(uint32_t hz, uint32_t ms) {
 
 void rgb(uint8_t r, uint8_t g, uint8_t b) { rgbLedWrite(PIN_RGB, r, g, b); }
 
+namespace WheelLeg { inline void halt(); }  // wheel_leg.h: forget the drive mode when everything goes off
+
 void safeOutputs() {
+  WheelLeg::halt();
   for (int m = 0; m < 2; m++) { motorStop(m); motorDeadline[m] = 0; }
   for (int s = 0; s < 4; s++) servoDetach(s);
   buzzerOff();
@@ -359,7 +393,8 @@ void selfTest() {
 float q0 = 1, q1 = 0, q2 = 0, q3 = 0;
 float fbx = 0, fby = 0, fbz = 0;              // integral feedback
 float gyroBias[3] = {0, 0, 0};
-constexpr float MAHONY_KP = 2.0f, MAHONY_KI = 0.01f;
+constexpr float MAHONY_KI = 0.01f;
+float mahonyKp = 2.0f;                        // trust in the accelerometer; wheel_leg.h lowers it while driving
 
 void mahony(float gx, float gy, float gz, float ax, float ay, float az, float dt) {  // gyro in rad/s
   float n = sqrtf(ax * ax + ay * ay + az * az);
@@ -368,7 +403,7 @@ void mahony(float gx, float gy, float gz, float ax, float ay, float az, float dt
     float vx = 2 * (q1 * q3 - q0 * q2), vy = 2 * (q0 * q1 + q2 * q3), vz = q0 * q0 - q1 * q1 - q2 * q2 + q3 * q3;
     float ex = ay * vz - az * vy, ey = az * vx - ax * vz, ez = ax * vy - ay * vx;
     fbx += MAHONY_KI * ex * dt; fby += MAHONY_KI * ey * dt; fbz += MAHONY_KI * ez * dt;
-    gx += MAHONY_KP * ex + fbx; gy += MAHONY_KP * ey + fby; gz += MAHONY_KP * ez + fbz;
+    gx += mahonyKp * ex + fbx; gy += mahonyKp * ey + fby; gz += mahonyKp * ez + fbz;
   }
   float a = q0, b = q1, c = q2;
   q0 += (-b * gx - c * gy - q3 * gz) * 0.5f * dt;
@@ -379,12 +414,14 @@ void mahony(float gx, float gy, float gz, float ax, float ay, float az, float dt
   q0 /= n; q1 /= n; q2 /= n; q3 /= n;
 }
 
+#include "wheel_leg.h"
+
 void printHello() {
   uint8_t mac[6];
   esp_read_mac(mac, ESP_MAC_WIFI_STA);
   char hello[240];
   snprintf(hello, sizeof hello, "{\"type\":\"hello\",\"board\":\"RoboCore V2\",\"fw\":\"%s\",\"mac\":\"%02x:%02x:%02x:%02x:%02x:%02x\","
-                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":50}", FW_VERSION,
+                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":50,\"caps\":[\"drive\",\"bench\",\"wiring\"]}", FW_VERSION,
                 mac[0], mac[1], mac[2], mac[3], mac[4], mac[5], ESP.getFlashChipSize() / (1024 * 1024), ESP.getPsramSize() / 1024);
   appReply(hello);
 }
@@ -392,6 +429,7 @@ void printHello() {
 // Starts the stream: keep the board still for the first half second while the gyro offset is measured.
 void streamStart() {
   safeOutputs();
+  motorSlowDecay = true;  // each app session starts in the default drive mode: no mode left over from the last one
   if (!imuReady && !imuStart()) appReply("{\"type\":\"error\",\"msg\":\"IMU not answering\"}");
   delay(100);
   float a[3], g[3], t, sum[3] = {0, 0, 0};
@@ -418,9 +456,10 @@ void streamTick() {
       for (int i = 0; i < 3; i++) g[i] -= gyroBias[i];
       const float d2r = 0.0174533f;
       mahony(g[0] * d2r, g[1] * d2r, g[2] * d2r, a[0], a[1], a[2], dt);
+      WheelLeg::control(g, dt);
     }
   }
-  if (millis() - lastUsMs >= 200) {  // ultrasonic at 5 Hz; waits at most 12 ms (about 2 m)
+  if (!WheelLeg::busy() && millis() - lastUsMs >= 200) {  // ultrasonic at 5 Hz; waits up to 12 ms, so not while driving
     lastUsMs = millis();
     digitalWrite(PIN_US_TRIG, HIGH); delayMicroseconds(10); digitalWrite(PIN_US_TRIG, LOW);
     unsigned long us = pulseIn(PIN_US_ECHO, HIGH, 12000);
@@ -430,16 +469,19 @@ void streamTick() {
   lastOutMs = millis();
   char us[12];
   if (usCm < 0) strcpy(us, "null"); else snprintf(us, sizeof us, "%.1f", usCm);
-  char buf[512];
+  char buf[768];
   snprintf(buf, sizeof buf,
            "{\"type\":\"state\",\"t\":%lu,\"q\":[%.4f,%.4f,%.4f,%.4f],\"acc\":[%.3f,%.3f,%.3f],\"gyr\":[%.1f,%.1f,%.1f],"
            "\"temp\":%.1f,\"user\":%d,\"boot\":%d,\"bat\":%.2f,\"enc\":[%ld,%ld],\"mot_ma\":[%.0f,%.0f],\"nfault\":%d,"
-           "\"line_mv\":[%u,%u,%u],\"us_cm\":%s,\"servo\":[%d,%d,%d,%d]}",
+           "\"line_mv\":[%u,%u,%u],\"us_cm\":%s,\"servo\":[%d,%d,%d,%d]",
            (unsigned long)millis(), q0, q1, q2, q3, a[0], a[1], a[2], g[0], g[1], g[2], temp,
            digitalRead(PIN_USER) == LOW, digitalRead(PIN_BOOT) == LOW, analogReadMilliVolts(PIN_VBAT) * 2 / 1000.0f,
            (long)encRead(0), (long)encRead(1), motorAmps(0) * 1000, motorAmps(1) * 1000, digitalRead(PIN_MOT_NFAULT) == LOW,
            analogReadMilliVolts(PIN_IR_L), analogReadMilliVolts(PIN_IR_C), analogReadMilliVolts(PIN_IR_R), us,
            servoOn[0], servoOn[1], servoOn[2], servoOn[3]);
+  size_t len = strlen(buf);
+  len += WheelLeg::appendState(buf + len, sizeof buf - len - 2);
+  strcpy(buf + min(len, sizeof buf - 2), "}");
   appReply(buf, true);
 }
 
@@ -622,7 +664,14 @@ void help() {
     "  rgb R G B       set the RGB LED, 0-255 each\n"
     "  beep HZ MS      tone without waiting\n"
     "  servo N US      hold servo N at a pulse of 500-2500 us; servo N off\n"
-    "  motor N PCT     drive motor N at -100..100 %; stops after 1 s unless repeated");
+    "  motor N PCT     drive motor N at -100..100 %; stops after 1 s unless repeated\n"
+    "  decay slow|fast motors between PWM pulses: slow = brake (default), fast = coast (as up to 1.3); stops both\n"
+    "\nWheel-leg robot (wheel_leg.h; the phone app sends these):\n"
+    "  balance on|off  stand up and balance (hold it upright) / park on the tail skid\n"
+    "  bench on|off    wheels in the air: drive turns the wheels and moves the hips, no balancing\n"
+    "  drive V W H     speed m/s, turn rad/s (+ left), hip deg (+ body up); send 10 a second\n"
+    "  wheels LM LREV LFLIP RM RREV RFLIP COUNTS   hips LS LREV LCENTRE RS RREV RCENTRE USPERDEG   level PITCH\n"
+    "  tune [NAME VALUE]  list or change the balance numbers");
 }
 
 // Splits "servo 2 1500" into words; returns how many.
@@ -643,8 +692,8 @@ void handle(String cmd) {
   cmd.trim();
   cmd.toLowerCase();
   if (cmd.isEmpty()) return;
-  String w[4];
-  int n = splitWords(cmd, w, 4);
+  String w[8];
+  int n = splitWords(cmd, w, 8);
   if (!streaming && !wirelessSession) Serial.printf("\n> %s\n", cmd.c_str());
 
   // For apps: set an output and return at once, answering with a JSON ack.
@@ -671,23 +720,38 @@ void handle(String cmd) {
   }
   else if (w[0] == "servo" && n == 3) {
     int s = w[1].toInt() - 1;
-    if (s < 0 || s > 3) ack("servo", false, "use servo 1-4");
+    if (WheelLeg::busy()) ack("servo", false, "Not while driving");
+    else if (s < 0 || s > 3) ack("servo", false, "use servo 1-4");
     else if (w[2] == "off") { servoDetach(s); ack("servo", true); }
     else { servoAttach(s); servoWriteUs(s, constrain(w[2].toInt(), 500, 2500)); ack("servo", true); }
   }
   else if (w[0] == "motor" && n == 3) {
     int m = w[1].toInt() - 1;
     int pct = constrain(w[2].toInt(), -100, 100);
-    if (m < 0 || m > 1) ack("motor", false, "use motor 1 or 2");
+    if (WheelLeg::busy()) ack("motor", false, "Not while driving");
+    else if (m < 0 || m > 1) ack("motor", false, "use motor 1 or 2");
     else if (digitalRead(PIN_MOT_NFAULT) == LOW) ack("motor", false, "nFAULT low");
     // Over Wi-Fi too since 1.3 (E-015 fixed with reversed cables, 2026-11-21). The 1 s time-out below and the end of
     // the wireless session (no heartbeat for 1.5 s) both stop the motors.
     else if (pct == 0) { motorStop(m); motorDeadline[m] = 0; ack("motor", true); }
     else { motorDrive(m, pct / 100.0f); motorDeadline[m] = millis() + MOTOR_TIMEOUT_MS; ack("motor", true); }
   }
+  else if (w[0] == "decay" && n == 2) {
+    if (WheelLeg::busy()) ack("decay", false, "Not while driving");
+    else if (w[1] != "slow" && w[1] != "fast") ack("decay", false, "use decay slow or decay fast");
+    else {
+      // Both motors stop first, so a running motor never changes mode half-way; the next motor command uses the new one.
+      for (int m = 0; m < 2; m++) { motorStop(m); motorDeadline[m] = 0; }
+      motorSlowDecay = w[1] == "slow";
+      ack("decay", true, motorSlowDecay ? "slow: brake between pulses" : "fast: coast between pulses");
+    }
+  }
 
   else if (cmd == "stop") { safeOutputs(); if (streaming) ack("stop", true); else if (!wirelessSession) Serial.println("  All outputs off."); }
+  else if (WheelLeg::command(w, n)) {}
   else if (wirelessSession) ack("command", false, "unsupported wireless command");
+  // The tests below take seconds and block the loop: never while the wheel-leg loop drives the motors.
+  else if (WheelLeg::busy()) Serial.println("  Not while driving: send stop first.");
 
   // For people: tests that print as they go.
   else if (cmd == "help" || cmd == "?") help();
@@ -740,8 +804,7 @@ void setup() {
     Serial.println("  Type wifi to see the board hotspot name and password.");
     if (AppServer::begin()) Serial.println("  Phone app: join the hotspot, then open http://192.168.4.1");
     else Serial.println("  Phone app page unavailable.");
-  }
-  else Serial.println("  Wi-Fi hotspot unavailable.");
+  } else Serial.println("  Wi-Fi hotspot unavailable.");
   Serial.print("\n> ");
 }
 

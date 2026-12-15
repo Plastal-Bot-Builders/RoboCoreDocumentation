@@ -221,3 +221,67 @@ test('a stream that stops is a lost robot, and what was recorded is kept', async
   assert.ok(link.closed);
   assert.ok(robot.recording.rows.length >= 20 && robot.recording.on === false);
 });
+
+/** A real board on v2_bringup 1.6: the test drives it by hand, one line at a time. */
+async function board16({ settings = structuredClone(DEFAULTS) } = {}) {
+  let clock = 0;
+  const sent = [];
+  const link = { kind: 'wifi', onLine: () => {}, onClose: () => {}, async open() {}, send(l) { sent.push(l); }, close() {} };
+  const robot = new Robot(settings, { now: () => clock, timer: false });
+  await robot.connect(link);
+  const say = (msg) => link.onLine(JSON.stringify(msg));
+  let mode = 'idle';
+  const state = () => say({ type: 'state', t: clock, q: [1, 0, 0, 0], enc: [0, 0], mot_ma: [0, 0], servo: [0, 0, 0, 0],
+    mode, pitch: 0, vel: 0, yaw_rate: 0, hip: [null, null], duty: [0, 0], ref: [0, 0, 20] });
+  say({ type: 'hello', fw: 'v2_bringup 1.6', caps: ['drive', 'bench', 'wiring'] });
+  const run = (ms) => { for (let t = 0; t < ms; t += 20) { clock += 20; state(); robot.tick(); } };
+  run(100);
+  return { robot, sent, run, say, settings, setMode: (m) => { mode = m; } };
+}
+
+test('a 1.6 board gets the wiring once, again after a change, and never while it drives', async () => {
+  const { robot, sent, run, settings, setMode } = await board16();
+  assert.ok(robot.canDrive && robot.canBench && robot.takesWiring && !robot.simulated);
+  const wiring = sent.filter((l) => /^(wheels|hips|level) /.test(l));
+  assert.deepEqual(wiring, ['wheels 1 0 0 2 1 0 585', 'hips 1 0 1500 2 1 1500 11.1', 'level 0.0']);
+  run(500);
+  assert.equal(sent.filter((l) => /^(wheels|hips|level) /.test(l)).length, 3, 'sent once only');
+  setMode('bench');
+  run(100);
+  settings.wheels.left.encoderFlipped = true;
+  run(200);
+  assert.ok(!sent.includes('wheels 1 0 1 2 1 0 585'), 'not while the board drives');
+  setMode('idle');
+  run(100);
+  assert.equal(sent.filter((l) => l === 'wheels 1 0 1 2 1 0 585').length, 1, 'the change goes once it is idle');
+  assert.equal(sent.filter((l) => l.startsWith('hips ')).length, 1, 'only what changed');
+});
+
+test('wheels in the air: needs arming, sends bench on, then the stick as drive commands; Stop the wheels ends it', async () => {
+  const { robot, sent, run, setMode } = await board16();
+  assert.equal(robot.bench(true), false, 'not before the user has agreed it is safe');
+  robot.armed = true;
+  assert.equal(robot.bench(true), true);
+  assert.equal(sent.at(-1), 'bench on');
+  setMode('bench');
+  robot.setDrive(0.2, -1);
+  robot.setHeight(10);
+  run(300);
+  const drives = sent.filter((l) => l.startsWith('drive '));
+  assert.ok(drives.length >= 2 && drives.length <= 4, `about 10 a second, got ${drives.length}`);
+  assert.equal(drives.at(-1), 'drive 0.200 -1.000 10.0');
+  robot.bench(false);
+  assert.equal(sent.at(-1), 'bench off');
+  assert.equal(robot.drive.speed, 0);
+});
+
+test('a board event that stopped the wheels stops the stick and is a warning', async () => {
+  const { robot, say } = await board16();
+  robot.setDrive(0.2, 0.5);
+  say({ type: 'event', event: 'stopped', msg: 'The left wheel turned against its push: wheels off.' });
+  assert.equal(robot.drive.speed, 0);
+  assert.equal(robot.drive.turn, 0);
+  assert.equal(robot.messages[0].kind, 'warn');
+  say({ type: 'ack', cmd: 'balance', ok: true, msg: 'Hold it upright: it takes over near its balance point' });
+  assert.match(robot.messages[0].text, /Hold it upright/);
+});

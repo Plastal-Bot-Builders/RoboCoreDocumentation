@@ -1,8 +1,9 @@
 # Drive commands for the wheel-leg robot: a proposal
 
-**Status: proposal, 9 December 2026.** Nothing here is in the board's firmware yet. Today only the simulated robot
-inside the app (`web/js/simrobot.js`) understands it. It is written down so that the balance firmware, when it is
-made, can speak the same lines and the Drive screen will work with the real robot without changes.
+**Status: proposal, 9 December 2026; first board version 14 December 2026.** The simulated robot inside the app
+(`web/js/simrobot.js`) understands it, and so does `firmware/v2_bringup` 1.6 (`wheel_leg.h`), which runs the
+MuJoCo simulation's reference balance controller on the board (built and checked on the computer, not yet loaded or
+tried on the robot). 1.6 also has the board-only additions marked **1.6** below.
 
 It **adds** to the twin protocol (`RoboCore_V2/docs/RoboCore_V2_twin_protocol.md`, firmware `v2_bringup`). No existing
 command or message changes. For the PCB chat (owner of the protocol) and the ML & AI chat (owner of the balance policy)
@@ -18,6 +19,8 @@ to accept, change or replace.
 
 - `"drive"` in `caps`: the robot has the commands below. Without it the app shows the Drive screen as not available.
 - `"sim"` in `caps`: it is the simulator, which also has the two pretend commands at the end.
+- `"bench"` (**1.6**): it has `bench on|off`, wheels in the air with no balancing.
+- `"wiring"` (**1.6**): it balances by itself, so the app sends it its wiring settings (`wheels`, `hips`, `level`).
 
 ## Commands (app to robot)
 
@@ -27,6 +30,11 @@ to accept, change or replace.
 | `balance off` | Park: stop, lower the body to the bottom, then cut the motors so the robot rests on its tail skid. |
 | `drive V W H` | The wish while balancing. `V` forward speed in m/s (−0.3 to 0.3). `W` turn rate in rad/s, **+ is left** (−2 to 2). `H` hip angle in degrees, **+ lifts the body** (−38 to 38; +20 is the standing height). |
 | `stop` | As today: everything off at once. A balancing robot drops onto its tail skid. |
+| `bench on` / `bench off` (**1.6**) | Wheels in the air: `drive` then turns the wheels at the speeds that `V` and `W` would give, and moves both hips to `H`, with no balancing. A wheel that turns hard against its push for 0.3 s stops everything (its encoder setting is wrong) with a `stopped` event. |
+| `wheels LM LREV LFLIP RM RREV RFLIP COUNTS` (**1.6**) | The app's wheel settings: motor number, reversed (1/0), encoder flipped (1/0) for the left then the right wheel, and counts per wheel turn. Refused while driving. |
+| `hips LS LREV LCENTRE RS RREV RCENTRE USPERDEG` (**1.6**) | The app's hip settings: servo, reversed, centre pulse (µs) for each side, and µs per degree. Refused while driving. |
+| `level PITCH` (**1.6**) | What the board reads (degrees) when the body sits level; taken off its pitch. |
+| `tune` / `tune NAME VALUE` (**1.6**) | Lists or changes the balance numbers without new firmware: `k0`–`k3` (LQR gains), `kt`, `w0` (motor torque at full duty, no-load speed), `kyaw`, `kiyaw`, `diff`, `xerr`, `dead` (dead-band duty), `benchkp`, `akp` (motion-filter gain while driving), `leanon`. The answer is one `{"type":"tune",...}` line. |
 
 Rules:
 
@@ -35,7 +43,11 @@ Rules:
 - A good `drive` gets **no ack** (there are 10 a second). A refused one gets
   `{"type":"ack","cmd":"drive","ok":false,"msg":"..."}`, at most once a second.
 - Values past the limits are held at the limits. The robot ramps to them itself (0.5 m/s², 5 rad/s², 34 °/s on the hips).
-- `motor` and `servo` are refused while balancing (`"Not while balancing"`).
+- `motor` and `servo` are refused while balancing (`"Not while balancing"`; 1.6 says `"Not while driving"`, and also
+  refuses `decay` and the long serial tests then).
+- **1.6**: `balance on` answers `{"type":"ack","cmd":"balance","ok":true,"msg":"Hold it upright: ..."}`. The real
+  robot does not stand itself up: the hips go to standing height, and balancing starts once a hand has held it within
+  0.2 rad of its balance point for 0.25 s (given up after 20 s). `balance off` while `starting` cancels.
 
 ## State (robot to app)
 
@@ -43,7 +55,7 @@ Each `state` line gains these fields. A robot without them is treated as a test-
 
 | Field | Meaning |
 |---|---|
-| `mode` | `idle`, `starting`, `balancing`, `parking` or `fallen` |
+| `mode` | `idle`, `starting`, `balancing`, `parking`, `fallen`, or (**1.6**) `bench` |
 | `pitch` | body tilt in degrees, **+ is nose down** (the app also works this out from `q`) |
 | `vel` | forward speed, m/s |
 | `yaw_rate` | turn rate, rad/s, + is left |
@@ -63,6 +75,10 @@ The existing fields keep their meaning. On the robot the board sits with **X for
 
 `fell` is sent when the tilt passes −28° (back, onto the skid) or +45° (front). The motors are cut and the mode
 becomes `fallen`. `balance on` stands it up again.
+
+**1.6** adds two that also turn everything off (mode `idle`): `stopped` (with the reason: a wheel against its push
+on the bench, wheels faster than 0.6 m/s for half a second while balancing, or no hand within 20 s after
+`balance on`) and `fault` (the motor driver's nFAULT line went low). The app treats both like `fell`.
 
 ## Simulator only
 
