@@ -300,6 +300,7 @@ dialog .lead { color: var(--ink); }
 .viewtools .play:hover:not(:disabled) { background: #FFC442; border-color: var(--yellow-deep); }
 body[data-view=game] .viewtools, body[data-view=game] #loading,
 body[data-view=sonar] .viewtools, body[data-view=sonar] #loading, body[data-view=sonar] #avatarHint,
+body[data-view=line] .viewtools, body[data-view=line] #loading, body[data-view=line] #avatarHint,
 body[data-view=motors] .viewtools, body[data-view=motors] #loading, body[data-view=motors] #avatarHint { display: none; }
 
 /* What the board's buttons do to the stand-in on show; a button's name lights while it is held. */
@@ -451,6 +452,33 @@ body[data-view=motors] .viewtools, body[data-view=motors] #loading, body[data-vi
   .sonar-foot { grid-row: 4; }
 }
 
+/* Line test (line.js): the Sonar test's layout and navy, with a reading a sensor, lanes and the wiring picture. */
+.line-stat { box-shadow: inset 4px 0 0 var(--ch, #74839A); padding-left: 16px; min-width: 104px; }
+.line-stat[data-on=true] b { color: var(--ch); }
+.sonar-zone[data-zone=centre] { background: #30A46C; color: #fff; }
+.sonar-zone[data-zone=side] { background: #F2B01E; }
+.linetest .sonar-side { grid-template-rows: minmax(176px, 1fr) minmax(0, auto); }
+.linetest .sonar-check { overflow: auto; }
+.linetest .sonar-drag { top: auto; bottom: 8px; }
+.line-facts { margin: 0 0 8px; padding-left: 18px; list-style: disc; display: block; font-size: 13px; line-height: 1.4; }
+.sonar-check .line-facts li { padding-left: 0; color: #DDE3EA; }
+.sonar-check .line-facts li::before { content: none; }
+.line-facts li + li { margin-top: 3px; }
+.line-facts code { padding: 1px 5px; border-radius: 4px; background: #17253A; color: #F2D48A; font-size: 12px; }
+.line-note { margin: 8px 0 0; font-size: 12.5px; line-height: 1.4; color: #F2D48A; }
+.line-wiring { margin-top: 10px; font-size: 12.5px; line-height: 1.4; color: #C9D2DE; }
+.line-wiring summary { cursor: pointer; width: fit-content; font-weight: 650; color: #F7F1E3; }
+.line-wiring svg { display: block; width: 100%; max-width: 330px; margin: 8px 0 6px; }
+.line-wiring svg text { font: 650 11px Barlow, system-ui, sans-serif; fill: #F7F1E3; }
+.line-wiring svg text.cap { font-weight: 600; fill: #AEB5C0; }
+.line-wiring svg .pins rect { fill: #17253A; stroke: #4A6285; }
+.line-wiring svg .wires path { fill: none; stroke-width: 3; stroke-linecap: round; }
+.line-wiring p { margin: 0; }
+@media (max-width: 760px) {
+  .linetest .sonar-side { grid-template-rows: auto 150px; }
+  .linetest .sonar-check { overflow: visible; }
+}
+
 /* Motor test (motors.js): the Sonar test's navy, one card a motor. */
 .motors {
   position: absolute; inset: 0; z-index: 1; color: #F7F1E3; background: #1B2A41;
@@ -483,6 +511,16 @@ body[data-view=motors] .viewtools, body[data-view=motors] #loading, body[data-vi
 .motor-check button { background: #F2B01E; border-color: #F2B01E; color: #1B2A41; font-weight: 650; }
 .motors-foot { grid-column: 1 / -1; grid-row: 2; }
 .motors-foot span { background: #22344F; }
+/* Brake or coast between pulses: only shown with a test sketch that has both (v2_bringup 1.5). */
+.motor-mode {
+  display: inline-flex; align-items: center; gap: 8px; background: #22344F; color: #F7F1E3; border-radius: 6px;
+  padding: 3px 4px 3px 10px; font-size: 13px;
+}
+.motor-mode select {
+  font: inherit; color: #1B2A41; background: rgba(252, 253, 254, 0.96); border: 1px solid #1B2A41; border-radius: 4px;
+  padding: 2px 4px;
+}
+.motor-mode select:disabled { opacity: 0.6; }
 @media (max-width: 760px) {
   /* One column that scrolls: motor 1, motor 2, the buttons. */
   .motors { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-auto-rows: auto; overflow: auto; }

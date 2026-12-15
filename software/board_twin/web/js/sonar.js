@@ -288,17 +288,26 @@ export class SonarTest {
   }
 
   _resize() {
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
-    for (const c of [this.beam, this.trace]) {
-      const w = Math.max(1, c.clientWidth), h = Math.max(1, c.clientHeight);
-      c.width = Math.round(w * dpr);
-      c.height = Math.round(h * dpr);
-      c.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
     if (this.active) this.render();
   }
 
+  /**
+   * A picture's canvas, as large as it is shown. Checked at every drawing, since a picture changes size without the
+   * box doing so: the trace shrinks when the no-echo tip opens under it.
+   */
+  _fit(c) {
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const w = Math.round(Math.max(1, c.clientWidth) * dpr), h = Math.round(Math.max(1, c.clientHeight) * dpr);
+    if (c.width !== w || c.height !== h) {
+      c.width = w;
+      c.height = h;
+    }
+    c.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
   render() {
+    this._fit(this.beam);
+    this._fit(this.trace);
     this._drawBeam();
     this._drawTrace();
   }

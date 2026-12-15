@@ -46,6 +46,7 @@
         <div id="avatarHint" class="stage-hint" hidden></div>
         <div id="game" class="game" hidden></div>
         <div id="sonar" class="sonar" hidden></div>
+        <div id="lineTest" class="sonar linetest" hidden></div>
         <div id="motors" class="motors" hidden></div>
         <div id="loading" class="loading" role="status">Loading board model…</div>
         <div id="banners" class="banners" aria-live="polite"></div>
@@ -67,6 +68,7 @@
         <button id="btnRecentre" title="Use the board’s current heading as straight ahead" hidden>Re-centre heading</button>
         <button id="btnPlay" class="play" title="Ring Run: tilt the board to fly a plane through rings" hidden>Play game</button>
         <button id="btnSonar" class="play" title="Sonar test: the ultrasonic sensor on J403, live, with a check step by step" hidden>Sonar test</button>
+        <button id="btnLine" class="play" title="Line test: the line tracker on J404, live, with a check sensor by sensor" hidden>Line test</button>
         <button id="btnMotors" class="play" title="Motor test: check each motor’s plug by turning its wheel by hand, then spin it both ways" hidden>Motor test</button>
       </div>
     </section>
@@ -86,7 +88,8 @@
           <li>Select <strong>Connect USB</strong>, then choose “USB JTAG/serial debug unit” if prompted.</li>
         </ol>
         <p id="noSerial" class="warn-text" hidden>For USB access, open this page in Chrome or Edge on a computer.</p>
-        <p class="setup-demo"><strong>Run demo</strong> to try the controls without a board.</p>
+        <p class="setup-demo"><strong>Run demo</strong> to try the controls without a board.<br>
+          Once connected, the <strong>Sonar test</strong>, <strong>Line test</strong> and <strong>Motor test</strong> buttons appear under the 3D view.</p>
       </section>
       <div id="session" class="session" hidden>
         <div id="ident" class="ident" hidden></div>

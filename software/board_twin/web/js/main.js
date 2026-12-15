@@ -2,7 +2,7 @@
 // and drives the outputs. Protocol: RoboCore_V2/docs/RoboCore_V2_twin_protocol.md (firmware v2_bringup 1.1).
 import { SerialLink, WifiLink } from './link.js';
 import { MockLink } from './mock.js';
-import { BOARDS, FIRMWARE, WIFI_MOTORS_FROM, fwNumber } from './parts.js';
+import { BOARDS, DRIVE_MODE_FROM, FIRMWARE, FIRMWARE_OLDER, WIFI_MOTORS_FROM, fwNumber } from './parts.js';
 import { PlugCheck } from './motors.js';
 
 const $ = (s) => document.querySelector(s);
@@ -189,6 +189,7 @@ document.addEventListener('keydown', (e) => {
 async function openGame() {
   if (gameOpen || !app.link || !app.s) return;
   closeSonar();
+  closeLine();
   closeMotors();
   gameOpen = true;
   try {
@@ -234,6 +235,7 @@ let sonarOpen = false;
 async function openSonar() {
   if (sonarOpen || !app.link || !app.s) return;
   closeGame();
+  closeLine();
   closeMotors();
   sonarOpen = true;
   try {
@@ -271,6 +273,52 @@ function closeSonar() {
 }
 $('#btnSonar').onclick = openSonar;
 
+// The Line test (line.js): the three-sensor line tracker on J404 live, with a check sensor by sensor. Like the Sonar
+// test it drives only the RGB LED and the buzzer; on the demo board, dragging slides a black line under the module.
+let lineTest = null;
+let lineOpen = false;
+
+async function openLine() {
+  if (lineOpen || !app.link || !app.s) return;
+  closeGame();
+  closeSonar();
+  closeMotors();
+  lineOpen = true;
+  try {
+    const { LineTest } = await import('./line.js');
+    lineTest ??= new LineTest($('#lineTest'), {
+      led: (rgb) => setRgb(rgb, true),
+      beep: (hz, ms) => { app.lastBeepMs = ms; send(`beep ${hz} ${ms}`); },
+      slide: (pos) => app.link?.slide?.(pos),
+      onExit: closeLine,
+    });
+  } catch (error) {
+    console.error('Line test unavailable', error);
+    lineOpen = false;
+    banner('line', 'error', 'The line test could not start.', 'This browser could not load it. The board test still works.');
+    return;
+  }
+  if (!lineOpen) return;                           // closed while it loaded
+  if (!app.link) { lineOpen = false; return; }     // disconnected while it loaded
+  endAllHolds();
+  board?.pause(true);
+  document.body.dataset.view = 'line';
+  $('#viewerTitle span').textContent = 'Line test';
+  lineTest.open({ demo: app.mode === 'demo' });
+  lineTest.input(app.s.line_mv);
+}
+
+function closeLine() {
+  if (!lineOpen) return;
+  lineOpen = false;
+  lineTest?.close();
+  board?.pause(false);
+  document.body.removeAttribute('data-view');
+  $('#viewerTitle span').textContent = '3D view';
+  if (app.link) $('#btnLine').focus();
+}
+$('#btnLine').onclick = openLine;
+
 // The Motor test (motors.js): each motor's plug checked by turning its wheel by hand, then a spin check both ways.
 // The spin check sends `motor N PCT` only to a motor whose encoder has counted (the same PlugCheck as the hold buttons).
 let motorTest = null;
@@ -280,12 +328,14 @@ async function openMotors() {
   if (motorsOpen || !app.link || !app.s) return;
   closeGame();
   closeSonar();
+  closeLine();
   motorsOpen = true;
   try {
     const { MotorTest } = await import('./motors.js');
     motorTest ??= new MotorTest($('#motors'), {
       plugs,
       motor: (m, pct) => { app.lastMotorAt = performance.now(); send(`motor ${m + 1} ${pct}`); },
+      drive: (mode) => send(`decay ${mode}`),   // v2_bringup 1.5: brake (slow) or coast (fast) between pulses
       safety: (fn) => withSafety(() => { endAllHolds(); fn(); }),   // a held button and the spin check never share a motor
       turn: (m, counts) => app.link?.turn?.(m, counts),
       onChange: renderMotorNote,
@@ -303,7 +353,7 @@ async function openMotors() {
   board?.pause(true);
   document.body.dataset.view = 'motors';
   $('#viewerTitle span').textContent = 'Motor test';
-  motorTest.open({ demo: app.mode === 'demo', off: motorsOff() });
+  motorTest.open({ demo: app.mode === 'demo', off: motorsOff(), modes: fwNumber(app.hello?.fw) >= DRIVE_MODE_FROM });
   motorTest.input(app.s, { off: motorsOff(), rtt: freshRtt() });
 }
 
@@ -348,8 +398,9 @@ function setMode(mode) {
   $('#btnRecentre').hidden = !on;
   $('#btnPlay').hidden = !on;
   $('#btnSonar').hidden = !on;
+  $('#btnLine').hidden = !on;
   $('#btnMotors').hidden = !on;
-  if (!on) { closeGame(); closeSonar(); closeMotors(); }
+  if (!on) { closeGame(); closeSonar(); closeLine(); closeMotors(); }
   if (on) {
     showDiagnostics(diagnostics[0]);
   } else {
@@ -417,6 +468,7 @@ async function start(link, mode, quiet = false) {
   $('#btnCopyState').disabled = true;
   $('#btnPlay').disabled = true;                   // until the first readings
   $('#btnSonar').disabled = true;
+  $('#btnLine').disabled = true;
   $('#btnMotors').disabled = true;
   plugs.reset();                                   // a new connection: every motor is checked again
   renderMotorNote();
@@ -599,6 +651,7 @@ function onState(s) {
     $('#btnCopyState').disabled = false;
     $('#btnPlay').disabled = false;
     $('#btnSonar').disabled = false;
+    $('#btnLine').disabled = false;
     $('#btnMotors').disabled = false;
   }
   app.s = s;
@@ -614,6 +667,7 @@ function onState(s) {
     game.input(pitch, roll, !!s.user, !!s.boot);
   }
   if (sonarOpen && sonar) sonar.input(s.us_cm);
+  if (lineOpen && lineTest) lineTest.input(s.line_mv);
   const proved = plugs.input(s);
   for (const m of proved) log('check', `Motor ${m + 1}: its encoder counted, so the plug is the right way round. Motor ${m + 1} unlocked.`);
   if (proved.length) renderMotorNote();
@@ -742,7 +796,7 @@ function renderIdentity() {
   nameLabel.textContent = name;
   const firmware = document.createElement('span');
   firmware.textContent = h.fw;
-  if (!['v2_bringup 1.1', 'v2_bringup 1.2', FIRMWARE].includes(h.fw)) {
+  if (![...FIRMWARE_OLDER, FIRMWARE].includes(h.fw)) {
     firmware.className = 'warn-text';
     firmware.textContent += ` (expected ${FIRMWARE})`;
   }
@@ -997,7 +1051,7 @@ $$('input[id^=speed]').forEach((r) => {
 function motorsOff() {
   if (app.link?.kind !== 'wifi' || !app.hello) return '';
   if (fwNumber(app.hello.fw) >= WIFI_MOTORS_FROM) return '';
-  return `Over Wi-Fi this board’s test sketch (${app.hello.fw}) keeps the motors off. Upload v2_bringup 1.3 to drive ` +
+  return `Over Wi-Fi this board’s test sketch (${app.hello.fw}) keeps the motors off. Upload ${FIRMWARE} to drive ` +
     'them over Wi-Fi, or connect USB.';
 }
 function motorReady(m) {
@@ -1040,6 +1094,7 @@ function stopAll() {
   sendTimers = {};
   send('stop');
   sonar?.mute();                                   // the Sonar test's parking beeps stop too
+  lineTest?.mute();                                // and the Line test's notes
   resetOutputsUi(false);
 }
 $('#btnStop').onclick = stopAll;
@@ -1050,6 +1105,7 @@ document.addEventListener('keydown', (e) => {
     if (viewer.classList.contains('max')) setFull(false);     // the stand-in for full screen; the browser ends a real one
     closeGame();
     closeSonar();
+    closeLine();
     closeMotors();
     stopAll();
   }
@@ -1098,5 +1154,6 @@ setMode('off');
 loadBoardView();
 window.rcTwin = {   // for the browser console
   app, demo, plugs,
-  get board() { return board; }, get game() { return game; }, get sonar() { return sonar; }, get motors() { return motorTest; },
+  get board() { return board; }, get game() { return game; }, get sonar() { return sonar; }, get line() { return lineTest; },
+  get motors() { return motorTest; },
 };

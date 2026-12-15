@@ -65,13 +65,21 @@ export const BOARDS = {
   '10:bd:a3:6e:25:c4': 'V2-01',
 };
 
-export const FIRMWARE = 'v2_bringup 1.3';
+export const FIRMWARE = 'v2_bringup 1.5';
+/** Older test sketches the page works with as well (1.4 is the wheel-leg app's copy of 1.3). */
+export const FIRMWARE_OLDER = ['v2_bringup 1.1', 'v2_bringup 1.2', 'v2_bringup 1.3', 'v2_bringup 1.4'];
 
 /** The version number in a firmware name ("v2_bringup 1.3" → 1.3); 0 when there is none. */
 export const fwNumber = (fw) => Number(String(fw ?? '').match(/(\d+\.\d+)\s*$/)?.[1] ?? 0);
 
 /** From this version the test sketch takes motor commands over Wi-Fi too (E-015 fixed with reversed cables). */
 export const WIFI_MOTORS_FROM = 1.3;
+
+/**
+ * From this version the test sketch brakes the motors between PWM pulses (slow decay) and takes `decay slow|fast`,
+ * so the Motor test can compare that with the old coasting drive on the same board.
+ */
+export const DRIVE_MODE_FROM = 1.5;
 
 // Motors: the V2.0 motor sockets number the JST SH pins from the opposite end to SparkFun's XRP motors, so a motor
 // plugged in with a straight cable has its wires back to front and `motor` drives the encoder instead of the coil

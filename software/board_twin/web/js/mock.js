@@ -10,12 +10,15 @@
 //    are lost. The real self-test takes about 3 s; the demo's takes 1.5 s.
 //  - a motor plug back to front (errata E-015, `plug: 'e015'`): turning the wheel by hand gives no counts, and a motor
 //    command pushes ~300 mA one way only through the encoder, with no counts either way (7 Nov).
+//  - a line module over white paper with a black line (`slide()`, the Line test): by default the on/off kind (a
+//    comparator, like the "Tracker Sensor" board) that reads high on the line; `lineModule` makes it the smooth
+//    kind, turns the levels round or swaps two wires. Not measured on a real module yet.
 // Settings (`power`, `sensors`, `motion`, `plug`) come from the demo panel and can change while it runs.
 
-const HELLO = { type: 'hello', board: 'RoboCore V2', fw: 'v2_bringup 1.3', mac: 'de:mo:00:00:00:01', flash_mb: 8, psram_kb: 2048, rate_hz: 50 };
+const HELLO = { type: 'hello', board: 'RoboCore V2', fw: 'v2_bringup 1.5', mac: 'de:mo:00:00:00:01', flash_mb: 8, psram_kb: 2048, rate_hz: 50 };
 const BOOT_TEXT = [                  // [ms after the restart, line]
   [60, 'ESP-ROM:esp32s3-20210327'],
-  [300, 'RoboCore V2 bring-up v2_bringup 1.3 (demo board)'],
+  [300, 'RoboCore V2 bring-up v2_bringup 1.5 (demo board)'],
   [1400, 'self-test: 9/9 passed'],
   [1440, 'type "help" for the test commands'],
   [1480, '>'],
@@ -49,6 +52,12 @@ export class MockLink {
     this.boot = 0;
     this.servo = [0, 0, 0, 0];
     this.motor = [{ pct: 0, until: 0, ma: 0, enc: 0, since: 0 }, { pct: 0, until: 0, ma: 0, enc: 0, since: 0 }];
+    // The least power that starts each wheel, forward and back. The real V2-01 needed more than 40 % (9 Dec): set
+    // rcTwin.app.link.motorStart = [[60, 40], [80, 80]] in the console to try that. 0 = starts at any power.
+    this.motorStart = [[0, 0], [0, 0]];
+    // `decay slow|fast` (v2_bringup 1.5): kept and acknowledged. The demo wheels turn the same in both modes: what
+    // the change does to a real motor has to be measured on a real board, not made up here.
+    this.decay = 'slow';
     this.nfault = 0;
     this.collapse = 0;                 // 0..1, how far the USB-only motor supply has collapsed
     this.prevRpy = [0, 0, 0];
@@ -56,6 +65,10 @@ export class MockLink {
     this.gen = 0;                      // restart count, so a restart or close cancels the start-up text still to come
     this.hand = { x: 0, y: 0, at: -1e9, roll: 0, pitch: 0, only: false };   // tilting by hand: steer() and hold()
     this.obstacleCm = null;            // something held in front of the ultrasonic sensor: obstacle()
+    this.linePos = null;               // a black line on white paper under the line module: slide()
+    // kind: 'digital' (on/off) | 'analog' (smooth); lineHigh: the line reads high; order: which sensor arrives on the
+    // L, C and R pins ([1, 0, 2] = the L and C wires swapped at J404).
+    this.lineModule = { kind: 'digital', lineHigh: true, order: [0, 1, 2] };
   }
 
   get kind() {
@@ -98,6 +111,25 @@ export class MockLink {
    */
   obstacle(cm) {
     this.obstacleCm = cm == null ? null : Math.max(2, Math.min(400, cm));
+  }
+
+  /**
+   * Demo only: white paper under the line module with a black line at pos, in sensor spacings (-1 = under L, 0 = under
+   * C, 1 = under R; more than about half a spacing from a sensor, that sensor sees paper); null takes the paper away.
+   * While it is there the module reads it whether or not "Sensors connected" is ticked.
+   */
+  slide(pos) {
+    this.linePos = pos == null || !Number.isFinite(+pos) ? null : Math.max(-4, Math.min(4, +pos));
+  }
+
+  lineOverPaper() {
+    const { kind, lineHigh, order } = this.lineModule;
+    const seen = [-1, 0, 1].map((k) => {
+      const cover = Math.max(0, Math.min(1, 1 - (Math.abs(this.linePos - k) - 0.2) / 0.35));   // 1 = only the line in view
+      const dark = kind === 'digital' ? +(cover > 0.5) : cover;
+      return 90 + 2990 * (lineHigh ? dark : 1 - dark) + noise(kind === 'digital' ? 6 : 18);
+    });
+    return order.map((from) => seen[from]);
   }
 
   /**
@@ -150,6 +182,7 @@ export class MockLink {
       case 'stream':
         if (a[0] === 'on') {
           this.streaming = true;
+          this.decay = 'slow';        // as the sketch: each app session starts in the default mode
           this.still = now + 500;     // the real board measures the gyro offset for 0.5 s
           this.motionT0 = now + 500;
           this.emit(HELLO);
@@ -188,6 +221,12 @@ export class MockLink {
         this.ack('motor');
         break;
       }
+      case 'decay':
+        if (a.length !== 1 || !['slow', 'fast'].includes(a[0])) { this.ack('decay', false, 'use decay slow or decay fast'); break; }
+        for (const m of this.motor) m.pct = 0;      // the sketch stops both motors on a change of mode
+        this.decay = a[0];
+        this.ack('decay', true, a[0] === 'slow' ? 'slow: brake between pulses' : 'fast: coast between pulses');
+        break;
       case 'stop':
         this.allOff();
         this.ack('stop');
@@ -226,14 +265,15 @@ export class MockLink {
       this.nfault = 0;
     }
     const backToFront = s.plug === 'e015';
-    for (const m of this.motor) {
+    this.motor.forEach((m, i) => {
+      const weak = m.pct && Math.abs(m.pct) < this.motorStart[i][m.pct > 0 ? 0 : 1];   // too little power to start
       let target = 0;
       if (m.pct && backToFront) target = m.pct > 0 ? 300 * (1 - this.collapse) : 0;   // through the encoder, one way
-      else if (m.pct) target = s.power === 'usb' ? 300 * (1 - this.collapse) : 90 + 2.4 * Math.abs(m.pct);
+      else if (m.pct) target = s.power === 'usb' ? 300 * (1 - this.collapse) : weak ? 12 : 90 + 2.4 * Math.abs(m.pct);
       m.ma += (target - m.ma) * 0.35;
-      const turning = m.pct && !backToFront && s.power === 'battery' && now - m.since > 60;   // on USB the supply dies first
+      const turning = m.pct && !weak && !backToFront && s.power === 'battery' && now - m.since > 60;   // on USB the supply dies first
       if (turning) m.enc += m.pct * 14 * dt;             // ~1400 counts/s at full speed
-    }
+    });
     if (!this.streaming || now < this.still) return;
 
     // orientation: still, or a slow tilt so the model has something to follow
@@ -262,7 +302,9 @@ export class MockLink {
 
     let line = [520 + noise(40), 540 + noise(40), 20 + noise(15)];
     let us = null;
-    if (s.sensors) {
+    if (this.linePos != null) {
+      line = this.lineOverPaper();
+    } else if (s.sensors) {
       const t = now / 1000;
       const pos = Math.sin(t * 0.8);                      // the line drifts under the sensor
       line = [-1, 0, 1].map((k) => 300 + 2600 * Math.exp(-(((pos - k * 0.6) / 0.35) ** 2)) + noise(20));
