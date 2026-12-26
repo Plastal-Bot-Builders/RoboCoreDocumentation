@@ -40,6 +40,8 @@ export class Robot {
     this.view = null;
     this.problem = '';
     this.armed = false;             // true once the user has agreed the robot is safe to move
+    this.armedFor = '';             // what they agreed to: 'bench' (wheels in the air) or 'floor' (balancing)
+    this.own = null;                // a robot that keeps its own settings (v2_bringup 1.13): its wiring, front and limits
     this.held = {};                 // side -> % while a wheel button is held
     this.heldAt = {};
     this.hipNow = { left: null, right: null };      // deg the app last sent; null = limp or unknown
@@ -93,13 +95,36 @@ export class Robot {
     return ['starting', 'balancing', 'parking', 'bench'].includes(this.view?.mode);
   }
 
+  /** The wheel and hip wiring in use: the robot's own when it brings it, else what the user set on the Test screen. */
+  get wheels() {
+    return this.own?.wheels ?? this.settings.wheels;
+  }
+
+  get hips() {
+    return this.own?.hips ?? this.settings.hips;
+  }
+
+  /** Reads what a robot says about itself. Its own settings are used as long as it is connected and never saved. */
+  adopt(hello) {
+    if (!hello.caps?.includes('own')) { this.own = null; return; }
+    const s = this.settings, [l, r] = hello.wheels, [hl, hr] = hello.hips;
+    const wheel = ([motor, reversed, flipped]) => ({ motor, reversed: !!reversed, encoderFlipped: !!flipped });
+    this.own = {
+      wheels: { left: wheel(l), right: wheel(r), countsPerTurn: hello.cpt },
+      hips: { ...s.hips, left: { ...s.hips.left, servo: hl[0], reversed: !!hl[1] }, right: { ...s.hips.right, servo: hr[0], reversed: !!hr[1] } },
+      facing: hello.front === -1 ? -1 : 1,        // -1: the board sits turned round, so its front is the robot's back
+      level: hello.level ?? 0, maxSpeed: hello.max?.[0] ?? 0.2, maxTurn: hello.max?.[1] ?? 1.2,
+    };
+  }
+
   get simulated() {
     return this.kind === 'sim';
   }
 
   // ---------------------------------------------------------------- connection
 
-  async connect(link) {
+  /** quiet: another try to get back to a lost robot, so a failure is not worth a message. */
+  async connect(link, { quiet = false } = {}) {
     if (this.status !== 'off') this.disconnect();
     this.problem = '';
     this.link = link;
@@ -113,7 +138,7 @@ export class Robot {
     } catch (error) {
       this.reset();
       this.problem = error.message;
-      this.say('error', error.message);
+      if (!quiet) this.say('error', error.message);
       this.emit('change');
       throw error;
     }
@@ -135,9 +160,11 @@ export class Robot {
 
   lost(error) {
     if (!this.link) return;
+    const was = { kind: this.kind, live: this.status === 'live', armedFor: this.armed ? this.armedFor : '', standing: !!this.own && this.driving };
     this.close();
     this.say('error', error?.message || 'The link to the robot closed.');
     this.problem = error?.message || 'The link to the robot closed.';
+    this.emit('lost', was);
     this.emit('change');
   }
 
@@ -162,6 +189,7 @@ export class Robot {
     switch (msg.type) {
       case 'hello':
         this.hello = msg;
+        this.adopt(msg);
         this.emit('change');
         break;
       case 'state':
@@ -194,7 +222,7 @@ export class Robot {
       this.problem = '';
       this.emit('change');
     }
-    const cfg = this.settings.wheels;
+    const cfg = this.wheels;
     const wheel = (side) => {
       const c = cfg[side], i = c.motor - 1, sign = c.reversed !== !!c.encoderFlipped ? -1 : 1;
       return { counts: sign * (s.enc?.[i] ?? 0), ma: s.mot_ma?.[i] ?? 0 };
@@ -207,6 +235,10 @@ export class Robot {
     this.stamps.push(now);
     while (this.stamps.length > 1 && now - this.stamps[0] > 1000) this.stamps.shift();
     const tilt = tiltFromQuat(s.q ?? [1, 0, 0, 0]);
+    if (this.own) {
+      tilt.pitch = this.own.facing * (tilt.pitch - this.own.level);
+      tilt.roll *= this.own.facing;
+    }
     const hasDrive = typeof s.mode === 'string';
     if (hasDrive && Number.isFinite(s.vel)) this.track(s);
     const view = this.view = {
@@ -217,6 +249,7 @@ export class Robot {
       hz: this.stamps.length > 1 ? (this.stamps.length - 1) / ((now - this.stamps[0]) / 1000) : 0,
       left: { counts: left.counts - this.zero.left, rpm: rpm(left.counts, first[1]), ma: left.ma },
       right: { counts: right.counts - this.zero.right, rpm: rpm(right.counts, first[2]), ma: right.ma },
+      ready: s.ready !== 0,        // false: it has not lain still yet since it was switched on
       servoOn: s.servo ?? [0, 0, 0, 0],
       mode: hasDrive ? s.mode : 'test',
       speed: s.vel ?? null, turnRate: s.yaw_rate ?? null,
@@ -304,7 +337,7 @@ export class Robot {
   // ---------------------------------------------------------------- wheels (test)
 
   sendWheel(side, pct) {
-    const c = this.settings.wheels[side];
+    const c = this.wheels[side];
     this.heldAt[side] = this.now();
     this.send(`motor ${c.motor} ${Math.round(c.reversed ? -pct : pct)}`);
   }
@@ -331,7 +364,7 @@ export class Robot {
 
   /** The pulse width for a hip angle (deg, + = body up) on this robot's servo. */
   hipPulse(side, deg) {
-    const h = this.settings.hips, c = h[side];
+    const h = this.hips, c = h[side];
     return Math.round(clamp(c.centre + (c.reversed ? -1 : 1) * deg * h.usPerDeg, 500, 2500));
   }
 
@@ -340,7 +373,7 @@ export class Robot {
     this.hipSentAt[side] = now;
     if (us === this.hipSent[side]) return;
     this.hipSent[side] = us;
-    this.send(`servo ${this.settings.hips[side].servo} ${us}`);
+    this.send(`servo ${this.hips[side].servo} ${us}`);
   }
 
   /** Moves a leg to an angle at a gentle speed. A limp servo jumps to it: the app can't know where the leg was. */
@@ -360,7 +393,7 @@ export class Robot {
     this.hipTarget[side] = null;
     this.hipNow[side] = null;
     this.hipSent[side] = null;
-    this.send(`servo ${this.settings.hips[side].servo} off`);
+    this.send(`servo ${this.hips[side].servo} off`);
   }
 
   moveHips(now, dt) {

@@ -1,6 +1,7 @@
 // The Drive screen: stand the robot up, drive it with a stick, change its height, and watch how it copes.
 // It needs a robot that understands the drive commands: the simulated robot, or the real one with firmware
 // v2_bringup 1.6 or later, which also has "Wheels in the air": the stick turns the wheels, with no balancing.
+// A robot with settings of its own (robot.own, v2_bringup 1.13) stands with its legs level: no height, no parking.
 
 import { el, fmt, signed, clamp, wide, pointIn } from './util.js';
 import { drawPath } from './drawing.js';
@@ -13,7 +14,7 @@ const MODES = {
   parking: ['Parking…', 'busy'], fallen: ['Fallen. Motors off', 'bad'], bench: ['Wheels in the air', 'live'],
 };
 const STEERED = new Set(['balancing', 'bench']);   // the modes in which the stick does something
-const SPEEDS = [0.1, 0.2, 0.3];
+const SPEEDS = [0.1, 0.2, 0.3], OWN_SPEEDS = [0.1, 0.15, 0.2];
 const DEAD = 0.12;                    // the middle of the stick does nothing
 
 export function driveTab(root, app) {
@@ -25,7 +26,8 @@ export function driveTab(root, app) {
   function applyStick() {
     const shape = (v) => (Math.abs(v) < DEAD ? 0 : Math.sign(v) * (Math.abs(v) - DEAD) / (1 - DEAD));
     // Right on the stick turns right, which is a negative turn rate (left is +).
-    robot.setDrive(shape(stick.y) * settings.driveSpeed, -shape(stick.x) * MODEL.maxTurn);
+    const own = robot.own;
+    robot.setDrive(shape(stick.y) * (own ? Math.min(settings.ownSpeed, own.maxSpeed) : settings.driveSpeed), -shape(stick.x) * (own?.maxTurn ?? MODEL.maxTurn));
     if (p) p.knob.style.transform = `translate(${stick.x * p.reach}px, ${-stick.y * p.reach}px)`;
   }
 
@@ -84,7 +86,7 @@ export function driveTab(root, app) {
       const mode = robot.view?.mode;
       if (mode === 'balancing' || mode === 'starting') robot.balance(false);
       else if (mode === 'bench') robot.bench(false);
-      else if ((mode === 'idle' || mode === 'fallen') && app.safe()) robot.balance(true);
+      else if ((mode === 'idle' || mode === 'fallen') && app.safe(robot.own ? 'floor' : 'bench')) robot.balance(true);
     });
     // Wheels in the air: a first check of the real robot, held up or on a stand, before it balances.
     const air = robot.canBench ? el('button', { type: 'button' }, 'Wheels in the air') : null;
@@ -106,10 +108,11 @@ export function driveTab(root, app) {
     const [height, heightTile] = value('Height', 'mm'), [effort, effortTile] = value('Motors', '%');
 
     const top = el('div', { class: 'seg', role: 'group', 'aria-label': 'Top speed' },
-      SPEEDS.map((v) => {
-        const b = el('button', { type: 'button', 'aria-pressed': String(v === settings.driveSpeed) }, v.toFixed(1));
+      (robot.own ? OWN_SPEEDS : SPEEDS).map((v) => {
+        const key = robot.own ? 'ownSpeed' : 'driveSpeed';
+        const b = el('button', { type: 'button', 'aria-pressed': String(v === settings[key]) }, v.toFixed(robot.own ? 2 : 1));
         b.addEventListener('click', () => {
-          settings.driveSpeed = v;
+          settings[key] = v;
           app.save();
           for (const other of top.children) other.setAttribute('aria-pressed', String(other === b));
         });
@@ -139,7 +142,8 @@ export function driveTab(root, app) {
 
     Object.assign(p, { dot, word, main, air, side, map, speed, tilt, height, effort, effortTile, tiltChart, speedChart, effortChart });
     root.classList.add('cockpit');
-    root.replaceChildren(
+    // The cards that only some robots get are null for the others: leave those out (a bare null shows as "null").
+    root.replaceChildren(...[
       el('div', { class: 'card cockpit-view' },
         el('div', { class: 'row between drive-head' },
           el('span', { class: 'mode' }, dot, word, robot.simulated ? el('span', { class: 'tag sim' }, 'Simulated') : null),
@@ -152,7 +156,7 @@ export function driveTab(root, app) {
         el('div', { class: 'pad-row' },
           el('div', { class: 'stack drive-set' },
             el('div', { class: 'field' }, el('span', {}, 'Top speed, m/s'), top),
-            el('div', { class: 'field' }, el('span', {}, 'Height'), heightSlider,
+            robot.own ? null : el('div', { class: 'field' }, el('span', {}, 'Height'), heightSlider,
               el('div', { class: 'row between' }, tall,
                 el('button', { type: 'button', class: 'quiet', onclick: () => setHeight(MODEL.standHip) }, 'Standing height')))),
           stickPad()),
@@ -161,6 +165,14 @@ export function driveTab(root, app) {
       robot.simulated ? el('div', { class: 'card' },
         el('header', {}, el('h2', {}, 'Try to tip it'), el('span', { class: 'tag sim' }, 'Simulator only')),
         el('div', { class: 'row' }, shove('Push from behind', 1.5), shove('Push from the front', -1.5), shove('Knock it over', 5, 3))) : null,
+      robot.own ? el('div', { class: 'card' },
+        el('header', {}, el('h2', {}, 'How to start')),
+        el('ol', { class: 'steps' },
+          el('li', {}, 'Lay the robot down and leave it still until its light is blue.'),
+          el('li', {}, 'Press Start balancing, then hold the robot upright. Its light is yellow.'),
+          el('li', {}, 'Let go when the light turns green. Now the stick drives it.'),
+          el('li', {}, 'To finish, hold the robot first, then press Stop balancing.')),
+        el('small', {}, 'If the app loses the robot, it stops where it is and keeps standing. The USER button on the robot switches it off.')) : null,
       robot.canBench ? el('div', { class: 'card' },
         el('header', {}, el('h2', {}, 'First time on the real robot')),
         el('ol', { class: 'steps' },
@@ -176,7 +188,7 @@ export function driveTab(root, app) {
         el('header', {}, el('h2', {}, 'Last 10 seconds'),
           el('button', { type: 'button', class: 'quiet', onclick: () => robot.clearPath() }, 'Clear the path')),
         tiltBox, speedBox, effortBox),
-    );
+    ].filter(Boolean));
   }
 
   function message(title, text, ...buttons) {
@@ -191,7 +203,13 @@ export function driveTab(root, app) {
   } }, label);
 
   function render() {
-    if (robot.status !== 'live') {
+    const lost = app.retrying();
+    if (lost && robot.status !== 'live') {
+      message('Getting back to the robot…', lost.was.standing
+        ? 'The link was lost. The robot stops where it is and keeps standing by itself. To switch it off, hold it and press USER on it.'
+        : 'The link was lost. Stay near the robot and keep this phone or computer on its Wi-Fi.',
+        el('button', { type: 'button', onclick: () => app.leave() }, 'Stop trying'));
+    } else if (robot.status !== 'live') {
       message('Drive',
         'Stand the robot up, drive it with a stick and change its height. It works with the simulated robot, and with ' +
         'the real one once its board runs v2_bringup 1.6 or later.',
@@ -245,15 +263,18 @@ export function driveTab(root, app) {
     const m = view.mode;
     const real = !robot.simulated;
     if (m === 'starting' && real) p.word.textContent = 'Hold it upright…';
-    p.main.textContent = m === 'balancing' ? 'Park' : m === 'bench' ? 'Stop the wheels' : m === 'fallen' ? 'Stand it up again'
+    const own = !!robot.own, still = own && !view.ready && m !== 'starting' && m !== 'balancing';
+    if (still) p.word.textContent = 'Lay it still first';
+    else if (own && m === 'idle') p.word.textContent = 'Ready';
+    p.main.textContent = m === 'balancing' ? (own ? 'Stop balancing' : 'Park') : m === 'bench' ? 'Stop the wheels' : m === 'fallen' ? 'Stand it up again'
       : m === 'idle' ? 'Start balancing' : m === 'starting' && real ? 'Cancel' : 'Wait…';
-    p.main.disabled = m === 'parking' || (m === 'starting' && !real);
+    p.main.disabled = still || m === 'parking' || (m === 'starting' && !real);
     p.main.classList.toggle('primary', !STEERED.has(m));
     if (p.air) p.air.disabled = !(m === 'idle' || m === 'fallen');
     p.pad.classList.toggle('off', !STEERED.has(m));
     if (!STEERED.has(m) && (stick.x || stick.y)) { keys.clear(); stick.x = stick.y = 0; applyStick(); }
 
-    const perTurn = settings.wheels.countsPerTurn;
+    const perTurn = robot.wheels.countsPerTurn;
     const counts = (view.left.counts + robot.zero.left + view.right.counts + robot.zero.right) / 2;
     // The camera stays behind the robot but comes round slowly, so a turn shows before the view catches up.
     const at = robot.pose, dt = clamp((view.t - (follow.t ?? view.t)) / 1000, 0, 0.25);

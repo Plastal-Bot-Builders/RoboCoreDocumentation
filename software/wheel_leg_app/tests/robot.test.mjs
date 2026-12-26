@@ -285,3 +285,54 @@ test('a board event that stopped the wheels stops the stick and is a warning', a
   say({ type: 'ack', cmd: 'balance', ok: true, msg: 'Hold it upright: it takes over near its balance point' });
   assert.match(robot.messages[0].text, /Hold it upright/);
 });
+
+/** A robot that keeps its own settings (v2_bringup 1.13), its board turned round: the USB socket is at its front. */
+async function board113() {
+  const r = await board16();
+  r.sent.length = 0;
+  const { robot, link } = r;
+  r.say({ type: 'hello', fw: 'v2_bringup 1.13', caps: ['drive', 'own'], front: -1, level: 3, wheels: [[2, 0, 0], [1, 0, 1]], cpt: 585,
+    hips: [[2, 1], [1, 0]], max: [0.2, 1.2] });
+  r.tell = (more) => r.say({ type: 'state', t: 9000, q: [1, 0, 0, 0], enc: [0, 0], mot_ma: [0, 0], servo: [0, 0, 0, 0], mode: 'idle', pitch: 0, vel: 0,
+    yaw_rate: 0, hip: [0, 0], duty: [0, 0], ref: [0, 0, 0], ready: 1, ...more });
+  return r;
+}
+
+test('a robot with its own settings never gets the app\'s, and the saved ones stay as they were', async () => {
+  const { robot, sent, settings, tell } = await board113();
+  const before = JSON.stringify(settings);
+  for (let i = 0; i < 20; i++) { tell({}); robot.tick(); }
+  robot.syncWiring();
+  assert.deepEqual(sent.filter((l) => /^(wheels|hips|level|tune) /.test(l)), []);
+  assert.equal(robot.canBench, false);
+  assert.deepEqual([robot.wheels.left.motor, robot.wheels.right.motor, robot.own.maxSpeed, robot.own.maxTurn], [2, 1, 0.2, 1.2]);
+  assert.equal(JSON.stringify(settings), before);
+});
+
+test('its front is the USB socket: tilt, wheels and hips are turned round', async () => {
+  const { robot, sent, tell } = await board113();
+  const half = -7 * Math.PI / 360;                        // the board reads -7 deg: 3 is level, so it leans 10 deg to its front
+  tell({ q: [Math.cos(half), 0, Math.sin(half), 0], enc: [-50, 40], ready: 0 });
+  assert.ok(Math.abs(robot.view.pitch - 10) < 1e-6, `pitch ${robot.view.pitch}`);
+  assert.equal(robot.view.left.counts, 40);               // left = motor 2
+  assert.equal(robot.view.right.counts, 50);              // right = motor 1, whose counter runs backwards
+  assert.equal(robot.view.ready, false);
+  robot.armed = true;
+  robot.holdWheel('right', 40);
+  assert.equal(sent.at(-1), 'motor 1 40');
+  robot.setHip('left', 10);
+  assert.equal(sent.at(-1), 'servo 2 1389');
+});
+
+test('a lost robot tells what it was doing; another robot afterwards uses the saved wiring again', async () => {
+  const { robot, tell } = await board113();
+  let was = null;
+  robot.on('lost', (w) => { was = w; });
+  robot.armed = true;
+  robot.armedFor = 'floor';
+  tell({ mode: 'balancing' });
+  robot.lost(new Error('gone'));
+  assert.deepEqual(was, { kind: 'wifi', live: true, armedFor: 'floor', standing: true });
+  assert.equal(robot.own, null);
+  assert.equal(robot.wheels.left.motor, 1);
+});

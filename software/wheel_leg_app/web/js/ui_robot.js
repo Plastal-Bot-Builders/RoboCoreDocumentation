@@ -82,10 +82,10 @@ export function robotTab(root, app) {
         'This board runs the test program, so everything on the Test screen works. It can’t balance yet: the Drive ' +
         'screen needs the balance program, which is the next step.'),
       el('div', { class: 'row' },
-        el('button', { class: 'primary', type: 'button', onclick: () => app.go('test') }, 'Go to Test'),
-        robot.canDrive ? el('button', { type: 'button', onclick: () => app.go('drive') }, 'Go to Drive') : null,
+        el('button', { class: 'primary', type: 'button', onclick: () => app.go(robot.own ? 'drive' : 'test') }, robot.own ? 'Go to Drive' : 'Go to Test'),
+        robot.canDrive ? el('button', { type: 'button', onclick: () => app.go(robot.own ? 'test' : 'drive') }, robot.own ? 'Go to Test' : 'Go to Drive') : null,
         el('span', { class: 'grow' }),
-        el('button', { type: 'button', onclick: () => robot.disconnect() }, 'Disconnect')),
+        el('button', { type: 'button', onclick: () => app.leave() }, 'Disconnect')),
     );
   }
 

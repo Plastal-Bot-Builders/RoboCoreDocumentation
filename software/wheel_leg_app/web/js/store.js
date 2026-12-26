@@ -20,7 +20,8 @@ export const DEFAULTS = {
   },
   level: { pitch: 0, roll: 0 },   // what the board reads when the robot sits level, taken off the tilt shown
   motorSpeed: 40,              // % for the wheel tests
-  driveSpeed: 0.2,             // m/s at full stick
+  driveSpeed: 0.2,             // m/s at full stick, simulated robot
+  ownSpeed: 0.1,               // the same for a real robot that balances (v2_bringup 1.13): slow the first time
   followPhone: false,          // false: a phone shows the app sideways however it is held. true: upright when held upright
   checks: {},                  // bench checks: id -> { result: 'pass' | 'fail', note, at }
   scale: {},                   // T1 kitchen-scale readings: 'off' and '-40'..'40' -> grams

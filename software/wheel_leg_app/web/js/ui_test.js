@@ -184,7 +184,8 @@ export function testTab(root, app) {
       el('div', { class: 'row nowrap' }, holdButton('◀ Both back', SIDES, -1), holdButton('Both forward ▶', SIDES, 1)),
       el('div', { class: 'row' },
         el('button', { type: 'button', class: 'quiet', onclick: () => SIDES.forEach((s) => robot.zeroWheel(s)) }, 'Set counts to zero')),
-      el('details', {}, el('summary', {}, 'Measure the counts for one turn'),
+      robot.own ? el('small', {}, 'This robot’s board knows its own wiring, so there is nothing to set here.') : null,
+      robot.own ? null : el('details', {}, el('summary', {}, 'Measure the counts for one turn'),
         el('div', { class: 'stack' },
           el('ol', {},
             el('li', {}, 'Mark the left tyre and press “Set counts to zero”.'),
@@ -192,7 +193,7 @@ export function testTab(root, app) {
             el('li', {}, 'Save the number. The speed readings use it.')),
           el('p', {}, 'Left wheel now: ', turnCounts, ' counts. Saved for one turn: ', p.perTurn, '.'),
           el('div', { class: 'row' }, use, byHand))),
-      el('details', {}, el('summary', {}, 'Wiring'),
+      robot.own ? null : el('details', {}, el('summary', {}, 'Wiring'),
         el('div', { class: 'stack' },
           el('small', {}, 'Which motor is on which side, and which way round. The app remembers this in this browser.'),
           wiringRow('left'), wiringRow('right'))));
@@ -286,7 +287,7 @@ export function testTab(root, app) {
       el('details', {}, el('summary', {}, 'Servo set-up'),
         el('div', { class: 'stack' },
           el('small', {}, 'Set each hip so that 0° puts its two links level. Pulses are in microseconds.'),
-          servoRow('left'), servoRow('right'),
+          robot.own ? null : servoRow('left'), robot.own ? null : servoRow('right'),
           el('div', { class: 'row between' }, el('span', {}, 'Pulse change for one degree'), perDegree),
           el('div', { class: 'row between' }, el('span', {}, 'Lowest and highest angle'), el('span', { class: 'row nowrap' }, limit('min'), limit('max'))))));
     p.sets.push(set);
@@ -414,7 +415,7 @@ export function testTab(root, app) {
 
   function rebuild() {
     p = { for: robot.link, holds: [], sets: [], wheel: {}, hip: {}, timers: {} };
-    p.busy = el('p', { class: 'callout', hidden: true }, 'The robot is balancing. Park it on the Drive screen to use these tests.');
+    p.busy = el('p', { class: 'callout', hidden: true }, robot.own ? 'The robot is balancing. Stop it on the Drive screen to use these tests.' : 'The robot is balancing. Park it on the Drive screen to use these tests.');
     // Upright the cards run down the page (Health, Tilt, Wheels, Hips, Bench checks; the style sheet orders them).
     // Sideways the Tilt card with the robot stays on the left while the other cards scroll on the right.
     root.classList.add('bench');
@@ -461,7 +462,7 @@ export function testTab(root, app) {
     p.tilt.rates[1].textContent = `${signed(view.gyr[0], 0)}°/s side`;
     p.tilt.rates[2].textContent = `${signed(view.gyr[2], 0)}°/s spin`;
     const resting = view.mode === 'test' || ((view.mode === 'idle' || view.mode === 'fallen') && Math.abs(view.pitch) < 8);
-    const turns = 2 * Math.PI / settings.wheels.countsPerTurn;
+    const turns = 2 * Math.PI / robot.wheels.countsPerTurn;
     p.tilt.picture.draw({
       pitch, roll: resting ? roll : 0, hip: [view.hip[0] ?? 20, view.hip[1] ?? view.hip[0] ?? 20], onStand: resting,
       wheel: [(view.left.counts + robot.zero.left) * turns, (view.right.counts + robot.zero.right) * turns],
@@ -472,7 +473,7 @@ export function testTab(root, app) {
       w.counts.textContent = r.counts;
       w.rpm.textContent = signed(r.rpm, 0);
       w.ma.textContent = fmt(r.ma);
-      w.motor.textContent = `motor ${settings.wheels[side].motor}`;
+      w.motor.textContent = `motor ${robot.wheels[side].motor}`;
       if (asked && Math.sign(asked) * r.rpm < -5) w.hint.hidden = false;
       else if (asked && Math.sign(asked) * r.rpm > 5) w.hint.hidden = true;
       const hip = p.hip[side], target = robot.hipTarget[side];

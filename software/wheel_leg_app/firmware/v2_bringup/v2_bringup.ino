@@ -25,6 +25,7 @@
 #include <Arduino.h>
 #include <Wire.h>
 #include "esp_mac.h"
+#include <LittleFS.h>
 #include "twin_wifi.h"
 #include "app_server.h"
 
@@ -59,8 +60,17 @@ constexpr uint32_t MOT_PWM_HZ = 20000, MOT_PWM_BITS = 10;
 constexpr uint32_t SERVO_HZ = 50, SERVO_BITS = 14;
 
 // 1.3: motor commands over Wi-Fi as well. 1.4: serves the phone app. 1.5: slow-decay motor drive, averaged motor
-// current, `decay slow|fast`. 1.6: balance and drive for the wheel-leg robot (wheel_leg.h).
-constexpr const char* FW_VERSION = "v2_bringup 1.6";
+// current, `decay slow|fast`. 1.6: balance and drive for the wheel-leg robot (wheel_leg.h). 1.7: balances from the USER
+// button without a computer (solo.h), motion sensor and balance loop 200 times a second instead of 100.
+// 1.8: stands calmer (friction of the real motors), and the balancing log survives switching off.
+// 1.9: no more buzzing while it stands: calm numbers when nearly upright, firm ones when knocked.
+// 1.10: hold USER: it balances and then drives a set routine by itself (solo.h).
+// 1.11: stands much quieter: gentler steering while it only stands, both wheels overcome friction together, softer push.
+// 1.12: 1.11 was so soft that it swayed 1.5 degrees twice a second; tuned again for the 8 degrees of play the wheels have.
+// 1.13: the phone app balances and drives this robot (solo.h), with the robot's own wiring and numbers.
+// 1.14: shakes about half as much while a phone drives it (wheel_leg.h).
+// 1.16: press USER: it balances, and then moves its legs while it balances (solo.h).
+constexpr const char* FW_VERSION = "v2_bringup 1.16";
 constexpr uint32_t MOTOR_TIMEOUT_MS = 1000;  // app motor commands stop the motor unless repeated
 
 int passCount = 0, failCount = 0;
@@ -73,7 +83,10 @@ bool streaming = false;
 uint32_t wirelessSession = 0;
 uint32_t wirelessHeartbeat = 0;
 
+bool soloOn = false, soloHalt = false;  // solo.h: balancing from the USER button; everything was switched off
+
 void appReply(const char* text, bool state = false) {
+  if (soloOn && !wirelessSession) return;   // nobody listens, and a print without a cable can wait
   if (wirelessSession) TwinWifi::send(wirelessSession, text, state);
   else Serial.println(text);
 }
@@ -193,6 +206,7 @@ namespace WheelLeg { inline void halt(); }  // wheel_leg.h: forget the drive mod
 
 void safeOutputs() {
   WheelLeg::halt();
+  soloHalt = true;
   for (int m = 0; m < 2; m++) { motorStop(m); motorDeadline[m] = 0; }
   for (int s = 0; s < 4; s++) servoDetach(s);
   buzzerOff();
@@ -254,8 +268,8 @@ bool imuStart() {
   }
   if (ctrl3 & 0x01) return false;
   imuReady = imuWrite(0x12, 0x44)           // CTRL3_C: block data update, address auto-increment
-          && imuWrite(0x10, 0x48)           // CTRL1_XL: 104 Hz, +-4 g
-          && imuWrite(0x11, 0x4C)           // CTRL2_G: 104 Hz, 2000 dps (a board turned by hand passes 250 dps)
+          && imuWrite(0x10, 0x68)           // CTRL1_XL: 416 Hz, +-4 g
+          && imuWrite(0x11, 0x6C)           // CTRL2_G: 416 Hz, 2000 dps (a board turned by hand passes 250 dps)
           && imuWrite(0x0D, 0x01);          // INT1_CTRL: accelerometer data-ready on INT1
   return imuReady;
 }
@@ -352,7 +366,7 @@ void checkImu() {
     if (now) imuRead(0x28, b, 6);
     last = now;
   }
-  result(edges >= 35 && edges <= 70, "IMU INT1 -> IO1", String(edges) + " data-ready pulses in 0.5 s (expect ~52)");
+  result(edges >= 160 && edges <= 260, "IMU INT1 -> IO1", String(edges) + " data-ready pulses in 0.5 s (expect ~208)");
 }
 
 void showBattery() {
@@ -416,27 +430,62 @@ void mahony(float gx, float gy, float gz, float ax, float ay, float az, float dt
 
 #include "wheel_leg.h"
 
+bool usbPlugged() { return HWCDC::isPlugged(); }
+
+// The balancing log in flash: written piece by piece, read back in one (solo.h).
+void keepLog(const void* piece, size_t n, bool first, bool last) {
+  static File f;
+  if (first) {
+    if (!LittleFS.begin(true)) return;
+    LittleFS.remove("/balance3.log");         // up to 1.14: other columns
+    f = LittleFS.open("/balance4.log", "w");
+  }
+  if (f && n) f.write((const uint8_t*)piece, n);
+  if (f && last) f.close();
+}
+size_t recallLog(void* to, size_t room) {
+  if (!LittleFS.begin(true)) return 0;
+  if (!LittleFS.exists("/balance4.log")) return 0;
+  File f = LittleFS.open("/balance4.log", "r");
+  const size_t n = f ? f.read((uint8_t*)to, room) : 0;
+  f.close();
+  return n;
+}
+#include "solo.h"
+
 void printHello() {
   uint8_t mac[6];
   esp_read_mac(mac, ESP_MAC_WIFI_STA);
-  char hello[240];
+  char hello[400];
+  // A phone gets this robot's own wiring as seen from its front (left wheel = motor 2, right wheel = motor 1, whose counter runs
+  // backwards), and how fast its stick may drive. "own": the board keeps its settings, and its legs stay level.
+  const char* caps = wirelessSession
+      ? "[\"drive\",\"own\"],\"front\":-1,\"level\":3.0,\"wheels\":[[2,0,0],[1,0,1]],\"cpt\":585,\"hips\":[[2,1],[1,0]],\"max\":[0.2,1.2]"
+      : "[\"drive\",\"bench\",\"wiring\"]";
   snprintf(hello, sizeof hello, "{\"type\":\"hello\",\"board\":\"RoboCore V2\",\"fw\":\"%s\",\"mac\":\"%02x:%02x:%02x:%02x:%02x:%02x\","
-                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":50,\"caps\":[\"drive\",\"bench\",\"wiring\"]}", FW_VERSION,
-                mac[0], mac[1], mac[2], mac[3], mac[4], mac[5], ESP.getFlashChipSize() / (1024 * 1024), ESP.getPsramSize() / 1024);
+                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":50,\"caps\":%s}", FW_VERSION,
+                mac[0], mac[1], mac[2], mac[3], mac[4], mac[5], ESP.getFlashChipSize() / (1024 * 1024), ESP.getPsramSize() / 1024, caps);
   appReply(hello);
 }
 
 // Starts the stream: keep the board still for the first half second while the gyro offset is measured.
 void streamStart() {
+  if (soloOn && wirelessSession) { printHello(); return; }   // it is balancing: the phone only joins in
   safeOutputs();
+  soloOn = false; Solo::step = Solo::REST; WheelLeg::gettingReady = false;  // an app takes over
   motorSlowDecay = true;  // each app session starts in the default drive mode: no mode left over from the last one
   if (!imuReady && !imuStart()) appReply("{\"type\":\"error\",\"msg\":\"IMU not answering\"}");
   delay(100);
-  float a[3], g[3], t, sum[3] = {0, 0, 0};
+  float a[3], g[3], t, sum[3] = {0, 0, 0}, lo[3], hi[3], spread = 0;
   int n = 0;
   for (uint32_t t0 = millis(); millis() - t0 < 500; delay(10))
-    if (imuData(a, g, t)) { for (int i = 0; i < 3; i++) sum[i] += g[i]; n++; }
-  for (int i = 0; i < 3; i++) gyroBias[i] = n ? sum[i] / n : 0;
+    if (imuData(a, g, t)) {
+      for (int i = 0; i < 3; i++) { sum[i] += g[i]; lo[i] = n ? min(lo[i], g[i]) : g[i]; hi[i] = n ? max(hi[i], g[i]) : g[i]; }
+      n++;
+    }
+  for (int i = 0; n && i < 3; i++) spread = max(spread, hi[i] - lo[i]);
+  // In a hand it is not still: then the zero measured while it lay still (solo.h) is the better one.
+  if (!Solo::zeroed || (n && spread < 1.6f)) for (int i = 0; i < 3; i++) gyroBias[i] = n ? sum[i] / n : 0;
   q0 = 1; q1 = q2 = q3 = 0; fbx = fby = fbz = 0;
   pinMode(PIN_US_TRIG, OUTPUT); digitalWrite(PIN_US_TRIG, LOW);
   pinMode(PIN_US_ECHO, INPUT_PULLDOWN);
@@ -449,8 +498,10 @@ void streamTick() {
   static uint32_t lastImuUs = 0, lastOutMs = 0, lastUsMs = 0;
   static float a[3] = {0, 0, 1}, g[3] = {0, 0, 0}, temp = 0, usCm = -1;
   uint32_t nowUs = micros();
-  if (nowUs - lastImuUs >= 10000) {  // filter at 100 Hz (IMU output rate 104 Hz)
+  if (nowUs - lastImuUs >= 5000) {  // filter at 200 Hz (IMU output rate 416 Hz)
     float dt = lastImuUs ? (nowUs - lastImuUs) / 1e6f : 0.01f;
+    if (soloOn) Solo::gapUs = max(Solo::gapUs, nowUs - lastImuUs);
+    if (dt > 0.05f) dt = 0.005f;  // first step of a session: not the whole time since the last one (up to 1.6 that threw the lean off)
     lastImuUs = nowUs;
     if (imuData(a, g, temp)) {
       for (int i = 0; i < 3; i++) g[i] -= gyroBias[i];
@@ -459,7 +510,7 @@ void streamTick() {
       WheelLeg::control(g, dt);
     }
   }
-  if (!WheelLeg::busy() && millis() - lastUsMs >= 200) {  // ultrasonic at 5 Hz; waits up to 12 ms, so not while driving
+  if (!WheelLeg::busy() && !soloOn && millis() - lastUsMs >= 200) {  // ultrasonic at 5 Hz; waits up to 12 ms, so not while driving
     lastUsMs = millis();
     digitalWrite(PIN_US_TRIG, HIGH); delayMicroseconds(10); digitalWrite(PIN_US_TRIG, LOW);
     unsigned long us = pulseIn(PIN_US_ECHO, HIGH, 12000);
@@ -467,18 +518,22 @@ void streamTick() {
   }
   if (millis() - lastOutMs < 20) return;  // output at 50 Hz
   lastOutMs = millis();
+  if (soloOn) {
+    Solo::record(g, analogReadMilliVolts(PIN_VBAT) * 2 / 1000.0f);
+    if (!wirelessSession) return;
+  }
   char us[12];
   if (usCm < 0) strcpy(us, "null"); else snprintf(us, sizeof us, "%.1f", usCm);
   char buf[768];
   snprintf(buf, sizeof buf,
            "{\"type\":\"state\",\"t\":%lu,\"q\":[%.4f,%.4f,%.4f,%.4f],\"acc\":[%.3f,%.3f,%.3f],\"gyr\":[%.1f,%.1f,%.1f],"
            "\"temp\":%.1f,\"user\":%d,\"boot\":%d,\"bat\":%.2f,\"enc\":[%ld,%ld],\"mot_ma\":[%.0f,%.0f],\"nfault\":%d,"
-           "\"line_mv\":[%u,%u,%u],\"us_cm\":%s,\"servo\":[%d,%d,%d,%d]",
+           "\"line_mv\":[%u,%u,%u],\"us_cm\":%s,\"servo\":[%d,%d,%d,%d],\"ready\":%d",
            (unsigned long)millis(), q0, q1, q2, q3, a[0], a[1], a[2], g[0], g[1], g[2], temp,
            digitalRead(PIN_USER) == LOW, digitalRead(PIN_BOOT) == LOW, analogReadMilliVolts(PIN_VBAT) * 2 / 1000.0f,
            (long)encRead(0), (long)encRead(1), motorAmps(0) * 1000, motorAmps(1) * 1000, digitalRead(PIN_MOT_NFAULT) == LOW,
            analogReadMilliVolts(PIN_IR_L), analogReadMilliVolts(PIN_IR_C), analogReadMilliVolts(PIN_IR_R), us,
-           servoOn[0], servoOn[1], servoOn[2], servoOn[3]);
+           servoOn[0], servoOn[1], servoOn[2], servoOn[3], Solo::zeroed);
   size_t len = strlen(buf);
   len += WheelLeg::appendState(buf + len, sizeof buf - len - 2);
   strcpy(buf + min(len, sizeof buf - 2), "}");
@@ -671,7 +726,8 @@ void help() {
     "  bench on|off    wheels in the air: drive turns the wheels and moves the hips, no balancing\n"
     "  drive V W H     speed m/s, turn rad/s (+ left), hip deg (+ body up); send 10 a second\n"
     "  wheels LM LREV LFLIP RM RREV RFLIP COUNTS   hips LS LREV LCENTRE RS RREV RCENTRE USPERDEG   level PITCH\n"
-    "  tune [NAME VALUE]  list or change the balance numbers");
+    "  tune [NAME VALUE]  list or change the balance numbers\n"
+    "  USER button     balance on its own, no computer (solo.h); log = print the last 3 minutes of it");
 }
 
 // Splits "servo 2 1500" into words; returns how many.
@@ -704,6 +760,7 @@ void handle(String cmd) {
   }
   if (w[0] == "stream" && (!wirelessSession || cmd == "stream on" || cmd == "stream off")) {
     if (n == 1 || w[1] == "on") streamStart();
+    else if (soloOn && wirelessSession) {}      // the phone is leaving: the robot stays standing (USER or stop switches it off)
     else {
       streaming = false;
       safeOutputs();
@@ -720,7 +777,7 @@ void handle(String cmd) {
   }
   else if (w[0] == "servo" && n == 3) {
     int s = w[1].toInt() - 1;
-    if (WheelLeg::busy()) ack("servo", false, "Not while driving");
+    if (WheelLeg::busy() || soloOn) ack("servo", false, "Not while driving");
     else if (s < 0 || s > 3) ack("servo", false, "use servo 1-4");
     else if (w[2] == "off") { servoDetach(s); ack("servo", true); }
     else { servoAttach(s); servoWriteUs(s, constrain(w[2].toInt(), 500, 2500)); ack("servo", true); }
@@ -728,7 +785,7 @@ void handle(String cmd) {
   else if (w[0] == "motor" && n == 3) {
     int m = w[1].toInt() - 1;
     int pct = constrain(w[2].toInt(), -100, 100);
-    if (WheelLeg::busy()) ack("motor", false, "Not while driving");
+    if (WheelLeg::busy() || soloOn) ack("motor", false, "Not while driving");
     else if (m < 0 || m > 1) ack("motor", false, "use motor 1 or 2");
     else if (digitalRead(PIN_MOT_NFAULT) == LOW) ack("motor", false, "nFAULT low");
     // Over Wi-Fi too since 1.3 (E-015 fixed with reversed cables, 2026-11-21). The 1 s time-out below and the end of
@@ -737,7 +794,7 @@ void handle(String cmd) {
     else { motorDrive(m, pct / 100.0f); motorDeadline[m] = millis() + MOTOR_TIMEOUT_MS; ack("motor", true); }
   }
   else if (w[0] == "decay" && n == 2) {
-    if (WheelLeg::busy()) ack("decay", false, "Not while driving");
+    if (WheelLeg::busy() || soloOn) ack("decay", false, "Not while driving");
     else if (w[1] != "slow" && w[1] != "fast") ack("decay", false, "use decay slow or decay fast");
     else {
       // Both motors stop first, so a running motor never changes mode half-way; the next motor command uses the new one.
@@ -748,6 +805,7 @@ void handle(String cmd) {
   }
 
   else if (cmd == "stop") { safeOutputs(); if (streaming) ack("stop", true); else if (!wirelessSession) Serial.println("  All outputs off."); }
+  else if (Solo::command(w, n)) {}
   else if (WheelLeg::command(w, n)) {}
   else if (wirelessSession) ack("command", false, "unsupported wireless command");
   // The tests below take seconds and block the loop: never while the wheel-leg loop drives the motors.
@@ -755,6 +813,7 @@ void handle(String cmd) {
 
   // For people: tests that print as they go.
   else if (cmd == "help" || cmd == "?") help();
+  else if (cmd == "log") { if (streaming) ack("log", false, "stream off first"); else Solo::dump(); }
   else if (cmd == "test") selfTest();
   else if (cmd == "wifi") {
     if (TwinWifi::server) Serial.printf("  Network: %s\n  Password: %s\n", TwinWifi::ssid, TwinWifi::password);
@@ -805,6 +864,7 @@ void setup() {
     if (AppServer::begin()) Serial.println("  Phone app: join the hotspot, then open http://192.168.4.1");
     else Serial.println("  Phone app page unavailable.");
   } else Serial.println("  Wi-Fi hotspot unavailable.");
+  if (!imuReady) imuStart();
   Serial.print("\n> ");
 }
 
@@ -815,9 +875,12 @@ void wirelessTick() {
     expiredSession = wirelessSession;
     TwinWifi::endSession(expiredSession);
     wirelessSession = 0;
-    streaming = false;
-    safeOutputs();
-    rgb(0, 0, 0);
+    if (soloOn) Solo::alone();                  // it stays standing: switching off would drop it
+    else {
+      streaming = false;
+      safeOutputs();
+      rgb(0, 0, 0);
+    }
   }
   if (!TwinWifi::commands) return;
   TwinWifi::Command command;
@@ -826,12 +889,12 @@ void wirelessTick() {
         millis() - command.receivedAt >= TwinWifi::leaseMs) continue;
     if (!wirelessSession) {
       // USB keeps ownership while its stream is active.
-      if (streaming) {
+      if (streaming && !soloOn) {
         TwinWifi::send(command.session, "{\"type\":\"error\",\"msg\":\"Disconnect USB in Board Twin first, or reset the board.\"}");
         continue;
       }
       wirelessSession = command.session;
-      safeOutputs();
+      if (!soloOn) safeOutputs();
     }
     if (wirelessSession != command.session) continue;
     wirelessHeartbeat = command.receivedAt;
@@ -859,5 +922,6 @@ void loop() {
     }
   }
   outputTick();
+  Solo::tick();
   if (streaming) streamTick();
 }

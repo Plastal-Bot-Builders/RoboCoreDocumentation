@@ -6,10 +6,11 @@ It does two jobs:
 1. **Test** the real robot part by part over its own Wi-Fi: battery, tilt sensor, each wheel with its encoder, the two
    hip servos, and the seven bench checks from the leg report. This works **today**, with the test program
    (`v2_bringup`) that is already on the V2 board.
-2. **Drive** a balancing robot with a stick, against a **simulated robot** inside the page, or the real robot once
-   its board runs `v2_bringup 1.6` (lines in [docs/DRIVE_PROTOCOL_proposal.md](docs/DRIVE_PROTOCOL_proposal.md)).
-   1.6 runs the MuJoCo simulation's reference balance controller on the board itself, and adds **Wheels in the air**
-   (the stick turns the wheels and the height slider moves both legs, with no balancing) for the first checks.
+2. **Drive** a balancing robot with a stick, against a **simulated robot** inside the page, or **the real robot**.
+   Since `v2_bringup 1.13` the phone balances the real robot and drives it over the robot's own Wi-Fi; the robot keeps
+   its own wiring and balance numbers. The board runs `v2_bringup 1.16` today (see Driving the real robot).
+   1.6 brought the MuJoCo simulation's reference balance controller onto the board and **Wheels in the air** (the stick
+   turns the wheels and the height slider moves both legs, with no balancing) for the first checks.
 
 The robot on the screens is the real design in 3D: the R5 model read from Fusion, moving at its real joints.
 
@@ -95,20 +96,46 @@ How the layout is chosen is in `web/js/layout.js` (one function, with tests): th
 
 The robot serves the app itself, because a phone on the robot's hotspot has no internet.
 
-1. Upload `firmware/v2_bringup` to the board. This is `v2_bringup 1.6`: the Board Twin's 1.5 test program, the app
-   page and the 3D model, and the balance and drive code (`wheel_leg.h`). Every 1.5 command still works, so the Board
-   Twin works with it too. **Built 2026-12-14, not uploaded yet.** Build:
-   `arduino-cli compile -b esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=enabled --output-dir firmware/v2_bringup/build/v1.6 firmware/v2_bringup`
+1. Upload `firmware/v2_bringup` to the board. This is `v2_bringup 1.16`: the Board Twin's 1.5 test program, the app
+   page and the 3D model, the balance and drive code (`wheel_leg.h`) and balancing without a computer (`solo.h`).
+   Every 1.5 command still works, so the Board Twin works with it too. **On robot V2-01 since 2026-12-24.** Build:
+   `arduino-cli compile -b esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=enabled --output-dir firmware/v2_bringup/build/v1.16 firmware/v2_bringup`
 2. Switch the robot on and keep it still. In the phone's Wi-Fi settings join `RoboCore-XXXX`. If the phone says the
    network has no internet, choose to stay connected.
 3. Open **http://192.168.4.1** in the phone's browser. Type the hotspot password and press Connect.
-   (Name and password: plug the board into a computer and type `wifi` in the serial monitor.)
+   (Name and password: plug the board into a computer and type `wifi` in the serial monitor. Or, with the board on
+   USB, `python3 tools/copy_wifi_password.py` puts the password on the clipboard, and `python3 tools/join_qr.py`
+   shows two QR codes, one to join the Wi-Fi and one to open the app. Neither prints the password.)
 4. Put the robot on a stand with the wheels off the table before you press anything on the Test screen.
 
 Only one phone or computer can be on the hotspot at a time, and only one app can hold the board (close the Board Twin
 first).
 
-### First drive of the real robot (1.6)
+### Driving the real robot (1.13 and later)
+
+The robot brings its own settings: which wheel is which, its front, its level and its limits. So the app sends no
+wiring settings to it, and the Drive screen has no height slider and no Park.
+
+1. Hold the robot upright on the floor and press **Start balancing** (the same as a short press of the board's USER
+   button). Let go gently once it holds.
+2. Drive with the stick. Top speed is 0.10, 0.15 or 0.20 m/s; it starts at 0.10.
+3. **Stop balancing**, the red **Stop**, or the USER button switches everything off.
+
+If the phone drops off the Wi-Fi while the robot balances, the robot stands on the spot (its wheel orders run out
+after 0.4 s) and the app connects again by itself.
+
+Without a phone (`solo.h`): switch on and leave it lying still (one beep, blue: the gyro's zero is measured). A short
+press of USER: yellow, hold it upright; green, it balances. Once it has stood calmly for 3 s it moves its legs through
+a few poses (down, up, a deep bend, a lean to each side) while it balances. Press again, or let it fall: everything
+off, red. `log` over USB prints the last 3 minutes of balancing, kept even after it is switched off.
+
+What it has done so far: on 2026-12-24 (1.13) it was driven from a phone for over 3 minutes, about 19 m and 12 turns,
+at up to 0.20 m/s, with no fall until the last half second. 1.14 halved the shaking while a phone drives. 1.16
+balanced, but the legs did not move through their poses: the leg joints jammed, and stiffer legs are being made.
+
+### First checks on a 1.6 board
+
+Boards from 1.13 on bring their own settings; these steps are how those settings were found.
 
 1. **Test screen first**, wheels in the air: each wheel button turns its wheel forward, the counts go up, and one hand
    turn of a wheel gives the counts per turn (set it under Wiring; 585 is the red XRP motor's figure, not yet measured
@@ -151,9 +178,9 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
 
 ## Limits (true today)
 
-- **Driving the real robot is untried.** Firmware 1.6 has passed 12 checks on the computer against a simple model of
-  the robot (balance, drive, turn, height change, a 1.5 N push, park, fall, wheels in the air, a wrong encoder
-  setting), but it has not been loaded or tried on the robot.
+- **Driving the real robot is new.** It has balanced and been driven from a phone for a few minutes at up to
+  0.20 m/s (2026-12-24). Faster driving, rough ground and moving the legs while it balances are
+  not proven yet, and the motors are still not measured.
 - **The simulator is a simple model**, not the MuJoCo one. It is for learning the controls, not for tuning.
 - **Opened from the robot the page is plain `http`.** So no install to the home screen as an offline app, the screen
   cannot be kept awake by the page (set the phone's auto-lock to Never for the long checks), and no Bluetooth.
@@ -166,7 +193,7 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
 - **The turned page (phone upright) is checked only in a desktop browser pretending to be a phone.** The stick, the
   3D view, the sliders, the Stop dialog and typing all answer correctly there, but how a real iPhone or Android
   phone scrolls a turned page with a finger has not been tried yet.
-- Checked so far: 54 automated tests, the screens in a browser at phone and computer sizes against the simulator, and
+- Checked so far: 57 automated tests, the screens in a browser at phone and computer sizes against the simulator, and
   the Wi-Fi path against a pretend board on this computer.
 
 ## Working on it
@@ -187,7 +214,8 @@ node tools/fake_board.mjs
 - `tools/build.py`: packs `web/` into `dist/wheel-leg.html` and into `firmware/v2_bringup/app_page.h`, and the 3D
   model into `app_model.h`. Run it after any change in `web/`, then upload the firmware again.
 - `tools/fake_board.mjs`: a pretend board with the test program's Wi-Fi link, for the connection path. In the app:
-  Robot, Robot address, `127.0.0.1:8181`. Its password is in the file.
+  Robot, Robot address, `127.0.0.1:8181`. Its password is in the file. Add `own` after the port and the password to
+  pretend to be a 1.13 robot that balances, drives and keeps its own settings.
 
 No dependencies in the app: plain JavaScript modules. The tools use Python 3 and Node; `make_model.py` also needs
 numpy and scipy.
@@ -227,14 +255,15 @@ whatever the leg height.
 | `tools/fusion/`, `tools/make_model.py`, `model_src/` | From Fusion to `web/model.bin` |
 | `tools/serve.py`, `tools/publish_pages.py` | Serve it on this computer (`--lan`: also to a phone on the same Wi-Fi); publish `web/` with GitHub Pages |
 | `web/manifest.webmanifest`, `web/brand/icon*.png` | What a phone needs to add the app to its home screen (web copy only) |
-| `firmware/v2_bringup/` | The board's program 1.6 = the Board Twin's 1.5 + `app_server.h` + `app_page.h` + `app_model.h` + `wheel_leg.h` (balance and drive) (1.47 MB, 44% of the space) |
+| `firmware/v2_bringup/` | The board's program 1.16 = the Board Twin's 1.5 + `app_server.h` + `app_page.h` + `app_model.h` + `wheel_leg.h` (balance and drive) + `solo.h` (balancing from the USER button, and the phone's driving) (1.53 MB, 45% of the space) |
+| `tools/join_qr.py`, `tools/copy_wifi_password.py` | Get a phone onto the robot's Wi-Fi: QR codes, or the password on the clipboard (never printed) |
 
 The copy on GitHub leaves out `dist/` and `model_src/`. `python3 tools/build.py` makes `dist/` again; the two
 Fusion scripts make `model_src/` again (about 11 MB).
 
 ## Next
 
-1. Upload 1.6 and do the first drive steps above; fix what the first contact shows.
+1. Free the leg joints (stiffer legs) and try 1.16's leg poses again.
 2. Measure the motors (counts per turn, speed, torque) and tune; the ML & AI chat's trained controller can later
    replace the LQR in `wheel_leg.h`.
 3. Bluetooth.

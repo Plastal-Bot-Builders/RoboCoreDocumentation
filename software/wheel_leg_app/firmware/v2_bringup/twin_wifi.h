@@ -123,6 +123,7 @@ inline bool begin() {
   config.recv_wait_timeout = 1;
   config.send_wait_timeout = 1;
   config.close_fn = closeSocket;
+  config.core_id = 0;               // 1.13: keep off the core that balances
   if (httpd_start(&server, &config) != ESP_OK) {
     WiFi.softAPdisconnect(true);
     return false;

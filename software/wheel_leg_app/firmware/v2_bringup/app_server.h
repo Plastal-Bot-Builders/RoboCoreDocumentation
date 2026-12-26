@@ -43,6 +43,7 @@ inline bool begin() {
   config.server_port = 80;
   config.ctrl_port = ESP_HTTPD_DEF_CTRL_PORT + 1;   // the twin server on port 81 has the default control port
   config.max_open_sockets = 3;
+  config.core_id = 0;                               // 1.13: keep off the core that balances
   config.lru_purge_enable = true;                   // a phone opens spare connections and leaves them
   if (httpd_start(&server, &config) != ESP_OK) {
     server = nullptr;

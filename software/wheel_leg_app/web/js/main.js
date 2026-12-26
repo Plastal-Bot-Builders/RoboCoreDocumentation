@@ -16,6 +16,9 @@ const NAMES = ['robot', 'test', 'drive', 'log'];
 let active = 'robot';
 let dirty = true;
 let toastTimer = 0;
+let askFor = 'bench';      // what the "before anything moves" question is about
+let way = null;            // the Wi-Fi link in use, to get back to a robot that went out of reach: { host, key }
+let retry = null;          // while trying to get back: { tries, was }
 
 // ---------------------------------------------------------------- which way up, and how wide (js/layout.js)
 let layout = null;
@@ -62,14 +65,17 @@ function toast(text, kind = '') {
 }
 
 /** True when it is safe to move things. A real robot asks once for each connection; nothing real moves in the simulator. */
-function safe() {
+function safe(kind = 'bench') {
   if (robot.status !== 'live') return false;
-  if (robot.armed) return true;
+  if (robot.armed && (!robot.own || robot.armedFor === kind)) return true;
   if (robot.simulated) {
     robot.armed = true;
     return true;
   }
   const dialog = $('#arm');
+  askFor = kind;
+  $('#arm-floor').hidden = kind !== 'floor';
+  $('#arm-bench').hidden = kind === 'floor';
   if (!dialog.open) dialog.showModal();
   return false;
 }
@@ -105,14 +111,47 @@ const app = {
   },
   /** Connects, and gives back '' or the reason it failed. */
   async connect(kind, host, key) {
+    retry = null;
+    way = null;
     try {
       await robot.connect(kind === 'sim' ? new SimLink() : new WifiLink(host, key));
+      if (kind !== 'sim') way = { host, key };
       return '';
     } catch (error) {
       return error.message;
     }
   },
+  /** The robot was lost and the app is trying to get back to it: { tries, was }, else null. */
+  retrying: () => retry,
+  /** Disconnect, on purpose. A robot that balances stays standing. */
+  leave() {
+    const standing = robot.own && robot.driving;
+    retry = way = null;
+    if (robot.status !== 'off') robot.disconnect();
+    for (const n of NAMES) tabs[n].render();
+    if (standing) toast('Disconnected. The robot stays standing: hold it and press USER on it to switch it off.');
+  },
 };
+
+/** The robot went out of reach (or the phone slept): it stands on the spot by itself, so try to get back to it. */
+async function getBack(was) {
+  const mine = retry = { tries: 0, was };
+  for (const n of NAMES) tabs[n].render();
+  while (retry === mine && mine.tries < 40) {
+    await new Promise((done) => { setTimeout(done, mine.tries ? 1200 : 400); });
+    if (retry !== mine || robot.status !== 'off') return;
+    mine.tries += 1;
+    try {
+      await robot.connect(new WifiLink(way.host, way.key), { quiet: true });
+      retry = null;
+      if (was.armedFor) { robot.armed = true; robot.armedFor = was.armedFor; }
+      toast('Connected again.');
+      return;
+    } catch { /* still out of reach */ }
+  }
+  if (retry === mine) retry = null;
+  for (const n of NAMES) tabs[n].render();
+}
 
 const tabs = {
   robot: robotTab($('#tab-robot'), app),
@@ -125,7 +164,8 @@ function header() {
   const v = robot.view, dot = $('#status-dot'), text = $('#status-text');
   const state = robot.status;
   dot.className = `dot ${state === 'live' ? (v?.fault ? 'bad' : 'live') : state === 'off' ? (robot.problem ? 'bad' : '') : 'busy'}`;
-  if (state === 'off') text.textContent = 'Not connected';
+  if (retry && state !== 'live') text.textContent = 'Getting back…';
+  else if (state === 'off') text.textContent = 'Not connected';
   else if (state !== 'live') text.textContent = 'Connecting…';
   else text.textContent = `${robot.simulated ? 'Simulated' : 'Robot'} · ${fmt(v?.bat, 2)} V`;
   $('#stop').hidden = state === 'off';
@@ -137,6 +177,7 @@ robot.on('change', () => {
   dirty = true;
 });
 robot.on('state', () => { dirty = true; });
+robot.on('lost', (was) => { if (way && was.kind === 'wifi' && was.live) getBack(was); });
 robot.on('message', (m) => {
   if (m.kind === 'warn' || m.kind === 'error') toast(m.text, 'warn');
   else if (m.kind === 'robot') toast(m.text);
@@ -168,8 +209,9 @@ for (const button of $$('.tabs button')) button.addEventListener('click', () => 
 $('#arm-no').addEventListener('click', () => $('#arm').close());
 $('#arm-yes').addEventListener('click', () => {
   robot.armed = true;
+  robot.armedFor = askFor;
   $('#arm').close();
-  toast('Ready. Press and hold a button to move.');
+  toast(askFor === 'floor' ? 'Now press Start balancing.' : 'Ready. Press and hold a button to move.');
 });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && robot.status === 'live' && !$('#arm').open) robot.stopAll();
