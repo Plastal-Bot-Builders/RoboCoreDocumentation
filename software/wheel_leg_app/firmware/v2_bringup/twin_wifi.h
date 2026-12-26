@@ -26,17 +26,26 @@ struct Reply {
 
 inline QueueHandle_t commands = nullptr;
 inline httpd_handle_t server = nullptr;
+// Single owner shared by both radios. The high bit identifies a BLE session.
+constexpr uint32_t bleBit = 0x80000000u;
 inline std::atomic<uint32_t> session{0};
+inline bool claim(uint32_t id) {
+  uint32_t free = 0;
+  return session.compare_exchange_strong(free, id);
+}
+inline void release(uint32_t id) {
+  session.compare_exchange_strong(id, 0);
+}
 inline std::atomic<bool> statePending{false};
 inline int socketFd = -1;         // Only the HTTP server task accesses the socket.
 inline uint32_t nextSession = 0;
-inline char password[17];
+inline char password[9];
 inline char ssid[24];
 
 inline void closeSocket(httpd_handle_t, int fd) {
   if (fd == socketFd) {
     socketFd = -1;
-    session = 0;
+    release(nextSession);
   }
   close(fd);
 }
@@ -55,20 +64,24 @@ inline esp_err_t websocket(httpd_req_t* request) {
   if (fd != socketFd) {
     const bool authenticated = strncmp(command.text, "auth ", 5) == 0 &&
                                strcmp(command.text + 5, password) == 0;
+    const uint32_t candidate = (nextSession + 1 == bleBit) ? 1 : nextSession + 1;
+    const bool accepted = authenticated && socketFd < 0 && claim(candidate);
     const char* reply = !authenticated ? "{\"type\":\"wifi-auth\",\"ok\":false,\"msg\":\"The board rejected the Wi-Fi password.\"}"
-        : socketFd >= 0 ? "{\"type\":\"wifi-auth\",\"ok\":false,\"msg\":\"Another Wi-Fi session is active.\"}"
+        : !accepted ? "{\"type\":\"wifi-auth\",\"ok\":false,\"msg\":\"Another controller session is active.\"}"
         : "{\"type\":\"wifi-auth\",\"ok\":true}";
     httpd_ws_frame_t response{};
     response.type = HTTPD_WS_TYPE_TEXT;
     response.payload = reinterpret_cast<uint8_t*>(const_cast<char*>(reply));
     response.len = strlen(reply);
-    if (httpd_ws_send_frame(request, &response) != ESP_OK || !authenticated || socketFd >= 0) return ESP_FAIL;
+    if (httpd_ws_send_frame(request, &response) != ESP_OK || !accepted) {
+      if (accepted) release(candidate);
+      return ESP_FAIL;
+    }
     socketFd = fd;
-    if (++nextSession == 0) ++nextSession;
-    session = nextSession;
+    nextSession = candidate;
     return ESP_OK;
   }
-  command.session = session.load();
+  command.session = nextSession;
   command.receivedAt = millis();
   return xQueueSend(commands, &command, 0) == pdTRUE ? ESP_OK : ESP_FAIL;
 }
@@ -110,8 +123,8 @@ inline bool begin() {
   Preferences preferences;
   if (!preferences.begin("board-twin", false)) return false;
   if (preferences.getString("wifi-key", password, sizeof password) != sizeof password) {
-    snprintf(password, sizeof password, "%08lx%08lx",
-             (unsigned long)esp_random(), (unsigned long)esp_random());
+    snprintf(password, sizeof password, "%08lu",
+             (unsigned long)(esp_random() % 100000000UL));
     if (!preferences.putString("wifi-key", password)) return false;
   }
   preferences.end();

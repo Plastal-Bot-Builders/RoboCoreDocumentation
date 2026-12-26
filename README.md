@@ -88,6 +88,7 @@ A printed mailer box, XRP-style, with the quick-start guide printed inside the l
 
 ## Software
 
+- **Wheel-Leg mobile controller** ([Flutter app](software/wheel_leg_app/mobile/README.md)) for Android and iOS, with Bluetooth LE (firmware 1.17), Wi-Fi, drive controls, bench tests, live telemetry and an offline simulator.
 - **RoboCore IDE design** (`software/ide_design/`): the screens of the RoboCore IDE, built in Figma by a plugin. It covers block coding (Google Blockly) and C++ (Monaco), a hardware-first block catalogue, and a behaviour spec. The app itself is developed in its own repository, [robocore-ide](https://github.com/Plastal-Bot-Builders/robocore-ide).
 - **System architecture** (`software/architecture/`): UML and C4 diagrams of the whole platform, also generated into Figma.
 - **Firmware** (`software/firmware/motion/`): an arm-aware braking limiter in C, with tests.

@@ -1,0 +1,27 @@
+name: wheel_leg
+description: RoboCore Wheel-Leg Bluetooth LE and Wi-Fi controller and offline simulator
+publish_to: none
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.3
+  share_plus: ^10.1.4
+  webview_flutter: ^4.13.0
+  universal_ble: ^3.5.1
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

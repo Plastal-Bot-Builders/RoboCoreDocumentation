@@ -15,7 +15,7 @@ export function robotTab(root, app) {
       return el('div', { class: 'card' }, el('h2', {}, 'Connect over Wi-Fi'), el('p', { class: 'callout' }, blocked));
     }
     const key = el('input', {
-      type: 'password', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', value: typed.key,
+      type: 'password', inputmode: 'numeric', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', value: typed.key,
       'aria-label': 'Robot Wi-Fi password',
     });
     const host = el('input', { type: 'text', autocapitalize: 'off', spellcheck: 'false', value: typed.host, 'aria-label': 'Robot address' });

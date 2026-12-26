@@ -1,5 +1,7 @@
 # RoboCore Wheel-Leg: test and drive app
 
+For Android and iOS, see the [Flutter controller](mobile/README.md) for installation, the offline simulator, Bluetooth LE and Wi-Fi setup.
+
 A web app for the RoboCore wheel-leg robot (working name), made for a phone held on its side and for a computer.
 It does two jobs:
 
@@ -8,13 +10,13 @@ It does two jobs:
    (`v2_bringup`) that is already on the V2 board.
 2. **Drive** a balancing robot with a stick, against a **simulated robot** inside the page, or **the real robot**.
    Since `v2_bringup 1.13` the phone balances the real robot and drives it over the robot's own Wi-Fi; the robot keeps
-   its own wiring and balance numbers. The board runs `v2_bringup 1.16` today (see Driving the real robot).
+   its own wiring and balance numbers. The last recorded board test used `v2_bringup 1.16` (see Driving the real robot).
    1.6 brought the MuJoCo simulation's reference balance controller onto the board and **Wheels in the air** (the stick
    turns the wheels and the height slider moves both legs, with no balancing) for the first checks.
 
 The robot on the screens is the real design in 3D: the R5 model read from Fusion, moving at its real joints.
 
-Bluetooth comes later (see Limits).
+The web controller uses Wi-Fi. The [Flutter app](mobile/README.md) adds Bluetooth LE with board firmware 1.17.
 
 ![Robot, Test and Drive screens](docs/screens/overview.png)
 
@@ -96,10 +98,9 @@ How the layout is chosen is in `web/js/layout.js` (one function, with tests): th
 
 The robot serves the app itself, because a phone on the robot's hotspot has no internet.
 
-1. Upload `firmware/v2_bringup` to the board. This is `v2_bringup 1.16`: the Board Twin's 1.5 test program, the app
-   page and the 3D model, the balance and drive code (`wheel_leg.h`) and balancing without a computer (`solo.h`).
-   Every 1.5 command still works, so the Board Twin works with it too. **On robot V2-01 since 2026-12-24.** Build:
-   `arduino-cli compile -b esp32:esp32:esp32s3:CDCOnBoot=cdc,FlashSize=8M,PartitionScheme=default_8MB,PSRAM=enabled --output-dir firmware/v2_bringup/build/v1.16 firmware/v2_bringup`
+1. Robot V2-01 was running `v2_bringup 1.16` on 2026-12-24. That version supports the Wi-Fi page.
+   The current sketch adds Bluetooth LE in 1.17 and retains the web controller. See the
+   [upload instructions](mobile/README.md#update-the-esp32-s3-for-bluetooth). Updating can change the hotspot password.
 2. Switch the robot on and keep it still. In the phone's Wi-Fi settings join `RoboCore-XXXX`. If the phone says the
    network has no internet, choose to stay connected.
 3. Open **http://192.168.4.1** in the phone's browser. Type the hotspot password and press Connect.
@@ -184,8 +185,7 @@ its centre. They are saved on the phone. The defaults: left wheel = motor 1, rig
 - **The simulator is a simple model**, not the MuJoCo one. It is for learning the controls, not for tuning.
 - **Opened from the robot the page is plain `http`.** So no install to the home screen as an offline app, the screen
   cannot be kept awake by the page (set the phone's auto-lock to Never for the long checks), and no Bluetooth.
-- **Bluetooth later** means an `https` page and Web Bluetooth, which works in Chrome on Android but **not on iPhone**
-  (Safari has no Web Bluetooth). An iPhone would need a native app for Bluetooth.
+- **Bluetooth LE** is available in the Flutter code. Version 1.17 compiled for the ESP32-S3 and still needs a live robot test.
 - **The 3D robot is a copy of the design as it was on 2026-12-09** (Fusion "RoboCore Wheel-Leg Bot v2.1", timeline
   1305, the R5 open frame). It does not follow later CAD changes by itself: export again (see The 3D robot).
   Left out to keep the file small: heat-set inserts, the silkscreen, board parts smaller than 2.2 mm, the insides of
@@ -255,7 +255,8 @@ whatever the leg height.
 | `tools/fusion/`, `tools/make_model.py`, `model_src/` | From Fusion to `web/model.bin` |
 | `tools/serve.py`, `tools/publish_pages.py` | Serve it on this computer (`--lan`: also to a phone on the same Wi-Fi); publish `web/` with GitHub Pages |
 | `web/manifest.webmanifest`, `web/brand/icon*.png` | What a phone needs to add the app to its home screen (web copy only) |
-| `firmware/v2_bringup/` | The board's program 1.16 = the Board Twin's 1.5 + `app_server.h` + `app_page.h` + `app_model.h` + `wheel_leg.h` (balance and drive) + `solo.h` (balancing from the USER button, and the phone's driving) (1.53 MB, 45% of the space) |
+| `mobile/` | Flutter controller, simulator and tests for Android and iOS |
+| `firmware/v2_bringup/` | Board program 1.17 with the web app, Wi-Fi, Bluetooth LE, balance and USER button controls |
 | `tools/join_qr.py`, `tools/copy_wifi_password.py` | Get a phone onto the robot's Wi-Fi: QR codes, or the password on the clipboard (never printed) |
 
 The copy on GitHub leaves out `dist/` and `model_src/`. `python3 tools/build.py` makes `dist/` again; the two
@@ -266,4 +267,4 @@ Fusion scripts make `model_src/` again (about 11 MB).
 1. Free the leg joints (stiffer legs) and try 1.16's leg poses again.
 2. Measure the motors (counts per turn, speed, torque) and tune; the ML & AI chat's trained controller can later
    replace the LQR in `wheel_leg.h`.
-3. Bluetooth.
+3. Verify Bluetooth LE on the board with Android and iOS, including STOP and loss of contact.

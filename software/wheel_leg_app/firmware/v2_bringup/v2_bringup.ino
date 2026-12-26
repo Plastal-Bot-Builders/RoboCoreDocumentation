@@ -27,6 +27,7 @@
 #include "esp_mac.h"
 #include <LittleFS.h>
 #include "twin_wifi.h"
+#include "twin_ble.h"
 #include "app_server.h"
 
 constexpr int PIN_BOOT = 0;          // SW202, low when pressed
@@ -70,7 +71,8 @@ constexpr uint32_t SERVO_HZ = 50, SERVO_BITS = 14;
 // 1.13: the phone app balances and drives this robot (solo.h), with the robot's own wiring and numbers.
 // 1.14: shakes about half as much while a phone drives it (wheel_leg.h).
 // 1.16: press USER: it balances, and then moves its legs while it balances (solo.h).
-constexpr const char* FW_VERSION = "v2_bringup 1.16";
+// 1.17: optional BLE controller alongside the hotspot.
+constexpr const char* FW_VERSION = "v2_bringup 1.17";
 constexpr uint32_t MOTOR_TIMEOUT_MS = 1000;  // app motor commands stop the motor unless repeated
 
 int passCount = 0, failCount = 0;
@@ -87,7 +89,7 @@ bool soloOn = false, soloHalt = false;  // solo.h: balancing from the USER butto
 
 void appReply(const char* text, bool state = false) {
   if (soloOn && !wirelessSession) return;   // nobody listens, and a print without a cable can wait
-  if (wirelessSession) TwinWifi::send(wirelessSession, text, state);
+  if (wirelessSession) TwinBle::route(wirelessSession, text, state);
   else Serial.println(text);
 }
 uint32_t motorDeadline[2] = {0, 0};  // 0 = no deadline (test commands)
@@ -463,8 +465,9 @@ void printHello() {
       ? "[\"drive\",\"own\"],\"front\":-1,\"level\":3.0,\"wheels\":[[2,0,0],[1,0,1]],\"cpt\":585,\"hips\":[[2,1],[1,0]],\"max\":[0.2,1.2]"
       : "[\"drive\",\"bench\",\"wiring\"]";
   snprintf(hello, sizeof hello, "{\"type\":\"hello\",\"board\":\"RoboCore V2\",\"fw\":\"%s\",\"mac\":\"%02x:%02x:%02x:%02x:%02x:%02x\","
-                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":50,\"caps\":%s}", FW_VERSION,
-                mac[0], mac[1], mac[2], mac[3], mac[4], mac[5], ESP.getFlashChipSize() / (1024 * 1024), ESP.getPsramSize() / 1024, caps);
+                "\"flash_mb\":%u,\"psram_kb\":%u,\"rate_hz\":%u,\"caps\":%s}", FW_VERSION,
+                mac[0], mac[1], mac[2], mac[3], mac[4], mac[5], ESP.getFlashChipSize() / (1024 * 1024), ESP.getPsramSize() / 1024,
+                (wirelessSession & TwinWifi::bleBit) ? TwinBle::rate : 50u, caps);
   appReply(hello);
 }
 
@@ -861,6 +864,7 @@ void setup() {
   selfTest();
   if (TwinWifi::begin()) {
     Serial.println("  Type wifi to see the board hotspot name and password.");
+    Serial.println(TwinBle::begin() ? "  Bluetooth LE ready." : "  Bluetooth LE unavailable. Use Wi-Fi.");
     if (AppServer::begin()) Serial.println("  Phone app: join the hotspot, then open http://192.168.4.1");
     else Serial.println("  Phone app page unavailable.");
   } else Serial.println("  Wi-Fi hotspot unavailable.");
@@ -873,7 +877,8 @@ void wirelessTick() {
   static uint32_t expiredSession = 0;
   if (wirelessSession && (wirelessSession != connected || millis() - wirelessHeartbeat >= TwinWifi::leaseMs)) {
     expiredSession = wirelessSession;
-    TwinWifi::endSession(expiredSession);
+    if (expiredSession & TwinWifi::bleBit) TwinBle::expire(expiredSession);
+    else TwinWifi::endSession(expiredSession);
     wirelessSession = 0;
     if (soloOn) Solo::alone();                  // it stays standing: switching off would drop it
     else {
@@ -887,10 +892,12 @@ void wirelessTick() {
   while (xQueueReceive(TwinWifi::commands, &command, 0) == pdTRUE) {
     if (command.session != TwinWifi::session.load() || command.session == expiredSession ||
         millis() - command.receivedAt >= TwinWifi::leaseMs) continue;
+    if ((command.session & TwinWifi::bleBit) && millis() - command.receivedAt > 250 &&
+        strcmp(command.text, "stop") != 0) continue;
     if (!wirelessSession) {
       // USB keeps ownership while its stream is active.
       if (streaming && !soloOn) {
-        TwinWifi::send(command.session, "{\"type\":\"error\",\"msg\":\"Disconnect USB in Board Twin first, or reset the board.\"}");
+        TwinBle::route(command.session, "{\"type\":\"error\",\"msg\":\"Disconnect USB in Board Twin first, or reset the board.\"}");
         continue;
       }
       wirelessSession = command.session;

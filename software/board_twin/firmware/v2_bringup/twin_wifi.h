@@ -30,7 +30,7 @@ inline std::atomic<uint32_t> session{0};
 inline std::atomic<bool> statePending{false};
 inline int socketFd = -1;         // Only the HTTP server task accesses the socket.
 inline uint32_t nextSession = 0;
-inline char password[17];
+inline char password[9];
 inline char ssid[24];
 
 inline void closeSocket(httpd_handle_t, int fd) {
@@ -110,8 +110,8 @@ inline bool begin() {
   Preferences preferences;
   if (!preferences.begin("board-twin", false)) return false;
   if (preferences.getString("wifi-key", password, sizeof password) != sizeof password) {
-    snprintf(password, sizeof password, "%08lx%08lx",
-             (unsigned long)esp_random(), (unsigned long)esp_random());
+    snprintf(password, sizeof password, "%08lu",
+             (unsigned long)(esp_random() % 100000000UL));
     if (!preferences.putString("wifi-key", password)) return false;
   }
   preferences.end();
