@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wheel_leg/main.dart';
+import 'package:wheel_leg/drive.dart';
 import 'package:wheel_leg/controller.dart';
 
 void main() {
@@ -17,23 +18,26 @@ void main() {
           : null);
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(() async {
-    if (fonts == null) return;
-    for (final font in ['Roboto', 'MaterialIcons']) {
-      final loader = FontLoader(font);
-      for (final suffix
-          in font == 'Roboto'
-              ? ['Regular.ttf', 'Bold.ttf', 'Medium.ttf']
-              : ['Regular.otf']) {
-        loader.addFont(
-          Future.value(
-            ByteData.sublistView(
-              File('$fonts/$font-$suffix').readAsBytesSync(),
-            ),
-          ),
-        );
+    for (final entry in {
+      'Barlow': ['Regular', 'SemiBold'],
+      'BarlowCondensed': ['Bold'],
+    }.entries) {
+      final loader = FontLoader(entry.key);
+      for (final weight in entry.value) {
+        loader.addFont(rootBundle.load('fonts/${entry.key}-$weight.ttf'));
       }
       await loader.load();
     }
+    if (fonts == null) return;
+    final icons = FontLoader('MaterialIcons');
+    icons.addFont(
+      Future.value(
+        ByteData.sublistView(
+          File('$fonts/MaterialIcons-Regular.otf').readAsBytesSync(),
+        ),
+      ),
+    );
+    await icons.load();
   });
   Future<void> capture(WidgetTester tester, String name) async {
     if (fonts == null) return;
@@ -51,11 +55,67 @@ void main() {
     });
   }
 
+  testWidgets('Offline tabs, form recovery and large text on a small phone', (
+    tester,
+  ) async {
+    tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(320, 568);
+    tester.platformDispatcher.textScaleFactorTestValue = 1.5;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+    addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await SharedPreferences.getInstance();
+    final r = Robot();
+    await tester.pumpWidget(RoboCore(prefs, robot: r));
+    Future<void> tap(String name) async {
+      final target = find.text(name).first;
+      if (target.hitTestable().evaluate().isEmpty) {
+        await tester.ensureVisible(target);
+        await tester.pump();
+      }
+      await tester.tap(target);
+      await tester.pump(const Duration(milliseconds: 250));
+      await tester.pump();
+      expect(tester.takeException(), isNull);
+    }
+
+    await tap('Log');
+    expect(find.textContaining('record live readings'), findsOneWidget);
+    await tap('Test');
+    expect(find.text('Connect for bench tests'), findsOneWidget);
+    await tap('Drive');
+    expect(find.text('Connect to drive'), findsOneWidget);
+    await tap('Wi-Fi');
+    await tap('Connect');
+    expect(find.text('Enter the Wi-Fi password.'), findsOneWidget);
+    await tap('Robot address');
+    await tester.enterText(find.byType(TextField).last, 'bad.address');
+    await tap('Connect');
+    expect(find.textContaining('private IPv4'), findsOneWidget);
+    expect(r.live, isFalse);
+    await tap('Bluetooth');
+    expect(find.textContaining('private IPv4'), findsNothing);
+    await tap('Try the simulator');
+    await tap('Start balancing');
+    await tester.pump(const Duration(seconds: 1));
+    expect(r.mode, 'balancing');
+    expect(find.text('STOP').hitTestable(), findsOneWidget);
+    await tap('STOP');
+    await tap('Test');
+    await tap('Log');
+    await tap('Start recording');
+    await tap('Stop recording');
+    await tester.pumpWidget(const SizedBox());
+  });
+
   for (final size in [
     const Size(390, 844),
     const Size(844, 390),
     const Size(320, 568),
     const Size(568, 320),
+    const Size(768, 1024),
+    const Size(1280, 800),
   ]) {
     testWidgets(
       'Phone ${size.width} · connect, drive, cancel, stop, test and log',
@@ -74,9 +134,14 @@ void main() {
           ),
         );
         await tester.runAsync(() async {
-          for (final path in ['assets/robot.png', 'assets/gear.png']) {
+          for (final path in ['assets/robot.png', 'assets/wordmark.png']) {
             await precacheImage(
-              AssetImage(path),
+              path.endsWith('wordmark.png')
+                  ? ResizeImage(
+                      const AssetImage('assets/wordmark.png'),
+                      width: 480,
+                    )
+                  : AssetImage(path),
               tester.element(find.byType(Home)),
             );
           }
@@ -100,9 +165,10 @@ void main() {
         await tester.pump(const Duration(milliseconds: 850));
         expect(robot.mode, 'balancing');
         final pad = find.byKey(const Key('stick'));
-        if (pad.hitTestable().evaluate().isEmpty) {
-          await tester.ensureVisible(pad);
-        }
+        final area = tester.getRect(pad);
+        final driveViewport = tester.getRect(find.byType(Drive));
+        expect(area.top, greaterThanOrEqualTo(driveViewport.top));
+        expect(area.bottom, lessThanOrEqualTo(driveViewport.bottom + .1));
         await tester.pump();
         final centre = tester.getCenter(pad);
         final gesture = await tester.startGesture(centre);

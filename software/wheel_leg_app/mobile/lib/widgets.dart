@@ -7,29 +7,55 @@ import 'package:webview_flutter/webview_flutter.dart';
 import 'controller.dart';
 
 const navy = Color(0xff1b2a41),
-    gold = Color(0xfff2b01e),
-    muted = Color(0xff576981),
-    red = Color(0xffc81e2b),
-    green = Color(0xff167449),
-    bg = Color(0xfff1f4f8),
-    stage = Color(0xffe4ebf2);
+    gold = Color(0xfff6b821),
+    muted = Color(0xff495f77),
+    red = Color(0xffbe2231),
+    green = Color(0xff14704b),
+    bg = Color(0xfff2f5f9),
+    stage = Color(0xffe4ebf2),
+    line = Color(0xffd3dee9),
+    focus = Color(0xff2366ac),
+    warningSurface = Color(0xffffedec);
 const gap = SizedBox(height: 12);
+const gutter = 16.0;
+const corners = BorderRadius.all(Radius.circular(12));
+const panelCorners = BorderRadius.all(Radius.circular(16));
 const title = TextStyle(
-  fontSize: 19,
-  fontWeight: FontWeight.w800,
-  letterSpacing: -.4,
+  fontFamily: 'BarlowCondensed',
+  fontSize: 24,
+  height: 1.1,
+  fontWeight: FontWeight.w700,
   color: navy,
 );
-const caption = TextStyle(fontSize: 13, height: 1.4, color: muted);
-Widget panel(List<Widget> children, {double padding = 16}) => Container(
-  padding: EdgeInsets.all(padding),
-  decoration: BoxDecoration(
-    color: Colors.white,
-    borderRadius: BorderRadius.circular(18),
-    border: Border.all(color: const Color(0xffdfe5ec)),
+const labelStyle = TextStyle(
+  fontFamily: 'Barlow',
+  fontSize: 16,
+  fontWeight: FontWeight.w600,
+  height: 1.25,
+  color: navy,
+);
+const caption = TextStyle(
+  fontFamily: 'Barlow',
+  fontSize: 15,
+  height: 1.32,
+  color: muted,
+);
+const readingStyle = TextStyle(
+  fontFamily: 'Barlow',
+  fontSize: 18,
+  height: 1.25,
+  fontWeight: FontWeight.w600,
+  color: navy,
+  fontFeatures: [FontFeature.tabularFigures()],
+);
+Widget panel(List<Widget> children, {double padding = gutter}) => Material(
+  color: Colors.white,
+  shape: const RoundedRectangleBorder(
+    borderRadius: panelCorners,
+    side: BorderSide(color: line),
   ),
-  child: Material(
-    type: MaterialType.transparency,
+  child: Padding(
+    padding: EdgeInsets.all(padding),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
@@ -39,79 +65,158 @@ Widget panel(List<Widget> children, {double padding = 16}) => Container(
 );
 Widget heading(String text, IconData icon) => Row(
   children: [
-    Icon(icon, color: navy, size: 21),
-    const SizedBox(width: 9),
-    Expanded(child: Text(text, style: title)),
+    Icon(icon, color: navy, size: 22),
+    const SizedBox(width: 8),
+    Expanded(
+      child: Semantics(header: true, child: Text(text, style: title)),
+    ),
   ],
 );
+
+Widget warning(String message) => Semantics(
+  liveRegion: true,
+  child: Container(
+    padding: const EdgeInsets.all(12),
+    decoration: const BoxDecoration(
+      color: warningSurface,
+      borderRadius: corners,
+    ),
+    child: Row(
+      children: [
+        const Icon(Icons.error_outline, size: 20, color: red),
+        const SizedBox(width: 8),
+        Expanded(
+          child: Text(message, style: caption.copyWith(color: red)),
+        ),
+      ],
+    ),
+  ),
+);
+
 Widget action(
   String label,
   IconData icon,
   VoidCallback? onTap, {
   bool secondary = false,
   Color? color,
-}) {
-  final style = FilledButton.styleFrom(
+}) => FilledButton(
+  onPressed: onTap,
+  style: FilledButton.styleFrom(
     backgroundColor: color ?? (secondary ? stage : gold),
     foregroundColor: color == null ? navy : Colors.white,
+    disabledBackgroundColor: bg,
+    disabledForegroundColor: muted,
+    elevation: 0,
+    overlayColor: color == null ? navy : Colors.white,
     minimumSize: const Size(0, 48),
-    padding: const EdgeInsets.symmetric(horizontal: 14),
-    textStyle: const TextStyle(
-      fontFamily: 'Roboto',
-      fontSize: 15,
-      fontWeight: FontWeight.bold,
-    ),
-    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-  );
-  return FilledButton.icon(
-    onPressed: onTap,
-    style: style,
-    icon: Icon(icon, size: 20),
-    label: Text(label, textAlign: TextAlign.center),
-  );
-}
+    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+    textStyle: labelStyle,
+    shape: const RoundedRectangleBorder(borderRadius: corners),
+  ),
+  child: Row(
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      Icon(icon, size: 21),
+      const SizedBox(width: 8),
+      Flexible(child: Text(label, textAlign: TextAlign.center)),
+    ],
+  ),
+);
+
+Widget segments<T>({
+  required List<T> options,
+  required T selected,
+  required String Function(T) label,
+  required void Function(T) select,
+  IconData Function(T)? icon,
+  bool Function(T)? enabled,
+}) => Container(
+  decoration: const BoxDecoration(color: stage, borderRadius: corners),
+  padding: const EdgeInsets.all(3),
+  child: Row(
+    children: [
+      for (final value in options)
+        Expanded(
+          child: Semantics(
+            selected: selected == value,
+            child: FilledButton(
+              style: FilledButton.styleFrom(
+                minimumSize: const Size(0, 44),
+                tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+                padding: const EdgeInsets.symmetric(horizontal: 2, vertical: 8),
+                backgroundColor: selected == value ? navy : Colors.transparent,
+                foregroundColor: selected == value ? Colors.white : navy,
+                disabledForegroundColor: muted.withValues(alpha: .6),
+                overlayColor: selected == value ? Colors.white : navy,
+                shape: const RoundedRectangleBorder(
+                  borderRadius: BorderRadius.all(Radius.circular(9)),
+                ),
+                textStyle: labelStyle,
+              ),
+              onPressed: enabled?.call(value) == false
+                  ? null
+                  : () => select(value),
+              child: FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Row(
+                  children: [
+                    if (icon != null) ...[
+                      Icon(icon(value), size: 20),
+                      const SizedBox(width: 6),
+                    ],
+                    Text(label(value)),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+    ],
+  ),
+);
 
 Widget facts(Map<String, String> items) => Column(
   children: [
     for (final e in items.entries)
       Padding(
-        padding: const EdgeInsets.symmetric(vertical: 4),
+        padding: const EdgeInsets.symmetric(vertical: 6),
         child: Row(
           children: [
-            Expanded(child: Text(e.key, style: caption)),
-            Flexible(
-              flex: 2,
-              child: Text(
-                e.value,
-                textAlign: TextAlign.end,
-                style: const TextStyle(fontWeight: FontWeight.w600),
-              ),
+            Expanded(flex: 2, child: Text(e.key, style: caption)),
+            Expanded(
+              flex: 3,
+              child: Text(e.value, textAlign: TextAlign.end, style: labelStyle),
             ),
           ],
         ),
       ),
   ],
 );
+
 Widget metrics(Map<String, String> items) => Row(
   children: [
-    for (final e in items.entries)
+    for (final e in items.entries) ...[
+      if (e.key != items.keys.first)
+        const SizedBox(height: 32, child: VerticalDivider(width: 1)),
       Expanded(
-        child: Column(
-          children: [
-            Text(e.key, style: caption.copyWith(fontSize: 12)),
-            const SizedBox(height: 2),
-            FittedBox(
-              child: Text(
-                e.value,
-                style: title.copyWith(
-                  fontSize: 17,
-                  fontFeatures: [const FontFeature.tabularFigures()],
+        child: Semantics(
+          container: true,
+          child: Column(
+            children: [
+              Text(e.key, style: caption, textAlign: TextAlign.center),
+              const SizedBox(height: 2),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(e.value, style: readingStyle),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
+    ],
   ],
 );
 
@@ -121,6 +226,7 @@ Future<void> arm(BuildContext context, Robot robot, Setup setup) async {
   final ok = await showDialog<bool>(
     context: context,
     builder: (ctx) => AlertDialog(
+      scrollable: true,
       title: Text(floor ? 'Ready to balance?' : 'Ready for bench tests?'),
       content: Text(
         floor
@@ -241,7 +347,7 @@ class _ModelViewState extends State<ModelView> {
 
   @override
   Widget build(BuildContext context) => ClipRRect(
-    borderRadius: BorderRadius.circular(16),
+    borderRadius: panelCorners,
     child: ColoredBox(
       color: stage,
       child: Stack(
@@ -356,6 +462,15 @@ class _Pad extends CustomPainter {
     paint
       ..style = PaintingStyle.stroke
       ..color = enabled ? const Color(0xff566880) : const Color(0xffabbaca);
+    for (var i = 0; i < 48; i++) {
+      paint.strokeWidth = i % 3 == 0 ? 1.6 : 1;
+      c.drawLine(
+        Offset(0, i % 3 == 0 ? -89 : -93),
+        const Offset(0, -96),
+        paint,
+      );
+      c.rotate(pi / 24);
+    }
     c.drawCircle(Offset.zero, 69, paint);
     c.drawCircle(Offset.zero, 39, paint);
     for (int i = 0; i < 4; i++) {
@@ -378,7 +493,7 @@ class _Pad extends CustomPainter {
     final p = point * 68;
     paint
       ..style = PaintingStyle.fill
-      ..color = Colors.black12;
+      ..color = const Color(0x331b2a41);
     c.drawCircle(p + const Offset(0, 3), 30, paint);
     paint.color = enabled ? gold : Colors.white;
     c.drawCircle(p, 29, paint);

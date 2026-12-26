@@ -31,115 +31,196 @@ class LogScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     Widget chart(
       String label,
+      String scale,
       double range,
-      List<double Function(Reading)> values,
-    ) => Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Text(label, style: caption),
-        SizedBox(
-          height: 78,
-          child: CustomPaint(painter: _Plot(r, values, range)),
+      List<double Function(Reading)> values, {
+      String? comparison,
+    }) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 8,
+            runSpacing: 4,
+            children: [
+              Text(label, style: labelStyle),
+              Text(scale, style: caption),
+            ],
+          ),
+          if (comparison != null)
+            Row(
+              children: [
+                const SizedBox(
+                  width: 16,
+                  child: Divider(color: trace, thickness: 3),
+                ),
+                const SizedBox(width: 6),
+                Expanded(child: Text(comparison, style: caption)),
+              ],
+            ),
+          const SizedBox(height: 8),
+          ClipRRect(
+            borderRadius: const BorderRadius.all(Radius.circular(8)),
+            child: SizedBox(
+              height: 80,
+              child: CustomPaint(painter: _Plot(r, values, range)),
+            ),
+          ),
+          const SizedBox(height: gutter),
+        ],
+      );
+    }
+
+    final record = panel([
+      heading('Telemetry', Icons.graphic_eq_rounded),
+      gap,
+      if (!r.live && r.rows.isEmpty)
+        const Text(
+          'Connect to a robot or start the simulator to record live readings.',
+          style: caption,
+        )
+      else ...[
+        Text(
+          r.recording
+              ? 'Recording  ·  ${r.rows.length} of 30,000 readings'
+              : r.rows.isEmpty
+              ? 'Record up to 30,000 readings per session.'
+              : '${r.rows.length} readings ready to share',
+          style: caption,
         ),
         gap,
+        LayoutBuilder(
+          builder: (context, box) {
+            final start = action(
+              r.recording ? 'Stop recording' : 'Start recording',
+              r.recording ? Icons.stop : Icons.fiber_manual_record_outlined,
+              r.live ? r.toggleRecord : null,
+              color: r.recording ? red : null,
+            );
+            final export = action(
+              'Share CSV',
+              Icons.ios_share,
+              r.recording || r.rows.isEmpty ? null : () => share(context),
+              secondary: true,
+            );
+            if (!r.live) return export;
+            if (box.maxWidth < 300 ||
+                MediaQuery.textScalerOf(context).scale(16) > 18) {
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [start, const SizedBox(height: 8), export],
+              );
+            }
+            return Row(
+              children: [
+                Expanded(flex: 5, child: start),
+                const SizedBox(width: 8),
+                Expanded(flex: 4, child: export),
+              ],
+            );
+          },
+        ),
+        if (!r.recording && r.rows.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          const Text('A new recording replaces this one.', style: caption),
+        ],
       ],
-    );
-    return Center(
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 730),
-        child: ListView(
-          padding: const EdgeInsets.all(14),
-          children: [
-            panel([
-              heading('Telemetry', Icons.graphic_eq_rounded),
-              gap,
-              Text(
-                '${r.rows.length} / 30,000 readings  ·  CSV',
-                style: caption,
-              ),
-              gap,
-              Wrap(
-                spacing: 10,
-                runSpacing: 8,
-                children: [
-                  action(
-                    r.recording ? 'Stop recording' : 'Start recording',
-                    r.recording
-                        ? Icons.stop
-                        : Icons.fiber_manual_record_outlined,
-                    r.live ? r.toggleRecord : null,
-                  ),
-                  action(
-                    'Share CSV',
-                    Icons.ios_share,
-                    r.recording || r.rows.isEmpty ? null : () => share(context),
-                    secondary: true,
-                  ),
-                ],
-              ),
-              if (!r.recording && r.rows.isNotEmpty)
-                const Text(
-                  'A new recording replaces this one.',
-                  style: caption,
-                ),
-            ]),
+    ]);
+    final messages = panel([
+      Row(
+        children: [
+          const Expanded(child: Text('Messages', style: title)),
+          TextButton(
+            onPressed: r.messages.isEmpty ? null : r.clearMessages,
+            child: const Text('Clear'),
+          ),
+        ],
+      ),
+      if (r.messages.isEmpty)
+        const Text('Connection and robot updates appear here.', style: caption),
+      for (final m in r.messages)
+        Padding(
+          padding: const EdgeInsets.symmetric(vertical: 6),
+          child: Text(m, style: caption),
+        ),
+    ]);
+
+    final live = r.live
+        ? panel([
+            heading('Last 10 seconds', Icons.show_chart),
             gap,
-            if (r.live) ...[
-              panel([
-                heading('Last 10 seconds', Icons.show_chart),
-                gap,
-                chart('Tilt · ±10°', 10, [(s) => s.pitch]),
-                if (r.supports('drive')) ...[
-                  chart('Speed · ±0.35 m/s    /    Requested in gold', .35, [
-                    (s) => s.speed,
-                    (s) => s.ref[0] ?? 0,
-                  ]),
-                  chart('Motor duty · ±100%    /    Right in gold', 1, [
-                    (s) => s.duty[0],
-                    (s) => s.duty[1],
-                  ]),
-                  Row(
-                    children: [
-                      const Expanded(
-                        child: Text('Estimated path', style: title),
-                      ),
-                      TextButton(
-                        onPressed: r.clearPath,
-                        child: const Text('Clear path'),
-                      ),
-                    ],
-                  ),
-                  SizedBox(height: 170, child: CustomPaint(painter: _Path(r))),
-                ],
-              ]),
-              gap,
-            ],
-            panel([
+            chart('Tilt', '±10°', 10, [(s) => s.pitch]),
+            if (r.supports('drive')) ...[
+              chart('Speed', '±0.35 m/s', .35, [
+                (s) => s.speed,
+                (s) => s.ref[0] ?? 0,
+              ], comparison: 'Requested speed'),
+              chart('Motor duty', '±100%', 1, [
+                (s) => s.duty[0],
+                (s) => s.duty[1],
+              ], comparison: 'Right motor'),
               Row(
                 children: [
-                  const Expanded(child: Text('Messages', style: title)),
+                  const Expanded(child: Text('Estimated path', style: title)),
                   TextButton(
-                    onPressed: () {
-                      r.clearMessages();
-                    },
-                    child: const Text('Clear'),
+                    onPressed: r.clearPath,
+                    child: const Text('Clear path'),
                   ),
                 ],
               ),
-              if (r.messages.isEmpty)
-                const Text('No messages yet', style: caption),
-              for (final m in r.messages)
-                Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 5),
-                  child: Text(m, style: caption),
+              ClipRRect(
+                borderRadius: corners,
+                child: SizedBox(
+                  height: 170,
+                  child: CustomPaint(painter: _Path(r)),
                 ),
-            ]),
-          ],
+              ),
+            ],
+          ])
+        : null;
+    return Center(
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxWidth: live == null ? 640 : 1100),
+        child: LayoutBuilder(
+          builder: (context, size) {
+            final split = live != null && size.maxWidth >= 700;
+            final list = ListView(
+              padding: const EdgeInsets.all(gutter),
+              children: [
+                record,
+                gap,
+                if (live != null && !split) ...[live, gap],
+                messages,
+              ],
+            );
+            if (!split) return list;
+            return Row(
+              children: [
+                Expanded(child: list),
+                Expanded(
+                  child: ListView(
+                    padding: const EdgeInsets.fromLTRB(
+                      0,
+                      gutter,
+                      gutter,
+                      gutter,
+                    ),
+                    children: [live],
+                  ),
+                ),
+              ],
+            );
+          },
         ),
       ),
     );
   }
 }
+
+// Darker than the action fill so the second trace is visible on pale plots.
+const trace = Color(0xffa65b00);
 
 class _Plot extends CustomPainter {
   _Plot(this.r, this.values, this.limit);
@@ -157,7 +238,11 @@ class _Plot extends CustomPainter {
       final dx = i * size.width / 10;
       c.drawLine(Offset(dx, 0), Offset(dx, size.height), p);
     }
-    c.drawLine(Offset(0, mid), Offset(size.width, mid), p..color = muted);
+    c.drawLine(
+      Offset(0, mid),
+      Offset(size.width, mid),
+      p..color = const Color(0xff9eb1c6),
+    );
     for (int i = 0; i < values.length; i++) {
       final path = Path();
       bool first = true;
@@ -174,7 +259,7 @@ class _Plot extends CustomPainter {
       c.drawPath(
         path,
         p
-          ..color = i == 0 ? navy : gold
+          ..color = i == 0 ? navy : trace
           ..style = PaintingStyle.stroke
           ..strokeWidth = 2,
       );
@@ -192,6 +277,13 @@ class _Path extends CustomPainter {
   void paint(Canvas c, Size size) {
     final p = Paint()..color = bg;
     c.drawRect(Offset.zero & size, p);
+    p.color = stage;
+    for (double i = 0; i < size.width; i += 24) {
+      c.drawLine(Offset(i, 0), Offset(i, size.height), p);
+    }
+    for (double i = 0; i < size.height; i += 24) {
+      c.drawLine(Offset(0, i), Offset(size.width, i), p);
+    }
     c.translate(size.width / 2, size.height / 2);
     final radius = r.path.fold(.1, (v, a) => max(v, a.magnitude));
     final k = (size.shortestSide / 2 - 14) / radius;

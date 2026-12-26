@@ -104,6 +104,10 @@ class _BlePickerState extends State<BlePicker> with WidgetsBindingObserver {
 
   void connect() {
     if (selected == null) return;
+    if (password.text.isEmpty) {
+      setState(() => message = 'Enter the robot password.');
+      return;
+    }
     FocusManager.instance.primaryFocus?.unfocus();
     widget.robot.connectBle(selected!, password.text);
     password.clear();
@@ -117,20 +121,33 @@ class _BlePickerState extends State<BlePicker> with WidgetsBindingObserver {
       children: [
         if (choice == null) ...[
           const Text(
-            'Switch on your robot and keep it nearby. Bluetooth requires board firmware 1.17 or later.',
+            'Turn on your robot and keep it nearby. Requires firmware 1.17 or later.',
             style: caption,
           ),
           gap,
-          if (scanning) ...[const LinearProgressIndicator(), gap],
-          if (message.isNotEmpty) ...[
-            Text(message, style: const TextStyle(color: red)),
+          if (scanning) ...[
+            Semantics(
+              liveRegion: true,
+              child: const Text(
+                'Scanning for nearby robots…',
+                style: labelStyle,
+              ),
+            ),
+            gap,
+            const LinearProgressIndicator(),
             gap,
           ],
+          if (message.isNotEmpty) ...[warning(message), gap],
           for (final item in found.values)
             ListTile(
               contentPadding: EdgeInsets.zero,
               leading: const Icon(Icons.smart_toy_outlined),
-              title: Text(item.name),
+              title: Text(
+                item.name,
+                style: labelStyle,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+              ),
               subtitle: Text(
                 '${item.id.substring(item.id.length > 8 ? item.id.length - 8 : 0)}${item.rssi == null ? "" : "  ·  ${item.rssi} dBm"}',
                 style: caption,
@@ -138,7 +155,10 @@ class _BlePickerState extends State<BlePicker> with WidgetsBindingObserver {
               trailing: const Icon(Icons.chevron_right),
               onTap: () {
                 stop();
-                setState(() => selected = item);
+                setState(() {
+                  message = '';
+                  selected = item;
+                });
               },
             ),
           action(
@@ -158,25 +178,33 @@ class _BlePickerState extends State<BlePicker> with WidgetsBindingObserver {
               TextButton(
                 onPressed: () {
                   password.clear();
-                  setState(() => selected = null);
+                  setState(() {
+                    message = '';
+                    hidden = true;
+                    selected = null;
+                  });
                 },
                 child: const Text('Change'),
               ),
             ],
           ),
           const Text(
-            'Use the password printed by the board’s wifi command. You can stay on your current Wi-Fi network.',
+            'Send “wifi” in the USB serial monitor to see the robot password.',
             style: caption,
           ),
           gap,
           TextField(
             controller: password,
+            onChanged: (_) {
+              if (message.isNotEmpty) setState(() => message = '');
+            },
             obscureText: hidden,
             autocorrect: false,
             enableSuggestions: false,
             onSubmitted: (_) => connect(),
             decoration: InputDecoration(
               labelText: 'Robot password',
+              errorText: message.isEmpty ? null : message,
               prefixIcon: const Icon(Icons.lock_outline, size: 20),
               suffixIcon: IconButton(
                 tooltip: hidden ? 'Show password' : 'Hide password',

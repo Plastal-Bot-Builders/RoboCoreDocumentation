@@ -25,16 +25,51 @@ class RoboCore extends StatelessWidget {
     title: 'RoboCore',
     debugShowCheckedModeBanner: false,
     theme: ThemeData(
+      fontFamily: 'Barlow',
+      focusColor: focus.withValues(alpha: .2),
+      dividerTheme: const DividerThemeData(color: line, thickness: 1),
+      textButtonTheme: TextButtonThemeData(
+        style: TextButton.styleFrom(
+          foregroundColor: navy,
+          textStyle: labelStyle,
+          minimumSize: const Size(48, 48),
+          shape: const RoundedRectangleBorder(borderRadius: corners),
+        ),
+      ),
+      switchTheme: SwitchThemeData(
+        trackColor: WidgetStateProperty.resolveWith(
+          (states) => states.contains(WidgetState.selected) ? navy : stage,
+        ),
+        thumbColor: WidgetStateProperty.resolveWith(
+          (states) => states.contains(WidgetState.selected) ? gold : muted,
+        ),
+      ),
       colorScheme: ColorScheme.fromSeed(
         seedColor: navy,
         primary: navy,
+        onPrimary: Colors.white,
+        onSurface: navy,
+        error: red,
         secondary: gold,
         surface: Colors.white,
-        onSurface: navy,
       ),
       scaffoldBackgroundColor: bg,
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
+        labelStyle: caption,
+        errorMaxLines: 3,
+        enabledBorder: const OutlineInputBorder(
+          borderRadius: corners,
+          borderSide: BorderSide(color: line),
+        ),
+        focusedBorder: const OutlineInputBorder(
+          borderRadius: corners,
+          borderSide: BorderSide(width: 2, color: focus),
+        ),
+        errorBorder: const OutlineInputBorder(
+          borderRadius: corners,
+          borderSide: BorderSide(color: red),
+        ),
         fillColor: bg,
         border: OutlineInputBorder(
           borderRadius: BorderRadius.circular(12),
@@ -69,6 +104,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
       password = TextEditingController();
   int tab = 0;
   bool useBle = true;
+  String? wifiError, addressError;
   bool hidden = true, edit = false, landscape = false;
   static const names = ['Robot', 'Test', 'Drive', 'Log'];
   static const icons = [
@@ -119,6 +155,17 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
 
   void connect() {
     FocusManager.instance.primaryFocus?.unfocus();
+    setState(() {
+      wifiError = password.text.isEmpty ? 'Enter the Wi-Fi password.' : null;
+      try {
+        endpoint(address.text);
+        addressError = null;
+      } on FormatException catch (error) {
+        addressError = error.message;
+        edit = true;
+      }
+    });
+    if (wifiError != null || addressError != null) return;
     r.connect(address.text, password.text);
     password.clear();
     setState(() => hidden = true);
@@ -132,73 +179,87 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
       Link.retrying => 'Retrying',
       _ => 'Connecting',
     };
-    return SizedBox(
-      height: wide ? 52 : 62,
-      child: Row(
-        children: [
-          const SizedBox(width: 8),
-          Image.asset('assets/gear.png', width: 39),
-          if (!r.live || wide || MediaQuery.sizeOf(context).width > 350)
-            const Flexible(
-              child: FittedBox(
-                child: Text(
-                  'RoboCore',
-                  style: TextStyle(
-                    fontWeight: FontWeight.w900,
-                    color: Colors.white,
-                    fontSize: 20,
-                    letterSpacing: -.7,
-                  ),
-                ),
-              ),
-            ),
-          if (r.recording)
-            const Icon(
-              Icons.fiber_manual_record,
-              color: Colors.redAccent,
-              size: 14,
-            ),
-          Expanded(
-            flex: 2,
-            child: Align(
-              alignment: Alignment.centerRight,
-              child: TextButton(
-                onPressed: () => go(0),
-                child: FittedBox(
-                  child: Row(
-                    children: [
-                      Icon(
-                        Icons.circle,
-                        size: 8,
-                        color: r.live
-                            ? (r.reading!.fault
-                                  ? Colors.redAccent
-                                  : r.simulated
-                                  ? gold
-                                  : Colors.greenAccent)
-                            : Colors.white54,
+    final statusColor = !r.live
+        ? const Color(0xffb5c6d9)
+        : r.reading!.fault
+        ? const Color(0xffff8691)
+        : r.simulated
+        ? gold
+        : const Color(0xff59dfaa);
+    final dense =
+        r.live &&
+        MediaQuery.textScalerOf(context).scale(15) > 18 &&
+        MediaQuery.sizeOf(context).width < 400;
+    final status = Semantics(
+      button: true,
+      label: 'Robot connection',
+      child: InkWell(
+        onTap: () => go(0),
+        borderRadius: corners,
+        child: SizedBox(
+          height: 48,
+          child: Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 8),
+                child: Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.circle, size: 9, color: statusColor),
+                    const SizedBox(width: 8),
+                    Text(
+                      state,
+                      style: labelStyle.copyWith(
+                        color: Colors.white,
+                        fontSize: 15,
+                        fontFeatures: const [FontFeature.tabularFigures()],
                       ),
-                      const SizedBox(width: 6),
-                      Text(
-                        state,
-                        style: const TextStyle(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
               ),
             ),
           ),
-          if (r.live)
-            Padding(
-              padding: const EdgeInsets.only(right: 10),
-              child: action('STOP', Icons.stop_rounded, r.stop, color: red),
-            ),
-          if (!r.live) const SizedBox(width: 6),
-        ],
+        ),
+      ),
+    );
+    return SizedBox(
+      height: wide ? 56 : 64,
+      child: Padding(
+        padding: const EdgeInsets.only(left: gutter, right: 12),
+        child: Row(
+          children: [
+            if (!dense)
+              Expanded(
+                child: Align(
+                  alignment: Alignment.centerLeft,
+                  child: Image.asset(
+                    'assets/wordmark.png',
+                    color: Colors.white,
+                    width: wide ? 112 : 120,
+                    cacheWidth: 480,
+                    semanticLabel: 'RoboCore Zambia',
+                  ),
+                ),
+              ),
+            if (r.recording)
+              const Padding(
+                padding: EdgeInsets.only(right: 4),
+                child: Icon(
+                  Icons.fiber_manual_record,
+                  semanticLabel: 'Recording',
+                  color: Color(0xffff8691),
+                  size: 16,
+                ),
+              ),
+            if (dense) Expanded(child: status) else status,
+            if (r.live) ...[
+              const SizedBox(width: 4),
+              action('STOP', Icons.stop_rounded, r.stop, color: red),
+            ],
+          ],
+        ),
       ),
     );
   }
@@ -208,41 +269,58 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
     child: Flex(
       direction: wide ? Axis.vertical : Axis.horizontal,
       children: [
-        for (int i = 0; i < 4; i++)
+        for (int i = 0; i < names.length; i++)
           Expanded(
-            child: InkWell(
-              onTap: () => go(i),
-              child: Semantics(
-                selected: tab == i,
-                button: true,
-                child: Center(
-                  child: FittedBox(
-                    child: Column(
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Container(
-                          width: 54,
-                          height: 30,
-                          decoration: BoxDecoration(
-                            color: tab == i ? gold : Colors.transparent,
-                            borderRadius: BorderRadius.circular(15),
-                          ),
-                          child: Icon(icons[i], color: tab == i ? navy : muted),
-                        ),
-                        const SizedBox(height: 2),
-                        Text(
-                          names[i],
-                          style: TextStyle(
-                            color: tab == i ? navy : muted,
-                            fontSize: 12,
-                            fontWeight: tab == i
-                                ? FontWeight.bold
-                                : FontWeight.w500,
+            child: Semantics(
+              selected: tab == i,
+              button: true,
+              child: InkWell(
+                onTap: () => go(i),
+                child: Stack(
+                  alignment: Alignment.center,
+                  children: [
+                    if (tab == i)
+                      Align(
+                        alignment: wide
+                            ? Alignment.centerLeft
+                            : Alignment.topCenter,
+                        child: Container(
+                          width: wide ? 4 : 48,
+                          height: wide ? 44 : 4,
+                          decoration: const BoxDecoration(
+                            color: gold,
+                            borderRadius: corners,
                           ),
                         ),
-                      ],
+                      ),
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 6),
+                      child: FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(
+                              icons[i],
+                              size: 24,
+                              color: tab == i ? navy : muted,
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              names[i],
+                              style: labelStyle.copyWith(
+                                fontSize: 14,
+                                color: tab == i ? navy : muted,
+                                fontWeight: tab == i
+                                    ? FontWeight.w600
+                                    : FontWeight.w400,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
                     ),
-                  ),
+                  ],
                 ),
               ),
             ),
@@ -253,14 +331,29 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   Widget connection(bool wide) {
     final s = r.reading;
     final busy = r.link != Link.offline;
+    final compact = MediaQuery.sizeOf(context).height < 660;
+    void setLandscape(bool value) {
+      setState(() => landscape = value);
+      widget.prefs.setBool('landscape', value);
+      _rotate();
+    }
+
+    final lock = SwitchListTile(
+      contentPadding: const EdgeInsets.symmetric(horizontal: gutter),
+      title: const Text('Lock landscape', style: caption),
+      secondary: const Icon(
+        Icons.screen_rotation_outlined,
+        size: 20,
+        color: muted,
+      ),
+      value: landscape,
+      onChanged: setLandscape,
+    );
     final form = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
       children: [
-        if (r.problem.isNotEmpty) ...[
-          Text(r.problem, style: const TextStyle(color: red)),
-          gap,
-        ],
+        if (r.problem.isNotEmpty) ...[warning(r.problem), gap],
         if (s != null)
           panel([
             heading(
@@ -290,9 +383,8 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
                 style: caption,
               ),
             if (r.own && r.active)
-              const Text(
+              warning(
                 'Disconnecting leaves the robot standing. Hold it and press USER to switch it off.',
-                style: caption,
               ),
             gap,
             action(
@@ -324,67 +416,53 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           ])
         else ...[
           panel([
-            Row(
-              children: [
-                for (final ble in [true, false])
-                  Expanded(
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 2),
-                      child: FilledButton(
-                        style: FilledButton.styleFrom(
-                          backgroundColor: useBle == ble ? navy : stage,
-                          foregroundColor: useBle == ble ? Colors.white : navy,
-                          padding: const EdgeInsets.symmetric(horizontal: 6),
-                          minimumSize: const Size(0, 46),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                        ),
-                        onPressed: () {
-                          if (ble == useBle) return;
-                          FocusManager.instance.primaryFocus?.unfocus();
-                          password.clear();
-                          setState(() {
-                            useBle = ble;
-                            hidden = true;
-                            r.problem = '';
-                          });
-                        },
-                        child: FittedBox(
-                          child: Row(
-                            children: [
-                              Icon(
-                                ble ? Icons.bluetooth : Icons.wifi,
-                                size: 18,
-                              ),
-                              const SizedBox(width: 5),
-                              Text(ble ? 'Bluetooth' : 'Wi-Fi'),
-                            ],
-                          ),
-                        ),
-                      ),
-                    ),
-                  ),
-              ],
+            Semantics(
+              header: true,
+              child: Text(switch (tab) {
+                1 => 'Connect for bench tests',
+                2 => 'Connect to drive',
+                _ => 'Connect to robot',
+              }, style: title),
             ),
-            gap,
+            if (compact) const SizedBox(height: 8) else gap,
+            segments<bool>(
+              options: const [true, false],
+              selected: useBle,
+              label: (ble) => ble ? 'Bluetooth' : 'Wi-Fi',
+              icon: (ble) => ble ? Icons.bluetooth : Icons.wifi,
+              select: (ble) {
+                if (ble == useBle) return;
+                FocusManager.instance.primaryFocus?.unfocus();
+                password.clear();
+                setState(() {
+                  useBle = ble;
+                  wifiError = addressError = null;
+                  hidden = true;
+                  r.problem = '';
+                });
+              },
+            ),
+            if (compact) const SizedBox(height: 8) else gap,
             if (useBle)
               BlePicker(r)
             else ...[
-              const SizedBox(height: 8),
               const Text(
-                'Join RoboCore-XXXX in Wi-Fi settings. Stay connected even if your phone says there’s no internet.',
+                'Join RoboCore-XXXX in Wi-Fi settings. Stay connected even without internet.',
                 style: caption,
               ),
               gap,
               TextField(
                 controller: password,
+                onChanged: (_) {
+                  if (wifiError != null) setState(() => wifiError = null);
+                },
                 obscureText: hidden,
                 autocorrect: false,
                 enableSuggestions: false,
                 onSubmitted: (_) => connect(),
                 decoration: InputDecoration(
                   labelText: 'Wi-Fi password',
+                  errorText: wifiError,
                   prefixIcon: const Icon(Icons.lock_outline, size: 20),
                   suffixIcon: IconButton(
                     tooltip: hidden ? 'Show password' : 'Hide password',
@@ -418,9 +496,11 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
               if (edit) ...[
                 TextField(
                   controller: address,
+                  onChanged: (_) => setState(() => addressError = null),
                   autocorrect: false,
                   keyboardType: TextInputType.url,
-                  decoration: const InputDecoration(
+                  decoration: InputDecoration(
+                    errorText: addressError,
                     labelText: 'Local IPv4 address or IP:port',
                   ),
                 ),
@@ -428,49 +508,81 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
               ],
               action('Connect', Icons.link, connect),
             ],
-          ]),
+          ], padding: compact ? 12 : gutter),
           gap,
-          action('Try the simulator', Icons.sports_esports_outlined, () {
-            password.clear();
-            r.simulate();
-            go(2);
-          }, secondary: true),
-          const SizedBox(height: 5),
-          const Text(
-            'Works offline without a robot',
-            textAlign: TextAlign.center,
-            style: caption,
+          Material(
+            color: Colors.white,
+            shape: const RoundedRectangleBorder(
+              borderRadius: panelCorners,
+              side: BorderSide(color: line),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: ListTile(
+              contentPadding: const EdgeInsets.symmetric(horizontal: gutter),
+              leading: const Icon(
+                Icons.sports_esports_outlined,
+                color: navy,
+                size: 28,
+              ),
+              title: const Text('Try the simulator', style: labelStyle),
+              subtitle: compact
+                  ? null
+                  : const Text(
+                      'Practice offline without a robot',
+                      style: caption,
+                    ),
+              trailing: const Icon(Icons.chevron_right_rounded, color: navy),
+              onTap: () {
+                FocusManager.instance.primaryFocus?.unfocus();
+                password.clear();
+                r.simulate();
+                go(tab == 1 ? 1 : 2);
+              },
+            ),
           ),
         ],
-        SwitchListTile(
-          contentPadding: EdgeInsets.zero,
-          title: const Text('Lock landscape', style: caption),
-          secondary: const Icon(Icons.screen_rotation_outlined, size: 20),
-          value: landscape,
-          onChanged: (v) {
-            setState(() => landscape = v);
-            widget.prefs.setBool('landscape', v);
-            _rotate();
-          },
-        ),
+        if (!wide && !compact) lock,
       ],
     );
     final hero = Stack(
       fit: StackFit.expand,
       children: [
         ModelView(r),
-        const Positioned(
-          left: 14,
-          top: 12,
-          child: IgnorePointer(
-            child: Text(
-              'WHEEL-LEG',
-              style: TextStyle(
-                fontSize: 11,
-                fontWeight: FontWeight.w900,
-                letterSpacing: 1.4,
+        if (compact && !wide)
+          Positioned(
+            top: 0,
+            right: 0,
+            child: IconButton(
+              tooltip: landscape ? 'Unlock rotation' : 'Lock landscape',
+              onPressed: () => setLandscape(!landscape),
+              icon: Icon(
+                landscape
+                    ? Icons.screen_lock_landscape
+                    : Icons.screen_rotation_outlined,
+                size: 22,
                 color: navy,
               ),
+            ),
+          ),
+        const Positioned(
+          left: 16,
+          top: 14,
+          child: IgnorePointer(
+            child: Row(
+              children: [
+                SizedBox(width: 4, height: 16, child: ColoredBox(color: gold)),
+                SizedBox(width: 6),
+                Text(
+                  'WHEEL-LEG',
+                  style: TextStyle(
+                    fontFamily: 'BarlowCondensed',
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 1.2,
+                    fontSize: 16,
+                    color: navy,
+                  ),
+                ),
+              ],
             ),
           ),
         ),
@@ -478,11 +590,22 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
     );
     if (wide) {
       return Padding(
-        padding: const EdgeInsets.all(14),
+        padding: EdgeInsets.all(
+          MediaQuery.sizeOf(context).height < 360 ? 8 : gutter,
+        ),
         child: Row(
           children: [
-            Expanded(child: hero),
-            const SizedBox(width: 14),
+            Expanded(
+              child: LayoutBuilder(
+                builder: (context, size) => Column(
+                  children: [
+                    Expanded(child: hero),
+                    if (size.maxHeight >= 148) lock,
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(width: gutter),
             Expanded(child: SingleChildScrollView(child: form)),
           ],
         ),
@@ -496,10 +619,12 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           child: Column(
             children: [
               SizedBox(
-                height: (MediaQuery.sizeOf(context).height * .25).clamp(
-                  132.0,
-                  245.0,
-                ),
+                height: compact
+                    ? 100
+                    : (MediaQuery.sizeOf(context).height * .29).clamp(
+                        132.0,
+                        245.0,
+                      ),
                 child: hero,
               ),
               gap,
@@ -530,10 +655,10 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           children: [
             if (r.notice.isNotEmpty || r.reading?.fault == true)
               Material(
-                color: const Color(0xffffe1df),
+                color: warningSurface,
                 child: Row(
                   children: [
-                    const SizedBox(width: 14),
+                    const SizedBox(width: gutter),
                     Expanded(
                       child: Text(
                         r.reading?.fault == true
@@ -544,10 +669,17 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
                         style: const TextStyle(color: red),
                       ),
                     ),
-                    IconButton(
-                      onPressed: () => setState(() => r.notice = ''),
-                      icon: const Icon(Icons.close, size: 18),
-                    ),
+                    if (r.reading?.fault == true)
+                      const Padding(
+                        padding: EdgeInsets.all(12),
+                        child: Icon(Icons.warning_amber_rounded, color: red),
+                      )
+                    else
+                      IconButton(
+                        tooltip: 'Dismiss alert',
+                        onPressed: () => setState(() => r.notice = ''),
+                        icon: const Icon(Icons.close, size: 18),
+                      ),
                   ],
                 ),
               ),

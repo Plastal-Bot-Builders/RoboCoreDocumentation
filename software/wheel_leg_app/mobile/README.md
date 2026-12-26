@@ -2,7 +2,7 @@
 
 Use **Bluetooth LE** with firmware 1.17 or **Wi-Fi** with the existing hotspot firmware. Both work offline. The board runs the balance loop. The original [web controller](../README.md) still works over Wi-Fi.
 
-The Android arm64 test build is `releases/RoboCore-1.1.0-arm64.apk` when present. Copy it to the phone and open it to install. For iOS, build and sign the app on a Mac. The Android and ESP32-S3 builds compiled here. Live Bluetooth, physical motion and iOS still need device testing.
+The Android arm64 test build is `releases/RoboCore-1.1.1-arm64.apk` when present. Copy it to the phone and open it to install. For iOS, build and sign the app on a Mac. The Android and ESP32-S3 builds compiled here. Live Bluetooth, physical motion and iOS still need device testing.
 
 ![Landscape drive screen in the Flutter simulator](docs/drive.png)
 
@@ -10,7 +10,7 @@ The Android arm64 test build is `releases/RoboCore-1.1.0-arm64.apk` when present
 
 Open **Robot → Try the simulator → Start balancing**. Push the stick up to drive forward and sideways to turn. Let go to request zero speed and turn. **Park** lowers the simulated robot. **STOP** cuts the outputs. The simulated drive includes adjustable height and push, pull and fall tests.
 
-The app follows the phone orientation. **Lock landscape** on Robot requests a sideways layout. A tablet or the operating system may override this request.
+The app follows the phone orientation. Choose **Lock landscape** on Robot for a sideways layout. On short portrait screens, use the rotation icon in the robot preview. A tablet or the operating system may override this request.
 
 ## Connect to a physical robot
 
@@ -53,6 +53,8 @@ The local build `releases/RoboCore-v2_bringup-1.17-app.bin` contains only the ap
 
 **Log** shows the last ten seconds of readings, estimated path and session messages. Start recording before a run, then stop recording and choose **Share CSV**. A recording holds up to 30,000 samples. It stays in memory after disconnect until you start another recording or close the app.
 
+<img src="docs/test.png" alt="Bench test controls with wheel speed and current" width="280"> <img src="docs/log.png" alt="Recording tools and charts for tilt, speed and motor duty" width="280">
+
 ## Build and test
 
 From `software/wheel_leg_app/mobile`, use Flutter with Dart 3.14, Node.js 24 for the test board, and JDK 17 plus Android SDK 36 for Android. The iOS target requires macOS, Xcode and device signing.
@@ -67,12 +69,13 @@ flutter build apk --release --target-platform android-arm64
 
 The Android output is `build/app/outputs/flutter-apk/app-release.apk`. This project uses Flutter’s development signing key for local testing. Configure a private release key before distributing a production build.
 
-The tests start [the repository’s fake board](../tools/fake_board.mjs) on loopback for both test-only and drive-capable firmware, exercise a silent connection and reconnection, and check phone layouts in both orientations. A simulated BLE radio tests discovery, permission denial, authentication, packet loss, STOP ordering and reconnection. The widget screenshots here show the bundled static CAD preview. Test the live WebGL surface, local network permission, CSV share sheet and physical motion on a phone before field use.
+The tests start [the repository’s fake board](../tools/fake_board.mjs) on loopback for both test-only and drive-capable firmware, exercise a silent connection and reconnection, and check six phone and tablet layouts in both orientations. A separate small-phone test uses 150% text scaling and exercises form validation. Run `flutter test test/screens_test.dart --dart-define=CAPTURE=true` to write previews to `/tmp/robocore-*.png` using the Flutter SDK’s Material icons. A simulated BLE radio tests discovery, permission denial, authentication, packet loss, STOP ordering and reconnection. The widget screenshots here show the bundled static CAD preview. Test the live WebGL surface, local network permission, CSV share sheet and physical motion on a phone before field use.
 
 ## Implementation
 
 - `lib/bluetooth.dart` handles BLE discovery, authentication, serialized command writes and reassembly of notifications. The board side is [twin_ble.h](../firmware/v2_bringup/twin_ble.h). BLE sends up to 10 state updates per second and Wi-Fi up to 50.
 - `lib/controller.dart` manages both links, heartbeat, reconnects, command timing, motion gating and logging. `lib/board.dart` interprets board wiring and telemetry. The app sends wiring only when explicitly requested by the firmware capability flags. Boards reporting `own` retain their wiring, level and speed limits.
 - `lib/simulator.dart` runs the offline balance model in Dart. It uses the web model’s control gains with deterministic sensors and simplified start, rest and push behaviour.
+- The app bundles the [RoboCore packaging artwork and typefaces](../../../mechanical/robot_v2/cardboard/art/). Barlow and Barlow Condensed are distributed under the [SIL Open Font License](assets/Barlow-OFL.txt).
 - Flutter provides all four screens, joystick, charts and touch controls. The only WebView renders a local copy of the existing WebGL model. It receives pose values only. The viewer has no command interface or network dependency.
 - After changing the source CAD, renderer, checks or controller gains, run `node tool/prepare.mjs` and `dart format lib/reference.dart`. The generated viewer and reference data are included. The static preview in `assets/robot.png` is a separate render.

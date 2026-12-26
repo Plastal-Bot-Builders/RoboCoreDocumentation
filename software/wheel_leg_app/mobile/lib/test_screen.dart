@@ -19,6 +19,7 @@ class _TestScreenState extends State<TestScreen> {
   SharedPreferences get prefs => widget.prefs;
   bool linked = false;
   final timers = <int, DateTime>{};
+  final noteRevision = <int, int>{};
   int repetitions = 200;
   String side(int i) => i == 0 ? 'Left' : 'Right';
   void save() {
@@ -47,7 +48,7 @@ class _TestScreenState extends State<TestScreen> {
     bool decimal = false,
   }) {
     return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 5),
+      padding: const EdgeInsets.symmetric(vertical: 8),
       child: TextFormField(
         initialValue: value.toString(),
         enabled: r.available,
@@ -109,7 +110,7 @@ class _TestScreenState extends State<TestScreen> {
         for (int i = 0; i < 2; i++) ...[
           Text(
             '${side(i)} · Motor ${w.motor[i]} / Servo ${w.servo[i]}',
-            style: title.copyWith(fontSize: 16),
+            style: labelStyle,
           ),
           if (!r.own) ...[
             toggle('Reverse motor', w.reverse[i], (v) => w.reverse[i] = v),
@@ -191,12 +192,7 @@ class _TestScreenState extends State<TestScreen> {
       children: [
         Row(
           children: [
-            Expanded(
-              child: Text(
-                '${side(i)} wheel',
-                style: title.copyWith(fontSize: 16),
-              ),
-            ),
+            Expanded(child: Text('${side(i)} wheel', style: labelStyle)),
             TextButton(onPressed: () => r.zero(i), child: const Text('Zero')),
           ],
         ),
@@ -211,7 +207,10 @@ class _TestScreenState extends State<TestScreen> {
             for (final sign in [-1, 1])
               Expanded(
                 child: Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 3),
+                  padding: EdgeInsets.only(
+                    left: sign == 1 ? 4 : 0,
+                    right: sign == -1 ? 4 : 0,
+                  ),
                   child: _WheelButton(r, i, sign),
                 ),
               ),
@@ -260,6 +259,8 @@ class _TestScreenState extends State<TestScreen> {
           ],
         ),
         Slider(
+          semanticFormatterCallback: (v) =>
+              '${side(i)} hip, ${v.round()} degrees',
           value: (r.targets[i] ?? 0).clamp(r.wiring.low, r.wiring.high),
           min: r.wiring.low,
           max: r.wiring.high,
@@ -352,7 +353,7 @@ class _TestScreenState extends State<TestScreen> {
             },
             child: Text(
               left == null
-                  ? 'Start 10 minute timer'
+                  ? 'Start 10-minute timer'
                   : left <= 0
                   ? 'Finished · Reset'
                   : '${left ~/ 60}m ${left % 60}s · Cancel',
@@ -378,6 +379,7 @@ class _TestScreenState extends State<TestScreen> {
           gap,
         ],
         TextFormField(
+          key: ValueKey((key, noteRevision[i])),
           initialValue: prefs.getString('$key.note'),
           decoration: const InputDecoration(labelText: 'Observations'),
           onChanged: (v) => prefs.setString('$key.note', v),
@@ -390,6 +392,9 @@ class _TestScreenState extends State<TestScreen> {
                   if (label == 'Clear') {
                     prefs.remove(key);
                     prefs.remove('$key.note');
+                    setState(
+                      () => noteRevision[i] = (noteRevision[i] ?? 0) + 1,
+                    );
                   } else {
                     prefs.setString(key, label);
                   }
@@ -411,7 +416,7 @@ class _TestScreenState extends State<TestScreen> {
       'Board': '${s.temp?.toStringAsFixed(1) ?? "–"} °C',
     });
     return Padding(
-      padding: const EdgeInsets.all(12),
+      padding: EdgeInsets.all(widget.wide ? 12 : gutter),
       child: Row(
         children: [
           if (widget.wide) ...[
@@ -467,10 +472,17 @@ class _TestScreenState extends State<TestScreen> {
                   ],
                   gap,
                   panel([
-                    heading('Wheels', Icons.settings_outlined),
-                    gap,
-                    Text(
-                      'Hold to run · ${r.wheelPower}% power',
+                    Row(
+                      children: [
+                        Expanded(
+                          child: heading('Wheels', Icons.settings_outlined),
+                        ),
+                        Text('${r.wheelPower}% power', style: labelStyle),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    const Text(
+                      'Hold a direction to run. Release to stop.',
                       style: caption,
                     ),
                     Slider(
@@ -478,6 +490,8 @@ class _TestScreenState extends State<TestScreen> {
                       min: 10,
                       max: 100,
                       divisions: 18,
+                      semanticFormatterCallback: (v) =>
+                          '${v.round()} percent power',
                       onChanged: (v) => r.wheelPower = v.round(),
                     ),
                     wheel(0),
@@ -529,7 +543,11 @@ class _WheelButtonState extends State<_WheelButton> {
     final enabled = widget.r.canTest;
     return Semantics(
       button: true,
+      label:
+          '${widget.i == 0 ? "Left" : "Right"} wheel, ${widget.sign == 1 ? "forward" : "reverse"}',
+      hint: 'Hold to run. Release to stop.',
       enabled: enabled,
+      liveRegion: running,
       // A scroll starting on a button must never energise a motor.
       child: GestureDetector(
         onLongPressStart: enabled
@@ -545,18 +563,43 @@ class _WheelButtonState extends State<_WheelButton> {
           if (!(Offset.zero & context.size!).contains(e.localPosition)) end();
         },
         child: Container(
-          height: 52,
+          constraints: const BoxConstraints(minHeight: 52),
+          padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
           alignment: Alignment.center,
           decoration: BoxDecoration(
             color: enabled ? (running ? gold : stage) : bg,
             borderRadius: BorderRadius.circular(12),
-          ),
-          child: Text(
-            widget.sign == 1 ? 'Forward' : 'Reverse',
-            style: TextStyle(
-              color: enabled ? navy : muted,
-              fontWeight: FontWeight.bold,
+            border: Border.all(
+              color: running
+                  ? navy
+                  : enabled
+                  ? line
+                  : stage,
+              width: running ? 2 : 1,
             ),
+          ),
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Icon(
+                widget.sign == 1
+                    ? Icons.arrow_upward_rounded
+                    : Icons.arrow_downward_rounded,
+                size: 18,
+                color: enabled ? navy : muted,
+              ),
+              const SizedBox(width: 4),
+              Flexible(
+                child: Text(
+                  running
+                      ? 'Running'
+                      : widget.sign == 1
+                      ? 'Forward'
+                      : 'Reverse',
+                  style: labelStyle.copyWith(color: enabled ? navy : muted),
+                ),
+              ),
+            ],
           ),
         ),
       ),
