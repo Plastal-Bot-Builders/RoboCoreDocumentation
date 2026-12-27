@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:share_plus/share_plus.dart';
 import 'board.dart';
 import 'controller.dart';
+import 'symbols.dart';
 import 'widgets.dart';
 
 class LogScreen extends StatelessWidget {
@@ -34,7 +35,7 @@ class LogScreen extends StatelessWidget {
       String scale,
       double range,
       List<double Function(Reading)> values, {
-      String? comparison,
+      (String, String)? legend,
     }) {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -49,23 +50,33 @@ class LogScreen extends StatelessWidget {
               Text(scale, style: caption),
             ],
           ),
-          if (comparison != null)
-            Row(
-              children: [
-                const SizedBox(
-                  width: 16,
-                  child: Divider(color: trace, thickness: 3),
-                ),
-                const SizedBox(width: 6),
-                Expanded(child: Text(comparison, style: caption)),
-              ],
-            ),
           const SizedBox(height: 8),
-          ClipRRect(
-            borderRadius: const BorderRadius.all(Radius.circular(8)),
-            child: SizedBox(
-              height: 80,
-              child: CustomPaint(painter: _Plot(r, values, range)),
+          Container(
+            clipBehavior: Clip.antiAlias,
+            decoration: const BoxDecoration(
+              color: instrument,
+              borderRadius: corners,
+            ),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                if (legend != null)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 8, 12, 4),
+                    child: Wrap(
+                      spacing: 16,
+                      runSpacing: 4,
+                      children: [
+                        _legend(legend.$1, _measured),
+                        _legend(legend.$2, gold),
+                      ],
+                    ),
+                  ),
+                SizedBox(
+                  height: 80,
+                  child: CustomPaint(painter: _Plot(r, values, range)),
+                ),
+              ],
             ),
           ),
           const SizedBox(height: gutter),
@@ -74,7 +85,7 @@ class LogScreen extends StatelessWidget {
     }
 
     final record = panel([
-      heading('Telemetry', Icons.graphic_eq_rounded),
+      heading('Telemetry', RoboSymbols.pulse),
       gap,
       if (!r.live && r.rows.isEmpty)
         const Text(
@@ -149,18 +160,24 @@ class LogScreen extends StatelessWidget {
 
     final live = r.live
         ? panel([
-            heading('Last 10 seconds', Icons.show_chart),
+            heading('Last 10 seconds', RoboSymbols.log),
             gap,
             chart('Tilt', '±10°', 10, [(s) => s.pitch]),
             if (r.supports('drive')) ...[
-              chart('Speed', '±0.35 m/s', .35, [
-                (s) => s.speed,
-                (s) => s.ref[0] ?? 0,
-              ], comparison: 'Requested speed'),
-              chart('Motor duty', '±100%', 1, [
-                (s) => s.duty[0],
-                (s) => s.duty[1],
-              ], comparison: 'Right motor'),
+              chart(
+                'Speed',
+                '±0.35 m/s',
+                .35,
+                [(s) => s.speed, (s) => s.ref[0] ?? 0],
+                legend: ('Measured', 'Requested'),
+              ),
+              chart(
+                'Motor duty',
+                '±100%',
+                1,
+                [(s) => s.duty[0], (s) => s.duty[1]],
+                legend: ('Left motor', 'Right motor'),
+              ),
               Row(
                 children: [
                   const Expanded(child: Text('Estimated path', style: title)),
@@ -219,8 +236,21 @@ class LogScreen extends StatelessWidget {
   }
 }
 
-// Darker than the action fill so the second trace is visible on pale plots.
-const trace = Color(0xffa65b00);
+const _measured = Color(0xff7ddde6);
+
+Widget _legend(String name, Color color) => Row(
+  mainAxisSize: MainAxisSize.min,
+  children: [
+    SizedBox(width: 14, child: Divider(color: color, thickness: 3)),
+    const SizedBox(width: 6),
+    Flexible(
+      child: Text(
+        name,
+        style: caption.copyWith(color: Colors.white, fontSize: 14),
+      ),
+    ),
+  ],
+);
 
 class _Plot extends CustomPainter {
   _Plot(this.r, this.values, this.limit);
@@ -231,9 +261,9 @@ class _Plot extends CustomPainter {
   void paint(Canvas c, Size size) {
     if (r.history.isEmpty) return;
     final mid = size.height / 2;
-    final p = Paint()..color = bg;
+    final p = Paint()..color = instrument;
     c.drawRect(Offset.zero & size, p);
-    p.color = stage;
+    p.color = const Color(0xff30445c);
     for (int i = 0; i < 10; i++) {
       final dx = i * size.width / 10;
       c.drawLine(Offset(dx, 0), Offset(dx, size.height), p);
@@ -241,7 +271,7 @@ class _Plot extends CustomPainter {
     c.drawLine(
       Offset(0, mid),
       Offset(size.width, mid),
-      p..color = const Color(0xff9eb1c6),
+      p..color = const Color(0xff6a819a),
     );
     for (int i = 0; i < values.length; i++) {
       final path = Path();
@@ -259,7 +289,7 @@ class _Plot extends CustomPainter {
       c.drawPath(
         path,
         p
-          ..color = i == 0 ? navy : trace
+          ..color = i == 0 ? _measured : gold
           ..style = PaintingStyle.stroke
           ..strokeWidth = 2,
       );
@@ -275,9 +305,9 @@ class _Path extends CustomPainter {
   final Robot r;
   @override
   void paint(Canvas c, Size size) {
-    final p = Paint()..color = bg;
+    final p = Paint()..color = instrument;
     c.drawRect(Offset.zero & size, p);
-    p.color = stage;
+    p.color = const Color(0xff30445c);
     for (double i = 0; i < size.width; i += 24) {
       c.drawLine(Offset(i, 0), Offset(i, size.height), p);
     }
@@ -293,7 +323,7 @@ class _Path extends CustomPainter {
     c.drawPath(
       line,
       p
-        ..color = navy
+        ..color = _measured
         ..style = PaintingStyle.stroke
         ..strokeWidth = 2,
     );

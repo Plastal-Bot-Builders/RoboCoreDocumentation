@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'controller.dart';
 import 'reference.dart';
+import 'symbols.dart';
 import 'widgets.dart';
 
 class TestScreen extends StatefulWidget {
@@ -227,7 +228,7 @@ class _TestScreenState extends State<TestScreen> {
 
   Widget hips() {
     return panel([
-      heading('Hip servos', Icons.settings_input_component_outlined),
+      heading('Hip servos', RoboSymbols.servo),
       SwitchListTile(
         contentPadding: EdgeInsets.zero,
         title: const Text('Move both legs together'),
@@ -475,7 +476,7 @@ class _TestScreenState extends State<TestScreen> {
                     Row(
                       children: [
                         Expanded(
-                          child: heading('Wheels', Icons.settings_outlined),
+                          child: heading('Wheels', RoboSymbols.wheel),
                         ),
                         Text('${r.wheelPower}% power', style: labelStyle),
                       ],
@@ -502,7 +503,7 @@ class _TestScreenState extends State<TestScreen> {
                   hips(),
                   gap,
                   panel([
-                    heading('Bench checks', Icons.checklist_rounded),
+                    heading('Bench checks', RoboSymbols.check),
                     gap,
                     Text(
                       r.simulated
@@ -541,6 +542,11 @@ class _WheelButtonState extends State<_WheelButton> {
   @override
   Widget build(BuildContext context) {
     final enabled = widget.r.canTest;
+    final ink = !enabled
+        ? muted
+        : running
+        ? navy
+        : Colors.white;
     return Semantics(
       button: true,
       label:
@@ -567,7 +573,7 @@ class _WheelButtonState extends State<_WheelButton> {
           padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 8),
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: enabled ? (running ? gold : stage) : bg,
+            color: enabled ? (running ? gold : navy) : bg,
             borderRadius: BorderRadius.circular(12),
             border: Border.all(
               color: running
@@ -575,7 +581,7 @@ class _WheelButtonState extends State<_WheelButton> {
                   : enabled
                   ? line
                   : stage,
-              width: running ? 2 : 1,
+              width: 1,
             ),
           ),
           child: Row(
@@ -583,10 +589,10 @@ class _WheelButtonState extends State<_WheelButton> {
             children: [
               Icon(
                 widget.sign == 1
-                    ? Icons.arrow_upward_rounded
-                    : Icons.arrow_downward_rounded,
-                size: 18,
-                color: enabled ? navy : muted,
+                    ? Icons.keyboard_double_arrow_up_rounded
+                    : Icons.keyboard_double_arrow_down_rounded,
+                size: 22,
+                color: enabled && !running ? gold : ink,
               ),
               const SizedBox(width: 4),
               Flexible(
@@ -596,7 +602,7 @@ class _WheelButtonState extends State<_WheelButton> {
                       : widget.sign == 1
                       ? 'Forward'
                       : 'Reverse',
-                  style: labelStyle.copyWith(color: enabled ? navy : muted),
+                  style: labelStyle.copyWith(color: ink),
                 ),
               ),
             ],

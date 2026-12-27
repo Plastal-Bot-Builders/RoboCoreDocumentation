@@ -5,6 +5,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'board.dart';
 import 'ble_picker.dart';
 import 'controller.dart';
+import 'symbols.dart';
 import 'widgets.dart';
 import 'drive.dart';
 import 'test_screen.dart';
@@ -77,7 +78,11 @@ class RoboCore extends StatelessWidget {
         ),
       ),
       sliderTheme: const SliderThemeData(
+        trackHeight: 6,
         activeTrackColor: navy,
+        inactiveTrackColor: line,
+        overlayColor: Color(0x24f6b821),
+        thumbShape: RoundSliderThumbShape(enabledThumbRadius: 11, elevation: 3),
         thumbColor: gold,
       ),
       dividerColor: stage,
@@ -108,10 +113,10 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   bool hidden = true, edit = false, landscape = false;
   static const names = ['Robot', 'Test', 'Drive', 'Log'];
   static const icons = [
-    Icons.smart_toy_outlined,
-    Icons.tune_rounded,
-    Icons.sports_esports_outlined,
-    Icons.show_chart_rounded,
+    RoboSymbols.robot,
+    RoboSymbols.test,
+    RoboSymbols.drive,
+    RoboSymbols.log,
   ];
   @override
   void initState() {
@@ -265,7 +270,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   }
 
   Widget nav(bool wide) => Material(
-    color: Colors.white,
+    color: instrument,
     child: Flex(
       direction: wide ? Axis.vertical : Axis.horizontal,
       children: [
@@ -285,8 +290,8 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
                             ? Alignment.centerLeft
                             : Alignment.topCenter,
                         child: Container(
-                          width: wide ? 4 : 48,
-                          height: wide ? 44 : 4,
+                          width: wide ? 4 : 36,
+                          height: wide ? 36 : 3,
                           decoration: const BoxDecoration(
                             color: gold,
                             borderRadius: corners,
@@ -302,15 +307,15 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
                           children: [
                             Icon(
                               icons[i],
-                              size: 24,
-                              color: tab == i ? navy : muted,
+                              size: 26,
+                              color: tab == i ? gold : cream,
                             ),
                             const SizedBox(height: 2),
                             Text(
                               names[i],
                               style: labelStyle.copyWith(
                                 fontSize: 14,
-                                color: tab == i ? navy : muted,
+                                color: tab == i ? gold : paleInk,
                                 fontWeight: tab == i
                                     ? FontWeight.w600
                                     : FontWeight.w400,
@@ -359,10 +364,10 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
             heading(
               r.simulated ? 'Simulator' : 'Connected',
               r.simulated
-                  ? Icons.science_outlined
+                  ? RoboSymbols.simulator
                   : r.bluetooth
                   ? Icons.bluetooth_connected
-                  : Icons.wifi,
+                  : RoboSymbols.signal,
             ),
             gap,
             facts({
@@ -401,7 +406,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           panel([
             heading(
               r.bluetooth ? 'Connecting over Bluetooth…' : 'Connecting…',
-              r.bluetooth ? Icons.bluetooth : Icons.wifi_find,
+              r.bluetooth ? Icons.bluetooth : RoboSymbols.signal,
             ),
             gap,
             const LinearProgressIndicator(),
@@ -416,20 +421,17 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           ])
         else ...[
           panel([
-            Semantics(
-              header: true,
-              child: Text(switch (tab) {
-                1 => 'Connect for bench tests',
-                2 => 'Connect to drive',
-                _ => 'Connect to robot',
-              }, style: title),
-            ),
+            heading(switch (tab) {
+              1 => 'Connect for bench tests',
+              2 => 'Connect to drive',
+              _ => 'Connect to robot',
+            }, RoboSymbols.robot),
             if (compact) const SizedBox(height: 8) else gap,
             segments<bool>(
               options: const [true, false],
               selected: useBle,
               label: (ble) => ble ? 'Bluetooth' : 'Wi-Fi',
-              icon: (ble) => ble ? Icons.bluetooth : Icons.wifi,
+              icon: (ble) => ble ? Icons.bluetooth : RoboSymbols.signal,
               select: (ble) {
                 if (ble == useBle) return;
                 FocusManager.instance.primaryFocus?.unfocus();
@@ -519,11 +521,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
             clipBehavior: Clip.antiAlias,
             child: ListTile(
               contentPadding: const EdgeInsets.symmetric(horizontal: gutter),
-              leading: const Icon(
-                Icons.sports_esports_outlined,
-                color: navy,
-                size: 28,
-              ),
+              leading: iconTile(RoboSymbols.simulator),
               title: const Text('Try the simulator', style: labelStyle),
               subtitle: compact
                   ? null

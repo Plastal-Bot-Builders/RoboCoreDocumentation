@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import 'bluetooth.dart';
 import 'controller.dart';
+import 'symbols.dart';
 import 'widgets.dart';
 
 class BlePicker extends StatefulWidget {
@@ -141,7 +142,7 @@ class _BlePickerState extends State<BlePicker> with WidgetsBindingObserver {
           for (final item in found.values)
             ListTile(
               contentPadding: EdgeInsets.zero,
-              leading: const Icon(Icons.smart_toy_outlined),
+              leading: const Icon(RoboSymbols.robot),
               title: Text(
                 item.name,
                 style: labelStyle,

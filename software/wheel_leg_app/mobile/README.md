@@ -2,7 +2,7 @@
 
 Use **Bluetooth LE** with firmware 1.17 or **Wi-Fi** with the existing hotspot firmware. Both work offline. The board runs the balance loop. The original [web controller](../README.md) still works over Wi-Fi.
 
-The Android arm64 test build is `releases/RoboCore-1.1.1-arm64.apk` when present. Copy it to the phone and open it to install. For iOS, build and sign the app on a Mac. The Android and ESP32-S3 builds compiled here. Live Bluetooth, physical motion and iOS still need device testing.
+The Android arm64 test build is `releases/RoboCore-1.1.4-arm64.apk` when present. Copy it to the phone and open it to install. For iOS, build and sign the app on a Mac. The Android and ESP32-S3 builds compiled here. Live Bluetooth, physical motion and iOS still need device testing.
 
 ![Landscape drive screen in the Flutter simulator](docs/drive.png)
 
@@ -72,6 +72,10 @@ The Android output is `build/app/outputs/flutter-apk/app-release.apk`. This proj
 The tests start [the repository’s fake board](../tools/fake_board.mjs) on loopback for both test-only and drive-capable firmware, exercise a silent connection and reconnection, and check six phone and tablet layouts in both orientations. A separate small-phone test uses 150% text scaling and exercises form validation. Run `flutter test test/screens_test.dart --dart-define=CAPTURE=true` to write previews to `/tmp/robocore-*.png` using the Flutter SDK’s Material icons. A simulated BLE radio tests discovery, permission denial, authentication, packet loss, STOP ordering and reconnection. The widget screenshots here show the bundled static CAD preview. Test the live WebGL surface, local network permission, CSV share sheet and physical motion on a phone before field use.
 
 ## Implementation
+
+![Custom icons for the RoboCore controller](docs/icons.png)
+
+The app loads the ten single-color symbols from `fonts/RoboSymbols.ttf`. To edit their outlines, change `tool/build_icons.py` and run `python3 tool/build_icons.py` with FontTools installed. The generator also produces `lib/symbols.dart`. It uses the original gear from the web wordmark and separates the center ring for small sizes.
 
 - `lib/bluetooth.dart` handles BLE discovery, authentication, serialized command writes and reassembly of notifications. The board side is [twin_ble.h](../firmware/v2_bringup/twin_ble.h). BLE sends up to 10 state updates per second and Wi-Fi up to 50.
 - `lib/controller.dart` manages both links, heartbeat, reconnects, command timing, motion gating and logging. `lib/board.dart` interprets board wiring and telemetry. The app sends wiring only when explicitly requested by the firmware capability flags. Boards reporting `own` retain their wiring, level and speed limits.

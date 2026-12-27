@@ -18,6 +18,9 @@ void main() {
           : null);
   TestWidgetsFlutterBinding.ensureInitialized();
   setUpAll(() async {
+    final symbols = FontLoader('RoboSymbols');
+    symbols.addFont(rootBundle.load('fonts/RoboSymbols.ttf'));
+    await symbols.load();
     for (final entry in {
       'Barlow': ['Regular', 'SemiBold'],
       'BarlowCondensed': ['Bold'],

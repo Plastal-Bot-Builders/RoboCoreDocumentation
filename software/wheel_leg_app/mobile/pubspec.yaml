@@ -1,7 +1,7 @@
 name: wheel_leg
 description: RoboCore Wheel-Leg Bluetooth LE and Wi-Fi controller and offline simulator
 publish_to: none
-version: 1.1.1+3
+version: 1.1.4+6
 
 environment:
   sdk: ^3.10.0
@@ -26,6 +26,9 @@ flutter:
   assets:
     - assets/
   fonts:
+    - family: RoboSymbols
+      fonts:
+        - asset: fonts/RoboSymbols.ttf
     - family: Barlow
       fonts:
         - asset: fonts/Barlow-Regular.ttf

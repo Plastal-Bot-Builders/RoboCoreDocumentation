@@ -6,6 +6,9 @@ import 'package:material_ui/material_ui.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'controller.dart';
 
+const instrument = Color(0xff11233b);
+const cream = Color(0xfff7f1e3);
+const paleInk = Color(0xffc5d6e9);
 const navy = Color(0xff1b2a41),
     gold = Color(0xfff6b821),
     muted = Color(0xff495f77),
@@ -50,6 +53,9 @@ const readingStyle = TextStyle(
 );
 Widget panel(List<Widget> children, {double padding = gutter}) => Material(
   color: Colors.white,
+  elevation: 2,
+  shadowColor: const Color(0x25334c6e),
+  surfaceTintColor: Colors.transparent,
   shape: const RoundedRectangleBorder(
     borderRadius: panelCorners,
     side: BorderSide(color: line),
@@ -63,9 +69,14 @@ Widget panel(List<Widget> children, {double padding = gutter}) => Material(
     ),
   ),
 );
+Widget iconTile(IconData icon) => SizedBox.square(
+  dimension: 34,
+  child: Icon(icon, color: navy, size: 31),
+);
+
 Widget heading(String text, IconData icon) => Row(
   children: [
-    Icon(icon, color: navy, size: 22),
+    iconTile(icon),
     const SizedBox(width: 8),
     Expanded(
       child: Semantics(header: true, child: Text(text, style: title)),
@@ -106,17 +117,19 @@ Widget action(
     foregroundColor: color == null ? navy : Colors.white,
     disabledBackgroundColor: bg,
     disabledForegroundColor: muted,
-    elevation: 0,
+    elevation: secondary ? 0 : 2,
+    shadowColor: const Color(0x55202f44),
+    side: secondary ? const BorderSide(color: line) : null,
     overlayColor: color == null ? navy : Colors.white,
-    minimumSize: const Size(0, 48),
+    minimumSize: const Size(0, 50),
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-    textStyle: labelStyle,
+    textStyle: labelStyle.copyWith(fontSize: 17),
     shape: const RoundedRectangleBorder(borderRadius: corners),
   ),
   child: Row(
     mainAxisSize: MainAxisSize.min,
     children: [
-      Icon(icon, size: 21),
+      Icon(icon, size: 22),
       const SizedBox(width: 8),
       Flexible(child: Text(label, textAlign: TextAlign.center)),
     ],
@@ -161,7 +174,11 @@ Widget segments<T>({
                 child: Row(
                   children: [
                     if (icon != null) ...[
-                      Icon(icon(value), size: 20),
+                      Icon(
+                        icon(value),
+                        size: 20,
+                        color: selected == value ? gold : muted,
+                      ),
                       const SizedBox(width: 6),
                     ],
                     Text(label(value)),
@@ -193,31 +210,57 @@ Widget facts(Map<String, String> items) => Column(
   ],
 );
 
-Widget metrics(Map<String, String> items) => Row(
-  children: [
-    for (final e in items.entries) ...[
-      if (e.key != items.keys.first)
-        const SizedBox(height: 32, child: VerticalDivider(width: 1)),
-      Expanded(
-        child: Semantics(
-          container: true,
-          child: Column(
-            children: [
-              Text(e.key, style: caption, textAlign: TextAlign.center),
-              const SizedBox(height: 2),
-              Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 4),
-                child: FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(e.value, style: readingStyle),
-                ),
+Widget metrics(Map<String, String> items) => DecoratedBox(
+  decoration: const BoxDecoration(
+    borderRadius: corners,
+    gradient: LinearGradient(colors: [Color(0xff253d59), instrument]),
+  ),
+  child: Padding(
+    padding: const EdgeInsets.symmetric(vertical: 8),
+    child: Row(
+      children: [
+        for (final e in items.entries) ...[
+          if (e.key != items.keys.first)
+            const SizedBox(
+              height: 32,
+              child: VerticalDivider(width: 1, color: Color(0xff48607a)),
+            ),
+          Expanded(
+            child: MergeSemantics(
+              child: Column(
+                children: [
+                  Text(
+                    e.key,
+                    style: caption.copyWith(
+                      color: paleInk,
+                      fontSize: 14,
+                      height: 1.15,
+                    ),
+                    textAlign: TextAlign.center,
+                  ),
+                  const SizedBox(height: 2),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 4),
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        e.value,
+                        style: readingStyle.copyWith(
+                          color: Colors.white,
+                          fontSize: 20,
+                          height: 1.1,
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
               ),
-            ],
+            ),
           ),
-        ),
-      ),
-    ],
-  ],
+        ],
+      ],
+    ),
+  ),
 );
 
 Future<void> arm(BuildContext context, Robot robot, Setup setup) async {
@@ -458,7 +501,14 @@ class _Pad extends CustomPainter {
     c.translate(d / 2, d / 2);
     c.scale(d / 200);
     final paint = Paint()..color = enabled ? navy : const Color(0xffdbe3eb);
+    if (enabled) {
+      paint.shader = const RadialGradient(
+        colors: [Color(0xff304d70), instrument, navy],
+        stops: [0, .76, 1],
+      ).createShader(const Rect.fromLTWH(-100, -100, 200, 200));
+    }
     c.drawCircle(Offset.zero, 100, paint);
+    paint.shader = null;
     paint
       ..style = PaintingStyle.stroke
       ..color = enabled ? const Color(0xff566880) : const Color(0xffabbaca);
@@ -491,12 +541,37 @@ class _Pad extends CustomPainter {
       paint.color = enabled ? const Color(0xff566880) : const Color(0xffabbaca);
     }
     final p = point * 68;
+    if (enabled && p.distance > 2) {
+      final theta = atan2(p.dy, p.dx);
+      paint
+        ..color = gold
+        ..strokeWidth = 3;
+      c.drawArc(
+        const Rect.fromLTWH(-98, -98, 196, 196),
+        theta - .28,
+        .56,
+        false,
+        paint,
+      );
+      paint
+        ..color = const Color(0x55f6b821)
+        ..strokeWidth = 9;
+      c.drawLine(Offset.zero, p, paint);
+    }
     paint
       ..style = PaintingStyle.fill
       ..color = const Color(0x331b2a41);
     c.drawCircle(p + const Offset(0, 3), 30, paint);
     paint.color = enabled ? gold : Colors.white;
+    if (enabled) {
+      paint.shader = const LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color(0xffffdf76), gold, Color(0xffde8b05)],
+      ).createShader(Rect.fromCircle(center: p, radius: 29));
+    }
     c.drawCircle(p, 29, paint);
+    paint.shader = null;
     paint
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1.4
