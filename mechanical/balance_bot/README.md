@@ -1,5 +1,13 @@
 # RoboCore balance bot
 
+The newest design in this folder is the wheel-legged robot, version 91 of the CAD model. These are its current files:
+
+- [Print files for the body and the wheels](print/wheel_leg_v91_body_and_wheels/README.md)
+- [Simulation model v4](urdf/robocore_wheel_leg_v4/README.md)
+- [Findings, results and complete documentation](../../docs/wheel_leg/README.md)
+
+The sections below describe the earlier designs in the order in which they were made, and the word "current" in them refers to that time.
+
 A small 3D-printed self-balancing robot used as a test rig for the RoboCore V2 controller (successor of Gypul).
 
 - **Build report (current design):** `docs/BalanceBot_build_2026-11-09.md`

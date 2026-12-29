@@ -139,7 +139,7 @@ mechanical/        Mechanical design
                      bought parts (hardware/), exports (export/), renders
   sensor_housing/    Parametric snap-fit housing for the HC-SR04 ultrasonic sensor: script, STLs, renders
   balance_bot/       Self-balancing / wheel-leg robot, a test rig for the V2 controller: Fusion scripts,
-                     URDF model (urdf/), print set (print/), exports, docs
+                     simulation models (urdf/, newest v4), print files (print/, newest v91), exports, docs
   board_step/        STEP models of the boards, for mechanical integration
   reference/         Motor and XRP reference pictures and models
   chassis_v1_spec/   Specification and script of the V1 chassis

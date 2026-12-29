@@ -160,7 +160,9 @@ The limit of the second network is a push of about 2.5 N that lasts a tenth of a
 | Complete documentation | [`docs/wheel_leg/RoboCore_WheelLeg_Documentation.pdf`](RoboCore_WheelLeg_Documentation.pdf) |
 | Firmware, control app and app tests | [`software/wheel_leg_app/`](../../software/wheel_leg_app/) |
 | Circuit board: KiCad project, parts list and Gerbers | [`hardware/controller_v2/`](../../hardware/controller_v2/) |
-| Earlier robot models for simulation, and an earlier set of print files | [`mechanical/balance_bot/`](../../mechanical/balance_bot/) |
+| Current print files for the body and the wheels | [`mechanical/balance_bot/print/wheel_leg_v91_body_and_wheels/`](../../mechanical/balance_bot/print/wheel_leg_v91_body_and_wheels/) |
+| Current robot model for simulation | [`mechanical/balance_bot/urdf/robocore_wheel_leg_v4/`](../../mechanical/balance_bot/urdf/robocore_wheel_leg_v4/) |
+| Earlier designs, with their models and print files | [`mechanical/balance_bot/`](../../mechanical/balance_bot/) |
 
 The firmware in this repository is version 1.17, which adds Bluetooth to version 1.16. All the results on this page come from version 1.16 or earlier.
 
