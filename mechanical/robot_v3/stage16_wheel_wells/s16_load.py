@@ -6,7 +6,7 @@ from OCP.gp import gp_Pnt, gp_Trsf
 from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
 from OCP.TopAbs import TopAbs_IN, TopAbs_ON
 
-S = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s16/'
+S = '/private/tmp/robocore/s16/'
 
 
 def load(key, m):

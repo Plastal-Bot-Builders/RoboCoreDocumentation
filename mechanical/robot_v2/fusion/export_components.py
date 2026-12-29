@@ -1,6 +1,6 @@
 """Split the RoboCore V2 robot assembly into one file per important component.
 
-Run inside Fusion (through the MCP add-in or Scripts and Add-Ins) with the robot design open. For every top-level
+Run inside Fusion (Scripts and Add-Ins) with the robot design open. For every top-level
 component listed in PARTS it:
   1. exports a STEP (and STL for printed parts) to mech/robot/export/components/<name>.step on disk;
   2. uploads that STEP into a "Components (STEP)" subfolder of the design's own project folder in the Fusion data

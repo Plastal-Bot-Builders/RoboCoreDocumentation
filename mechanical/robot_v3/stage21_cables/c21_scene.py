@@ -24,7 +24,7 @@ SRC = {
     'cradle': (os.path.join(V3, 'stage20_protection_board/step/cradle_after_native.step'), (0, 10.0, 0)),
     'pboard': (os.path.join(V3, 'stage20_protection_board/step/p20_board_robot.step'), (0, 0, 0)),
 }
-KICAD_V20 = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/cables/V2_0.kicad_pcb'
+KICAD_V20 = '/private/tmp/robocore/cables/V2_0.kicad_pcb'
 PCB_Z = (44.0, 45.5)
 
 

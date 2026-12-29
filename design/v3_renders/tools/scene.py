@@ -3,7 +3,7 @@
     import scene; objs = scene.build(lift=None)        # lift = degrees to raise (+) or lower (-) from the exported pose
 
 Units: metres, robot centred on x/y with the wheels on z = 0, front (sonar, gripper) towards +Y.
-The controller board comes from KiCad (board.glb with the PCB chat's material map, board_materials.py), because the
+The controller board comes from KiCad (board.glb with the board render's material map, board_materials.py), because the
 Fusion import of the board carries default steel appearances on most parts. Everything else keeps its Fusion
 appearance, mapped to Cycles materials: printed PETG (yellow / navy / cream) with layer lines, metals, vendor plastics.
 """
@@ -150,7 +150,7 @@ def wbox(objs):
 
 # ------------------------------------------------------------------------------------------------ board
 def load_board(fusion_pcb_box, fusion_usb_c):
-    """Import the KiCad board, give it the PCB chat's materials and drop it onto the Fusion PCB position."""
+    """Import the KiCad board, give it the board render's materials and drop it onto the Fusion PCB position."""
     import importlib.util
     spec = importlib.util.spec_from_file_location('board_materials', os.path.join(HERE, 'board_materials.py'))
     bm = importlib.util.module_from_spec(spec); spec.loader.exec_module(bm)

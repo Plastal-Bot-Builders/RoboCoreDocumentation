@@ -13,7 +13,7 @@ from flatten_preset import flat
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..'))
 B = '/Applications/BambuStudio.app/Contents/MacOS/BambuStudio'
-TMP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/bambu'
+TMP = '/private/tmp/robocore/bambu'
 COMMON = {'curr_bed_type': 'Textured PEI Plate', 'sparse_infill_pattern': 'gyroid', 'top_shell_layers': '5', 'bottom_shell_layers': '4'}
 SETTINGS = {   # plate id: (filament preset, process overrides)
     '0': ('Generic PETG @BBL A1M', {'wall_loops': '3', 'sparse_infill_density': '30%'}),

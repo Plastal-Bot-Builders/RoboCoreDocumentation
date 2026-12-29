@@ -15,4 +15,4 @@ rear, line-follower boards under the nose, and sensor modules styled as black cu
 Files: `s-little-robot_little-robot-blue.png` (hero side view), `s-little-robot_blue_LR1..4.png` (photos),
 `lr2_frame.42.136.jpg` (turntable, red/green), `s-control-deck_CD1.png`, `control-deck.png`, `motor-n20.png`,
 `servo-emax-ii.png` (3D-library renders). Observations and the snap-fit translation for RoboCore are in the
-Mechanical-Design chat of 2026-10-24.
+mechanical design notes of 2026-10-24.

@@ -1,6 +1,6 @@
 # Fastener and part changes, robot rev 6 (Task A, 2026-10-14) — for the component list
 
-From the Mechanical-Design chat. Applies to Fusion "RoboCore V2 Robot" v31 (Task A build on v30).
+From the mechanical design. Applies to Fusion "RoboCore V2 Robot" v31 (Task A build on v30).
 
 ## Removed (per robot)
 | Qty | Part | Was used for |

@@ -123,7 +123,7 @@ Print or reprint these 7 parts. Everything else is unchanged: links, jaw L, pads
 ## Metal parts per robot
 
 Counted from every hardware occurrence in the design after 19e (`pc_counts.json`; 19d and 19e changed no counts). An
-independent recount gives the same numbers. These tables feed the Purchase list (Claude Doc ECvfAHmqheU8rpgV46oFq9).
+independent recount gives the same numbers. These tables feed the Purchase list (our purchase document).
 
 ### Ball-caster lift robot
 

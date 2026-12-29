@@ -1,4 +1,4 @@
-== bc_19e desc:-3.2: 229 poses -> /private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/pc/verify/v19e/wayin2/v4_bc_19e_desc_-3.2.jsonl
+== bc_19e desc:-3.2: 229 poses -> /private/tmp/robocore/pc/verify/v19e/wayin2/v4_bc_19e_desc_-3.2.jsonl
 desc:-3.2 dx -3.2000 dz  25.000  dmin 10.5086 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=10.5086 splin=14.5587 label=13.9065 label=24.3620 cable=24.0111 faces=10.5086  (4 s)
 desc:-3.2 dx -3.2000 dz  24.500  dmin 10.0143 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=10.0143 splin=14.0591 label=13.5405 label=23.9011 cable=23.7035  (6 s)
 desc:-3.2 dx -3.2000 dz  24.000  dmin 9.5205 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=9.5205 splin=13.5595 label=13.1833 label=23.4418 cable=23.4024  (9 s)
@@ -229,7 +229,7 @@ desc:-3.2 dx -3.2000 dz   0.040  dmin 0.0859 label_bot [vertex v1351 vertex bbox
 desc:-3.2 dx -3.2000 dz   0.020  dmin 0.0659 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.1659 splin=2.2957 label=0.0659 label=9.3511 cable=13.8442 faces=0.0659  (928 s)
 desc:-3.2 dx -3.2000 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.1459 splin=2.3061 label=0.0459 label=9.3511 cable=13.8378 faces=0.0459  (942 s)
 == done bc_19e desc:-3.2 in 942 s
-== bc_19e desc:-3.5: 229 poses -> /private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/pc/verify/v19e/wayin2/v4_bc_19e_desc_-3.5.jsonl
+== bc_19e desc:-3.5: 229 poses -> /private/tmp/robocore/pc/verify/v19e/wayin2/v4_bc_19e_desc_-3.5.jsonl
 desc:-3.5 dx -3.5000 dz  25.000  dmin 10.5551 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=10.5551 splin=14.5728 label=14.1066 label=24.4768 cable=24.2468 faces=10.5551  (4 s)
 desc:-3.5 dx -3.5000 dz  24.500  dmin 10.0630 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=10.0630 splin=14.0736 label=13.7459 label=24.0181 cable=23.9422  (7 s)
 desc:-3.5 dx -3.5000 dz  24.000  dmin 9.5717 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=9.5717 splin=13.5745 label=13.3942 label=23.5610 cable=23.6440  (10 s)

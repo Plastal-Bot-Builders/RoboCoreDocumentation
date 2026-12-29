@@ -39,5 +39,5 @@
 ## Before ordering
 - **Motor pin 1:** plug one straight PH 6-pin cable into a motor, then check with a meter. The coil (a few ohms) must be between the two wires at the end that will sit on the board's pin 1 (the square pad). If it's at the other end, buy reversed-direction cables instead. The board stays as it is either way.
 - **Boost feed (from V2.0, not changed here):** the battery current to the boost switch Q102 runs through a 0.3 mm inner-layer track about 25 mm long. Widen it before a production run.
-- **Chassis:** tell the Mechanical-Design chat about the new socket height. The PH header with its plug stands about 8 mm tall, where the SH socket stood 4.25 mm.
+- **Chassis:** tell the mechanical design work about the new socket height. The PH header with its plug stands about 8 mm tall, where the SH socket stood 4.25 mm.
 - Ask PCBWay for a fresh parts quote.

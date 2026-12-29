@@ -1,7 +1,7 @@
 """Read-only Fusion probe (Stage 21c fix, Fred 2026-11-25: "the cables outlet on the servos is shown on the side and that
 the right place to connect them from"). For every MG90S occurrence in the Stage 18 iteration of "RoboCore V3 Robot":
 lists its bodies (robot coordinates), measures the wire-stub cylinders (free end centre, axis, radius, colour) and writes
-the case meshes for the clearance check. Output: work/servo_probe.json, work/servo_<n>.obj. Runner (MCP, readOnly):
+the case meshes for the clearance check. Output: work/servo_probe.json, work/servo_<n>.obj. Runner (read only):
     def run(_context): g = {}; exec(open('<this file>').read(), g); print(g['probe']())"""
 import json
 import adsk.core

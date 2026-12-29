@@ -2,7 +2,7 @@ import sys, importlib, traceback
 import adsk.core, adsk.fusion
 V2F = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot/fusion'
 ST = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage01'
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 for p in (V2F, ST):
     if p not in sys.path: sys.path.insert(0, p)
 def run(context):

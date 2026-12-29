@@ -13,7 +13,7 @@ Rev B.1 refinement pass over the Rev B plate architecture:
 - Cable runs (servo + sensor) with printed cable clips.
 - Cross members drop to deck level and bolt to plates AND deck (removable).
 
-Run inside Fusion 360 (Utilities > Scripts) or via the Fusion MCP server by
+Run inside Fusion 360 (Utilities > Scripts) by
 exec()-ing this file and calling build_all(design). Real component CADs (PCB
 assembly, battery holder, 4x gearmotors) are separate occurrences placed by
 placement transforms recorded in RoboCore_Chassis_Spec.md.

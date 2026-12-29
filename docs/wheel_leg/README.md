@@ -170,4 +170,4 @@ The app also contains a simulated robot, which [runs in any web browser](https:/
 
 ## Credits
 
-RoboCore is the work of our team at Plastal-Bot Builders in Zambia. We designed the controller board, and PCBWay manufactured and assembled it. The layout of the legs draws on existing wheel-legged robots, and the drawings, the electronics and the code are our own. We used an AI assistant, Claude, during the design, programming and writing. The pictures are our own photos and drawings made from our design files.
+RoboCore is the work of our team at Plastal-Bot Builders in Zambia. We designed the controller board, and PCBWay manufactured and assembled it. The layout of the legs draws on existing wheel-legged robots, and the drawings, the electronics and the code are our own. The pictures are our own photos and drawings made from our design files.

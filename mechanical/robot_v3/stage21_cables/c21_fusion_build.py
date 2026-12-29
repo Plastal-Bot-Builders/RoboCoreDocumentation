@@ -1,14 +1,14 @@
-"""Stage 21 Fusion builder (PREPARED 2026-11-24, NOT RUN: Fusion's MCP connection was stuck that day).
+"""Stage 21 Fusion builder (PREPARED 2026-11-24, NOT RUN: Fusion's script connection was stuck that day).
 Builds the planned cable harness of c21_harness.json in "RoboCore V3 Robot", inside the Stage 18 iteration, as a new
 component "Stage 21 Cables (V2.0 harness, planned routes)": one 3D fitted spline + one pipe body per cable, coloured
 like the plan, named "C1 Motor 1 ...". Append-only: nothing existing is touched.
 
-Steps (each logs to logs/c21_<step>.log and never raises; run one per MCP call, check the log, then the next):
+Steps (each logs to logs/c21_<step>.log and never raises; run one per script call, check the log, then the next):
   check   read-only: document state, the Stage 18 iteration, and the real positions of the parts the routes start at
           (motor encoder headers, the two MG90S, the HC-SR04, the cradle) so the waypoints can be corrected first
   build   creates the component, the splines and the pipes (one feature per cable)
   save    saves with a label
-Runner (MCP): def run(_context):
+Runner: def run(_context):
                   g = {}; exec(open('<this file>', encoding='utf-8').read(), g); print(g['step_check']())
 Lessons applied (Stages 19-20): address the document by name, never activeProduct; create occurrences at their final
 transform (identity here), never move + capture (snapshots.add() fails in this design); never import (it goes to the

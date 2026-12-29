@@ -98,7 +98,7 @@ V2's `rc_lib.py` supplies the helpers). Run `build_v3.main()` from a Fusion scri
 
 Fusion gotcha learned today: moving an occurrence with `transform2` from the API is a *pending position change*; the next
 timeline feature reverts it unless `design.snapshots.add()` captures it first. The bought parts were re-placed by matching
-their body boxes to V2 (`b_v3_repose*.py` in the session scratchpad) and the position is captured ("Position1/2").
+their body boxes to V2 (`b_v3_repose*.py` in the work folder) and the position is captured ("Position1/2").
 
 ## Arm carried over (2026-10-24, later)
 

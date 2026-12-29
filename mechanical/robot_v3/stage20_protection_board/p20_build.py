@@ -1,4 +1,4 @@
-"""Stage 20 Fusion steps (exec'd by small MCP runners; every step logs to logs/p20_<step>.log and never raises).
+"""Stage 20 Fusion steps (exec'd by small runners; every step logs to logs/p20_<step>.log and never raises).
   holder       - two append-only sketch + JOIN extrudes (p20_features.json) in the SHARED component
                  'Stage 11 Battery cradle (tray copy, PETG)' -> ball-caster robot, Stage 18 iteration and the frozen
                  Stage 17 all get the holder. Expects timeline 3713 and an unmodified doc (stops otherwise).

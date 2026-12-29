@@ -6,7 +6,7 @@ How an app talks to the V2 controller running the bring-up test program (`firmwa
 - 50 state lines a second (every 20 ms, none late); 171 lines in 3.5 s, all valid JSON with every field.
 - `q` agreed with the accelerometer: the board lay tilted about 17° with the antenna end down; pitch from `q` was 16.8° and `acc` read −0.29, −0.01, 0.97 g.
 - `rgb`, `beep`, `servo N US` and `servo N off` each returned `ack`, and the `servo` field followed. A bad servo number returned `ok:false`.
-- **Motor sockets reversed for XRP motors (errata E-015, 2026-11-07):** an XRP motor plugged straight into J301/J302 gets its wires back to front, so `motor` commands drive the encoder instead of the coil. **Keep the app's motor controls disabled until the PCB chat confirms a reversed cable is in use.**
+- **Motor sockets reversed for XRP motors (errata E-015, 2026-11-07):** an XRP motor plugged straight into J301/J302 gets its wires back to front, so `motor` commands drive the encoder instead of the coil. **Keep the app's motor controls disabled until a reversed cable is confirmed to be in use.**
 - **`motor` on USB alone (2026-11-07, measured with the reversed plugs, so under review):** the command is accepted and the current rises, but the motor supply collapses: `bat` drops to about 2.2 V and `nfault` goes to 1 before the wheel turns. Motors need a battery or bench supply on the XT30 (errata E-014). **The app should say so whenever `nfault` is 1, or when a motor is commanded and `bat` falls below 3 V.** Motor runs, encoder counts and the 1 s timeout are still to be confirmed with proper power.
 - **Not yet tried on hardware:** the ultrasonic and line readings with real sensors, and orientation while the board moves.
 

@@ -1,4 +1,4 @@
-"""Pack-cutting stage Fusion builder (exec'd by small MCP runner scripts; every step returns a log string, never raises).
+"""Pack-cutting stage Fusion builder (exec'd by small runner scripts; every step returns a log string, never raises).
 
 Features are written in ROBOT coordinates (xr, y, z mm, frame z) like Stage 18 (plane YZ/XZ/XY, loops, extent a..b) and
 land in any target component through its CURRENT world transform (proxy transform2): robot -> world (robot offset per

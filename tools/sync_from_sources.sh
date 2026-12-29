@@ -41,7 +41,7 @@ EO=(--exclude 'spec_joint*.py' --exclude spec_encoder.py --exclude build_sensor.
 for d in fab lib tools technicalreference; do sync $V2/$d/ hardware/controller_v2/$d/ ${EO[@]}; done
 sync $V2/sensors/ hardware/sensors/
 # docs: specs, costing, component lists, errata, checks, photos, posters (PDF + README only), progress, hand-offs
-sync $V2/docs/ docs/ --exclude renders/ --exclude 'posters/src*/' --exclude posters/preview/ --exclude 'posters/*.html'
+sync $V2/docs/ docs/ --exclude renders/ --exclude 'posters/src*/' --exclude posters/preview/ --exclude 'posters/*.html' --exclude 'Handoff_*' --exclude 'Task_PCB_*' --exclude board_tests/v2_board_tests_page.html
 # mechanical: the robot (Fusion generator, print files, renders, packaging, cardboard)
 sync $V2/mech/robot/ mechanical/robot_v2/
 # software: firmware, IDE design (Figma plugins, app icon, specs), system architecture
@@ -69,7 +69,6 @@ sync $RCP/RoboCore_Social/brand_kit/ design/brand_kit/
 sync $RCP/RoboCore_Docs/ docs/manuals/ --exclude figma-plugin/out/ --exclude assets/
 sync $RCP/RoboCore_Build_List/ docs/build_list/ --exclude pdf_build/ --exclude parts_pdf_build/
 sync $RCP/RoboCore_V3_Metal_Parts_and_Wheels/ docs/v3_metal_parts/
-sync $RCP/RoboCore_Progress/ docs/progress_tracker/
 # software: board twin (web page + firmware, not build output), RoboCore Play app concept
 sync $RCP/RoboCore_Board_Twin/ software/board_twin/ --exclude build/ --exclude .pio/
 sync $RCP/RoboCore_Play_App/ software/play_app/

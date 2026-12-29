@@ -50,5 +50,4 @@ RoboCore Play page**. A run takes about 30 s. The server saves `play_<state>.png
 | `src/05_page.js` | columns of states, read-me notes, prototype wiring, timed returns |
 | `src/09_main.js` | page set-up, build order, review export |
 
-The clickable canvas version of the prototype (working joystick, drawing pad and sound) is at
-https://claude.ai/artifact/TWJvQvYBrxEMPDdEgzkQNA. The concept is in `../concept.md`.
+A clickable version of the prototype has a working joystick, drawing pad and sound. The concept is in `../concept.md`.

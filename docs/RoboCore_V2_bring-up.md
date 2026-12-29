@@ -2,7 +2,7 @@
 
 The two assembled boards from PCBWay (order YU1827457) arrived on 2026-11-06. This is the order in which to power them up for the first time. Each step only needs the one before it to have passed. Write anything odd into `RoboCore_V2_errata.md` (Bring-up findings), with the board's serial number.
 
-**Test list with results:** https://claude.ai/artifact/NVKLkP6cxDCuusP5Nbv9qr (45 tests, A–F, grouped by the equipment each needs; Pass / Fail / Can't yet and a note per board, saved on the page). This file explains the steps; the page is where results are recorded.
+**Test list:** 45 tests, A–F, grouped by the equipment each needs; Pass / Fail / Can't yet and a note per board. This file explains the steps.
 
 **Programming the board:** `RoboCore_V2_pin_reference.md` lists the pin of every part, with Arduino names and example sketches.
 
@@ -58,7 +58,7 @@ USB is the safest first supply, because its input has a 1.5 A resettable fuse. N
    - The red MOT LED may or may not light, because the boost runs from the battery side. Don't judge VMOT until step 5.
    - The RGB LED and buzzer stay quiet: the ESP32 has no program yet.
 3. **Does the Mac see the ESP32?** It should appear as a USB serial device ("USB JTAG/serial debug unit"). A blank chip can keep restarting, so if it comes and goes: **hold BOOT, press and release RESET, then release BOOT.** That puts it in download mode.
-   - Claude can then read the chip from here with esptool: chip type, MAC address, and whether the 8 MB flash and 2 MB PSRAM are there.
+   - esptool can then read the chip: chip type, MAC address, and whether the 8 MB flash and 2 MB PSRAM are there.
 
 ## 5. Battery path
 **With a bench supply (better).** Set **3.7 V, current limit 1 A**, connect it through the XT30 lead, USB unplugged.

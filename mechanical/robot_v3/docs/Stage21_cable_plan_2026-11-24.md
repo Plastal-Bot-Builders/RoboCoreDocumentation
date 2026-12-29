@@ -136,7 +136,7 @@ into the handle window, and down onto the XT30.
 
 ## Still to do
 
-1. **Fusion:** restart Fusion, reconnect "fusion" in /mcp, then run `stage21_cables/c21_fusion_build.py`:
+1. **Fusion:** restart Fusion, then run `stage21_cables/c21_fusion_build.py`:
    - `step_check` first, to read the real part positions and correct any end that's off;
    - then `step_build` and `step_save`.
 2. **Cradle contacts:** pockets for the C-spring and flat contacts, Samsung 65.0 mm cells, wire slots for C4 and C5, and

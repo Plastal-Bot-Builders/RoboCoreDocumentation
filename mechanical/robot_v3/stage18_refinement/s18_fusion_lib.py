@@ -1,4 +1,4 @@
-"""Stage 18 Fusion builder (exec'd by small MCP runner scripts). Nothing raises: every step returns a log string.
+"""Stage 18 Fusion builder (exec'd by small runner scripts). Nothing raises: every step returns a log string.
 
 Coordinates: features are in robot frame coordinates (xr, y, z mm). The Stage 18 frame, bridge and deck components all
 use the iteration's component space, where x_comp = xr - 225.6 and y, z are unchanged (Fusion internal unit = cm).

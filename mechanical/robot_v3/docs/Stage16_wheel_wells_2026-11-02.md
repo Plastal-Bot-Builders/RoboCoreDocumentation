@@ -77,5 +77,5 @@ That is about 13 cm³ less printed plastic, and roughly 20 g lighter in all.
 * The floating bearings that show up when the lift robot is hidden in renders are the lift robot's own Stage 13 bearings.
   They are not part of the V-wheel version, so the overview renders are cropped.
 * The front fenders widen the nose by 3.5 mm per side. They stay well inside the drive wheels (±76.8).
-* The metal-parts PDF and Claude Doc were updated to these counts on 2026-11-02, after Stage 17. They now have separate
+* The metal-parts PDF and parts document were updated to these counts on 2026-11-02, after Stage 17. They now have separate
   ball-caster and V-wheel columns, the M5 washer row is gone, and a totals row reads 68 / 136 and 64 / 128.

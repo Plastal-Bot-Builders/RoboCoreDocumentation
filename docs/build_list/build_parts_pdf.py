@@ -2,7 +2,7 @@
 
     python3 build_parts_pdf.py
 
-Mirrors the Claude Doc "RoboCore Robot Parts List" (https://claude.ai/artifact/B7rhhzcSRiCgRKCcoNtXbR).
+Mirrors the document "RoboCore Robot Parts List".
 Reuses the tester shopping list's look, photos and drawings (build_pdf.py, art.py); output RoboCore_Robot_Parts_List.pdf.
 """
 import re

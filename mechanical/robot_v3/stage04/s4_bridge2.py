@@ -1,7 +1,7 @@
 import sys, importlib, traceback, math, json
 import adsk.core, adsk.fusion
 V2F = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot/fusion'
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 for p in (V2F, SP):
     if p not in sys.path: sys.path.insert(0, p)
 HOLES = [(47.5, 56.0), (51.0, 62.0)]          # NEW M3 holes in the rail (the old slot/holes were filled by hand before Stage 04)

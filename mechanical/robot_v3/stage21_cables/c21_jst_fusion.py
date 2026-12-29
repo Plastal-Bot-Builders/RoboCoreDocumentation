@@ -6,7 +6,7 @@
           body, a SHR-06V-S plug body and six d 0.8 wires coloured by function
   verify  read-only body list + timeline health;  save  labelled save
 Each step logs to logs/c21_b_<step>.log and never raises. Document addressed by name; no imports; nothing moved.
-Runner (MCP): def run(_context):
+Runner: def run(_context):
                   g = {}; exec(open('<this file>', encoding='utf-8').read(), g); print(g['step_prune']())"""
 import json
 import traceback

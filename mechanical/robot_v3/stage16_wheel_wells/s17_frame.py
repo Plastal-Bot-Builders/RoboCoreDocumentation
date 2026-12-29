@@ -7,7 +7,7 @@ re-import of frame16 misbehaves in booleans, so it is not used as the start), th
      added back afterwards.
   2. Floor truss from s17_skeleton.py: one fuzzy cut of all windows (z 10.0..14.8), one fuzzy union of the strut
      patches over the old octagon windows (z 10.5..14.55, the floor's own thickness).
-Writes frame17_native.step (version-native, x = XC + xr) and scratchpad frame17_rel.step.
+Writes frame17_native.step (version-native, x = XC + xr) and frame17_rel.step.
 Usage: uv run --offline --no-project --python 3.12 --with cadquery python -I s17_frame.py
 """
 import json

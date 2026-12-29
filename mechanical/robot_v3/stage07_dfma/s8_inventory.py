@@ -1,5 +1,5 @@
 import adsk.core, adsk.fusion, traceback, math, json
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 PARTS = [  # (occurrence prefix, print 'up' vector in robot frame, note)
     ('Tray', (0, 0, 1), 'floor down'), ('Battery cradle', (0, 0, 1), 'base plate down'), ('Upper bridge', (0, 0, 1), 'bar bottom down'),
     ('Front caster bridge', (0, 0, -1), 'flat top down'), ('Rear caster saddle', (0, 0, -1), 'flat top down'), ('Servo bridge', (0, 0, 1), 'flat bottom down'),

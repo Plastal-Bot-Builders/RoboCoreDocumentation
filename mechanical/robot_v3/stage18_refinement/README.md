@@ -17,7 +17,7 @@ Everything is in robot frame millimetres (xr, y, z), which are the Stage 17 worl
 1. `s18_design.py` writes `s18_features.json` and a review plot. It is pure Python plus shapely.
    * Each feature is a planar profile (plane YZ, XZ or XY) extruded between two offsets.
    * Features are grouped: cut1…cut9, join, join2, join3, wedgeA/B, bridge_*, deck_*.
-2. In Fusion, small MCP runner scripts exec `s18_fusion_lib.py` as UTF-8 and call one step at a time.
+2. In Fusion, small runner scripts exec `s18_fusion_lib.py` as UTF-8 and call one step at a time.
    * `step_tools(group, comp)` builds one sketch and new-body extrude per feature (mirror twins share a sketch).
    * `step_combine(comp, 'join'|'cut', filter, name)` merges the tools of a group with a single combine. The frame has
      about 7,700 faces, so booleans are batched.

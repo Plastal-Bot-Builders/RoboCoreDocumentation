@@ -1,7 +1,7 @@
 """Stage 18 comparison renders: Stage 17 V-wheel version vs the Stage 18 iteration, same ground-relative orthographic
 cameras, one robot visible at a time (other root parts, joint and origin folders hidden; everything restored after).
 Fred's hidden left motor/wheel/tyre in the V-wheel version are shown for the shots and hidden again afterwards.
-exec'd by a small MCP runner; returns a log string and never raises."""
+exec'd by a small runner; returns a log string and never raises."""
 import traceback
 import adsk.core
 import adsk.fusion

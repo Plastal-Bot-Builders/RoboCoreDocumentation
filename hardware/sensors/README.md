@@ -57,7 +57,7 @@ Each folder holds the same file set as the controller renders:
 | `<name>-parts.json` | Where each part sits in the image, in full-size pixels (for callout labels) |
 | `<prefix>-contact-sheet.jpg` | All shots on one page |
 
-Don't edit the images here. To change or add shots, ask the PCB chat. The source is
+Don't edit the images here. New shots come from the board render script. The source is
 `~/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/tools/blender/render_board.sh --board line_sensor`
 (or `--board ultrasonic`); a copy of the scripts is in `hardware/controller_v2/tools/blender/` here. The KiCad projects are in `line_sensor/` and `ultrasonic/` here, and the full design notes are in
 `RoboCore_V2/docs/RoboCore_Sensors.md`.

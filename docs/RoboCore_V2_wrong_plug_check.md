@@ -189,7 +189,7 @@ On each socket, pins 12–14 are neighbours: J405 has IO3, VMOT, GND; J406 has E
    - This removes the most likely mistakes: J1, J2, J5 and J7.
 2. **A printed shroud or collar around J403 and J404**, with a rib that only lets the housing in one way, and walls that stop it hanging off the end.
    - A matching collar on each servo header stops S7–S10 (overhang).
-   - **Pass this to the Mechanical-Design chat.**
+   - **Pass this to mechanical design.**
 3. **A blanking plug for the expansion power pins.**
    - Fill J405 pins 12–14 and J406 pins 12–14 for classroom use: a printed cap, or male pins cut flush in a short housing. This blocks X1, X3, X4 and X5.
    - Also a cap for the servo headers that aren't in use, so a jumper cap can't land on pins 2–3 (X2).

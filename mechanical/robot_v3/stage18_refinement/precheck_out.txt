@@ -45,7 +45,7 @@ part nut rear L             bbox x -45.37..-40.67 y -79.50..-71.50 z 12.38..21.6
 join clashes 22
 --- Stage 17 frame vs moved parts (where the frame must change)
 Traceback (most recent call last):
-  File "/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s18/s18_precheck.py", line 128, in <module>
+  File "/private/tmp/robocore/s18/s18_precheck.py", line 128, in <module>
     inter = frc.intersect(p)
             ^^^^^^^^^^^^^^^^
   File "/Users/fred/.cache/uv/archive-v0/UbNQvktinoYTo1VN/lib/python3.12/site-packages/cadquery/occ_impl/shapes.py", line 4937, in intersect

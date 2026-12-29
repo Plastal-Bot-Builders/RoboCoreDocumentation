@@ -4,7 +4,7 @@ import cadquery as cq
 from OCP.BRepExtrema import BRepExtrema_DistShapeShape
 from OCP.BRepBuilderAPI import BRepBuilderAPI_MakeVertex
 from OCP.gp import gp_Pnt
-S = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s18/step/'
+S = '/private/tmp/robocore/s18/step/'
 parts = {}
 for k in ('deck18g', 'bridge18g'):
     s = cq.importers.importStep(S + k + '_native.step').val()

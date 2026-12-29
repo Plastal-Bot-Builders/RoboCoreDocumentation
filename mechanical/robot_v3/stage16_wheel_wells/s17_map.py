@@ -8,7 +8,7 @@ import cadquery as cq
 from shapely.geometry import Polygon, mapping
 from shapely.ops import unary_union
 
-S = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s16/'
+S = '/private/tmp/robocore/s16/'
 
 
 def ring(w, step=0.4):

@@ -169,7 +169,7 @@ The casters cannot lift the drive wheels: both tyre contacts remain at z 0 with 
 ## 10. Files
 
 - Report: this file. Views: `renders/stage03_{iso,rear_iso,under,under_iso,top,side_ground,front_low,front_mount,front_mount_under,rear_mount,rear_mount_under}.png`
-- Scripts (run through the MCP add-in with `fmcp.py`): `stage03/s3_inspect2.py`, `s3_floor.py`, `s3_cg.py`, `s3_nose.py`
+- Scripts (run through a script add-in with `fmcp.py`): `stage03/s3_inspect2.py`, `s3_floor.py`, `s3_cg.py`, `s3_nose.py`
   (read-only audit), `s3_checkpoint.py`, `s3_build.py` (geometry, parametric), `s3_fix.py`, `s3_trim.py`, `s3_trim2.py`
   (clash fixes), `s3_validate.py`, `s3_save.py`, `s3_balance.py` (+ `s3_balance_results.txt`, `s3_validate_results.txt`).
 - Lesson recorded: an uncaught exception in a script run through the add-in reverts the document to its last saved state

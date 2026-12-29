@@ -1,5 +1,5 @@
 import adsk.core, adsk.fusion, traceback, math, os
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 R = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/export'
 def run(context):
   out = []

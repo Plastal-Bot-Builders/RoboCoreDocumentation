@@ -105,7 +105,7 @@ Sections 1–9 below describe Rev A and are **superseded** where they conflict;
 - **Casters:** ball-caster stacks at (±105, 0) under the deck, ground
   clearance 12 mm.
 - **Placement transforms** for the real components (applied in the Fusion doc
-  via MCP, occurrence `transform2` + snapshot): PCB = Rz(−90°) + t(96.5,
+  by script, occurrence `transform2` + snapshot): PCB = Rz(−90°) + t(96.5,
   136.3, 47); battery = R:(x,y,z)→(z,x,y) + t(−90.7, 0, 15); left motor =
   Ry(+90°) + t(−13.9, 29, 63.9); right motor = Rz(180°)·Ry(−90°) + t(−41.9,
   −29, −3.9). Translations in mm.

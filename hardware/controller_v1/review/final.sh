@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Silkscreen pass, final DRC, install into the project (with backup), project DRC + parity, fab outputs, renders.
 set -e
-SP="/private/tmp/claude-501/-Users-fred-RoboCoreProjects/fbd9eaa8-5087-46dd-9f98-902329523d72/scratchpad"
+SP="/private/tmp/robocore"
 D="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore"
 PY=/Applications/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3
 K=/Applications/KiCad.app/Contents/MacOS/kicad-cli

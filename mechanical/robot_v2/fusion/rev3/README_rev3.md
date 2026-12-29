@@ -192,7 +192,7 @@ The base set takes roughly 11–14 h on an A1 mini at standard PETG speeds, the 
 8. **No clips over the wheels** (−25 < y < 25 on the sides): the tyre tops come up inside the rail there.
 
 ## Regenerating
-In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog or through Claude:
+In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog:
 ```python
 import sys; sys.path.insert(0, '<this folder>/fusion')
 import build_robot; print(build_robot.main())        # all steps, or main(['chassis_shell', 'chassis_cradle', ...])
@@ -202,5 +202,5 @@ import export; export.print_files(); export.sled_variants(); export.assembly_fil
 build_robot.apply_scheme('orange')                     # or 'teal'
 ```
 - **The chassis is built in seven steps** (`chassis_shell`, `_cradle`, `_front`, `_holes`, `_bus`, `_detents`, `_finish`), so each fits in one Fusion call.
-- **Long checks** (the full interference run) can outlast one MCP call; `checks.interference(log=path)` writes its progress to a file.
+- **Long checks** (the full interference run) can outlast one script call; `checks.interference(log=path)` writes its progress to a file.
 - **Rebuilt parts can come back as "Wheel (1)".** Fusion keeps a deleted part's name reserved until the file is reopened, and the scripts match on the base name, so nothing breaks.

@@ -6,7 +6,7 @@ rebuilt on the production V2 board.
 
 > **Superseded on 2026-11-09 by the Fusion build** (`BalanceBot_build_2026-11-09.md`): red DG01D-E motors, 3 × 18650 holder lying flat between the motors under the board, Ø80 wheels. This brief is kept for the reasoning, test plan and firmware outline, which still apply.
 
-Status (at the time): **concept and massing model done; the Fusion build had not started** because Fusion's MCP endpoint is wedged
+Status (at the time): **concept and massing model done; the Fusion build had not started** because Fusion's script endpoint is wedged
 (127.0.0.1:27182 accepts connections and drops them, the desktop connector times out, Fusion itself idle at 8 % CPU —
 the same failure as 2026-11-04, which only a Fusion restart fixed).
 
@@ -87,7 +87,7 @@ pack), nickel strip or a 2-cell holder, and a female XT30 pigtail (Fred has none
 ## 5. Board integration and dependencies
 
 - **E-015 blocks the motors**: J301/J302 are back to front for the XRP motors. The balancer cannot drive or read its wheels
-  until the reversed cable that the PCB chat is preparing is confirmed (motor controls in the board twin are paused for the
+  until the reversed cable is confirmed (motor controls in the board twin are paused for the
   same reason).
 - IMU axes: board X = antenna edge, Y = left edge, Z up (U202 is rotated 90° on the board; the firmware remaps). The
   bring-up sketch runs the IMU at 104 Hz; the balancer needs 416 Hz, gyro ±500 dps, accel ±4 g, read on INT1 data-ready.

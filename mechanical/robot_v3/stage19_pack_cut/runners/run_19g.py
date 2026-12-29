@@ -1,5 +1,5 @@
 # Ran on 4 Nov 2026 at 11:18, after the Fusion restart (log: checks/run_19g_log.txt); saved as "Stage 19e" by run_19g_save.py.
-"""Fusion runner, Stage 19e (prepared 4 Nov, NOT yet run: the Fusion MCP endpoint stopped answering).
+"""Fusion runner, Stage 19e (prepared 4 Nov, NOT yet run: Fusion's script endpoint stopped answering).
 Cuts the 'cut_g' features from pc_features.json:
   * tray copy + Stage 18 frame: the y 72.5 lift-servo post extension starts at y 70.5 (strip y 69.5..70.5), so the
     servo's output boss clears it while the servo is dropped in 2.7 mm left of its place (Stage 10 rev 4 order);

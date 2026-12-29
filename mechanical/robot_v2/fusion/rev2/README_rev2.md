@@ -125,7 +125,7 @@ Settings: 0.2 mm layers, 3 walls, 25 % gyroid (wheels and door 30 %, caster 100 
 Motor swap: remove the ring (4 screws) and unplug the encoder. Then either undo the 2 motor screws through the wheel holes (2 mm hex key), or take off the wheel (1 screw) and pod (2 screws) first.
 
 ## Regenerating
-In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog or through Claude:
+In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog:
 ```python
 import sys; sys.path.insert(0, '<this folder>/fusion')
 import build_robot; print(build_robot.main())        # all steps; or main(['chassis', 'chassis_upper', ...])

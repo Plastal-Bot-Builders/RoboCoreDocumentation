@@ -265,6 +265,6 @@ Fusion scripts make `model_src/` again (about 11 MB).
 ## Next
 
 1. Free the leg joints (stiffer legs) and try 1.16's leg poses again.
-2. Measure the motors (counts per turn, speed, torque) and tune; the ML & AI chat's trained controller can later
+2. Measure the motors (counts per turn, speed, torque) and tune; the trained controller can later
    replace the LQR in `wheel_leg.h`.
 3. Verify Bluetooth LE on the board with Android and iOS, including STOP and loss of contact.

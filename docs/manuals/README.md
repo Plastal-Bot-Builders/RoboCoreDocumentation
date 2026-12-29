@@ -29,7 +29,7 @@ IDE versions it covers.
 
 ## Rebuilding the Quick Start in Figma
 
-The claude.ai Figma connector stops at the Starter plan's tool-call limit, so the pages are built by a local plugin:
+Figma's Starter plan limits automated edits, so the pages are built by a local plugin:
 
 1. `python3 figma-plugin/serve.py 8771` (serves `assets/`, saves exports to `figma-plugin/out/`).
 2. In Figma desktop, with this file open: Plugins → Development → RoboCore Docs Builder. (First time: Import plugin from

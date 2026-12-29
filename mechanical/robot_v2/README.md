@@ -197,7 +197,7 @@ From the 14 October DFMA brief, reviewed in `docs/Review_DFMA_brief_2026-10-14.m
 ## Chassis, topology-optimized (2026-10-24)
 Fred asked for the same treatment on the chassis, deck and sides, while keeping his 40 hand features (wall sweeps and
 mirrors, the groove-band joins, the rear corners, the front side cuts). The chassis is never regenerated any more: its
-geometry was read from the **live Fusion body** by point-containment rasters (`scratchpad/q_chassis.py`, `q_walls.py`
+geometry was read from the **live Fusion body** by point-containment rasters (`work/q_chassis.py`, `q_walls.py`
 → `topo/chassis_state.json`, `wall_rasters.json`, `motor_wall_rasters.json`) and the windows were cut on that body.
 - **Deck** (`topo/chassis_deck_topo.py`): a 2.5D voxel model of the 2.5 mm deck (1.25 mm voxels, through-windows only,
   the deck is the bed face so any shape prints), the walls below as supports, loads only on material that always stays
@@ -215,7 +215,7 @@ geometry was read from the **live Fusion body** by point-containment rasters (`s
   loads), the rear wall (chevrons, logo, battery opening), the wheel-section skins (hubs, fenders, Fred's skin cut).
 - Together 11.7 cm³ of solid material, 195.0 → 183.3 cm³ (−6 %), chassis mass estimate 130.6 → 124.7 g; interference, overhang, balance and line-sensor checks unchanged. Polygons: `topo/chassis_deck_result.json`,
   `topo/chassis_walls_result.json`; pictures `topo/chassis_deck_proposal.png`, `chassis_walls_proposal.png`,
-  `renders/rev6_topo/chassis_*.png`. To redo: re-raster the body, rerun the two scripts, cut with `scratchpad/b_chassis_cuts.py`.
+  `renders/rev6_topo/chassis_*.png`. To redo: re-raster the body, rerun the two scripts, cut with `work/b_chassis_cuts.py`.
 
 ## Fasteners, rev 6 (Task A, 2026-10-14): no heat-set inserts
 Community feedback (EO, alexchunlin on the Every Flavor Robotics Discord): heat-set inserts are too fiddly for a school.
@@ -503,7 +503,7 @@ The base robot needs **8 screws and 2 nuts, no inserts**. There is no battery sc
 14. **Battery holder to motor gap (5b, 14 Oct):** in the model the holder's case passes **0.9 mm** from the DG01D-E's encoder end, through the rail-wall window (worst case about 0.4 mm with the holder's play between the rails). The motor is a community model, so measure this on a real DG01D-E before the first print. If it really is that close, `MOTOR_IN` 40.5 → 41.2 moves both motors out 0.7 mm; the wheel-section skin follows and the robot gets 1.4 mm wider.
 
 ## Regenerating
-In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog or through Claude:
+In Fusion, with **RoboCore V2 Robot** open, run from the Scripts dialog:
 ```python
 import sys; sys.path.insert(0, '<this folder>/fusion')
 import build_robot; print(build_robot.main())        # all steps, or main(['chassis_shell', 'chassis_cradle', ...])
@@ -516,9 +516,9 @@ build_robot.apply_scheme('construction')               # or 'teal', 'orange'
   (sweeps, mirrors and wall extrudes along the front and rear sections), the Arm base 9 (the cab restyle) and the Arm
   12 (0.4 mm chamfers on its bottom edges). **Do not run the `chassis_*`, `arm_base` or `arm` steps on the live
   document:** they delete and rebuild the part and those features with it. Add new features on the existing bodies
-  instead, the way the topology windows were cut (`scratchpad/b_arm_topo.py` pattern: `_yz_extrude` on the live
+  instead, the way the topology windows were cut (`work/b_arm_topo.py` pattern: `_yz_extrude` on the live
   component). The generator steps remain the record of the designed geometry and the way to rebuild from scratch.
 - **The last steps are `hardware`** (screws, inserts, nuts and horns, placed with the arm level), **`joints`** (grounding, rigid groups, joints and the jaw motion link) **and `pose`**. Rebuilding a part removes the joints that use it, so run `hardware`, `joints` and `pose` again afterwards.
 - **The chassis is built in nine steps** (`chassis_shell`, `_cradle`, `_front`, `_holes`, `_bus`, `_detents`, `_finish`, `_style`, `_tread`), so each fits in one Fusion call. `chassis_style` is slow (about 25 min, mostly the two badge logos). Rebuild from `chassis_shell` after any change: each step adds to the body that the steps before it made.
-- **Long checks** (the full interference run) can outlast one MCP call; `checks.interference(log=path)` writes its progress to a file.
+- **Long checks** (the full interference run) can outlast one script call; `checks.interference(log=path)` writes its progress to a file.
 - **Rebuilt parts can come back as "Wheel (1)".** Fusion keeps a deleted part's name reserved until the file is reopened, and the scripts match on the base name, so nothing breaks.

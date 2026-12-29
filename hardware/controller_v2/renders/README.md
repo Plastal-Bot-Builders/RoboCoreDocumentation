@@ -6,7 +6,7 @@ Studio renders of the V2 controller board, for every RoboCore project: the IDE, 
 - script: `~/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/tools/blender/render_board.sh`
 - full output: `RoboCore_V2/docs/renders/blender/` in that checkout
 
-The script publishes this folder automatically. Don't edit the images here. Ask the PCB chat for new shots or changes.
+The script publishes this folder automatically. Don't edit the images here. New shots come from the board render script.
 
 ## The shots
 

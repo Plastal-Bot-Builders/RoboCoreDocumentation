@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Stages 2-4 + Freerouting on the scratch board produced by pipeline.sh
 set -e
-SP="/private/tmp/claude-501/-Users-fred-RoboCoreProjects/fbd9eaa8-5087-46dd-9f98-902329523d72/scratchpad"
+SP="/private/tmp/robocore"
 PY=/Applications/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3
 K=/Applications/KiCad.app/Contents/MacOS/kicad-cli
 F() { grep -v -e Fontconfig -e stdpbase -e "Debug:" -e "memory leak" || true; }

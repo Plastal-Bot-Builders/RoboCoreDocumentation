@@ -1,7 +1,7 @@
 import sys, importlib, math, traceback
 import adsk.core, adsk.fusion
 V2F = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot/fusion'
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 for p in (V2F, SP):
     if p not in sys.path: sys.path.insert(0, p)
 SERVO_T = [0.0, 0.0, 1.0, -2.43, 1.0, 0.0, 0.0, 5.8, 0.0, 1.0, 0.0, 7.46, 0.0, 0.0, 0.0, 1.0]

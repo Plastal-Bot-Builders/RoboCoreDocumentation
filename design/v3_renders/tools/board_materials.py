@@ -1,4 +1,4 @@
-"""Material map for the KiCad board.glb, copied from RoboCore_V2/tools/blender/render_board.py (the PCB chat's
+"""Material map for the KiCad board.glb, copied from RoboCore_V2/tools/blender/render_board.py (the board render's
 studio renders) so the board on the robot looks the same as in the board renders. finish(m) is called for every
 material the glTF import creates."""
 import bpy

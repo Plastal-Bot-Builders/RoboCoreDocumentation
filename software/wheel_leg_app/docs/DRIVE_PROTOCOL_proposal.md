@@ -6,7 +6,7 @@ MuJoCo simulation's reference balance controller on the board (built and checked
 tried on the robot). 1.6 also has the board-only additions marked **1.6** below.
 
 It **adds** to the twin protocol (`RoboCore_V2/docs/RoboCore_V2_twin_protocol.md`, firmware `v2_bringup`). No existing
-command or message changes. For the PCB chat (owner of the protocol) and the ML & AI chat (owner of the balance policy)
+command or message changes. For the board work (which owns the protocol) and the machine learning work (which owns the balance policy)
 to accept, change or replace.
 
 ## How the app knows a robot can drive

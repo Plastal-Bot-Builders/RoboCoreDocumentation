@@ -43,7 +43,7 @@ if ! PYTHONPATH=$CACHE/pylib python3 -c "import PIL" 2>/dev/null; then
 fi
 PYTHONPATH=$CACHE/pylib python3 $HERE/finish.py $OUT
 
-# 4. publish to the shared RoboCore repo, where the software and design chats pick them up
+# 4. publish to the shared RoboCore repo, where the software and design work picks them up
 SHARED=${ROBOCORE_SHARED:-$SHARED_DEFAULT}
 if [[ -d ${SHARED:h} ]]; then
   PYTHONPATH=$CACHE/pylib python3 $HERE/share.py $OUT $SHARED $PREFIX

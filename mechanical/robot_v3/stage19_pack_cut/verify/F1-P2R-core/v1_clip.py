@@ -10,7 +10,7 @@ import cadquery as cq
 from OCP.gp import gp_Trsf
 from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
 
-S = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/'
+S = '/private/tmp/robocore/'
 PC = S + 'pc/'
 OUT = PC + 'verify/F1-P2R-core/'
 v = sys.argv[1]

@@ -1,7 +1,7 @@
 #!/bin/zsh
-# Rebuild schematic + PCB rework from the pre-rework backups. Writes only to the scratchpad unless INSTALL_SCH=1.
+# Rebuild schematic + PCB rework from the pre-rework backups. Writes only to a work folder unless INSTALL_SCH=1.
 set -e
-SP="/private/tmp/claude-501/-Users-fred-RoboCoreProjects/fbd9eaa8-5087-46dd-9f98-902329523d72/scratchpad"
+SP="/private/tmp/robocore"
 D="/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore"
 B="$D/RoboCore-backups/before-power-rework_2026-10-01"
 PY=/Applications/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/bin/python3

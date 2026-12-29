@@ -1,4 +1,4 @@
-"""Publish the board renders to the shared RoboCore repo, for the software and design chats.
+"""Publish the board renders to the shared RoboCore repo, for software and design.
 
     python3 share.py SRC DST      (needs Pillow; render_board.sh runs it last)
 

@@ -4,7 +4,7 @@ The report is `../docs/Stage19_pack_cut_2026-11-03.md`. Fusion doc **RoboCore V3
 
 * versions "Stage 19a" to "Stage 19e" are saved, as Data Panel versions 152 to 156;
 * all five are uploaded: 19a to 19d by 05:03 on 4 Nov, 19e at 13:46 (`checks/fusion_DocumentSaved_lines.txt`);
-* 19e was run on 4 Nov at 11:18. Fusion's MCP endpoint had stopped answering at about 10:05, and Fusion had to be
+* 19e was run on 4 Nov at 11:18. Fusion's script endpoint had stopped answering at about 10:05, and Fusion had to be
   restarted first.
 
 ## Coordinates
@@ -48,13 +48,13 @@ Fusion's internal unit is cm.
   tray. An old occurrence in it snaps back if you move it.
 * **Positions.** Moving an occurrence through its proxy and capturing works for new occurrences. Read positions back
   after the capture, not before.
-* **MCP harness.** Every Fusion MCP script must define its own `run()`. One export runner without it re-ran the previous
+* **Script harness.** Every Fusion script must define its own `run()`. One export runner without it re-ran the previous
   script's `run()`. That repeated the P2 relief cut, a no-op whose six duplicate timeline items were deleted again.
-* **MCP endpoint wedged.** On 4 Nov at about 10:05 Fusion's MCP endpoint (127.0.0.1:27182) accepted connections and
+* **Script endpoint wedged.** On 4 Nov at about 10:05 Fusion's script endpoint (127.0.0.1:27182) accepted connections and
   dropped them (curl exit 52, empty reply) while Fusion sat idle. Only a Fusion restart fixed it, and the design
   reopened at version 155 (19d) with nothing lost. After the restart, this session's user-scope "fusion" server stayed
   failed; the desktop "Autodesk Fusion" connector worked from its second call.
-* **Long MCP calls.** A call that runs past the MCP timeout ("Request timed out") keeps running in Fusion. Have every
+* **Long script calls.** A call that runs past the script timeout ("Request timed out") keeps running in Fusion. Have every
   runner write its own log file, and wait for the file rather than re-running the script.
 * **Writing files from Fusion scripts.** Timeline item names hold non-ASCII ("–", "Ø"), so open log files with
   `encoding='utf-8'`. Otherwise the write fails after the file is created, leaving it empty (the first

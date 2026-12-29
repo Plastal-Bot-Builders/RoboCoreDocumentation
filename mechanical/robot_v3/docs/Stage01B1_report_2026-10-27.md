@@ -62,6 +62,6 @@ on the v7 baseline before 01B.2, so every later cut gets a before/after number.
 pre-check probes → hide reference → save checkpoint → origin-offset plane + named sketch from `s1a_layout.py` + one
 named cut limited to z 10..15 on the Tray body → validation (body count, faces, volume vs expected, probes, timeline
 health vs baseline, interference) → save → views → report. Scripts: `s1b_precheck.py`, `s1b_cut2.py`, `s1b_validate.py`
-(session scratchpad; to be copied into `stage01/` for 01B.2).
+(work folder; to be copied into `stage01/` for 01B.2).
 
 **Not done, awaiting your review**: S1, S3, B1, B2, B3.

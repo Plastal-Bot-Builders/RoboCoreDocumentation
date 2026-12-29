@@ -1,4 +1,4 @@
-== bc_19e slide0: 78 poses -> /private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/pc/verify/v19e/wayin2/v4_bc_19e_slide0.jsonl
+== bc_19e slide0: 78 poses -> /private/tmp/robocore/pc/verify/v19e/wayin2/v4_bc_19e_slide0.jsonl
 slide0    dx -2.7000 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.1459 splin=2.2444 label=0.0459 label=8.8601 cable=13.8378 faces=0.0459  (14 s)
 slide0    dx -2.6500 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.1459 splin=2.2442 label=0.0459 label=8.8110 cable=13.8378 faces=0.0459  (27 s)
 slide0    dx -2.6000 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.1459 splin=2.2442 label=0.0459 label=8.7620 cable=13.8378 faces=0.0459  (41 s)
@@ -78,7 +78,7 @@ slide0    dx -0.0200 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox
 slide0    dx -0.0100 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.0906 splin=2.2442 label=0.0459 label=6.2426 cable=13.8378 faces=0.0459  (1350 s)
 slide0    dx +0.0000 dz   0.000  dmin 0.0459 label_bot [vertex v1351 vertex bbox x 0.851..0.851 y 55.489..55. vs frame f43 plane z=70.7500 n+z] case=0.0806 splin=2.2442 label=0.0459 label=6.2330 cable=13.8378 faces=0.0459  (1374 s)
 == done bc_19e slide0 in 1374 s
-== bc_19e slide05: 78 poses -> /private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/pc/verify/v19e/wayin2/v4_bc_19e_slide05.jsonl
+== bc_19e slide05: 78 poses -> /private/tmp/robocore/pc/verify/v19e/wayin2/v4_bc_19e_slide05.jsonl
 slide05   dx -2.7000 dz   0.500  dmin 0.3059 case      [face f483 cyl r6.0000 axis x at (y 64.0041, z 76.9 vs frame e31 edge bbox x 14.750..14.750 y 70.310..70.] case=0.3059 splin=1.7547 label=0.5459 label=8.8601 cable=14.0064 faces=0.3059  (19 s)
 slide05   dx -2.6500 dz   0.500  dmin 0.3059 case      [face f483 cyl r6.0000 axis x at (y 64.0041, z 76.9 vs frame e31 edge bbox x 14.750..14.750 y 70.310..70.] case=0.3059 splin=1.7544 label=0.5459 label=8.8110 cable=14.0064  (26 s)
 slide05   dx -2.6000 dz   0.500  dmin 0.3059 case      [face f483 cyl r6.0000 axis x at (y 64.0041, z 76.9 vs frame e31 edge bbox x 14.750..14.750 y 70.310..70.] case=0.3059 splin=1.7544 label=0.5459 label=8.7620 cable=14.0064  (33 s)
@@ -158,7 +158,7 @@ slide05   dx -0.0200 dz   0.500  dmin 0.1006 case      [vertex v849 vertex bbox 
 slide05   dx -0.0100 dz   0.500  dmin 0.0906 case      [vertex v849 vertex bbox x 14.669..14.669 y 73.354..7 vs frame f13 plane x=14.7500 n-x] case=0.0906 splin=1.7544 label=0.5459 label=6.2426 cable=14.0064 faces=0.0906  (737 s)
 slide05   dx +0.0000 dz   0.500  dmin 0.0806 case      [vertex v849 vertex bbox x 14.669..14.669 y 73.354..7 vs frame f13 plane x=14.7500 n-x] case=0.0806 splin=1.7544 label=0.5459 label=6.2330 cable=14.0064 faces=0.0806  (752 s)
 == done bc_19e slide05 in 752 s
-== bc_19e desc:-2.7: 229 poses -> /private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/pc/verify/v19e/wayin2/v4_bc_19e_desc_-2.7.jsonl
+== bc_19e desc:-2.7: 229 poses -> /private/tmp/robocore/pc/verify/v19e/wayin2/v4_bc_19e_desc_-2.7.jsonl
 desc:-2.7 dx -2.7000 dz  25.000  dmin 10.4499 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=10.4499 splin=14.5491 label=13.5811 label=24.1778 cable=23.6214 faces=10.4499  (4 s)
 desc:-2.7 dx -2.7000 dz  24.500  dmin 9.9526 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=9.9526 splin=14.0491 label=13.2061 label=23.7133 cable=23.3088  (6 s)
 desc:-2.7 dx -2.7000 dz  24.000  dmin 9.4556 case      [vertex v873 vertex bbox x 16.469..16.469 y 69.904..6 vs frame v26 vertex bbox x 14.750..14.750 y 70.310..7] case=9.4556 splin=13.5491 label=12.8396 label=23.2503 cable=23.0026  (9 s)

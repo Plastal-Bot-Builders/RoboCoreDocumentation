@@ -166,8 +166,7 @@ docs/              Specification, costing and sourcing, component lists and supp
   wheel_leg/         The wheel-legged robot: findings and results, and the complete documentation (PDF)
   build_list/        Robot parts list and shopping list for testers (PDFs and the scripts that build them)
   v3_metal_parts/    V3 metal parts and wheels sheet (PDF)
-  progress_tracker/  Project progress tracker page and its seed data
-  board_tests/       V2 board test checklist page and probe-point picture
+  board_tests/       V2 board probe-point pictures
 tools/             sync_from_sources.sh: copies the working sources into this repo
 ```
 

@@ -1,4 +1,4 @@
-"""Shared helpers for the balance-bot Fusion build scripts (run through the MCP add-in with a loader that exec()s
+"""Shared helpers for the balance-bot Fusion build scripts (run through a script add-in with a loader that exec()s
 the stage file). World frame: x right, y forward, z up, ground z = 0, axle on the x axis at z = AXLE_Z. Units mm."""
 import sys, math
 import adsk.core, adsk.fusion

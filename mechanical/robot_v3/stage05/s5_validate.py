@@ -1,7 +1,7 @@
 import sys, importlib, math, traceback, re
 import adsk.core, adsk.fusion
 V2F = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot/fusion'
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 if V2F not in sys.path: sys.path.insert(0, V2F)
 HOLES = {'FL': (-30.5, 26.65), 'FR': (30.6, 26.25), 'RL': (-30.95, -26.8), 'RR': (30.85, -26.95)}
 def run(context):

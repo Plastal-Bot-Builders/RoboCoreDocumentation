@@ -48,7 +48,7 @@ def imp(p, dx=225.6):
 fr = imp(S + 'step/%s_native.step' % STEPS['frame'])
 br = imp(S + 'step/%s_native.step' % STEPS['bridge'])
 dk = imp(S + 'step/%s_native.step' % STEPS['deck'])
-fr17 = imp('/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/fred_edit/frame_fred_native.step')
+fr17 = imp('/private/tmp/robocore/fred_edit/frame_fred_native.step')
 PRINTED = {'frame18': fr, 'bridge18': br, 'deck18': dk}
 for nm, s in (('frame' + TAG, fr), ('bridge' + TAG, br), ('deck' + TAG, dk), ('frame17 (Fred, before Chamfer5)', fr17)):
     b = s.BoundingBox()

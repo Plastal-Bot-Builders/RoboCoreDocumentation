@@ -1,5 +1,5 @@
 import adsk.core, adsk.fusion, traceback, math, re
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 def run(context):
   out = []
   try:

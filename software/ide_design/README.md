@@ -130,7 +130,7 @@ The same data is in [`docs/behaviour-spec.md`](docs/behaviour-spec.md). It comes
 
 ## Rebuilding
 
-The Figma MCP on the Starter plan has a monthly call limit, so a local development plugin generates the file:
+Figma's Starter plan has a monthly call limit, so a local development plugin generates the file:
 
 1. In Figma desktop, open the file and go to **Plugins → Development → Import plugin from manifest…**, then choose `figma-plugin/manifest.json`. This is a one-time step.
 2. Go to **Plugins → Development → RoboCore IDE Design Builder**:

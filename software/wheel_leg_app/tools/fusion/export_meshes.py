@@ -3,7 +3,7 @@
 # One of the two read-only Fusion scripts that export the robot for the phone app's 3D view.
 # Run order: export_probe.py, then export_meshes.py, then `python3 tools/make_model.py` and `python3 tools/build.py`.
 #
-# How to run: as a Fusion script (Utilities > Add-Ins > Scripts), or through the Fusion MCP with readOnly: true.
+# How to run: as a Fusion script (Utilities > Add-Ins > Scripts).
 # The document "RoboCore Wheel-Leg Bot v2.1" must be OPEN, but it does not have to be the one in front: the script
 # finds it by name and never switches documents, changes or saves anything. Export it with every joint at 0
 # (links level); make_model.py stops if a joint is not at zero.

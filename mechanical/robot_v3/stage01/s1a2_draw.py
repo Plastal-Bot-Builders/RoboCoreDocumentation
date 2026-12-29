@@ -2,7 +2,7 @@ import json, math, matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle, Circle, Arc
 import s1a_layout as L1, s1a2_layout as L2
-loops = json.load(open('/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/floor_loops.json'))
+loops = json.load(open('/private/tmp/robocore/floor_loops.json'))
 fig = plt.figure(figsize=(17, 12)); fig.patch.set_facecolor('white')
 ax = fig.add_axes([0.0, 0.0, 0.62, 1.0]); bx = fig.add_axes([0.63, 0.52, 0.36, 0.44]); cx_ = fig.add_axes([0.63, 0.03, 0.36, 0.46])
 outer = [l for l in loops if l['outer']][0]['pts']

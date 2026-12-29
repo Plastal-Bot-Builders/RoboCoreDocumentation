@@ -96,7 +96,7 @@ The remaining 155 DRC warnings don't affect manufacturing:
   - `fab_export.sh` + `bom_finish.py`: PCBWay outputs.
 - **Backups:**
   - `RoboCore-backups/before-power-rework_2026-10-01/` has the original schematic sheets, board and project file. `RoboCore_pre-install_1740.kicad_pcb` is the board exactly as it was before this install.
-  - Older: `RoboCore-backups/RoboCore_before-claude-fixes_2026-09-30.kicad_pcb` and `RoboCore_before-pcbway-rules_2026-10-01.kicad_pro`.
+  - Older: `RoboCore-backups/RoboCore_before-fixes_2026-09-30.kicad_pcb` and `RoboCore_before-pcbway-rules_2026-10-01.kicad_pro`.
 
 ## For V2
 - Replace the **MPU-6050** with a current IMU; the MPU-6050 is an older part with uncertain supply.

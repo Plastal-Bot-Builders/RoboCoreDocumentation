@@ -1,7 +1,7 @@
 # RoboCore Play: phone app concept
 
 A playful companion app for the RoboCore robot (the V3 robot, Stage 18 V-wheel version, with the RoboCore V2 controller), over Bluetooth LE or Wi-Fi. Started 2026-11-02 from Fred's request to
-reference the ELEGOO app. Clickable prototype (10 phone screens): https://claude.ai/artifact/TWJvQvYBrxEMPDdEgzkQNA
+reference the ELEGOO app. A clickable prototype has 10 phone screens.
 Figma: page "08 — RoboCore Play" in the RoboCore IDE design file (P7i2WBM8G96B2fTPHpp8yi), 39 frames with prototype
 links, built by `figma-plugin/` (see its README).
 

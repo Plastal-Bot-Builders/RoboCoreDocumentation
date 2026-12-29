@@ -1,6 +1,6 @@
 # RoboCore V1 — BOM availability check (Digi-Key, 2026-10-02)
 
-Checked with the KiCad MCP server's Digi-Key tools (US site, USD, cut-tape prices for 1 pc).
+Checked with KiCad's Digi-Key tools (US site, USD, cut-tape prices for 1 pc).
 
 ## Needs attention
 | Part | Ref | Digi-Key status | Notes |

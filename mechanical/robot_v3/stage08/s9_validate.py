@@ -1,7 +1,7 @@
 import sys, importlib, math, traceback, json
 import adsk.core, adsk.fusion
 V2F = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot/fusion'
-SP = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad'
+SP = '/private/tmp/robocore'
 EXP = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/export'
 if V2F not in sys.path: sys.path.insert(0, V2F)
 READY = [('Tray', 'RoboCore_V2_Tray'), ('Upper bridge', 'RoboCore_V2_Upper_bridge'), ('Servo bridge', 'RoboCore_V2_Servo_bridge'), ('Ultrasonic housing', 'RoboCore_V2_Ultrasonic_housing'), ('Arm', 'RoboCore_V2_Arm_V3copy_relief'), ('Jaw L', 'RoboCore_V2_Jaw_L_V3copy'), ('Jaw R', 'RoboCore_V2_Jaw_R_V3copy_tailtrim')]

@@ -5,7 +5,7 @@ at the prong tips: torsion = +F right / -F left, bending = +F both. Numbers are 
 import json, numpy as np, scipy.sparse as sp, scipy.sparse.linalg as spl
 import s1a_layout as L1, s1a3_layout as L3
 H = 4.0
-loops = json.load(open('/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/floor_loops.json'))
+loops = json.load(open('/private/tmp/robocore/floor_loops.json'))
 outer = [l for l in loops if l['outer']][0]['pts']
 def pip(pt, poly):
     x, y = pt; ins = False; n = len(poly)

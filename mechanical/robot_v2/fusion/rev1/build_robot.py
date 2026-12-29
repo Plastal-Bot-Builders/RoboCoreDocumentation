@@ -1,6 +1,6 @@
 """Builds the RoboCore V2 robot (XRP-inspired) in the active Fusion design.
 
-Run from Fusion (Scripts and Add-Ins, or the Fusion MCP) with:
+Run from Fusion (Scripts and Add-Ins) with:
     import sys; sys.path.insert(0, '<this folder>'); import build_robot; build_robot.main()
 Each step deletes and rebuilds its own component, so steps can be re-run.
 """

@@ -8,7 +8,7 @@ In text the robot is just "RoboCore"; the board is the "RoboCore V2 controller".
 ## Redo everything after the robot changes
 
 1. **Export from Fusion (read-only).** With "RoboCore V3 Robot" open, run `tools/fusion_export_s18.py` through the Fusion
-   MCP script tool with `readOnly: true`. It takes about a minute and writes `fusion_export/index.json` and `meshes.bin`.
+   script tool with `readOnly: true`. It takes about a minute and writes `fusion_export/index.json` and `meshes.bin`.
    It never changes the design, so Fred's unsaved edits are safe. It turns on the motors, wheels and tyres even when they
    are hidden in his working state.
 2. **Render.** `tools/render_all.sh` renders the colour set (about 40 minutes). Then:
@@ -37,7 +37,7 @@ In text the robot is just "RoboCore"; the board is the "RoboCore V2 controller".
 | File | What it does |
 |---|---|
 | `tools/fusion_export_s18.py` | read-only Fusion export: one mesh per body, one matrix per instance, the effective appearance |
-| `tools/scene.py` | Blender scene: brand PETG materials, the KiCad board (`board_materials.py`, from the PCB chat), lift posing |
+| `tools/scene.py` | Blender scene: brand PETG materials, the KiCad board (`board_materials.py`, from the board renders), lift posing |
 | `tools/render_v3.py` | studio renders (the event set-up), `ONLY` / `ONLY_MAT` part filters, `FRAME_POSES` |
 | `tools/lineart_v3.py` | Freestyle line drawings (`ONLY` for single parts) |
 | `tools/finish.py`, `finish_lineart.py`, `arm_motion.py` | finishing |

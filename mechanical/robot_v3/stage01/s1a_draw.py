@@ -2,7 +2,7 @@ import json, matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Rectangle, Circle
 import s1a_layout as LY
-loops = json.load(open('/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d74760b1-d1b8-4bd6-a0d9-2e0436da6afd/scratchpad/floor_loops.json'))
+loops = json.load(open('/private/tmp/robocore/floor_loops.json'))
 fig, ax = plt.subplots(figsize=(11, 12)); fig.patch.set_facecolor('white')
 outer = [l for l in loops if l['outer']][0]['pts']; inner = [l for l in loops if not l['outer']]
 ax.add_patch(Polygon(outer, closed=True, fc='#d8d4cc', ec='#333', lw=1.5, zorder=1))

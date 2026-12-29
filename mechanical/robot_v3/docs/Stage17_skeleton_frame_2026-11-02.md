@@ -76,7 +76,7 @@ re-running `s17_frame.py` would lose them. Later stages must start from this fra
 * **Front wells closed at the back:** a full-height wall at y 56.2–58.45 (to z 24.5), from the rib to the outer wall.
 * **Rear end walls:** raised slightly. The wheels are still open at the top.
 * **Volume:** 109.07 → 109.63 cm³. The corners add 0.6 cm³; the rest of the frame changes by less than 0.1 cm³.
-* **Offline checks** (`scratchpad fred_edit/check`):
+* **Offline checks** (`fred_edit/check`):
   * still one solid, flat base at z 10.5;
   * wheels, M5 screws and nuts touch only the collars and walls, as before;
   * the tread clears the new end walls by 1.0 mm at the front and back of every wheel;

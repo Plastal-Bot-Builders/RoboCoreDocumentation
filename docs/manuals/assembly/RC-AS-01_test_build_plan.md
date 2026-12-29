@@ -6,7 +6,7 @@ something, settle the magenta draft tags, take reference photos, and turn the re
 kit-prep sheet RC-KP-01.
 
 **Not the goal:** improving the design during the build. Write a design problem down, work around it if you can, and
-send it to the Mechanical-Design chat afterwards.
+send it to the mechanical design work afterwards.
 
 ## 1. What must be ready
 
@@ -40,8 +40,7 @@ Status from the notes as of 15 Nov. Please correct anything that has changed.
 
 * **Source:** Fusion "RoboCore V3 Robot", **version 156 (Stage 19e) or later**. Older prints miss Stage 19 changes.
   * The Stage 18 frame is already exported: `mech/robot_v3/stage19_pack_cut/step_after_s18/frame18_native.step`.
-  * Export the rest from Fusion. **Fred decided (15 Nov): the Mechanical-Design chat makes the print files.** Paste
-    in `~/RoboCoreProjects/Handoff_to_Mechanical-Design_print_files_2026-11-15.md`. Output goes to
+  * Export the rest from Fusion. Output goes to
     `mech/robot_v3/export/stage18_test_build/`.
 * **Parts:**
   * PETG: frame, upper bridge with handle, battery cradle, rear deck, lift arm L and R, lift link L and R, gripper head,
@@ -139,7 +138,7 @@ Time each job:
 
 1. **Guide rev B:** fix the words and order, replace the draft tags, add photos where a picture wasn't clear enough, and
    re-render any changed steps (`assembly_steps.py`, then the plugin).
-2. **Design issues:** send them as one list to the Mechanical-Design chat.
+2. **Design issues:** send them as one list to the mechanical design work.
 3. **Software:**
    * the IDE gets a "Servo centre" example;
    * the firmware gets the lift floor limit (about −44°), the arm angle at servo centre and the servo ports.

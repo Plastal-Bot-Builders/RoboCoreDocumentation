@@ -1,6 +1,6 @@
 """Compact Digi-Key availability check for RoboCore V2 part numbers.
 
-Uses the KiCad MCP server's Digi-Key client (credentials stay in ~/code/KiCAD-MCP-Server/.env and are never printed).
+Uses KiCad's Digi-Key client (credentials stay in ~/code/KiCAD-MCP-Server/.env and are never printed).
 usage: ~/code/KiCAD-MCP-Server/venv/bin/python tools/dk_check.py [MPN ...]
 """
 import os, sys

@@ -20,7 +20,7 @@ from OCP.GProp import GProp_GProps
 from OCP.BRepGProp import BRepGProp
 
 PC = '/Users/fred/Projects/Gypul_The_Balancing_Robot/PCB-Design/RoboCoreDesign/RoboCore_V2/mech/robot_v3/stage19_pack_cut/'
-S18 = '/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/scratchpad/s18/step/'
+S18 = '/private/tmp/robocore/s18/step/'
 OUT = PC + 'verify/F3-s18-front-kit-tab/'
 TA = json.load(open(PC + 'pc_after_transforms.json'))
 TS = json.load(open(PC + 'pc_after_transforms_s18.json'))

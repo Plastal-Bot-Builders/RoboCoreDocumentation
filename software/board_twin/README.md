@@ -268,8 +268,8 @@ Tried end to end against the demo board: stream at 50 Hz, orientation (the real 
 16.8°), buttons, LED, beep, servos, motors with the USB-only collapse and with the battery, STOP, restart detection,
 disconnect.
 
-First connection to the real V2-01 in Chrome (2026-11-08, PCB chat with Fred): opening the port restarts the board, so
-the first `stream on` was lost and the page waited for ever. Fixed (the PCB chat's onText change, plus the 2 s re-ask
+First connection to the real V2-01 in Chrome (2026-11-08): opening the port restarts the board, so
+the first `stream on` was lost and the page waited for ever. Fixed (the onText change, plus the 2 s re-ask
 and the "isn't answering" message); the demo board now restarts on connect the same way. Checked against the demo:
 commands lost during boot, a boot with no text, a silent program, a chatty program, RESET while streaming and RESET
 after "isn't answering". **The fixed page still needs a run on the real board.**
@@ -350,7 +350,7 @@ loaded into his open session, so his hand checks stood):** both motors pass.
 - For scale: 100 % gave 2053 counts/s (211 rpm). So between 40 and 60 % the speed jumps from nothing to about 60 % of
   full speed: a dead band at low power.
 - The current reading stayed low and jumpy while turning (means 14 to 50 mA, peaks 75 to 140 mA).
-The hold buttons still start at 40 %, which does nothing on this board until the slider is raised. For the PCB chat:
+The hold buttons still start at 40 %, which does nothing on this board until the slider is raised. For the board firmware:
 this dead band, and whether driving with the other input high (slow decay) removes it.
 The same session, sensors at rest: `line_mv` about 2110 / 2125 / 2045 mV, steady (the Line test learned its floor and
 waits for a line under L; one L sample fell to 26 mV); `us_cm` 3 to 60 cm with a few misses. Their checks need hands.
@@ -382,13 +382,13 @@ numbers beside it; the choice is locked during a spin, and leaving the test on c
 `decay slow`. Still to do on the real board, in this order: load 1.5, run the spin check on brake, then on coast.
 It has worked if both motors start at 40 % or lower both ways on brake and `mot_ma` holds steady while they turn. Not
 done: the same change in the wheel-leg app's sketch (1.4) and in the RoboCore library (`RoboCoreMotors.cpp`, the IDE
-chat's), which should wait for that measurement; the protocol note (`RoboCore_V2_twin_protocol.md`, the PCB chat's)
+work), which should wait for that measurement; the protocol note (`RoboCore_V2_twin_protocol.md`)
 doesn't list `decay` yet.
 
 Next: a guided test mode for the bench checks (groups A–F of the board test tracker), and the page inside the RoboCore
 IDE Mac app (its WebView has no Web Serial, so the app would pass the serial lines through, much as it does for upload).
 
-**Motors over Wi-Fi, firmware 1.3 (2026-11-22,** from the PCB chat: E-015 confirmed fixed with reversed cables, Fred
+**Motors over Wi-Fi, firmware 1.3 (2026-11-22,** E-015 confirmed fixed with reversed cables, Fred
 wants motor commands over Wi-Fi): the sketch no longer refuses `motor` in a wireless session (its 1 s time-out and the
 end-of-session stop stay); `FW_VERSION` is `v2_bringup 1.3` and compiles (966,466 bytes, 28 %). The page allows motors
 over Wi-Fi from 1.3 (`WIFI_MOTORS_FROM` in parts.js) and keeps them off with a message on 1.2; it shows the answer time.

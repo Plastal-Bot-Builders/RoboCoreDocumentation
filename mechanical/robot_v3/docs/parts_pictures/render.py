@@ -60,7 +60,7 @@ im = im.resize((int(w * s), int(h * s)), Image.LANCZOS)
 canvas = Image.new('RGB', (400, 300), 'white'); canvas.paste(im, ((400 - im.width) // 2, (300 - im.height) // 2))
 canvas.save(os.path.join(HERE, 'drive_wheel.png'))
 # Fred's V-wheel photo
-ph = Image.open('/private/tmp/claude-501/-Users-fred-RoboCoreProjects/d77e9da1-fe8a-4c28-88c7-ae85c8e214c4/images/6.png').convert('RGB')
+ph = Image.open('/private/tmp/robocore/images/6.png').convert('RGB')
 w, h = ph.size; s = 280 / max(w, h)
 ph = ph.resize((int(w * s), int(h * s)), Image.LANCZOS)
 canvas = Image.new('RGB', (400, 300), 'white'); canvas.paste(ph, ((400 - ph.width) // 2, (300 - ph.height) // 2))

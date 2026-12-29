@@ -89,7 +89,7 @@ Estimated printed mass: chassis about 47 g, wheels 2 × 8 g, tyres 2 × 9 g, cas
 - Print a test set and check the real fits: inserts, the tyre bead, the ball snap and the latch feel.
 
 ## Regenerating
-In Fusion, open **RoboCore V2 Robot**, then run this (Utilities → Scripts, or via Claude):
+In Fusion, open **RoboCore V2 Robot**, then run this (Utilities → Scripts):
 ```python
 import sys; sys.path.insert(0, '<this folder>/fusion')
 import build_robot; print(build_robot.main())            # all steps
