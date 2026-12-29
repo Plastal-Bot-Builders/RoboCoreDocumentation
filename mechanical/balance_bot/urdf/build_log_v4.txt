@@ -1,0 +1,158 @@
+link frames (CAD mm): {'base_link': [0.0, 0.0, 66.0], 'crank_r': [43.42, 9.0, 66.0], 'rocker_r': [44.58, 9.0, 44.0], 'shin_r': [52.38, -36.0, 66.0], 'wheel_r': [86.5, -6.0, -8.0], 'crank_l': [-43.42, 9.0, 66.0], 'rocker_l': [-44.58, 9.0, 44.0], 'shin_l': [-52.38, -36.0, 66.0], 'wheel_l': [-86.5, -6.0, -8.0]}
+Weights of the wheel-leg robot, Fusion version 91 (1066 solids + wires). Printed parts as sliced with 2 walls and 15 % infill; tyres solid.
+solids taken as plain boxes (mesh not closed): 654, together 0 mm3, largest [('RoboCore V2 (STEP):3+USB-C_SMD-TYPE-C-31-M-12_1:1', 0.0, np.float64(0.0)), ('RoboCore V2 (STEP):3+USB-C_SMD-TYPE-C-31-M-12_1:1', 0.0, np.float64(0.0))]
+
+base_link  364.71 g   balance point (CAD x y z) [-0.0, -1.7, 80.9] mm
+    144.00 g  bought    3 x Cell Samsung INR18650-35E (GrabCAD STEP
+     39.11 g  printed   1 x core
+     28.98 g  printed   2 x side_plate
+     26.80 g  bought    2 x Assembly Micro Servo MG90S
+     26.00 g  bought    1 x RoboCore V2
+     23.00 g  bought    1 x Battery holder 3x18650 CB18650PC6
+     17.77 g  printed   1 x deck
+     14.00 g  bought    1 x Wires and plugs
+     13.23 g  steel    18 x Screw ISO 7380 M3x10 button
+     12.78 g  printed   1 x tray
+      6.81 g  brass    22 x Heat-set insert M3 4.0x5.0
+      3.69 g  printed   1 x skid
+      3.00 g  bought    1 x Protection board 1S XR-5815-1S
+      2.22 g  steel     8 x Screw ISO 7045 M2x6 pan
+      1.91 g  steel     2 x Screw ISO 7380 M3x14 button
+      1.41 g  brass     8 x Heat-set insert M2 3.5x3.0
+
+crank_r      6.05 g   balance point (CAD x y z) [45.2, -9.2, 66.0] mm
+      3.70 g  printed   1 x crank
+      0.73 g  steel     1 x Screw ISO 7380 M3x10 button
+      0.55 g  steel     2 x Screw ISO 7045 M2x6 pan
+      0.40 g  bought    1 x MG90S Servo Horn (1 spork)
+      0.35 g  steel     1 x Screw MG90S kit horn PM2.5x4
+      0.31 g  brass     1 x Heat-set insert M3 4.0x5.0
+
+rocker_r     5.39 g   balance point (CAD x y z) [45.8, -14.1, 44.0] mm
+      2.86 g  printed   1 x rocker
+      0.96 g  steel     2 x Bearing 683ZZ 3x7x3 (1)
+      0.96 g  steel     1 x Screw ISO 7380 M3x14 button
+      0.62 g  brass     2 x Heat-set insert M3 4.0x5.0
+
+shin_r      68.39 g   balance point (CAD x y z) [66.4, -8.7, 14.2] mm
+     47.00 g  bought    1 x Red motor DG01D-E
+     16.20 g  printed   1 x leg_plate
+      3.13 g  steel     2 x Screw ISO 7380 M3x25 button
+      1.44 g  steel     3 x Bearing 683ZZ 3x7x3 (1)
+      0.62 g  brass     2 x Heat-set insert M3 4.0x5.0
+
+wheel_r     35.09 g   balance point (CAD x y z) [86.8, -6.0, -8.0] mm
+     17.35 g  printed   1 x tyre
+     11.80 g  printed   1 x wheel
+      3.21 g  printed   1 x ring
+      1.67 g  steel     1 x Wheel 80 (printed PETG)
+      1.06 g  brass     1 x Wheel 80 (printed PETG)
+
+crank_l      6.05 g   balance point (CAD x y z) [-45.2, -9.2, 66.0] mm
+      3.70 g  printed   1 x crank
+      0.73 g  steel     1 x Screw ISO 7380 M3x10 button
+      0.55 g  steel     2 x Screw ISO 7045 M2x6 pan
+      0.40 g  bought    1 x MG90S Servo Horn (1 spork)
+      0.35 g  steel     1 x Screw MG90S kit horn PM2.5x4
+      0.31 g  brass     1 x Heat-set insert M3 4.0x5.0
+
+rocker_l     5.39 g   balance point (CAD x y z) [-45.8, -14.1, 44.0] mm
+      2.86 g  printed   1 x rocker
+      0.96 g  steel     2 x Bearing 683ZZ 3x7x3 (1)
+      0.96 g  steel     1 x Screw ISO 7380 M3x14 button
+      0.62 g  brass     2 x Heat-set insert M3 4.0x5.0
+
+shin_l      68.39 g   balance point (CAD x y z) [-66.4, -8.7, 14.2] mm
+     47.00 g  bought    1 x Red motor DG01D-E
+     16.20 g  printed   1 x leg_plate
+      3.13 g  steel     2 x Screw ISO 7380 M3x25 button
+      1.44 g  steel     3 x Bearing 683ZZ 3x7x3 (1)
+      0.62 g  brass     2 x Heat-set insert M3 4.0x5.0
+
+wheel_l     35.09 g   balance point (CAD x y z) [-86.8, -6.0, -8.0] mm
+     17.35 g  printed   1 x tyre
+     11.80 g  printed   1 x wheel
+      3.21 g  printed   1 x ring
+      1.67 g  steel     1 x Wheel 80 (printed PETG)
+      1.06 g  brass     1 x Wheel 80 (printed PETG)
+
+Where the bought weights come from:
+  Red motor DG01D-E             47.0 g  one shop     blue metal gear DG01D-E: 47 g in Bastelgarage's listing; SparkFun gives none. 31 g was assumed in v3 (plastic gears)
+  Assembly Micro Servo MG90S    13.4 g  catalogue    usual MG90S figure, with its lead, same as v3
+  MG90S Servo Horn               0.4 g  guess        nylon arm, 0.24 cm3
+  RoboCore V2 (STEP)            26.0 g  guess        controller board with parts, same figure as v3
+  Battery holder 3x18650        23.0 g  similar part open 3 x 18650 PCB holder of the same size (78 x 60 mm) listed at 23 g by TinyTronics
+  Cell Samsung INR18650-35E     48.0 g  shops        about 48 g each in shop listings, 50 g maximum in the data sheet
+  Protection board 1S            3.0 g  guess        58 x 15 mm board
+  Wires                         14.0 g  guess: battery leads + XT30, two motor cables, same as v3
+
+Whole robot, legs level (height above and distance ahead of the wheel axle):
+  v4 model: 2 walls 15 %, solid tyres, 47 g motors       595 g   62.1 mm up, +1.8 mm ahead
+  lightest: hollow tyres, 31 g motors                    545 g   66.4 mm up, +2.0 mm ahead
+  heaviest: print guide settings (4 walls)               639 g   61.3 mm up, +1.5 mm ahead
+
+Tyre: 80.0 mm across, 8.5 mm wide, middle of the tyres 173.0 mm apart
+
+base_link 985 bodies  m 0.3647 kg  com_u [-0.00171, 1e-05, 0.01489] m  principal [0.000297059, 0.000400965, 0.000424564]  valid True
+crank_r     7 bodies  m 0.0060 kg  com_u [-0.01823, -0.00179, -1e-05] m  principal [1.38e-07, 2.142e-06, 2.206e-06]  valid True
+rocker_r    6 bodies  m 0.0054 kg  com_u [-0.02308, -0.0012, -1e-05] m  principal [1.5e-07, 2.304e-06, 2.384e-06]  valid True
+shin_r     13 bodies  m 0.0684 kg  com_u [0.02734, -0.014, -0.05182] m  principal [1.195e-05, 4.0653e-05, 4.4759e-05]  valid True
+wheel_r    15 bodies  m 0.0351 kg  com_u [-0.0, -0.00034, -1e-05] m  principal [1.8252e-05, 1.8277e-05, 3.6015e-05]  valid True
+crank_l     7 bodies  m 0.0060 kg  com_u [-0.01823, 0.00179, -1e-05] m  principal [1.38e-07, 2.142e-06, 2.206e-06]  valid True
+rocker_l    6 bodies  m 0.0054 kg  com_u [-0.02308, 0.0012, -1e-05] m  principal [1.5e-07, 2.304e-06, 2.384e-06]  valid True
+shin_l     13 bodies  m 0.0684 kg  com_u [0.02734, 0.014, -0.05182] m  principal [1.195e-05, 4.0653e-05, 4.4759e-05]  valid True
+wheel_l    15 bodies  m 0.0351 kg  com_u [-0.0, 0.00034, -1e-05] m  principal [1.8252e-05, 1.8277e-05, 3.6015e-05]  valid True
+total mass 0.5946 kg (Fusion 0.5946)
+  mesh base_link 124 solids, 89326 faces
+  mesh crank_r   7 solids, 5202 faces
+  mesh rocker_r  6 solids, 6836 faces
+  mesh shin_r    13 solids, 19144 faces
+  mesh wheel_r   15 solids, 11044 faces
+  mesh crank_l   7 solids, 5204 faces
+  mesh rocker_l  6 solids, 6862 faces
+  mesh shin_l    13 solids, 19154 faces
+  mesh wheel_l   15 solids, 11046 faces
+wrote robocore_wheel_leg_v4/robocore_wheel_leg_v4.urdf
+URDF import: 4 equality constraints from the mimic tags
+wrote robocore_wheel_leg_v4/robocore_wheel_leg_v4_scene.xml | nq 15 nv 14 nu 4 neq 4 nbody 10
+  mujoco base_link mass 0.3647 (urdf 0.3647)
+  mujoco crank_r   mass 0.0060 (urdf 0.0060)
+  mujoco rocker_r  mass 0.0054 (urdf 0.0054)
+  mujoco shin_r    mass 0.0684 (urdf 0.0684)
+  mujoco wheel_r   mass 0.0351 (urdf 0.0351)
+  mujoco crank_l   mass 0.0060 (urdf 0.0060)
+  mujoco rocker_l  mass 0.0054 (urdf 0.0054)
+  mujoco shin_l    mass 0.0684 (urdf 0.0684)
+  mujoco wheel_l   mass 0.0351 (urdf 0.0351)
+balance pitch by leg angle (deg -> body pitch deg, + = nose down): {-40: 6.4, -30: 2.4, -20: -0.1, 0: -1.7, 20: -0.1, 40: 3.5}
+park settle (legs -40 deg, motors off, 4 s): body pitch -24.3 deg (- = nose up), base height 78.8 mm, speed 1.6e-06
+keyframes: ['stand', 'mid', 'high', 'low', 'park']
+  kinematics -40 deg: shin moved fwd +10.53 up +28.93 mm (CAD +10.53 +28.93), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics -20 deg: shin moved fwd +2.71 up +15.39 mm (CAD +2.71 +15.39), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +0 deg: shin moved fwd +0.00 up +0.00 mm (CAD +0.00 -0.00), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +20 deg: shin moved fwd +2.71 up -15.39 mm (CAD +2.71 -15.39), shin tilt 0.000 deg, loop gap 0.000 mm
+  kinematics +40 deg: shin moved fwd +10.53 up -28.93 mm (CAD +10.53 -28.93), shin tilt 0.000 deg, loop gap 0.000 mm
+kinematics: parallelogram reproduced by the mimic joints, worst loop gap 0.000 mm
+planar model at hip +20 deg: body 0.5244 kg, CoM 81.5 mm above the axle and +0.1 mm ahead of it, I_b 0.00118 kg m2, fall time constant 103 ms, K [-0.5, -2.3173, -0.6189, -0.2519]
+planar model at hip +0 deg: body 0.5244 kg, CoM 70.4 mm above the axle and +2.0 mm ahead of it, I_b 0.000949 kg m2, fall time constant 101 ms, K [-0.5, -2.2722, -0.63, -0.2408]
+planar model at hip -40 deg: body 0.5244 kg, CoM 49.6 mm above the axle and -5.5 mm ahead of it, I_b 0.000642 kg m2, fall time constant 97 ms, K [-0.5, -2.1736, -0.6651, -0.2214]
+balance at the standing pose (hip +20 deg) from 0.03 rad tilt, 5 s: fell False, max lean 0.030 rad, max duty 0.31, max hip servo 0.100 N m (limit 0.20), parallelogram constraint error 1.9e-03 rad
+push 0.5 N for 0.1 s at the standing pose: fell False, max lean 0.030 rad, max duty 0.31, max hip servo 0.100 N m
+push 1.0 N for 0.1 s at the standing pose: fell False, max lean 0.059 rad, max duty 0.59, max hip servo 0.100 N m
+push 1.5 N for 0.1 s at the standing pose: fell False, max lean 0.089 rad, max duty 0.88, max hip servo 0.100 N m
+push 2.0 N for 0.1 s at the standing pose: fell False, max lean 0.118 rad, max duty 1.00, max hip servo 0.100 N m
+push 2.5 N for 0.1 s at the standing pose: fell False, max lean 0.153 rad, max duty 1.00, max hip servo 0.100 N m
+height change while balancing, 2 s ramps (hips +20 -> -40 -> +40 deg): fell False, base height 84.7..141.6 mm, max body pitch 7.5 deg, max lean 0.034 rad, max hip servo 0.100 N m, max duty 0.31
+height change while balancing, 3 s ramps (about 20 mm/s): fell False, base height 84.7..141.6 mm, max body pitch 7.4 deg, max lean 0.030 rad, max hip servo 0.100 N m, max duty 0.31
+holding the body at hip +40 deg while balancing: base height 141.5 mm, body pitch +3.2 deg (CoM over the axle), skid tip 84.7 mm above the floor, max hip servo 0.083 N m (limit 0.20), fell False
+holding the body at hip +20 deg while balancing: base height 127.6 mm, body pitch -0.2 deg (CoM over the axle), skid tip 67.3 mm above the floor, max hip servo 0.099 N m (limit 0.20), fell False
+holding the body at hip +0 deg while balancing: base height 112.1 mm, body pitch -1.6 deg (CoM over the axle), skid tip 50.6 mm above the floor, max hip servo 0.106 N m (limit 0.20), fell False
+holding the body at hip -20 deg while balancing: base height 96.8 mm, body pitch +0.4 deg (CoM over the axle), skid tip 37.2 mm above the floor, max hip servo 0.099 N m (limit 0.20), fell False
+holding the body at hip -30 deg while balancing: base height 89.9 mm, body pitch +3.2 deg (CoM over the axle), skid tip 33.1 mm above the floor, max hip servo 0.087 N m (limit 0.20), fell False
+holding the body at hip -40 deg while balancing: base height 84.7 mm, body pitch +6.5 deg (CoM over the axle), skid tip 31.3 mm above the floor, max hip servo 0.012 N m (limit 0.20), fell False
+park (balance down to -40 deg, motors off) 3 s: base height 78.8 mm, pitch -24.3 deg (- = nose up; tail tip touches near -24.5 in the park study), still moving 6.0e-06
+passive 3 s: base height 52.3 mm, finite True
+wheels jammed at full duty, hip +40 deg: hip servo 0.065 N m holding -> 0.007 N m with the wheels pushing (limit 0.20), leg moved 0.1 deg
+wheels jammed at full duty, hip +0 deg: hip servo 0.083 N m holding -> 0.093 N m with the wheels pushing (limit 0.20), leg moved -1.9 deg
+scene loads standalone: nq 15 nu 4 neq 4 nsensor 11
+snapshots: ['sim_stand.png', 'sim_mid.png', 'sim_low.png', 'sim_high.png', 'sim_stand_side.png', 'sim_low_side.png']

@@ -1,8 +1,8 @@
 # RoboCore wheel-leg bot: URDF and MuJoCo models
 
-There are two models: **v2 (current)**, with NavBot-style parallelogram legs, and v1, the first design with one rigid leg per side. The v2 section comes first. Everything after it describes v1.
+This folder contains four simulation models. The newest is **v4**, which follows the current design of the robot. It has [its own page](robocore_wheel_leg_v4/README.md), with the results and the commands to run it. The other three models are earlier designs, kept for comparison: v3 has the one-piece frame of the earlier print set, v2 is the first version with parallelogram legs, and v1 has one rigid leg on each side.
 
-# v2: parallelogram legs (current)
+# v2: parallelogram legs
 
 This models **rev 1** of v2: the Fusion document "RoboCore Wheel-Leg Bot v2.1", with the hips 6 mm further back than rev 0 so the centre of mass sits over the axle through the leg travel. The design report is `../docs/WheelLeg_v2_redesign_2026-11-11.md`. `build_urdf_v2.py` builds the model from `../fusion_wl2/urdf_src/` and logs to `build_log_v2.txt`.
 
@@ -223,7 +223,7 @@ uv run --no-project --python 3.12 --with mujoco --with trimesh --with numpy --wi
 If the CAD changes, re-run `../fusion_wl/w3b_check_export.py` in Fusion first. It exports `urdf_src/` with the mass
 properties, meshes and transforms.
 
-## v3: rev 3 of the v2 CAD, Fred's video design (2026-11-12, current)
+## v3: rev 3 of the v2 CAD
 
 `robocore_wheel_leg_v3/` is built by `build_urdf_v3.py` from the Fusion export `fusion_wl2/urdf_src_r3/`, which comes from `fusion_wl2/r3x_urdf_export.py`. The build log is `build_log_v3.txt`. `view.py` now opens v3 by default; use `--v2` or `--v1` for the older models.
 

@@ -1,8 +1,9 @@
-"""Open the RoboCore wheel-leg bot in the MuJoCo viewer and drive it with the keyboard (v3 = rev 3, Fred's video design,
-by default; --v2 for rev 1 of the v2 legs, --v1 for the first design).
+"""Open the RoboCore wheel-leg bot in the MuJoCo viewer and drive it with the keyboard (v3 = rev 3 of the CAD,
+by default; --v4 for the current robot, Fusion v91; --v2 for rev 1 of the v2 legs, --v1 for the first design).
 
     uv run --no-project --python 3.12 --with mujoco --with numpy mjpython view.py               # drive v3
     uv run --no-project --python 3.12 --with mujoco --with numpy mjpython view.py --v2          # drive v2 (rev 1)
+    uv run --no-project --python 3.12 --with mujoco --with numpy mjpython view.py --v4          # drive v4 (current robot)
     uv run --no-project --python 3.12 --with mujoco --with numpy mjpython view.py --v1          # drive v1
     uv run --no-project --python 3.12 --with mujoco --with numpy mjpython view.py --no-control  # no controller: it falls
     uv run --no-project --python 3.12 --with mujoco --with numpy python view.py --test          # headless check (add --v2 / --v1)
@@ -13,8 +14,8 @@ Keys (click the 3D view first so it has the keyboard):
   Up / Down      faster forward / faster backward, in steps of 0.05 m/s (up to 0.30 m/s)
   Left / Right   turn left / right, in steps of 0.5 rad/s (up to 2 rad/s)
   Space          stop
-  = / -          body taller / lower in 5 deg steps (v3: legs -40 to +40 deg; v2: -30 to +55)
-  Enter          v3: park (lowers, switches the wheel motors off, tips back onto the tail skid) / stand up again
+  = / -          body taller / lower in 5 deg steps (v3, v4: legs -40 to +40 deg; v2: -30 to +55)
+  Enter          v3, v4: park (lowers, switches the wheel motors off, tips back onto the tail skid) / stand up again
                  v2: sit down on the feet / stand up again
   Backspace      put the robot back at the start
 Mouse:
@@ -30,8 +31,9 @@ import numpy as np
 import mujoco
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 'v1' if '--v1' in sys.argv else ('v2' if '--v2' in sys.argv else 'v3')
-FOLDER = {'v1': 'robocore_wheel_leg', 'v2': 'robocore_wheel_leg_v2', 'v3': 'robocore_wheel_leg_v3'}[VERSION]
+VERSION = next((v for v in ('v1', 'v2', 'v4') if '--' + v in sys.argv), 'v3')
+FOLDER = {'v1': 'robocore_wheel_leg', 'v2': 'robocore_wheel_leg_v2', 'v3': 'robocore_wheel_leg_v3',
+          'v4': 'robocore_wheel_leg_v4'}[VERSION]
 SCENE = os.path.join(HERE, FOLDER, FOLDER + '_scene.xml')
 GAINS = os.path.join(HERE, FOLDER, 'balance_lqr.txt')
 R_W = 0.040            # wheel radius (m)
@@ -42,6 +44,7 @@ KEY_ENTER, KEY_MINUS, KEY_EQUAL, KEY_KP_SUB, KEY_KP_ADD = 257, 45, 61, 333, 334
 # leg angles (deg): stand, lowest, highest, sit/park angle, lowered-to-before-motors-off, motors back on above (stand-up)
 LEG_SET = {'v2': (40.0, -30.0, 55.0, -55.0, -30.0, -40.0),     # rev 1: sits level on two feet at -55 (feet 9 mm clear at -30)
            'v3': (20.0, -40.0, 40.0, -40.0, -40.0, -90.0)}     # rev 3 (video design): parks by tipping back onto the tail skid
+LEG_SET['v4'] = LEG_SET['v3']                                 # same leg geometry, new body, wheels and stiffer legs
 HIP_STAND, HIP_LOW, HIP_HIGH, HIP_SIT, HIP_SIT_FROM, HIP_FEET_CLEAR = (math.radians(a) for a in LEG_SET.get(VERSION, LEG_SET['v2']))
 HIP_STEP, HIP_RATE = math.radians(5.0), 0.6                                                     # rad per key press, rad/s
 
