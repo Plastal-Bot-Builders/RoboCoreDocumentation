@@ -1,5 +1,7 @@
 # Wheel-leg bot rev 3: print guide (2026-11-24)
 
+This guide describes an earlier design of the robot. The current files for the body and the wheels are in [`wheel_leg_v91_body_and_wheels`](../wheel_leg_v91_body_and_wheels/README.md).
+
 Everything you need to print one robot on the **Bambu Lab A1 mini**: 0.4 mm nozzle, Textured PEI plate, Generic PETG and
 Generic TPU. These are the printer and filament presets saved in your Bambu Studio.
 
