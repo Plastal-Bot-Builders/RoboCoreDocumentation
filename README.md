@@ -75,6 +75,18 @@ The current robot (V3, the V-wheel version): an open printed frame with Warren-t
 - **Print files:** `mechanical/robot_v2/print/`, already in print orientation. Every part prints without supports on a 180 mm bed.
 - **Cardboard version:** a low-cost cardboard chassis template is in `mechanical/robot_v2/cardboard/`.
 
+## The wheel-legged robot
+
+We built a small robot that balances on two wheels to test how well the controller board performs in a demanding application. The board calculates the balance 200 times per second while it also runs the motors and servos, provides the control app over its own Wi-Fi network and records data.
+
+<p align="center">
+  <a href="docs/wheel_leg/README.md"><img src="docs/wheel_leg/images/results.png" alt="Results of the wheel-legged robot: a map of a drive from the control app, the shaking for each version of the program, and the recovery from a hard knock" width="80%"></a>
+</p>
+
+- **Real robot:** it stood for more than two minutes in one run, recovered from tips of about 19°, and covered 19.7 m in 180 seconds while it was driven from the control app.
+- **AI:** we trained a small neural network to balance the robot in simulation. It stands more calmly than our own program, but it shakes more when it drives, mainly because of the free play in the wheel gears.
+- **[Findings and results](docs/wheel_leg/README.md):** the measurements, the main findings, the mathematics behind the balance and the AI results, with the complete documentation as a PDF.
+
 ## The box
 
 <table>
@@ -151,6 +163,7 @@ docs/              Specification, costing and sourcing, component lists and supp
                    posters, progress renders, hand-off notes, PCBWay sponsorship request
   manuals/           User and instruction manuals (quick start, build guide, controller, IDE, safety,
                      missions, kit prep, teacher's guide, troubleshooting): designed in Figma, PDF drafts
+  wheel_leg/         The wheel-legged robot: findings and results, and the complete documentation (PDF)
   build_list/        Robot parts list and shopping list for testers (PDFs and the scripts that build them)
   v3_metal_parts/    V3 metal parts and wheels sheet (PDF)
   progress_tracker/  Project progress tracker page and its seed data
