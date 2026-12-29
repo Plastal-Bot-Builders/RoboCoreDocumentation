@@ -196,7 +196,9 @@ tools/sync_from_sources.sh           # list what changed
 tools/sync_from_sources.sh --apply   # copy it in
 ```
 
-The script lists every source folder it copies. On a slow connection, push large changes in several small commits.
+The script lists every source folder it copies. For the wheel-legged robot (`mechanical/balance_bot/`), it refreshes only the files that are already in this repo, because the working folder also contains untested parts and working notes. New files for that robot are added by hand after they have been tested and read through.
+
+On a slow connection, push large changes in several small commits.
 
 ## Licence
 

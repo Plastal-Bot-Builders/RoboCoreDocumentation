@@ -22,6 +22,14 @@ sync() {   # sync SRC/ DST/ [extra rsync args]
   echo "== $dst  <-  $src"
   rsync -rlt --checksum --itemize-changes ${DRY[@]} ${EXCL[@]} "$@" $src $REPO/$dst | grep -v '/$' || true
 }
+refresh() {   # refresh SRC/ DST/ [paths to leave alone]: update only the files that git already tracks in DST, never add one
+  local src=$1 dst=$2 f; shift 2
+  [[ -d $src ]] || { echo "skip (missing): $src"; return }
+  echo "== $dst  <-  $src  (published files only)"
+  git -C $REPO/$dst -c core.quotePath=false ls-files -- . ":(exclude)"${^@} |
+    while IFS= read -r f; do if [[ -f $src$f ]]; then print -r -- $f; fi; done |
+    rsync -rlt --checksum --itemize-changes ${DRY[@]} --files-from=- $src $REPO/$dst | grep -v '/$' || true
+}
 # hardware: V2 controller (KiCad project, fab files, libraries, tools, reference), sensor boards
 for f in RoboCore_V2.kicad_pcb RoboCore_V2.kicad_pro RoboCore_V2.kicad_sch io.kicad_sch mcu.kicad_sch motors.kicad_sch power.kicad_sch fp-lib-table sym-lib-table; do
   sync $V2/$f hardware/controller_v2/
@@ -49,8 +57,11 @@ sync $V2/firmware/ software/firmware/
 # mechanical: V3 flat-pack robot (generator, docs, laser-cut exports; not the per-stage STEP frames, logs or raw renders)
 sync $V2/mech/robot_v3/ mechanical/robot_v3/ --exclude renders/ --exclude '*.step' --exclude '*.jsonl'
 sync $V2/mech/sensor_housing/ mechanical/sensor_housing/
-# mechanical: wheel-leg / balance bot (RL lives in the RoboCoreAI repo; raw STL dumps and renders left out)
-sync $V2/mech/balance_bot/ mechanical/balance_bot/ --exclude rl/ --exclude renders/ --exclude fusion_wl/ --exclude fusion_wl2/
+# mechanical: wheel-leg / balance bot. Its working folder also holds untested parts and working notes, so this only refreshes
+# files that are already in this repo. Add a new file by hand (git add), once it has been tested and read through.
+# The pages after the folders were edited in this repo for its readers; the sliced rev 3 plates are finished and stay as they are.
+refresh $V2/mech/balance_bot/ mechanical/balance_bot/ README.md urdf/README.md urdf/view.py urdf/build_log_v4.txt \
+  print/wheel_leg_rev3/PRINT_GUIDE.md print/wheel_leg_rev3/sliced
 # design: V3 render pipeline (tools, cards, box rev 2; not raw renders or mesh caches) and the social brand kit
 sync $RCP/RoboCore_V3_Renders/ design/v3_renders/ --exclude renders/ --exclude fusion_export/ --exclude '*.npz' --exclude '*.bin'
 sync $RCP/RoboCore_Social/brand_kit/ design/brand_kit/
