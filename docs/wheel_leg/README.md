@@ -75,15 +75,21 @@ The program is a control loop. It measures the state of the robot, compares it w
 
 **Falling.** The robot behaves like an upside down pendulum. If nothing corrects a small lean θ, it grows to 2.7 times its size in every tenth of a second:
 
-$$\theta(t) = \theta_0 \, e^{t/T}, \qquad T \approx 0.1 \ \text{s}$$
+```math
+\theta(t) = \theta_0 e^{t/T}, \qquad T \approx 0.1 \ \text{s}
+```
 
 **Balancing.** The program multiplies four errors by their gains and adds the results. The errors are those of the distance x, the lean θ, the speed v and the tipping rate. The result u is the torque of both wheels together. This method is called state feedback:
 
-$$u = -\left[ k_0 (x - x_{\text{ref}}) + k_1 (\theta - \theta_{\text{ref}}) + k_2 (v - v_{\text{ref}}) + k_3 \, \dot{\theta} \right]$$
+```math
+u = -\left[ k_0 (x - x_{\text{ref}}) + k_1 (\theta - \theta_{\text{ref}}) + k_2 (v - v_{\text{ref}}) + k_3 \dot{\theta} \right]
+```
 
 **Choosing the gains.** The factor f rises from 0 to 1 as the lean grows from about 1° to about 6°, so the gains change gradually from calm to firm:
 
-$$k = k_{\text{calm}} + f \, (k_{\text{firm}} - k_{\text{calm}}), \qquad 0 \leq f \leq 1$$
+```math
+k = k_{\text{calm}} + f (k_{\text{firm}} - k_{\text{calm}}), \qquad 0 \leq f \leq 1
+```
 
 | Set of gains | When it is used | k₀ | k₁ | k₂ | k₃ |
 | --- | --- | --- | --- | --- | --- |
@@ -93,7 +99,9 @@ $$k = k_{\text{calm}} + f \, (k_{\text{firm}} - k_{\text{calm}}), \qquad 0 \leq 
 
 **Driving.** The robot gains speed for as long as it leans. While the motors drive the wheels forward, they also press the body backwards, so the acceleration a is only about 0.6 times the textbook value. The symbol g is the acceleration caused by gravity:
 
-$$a \approx 0.6 \, g \, \theta$$
+```math
+a \approx 0.6 g \theta
+```
 
 The fitted gains were confirmed by tests on the real robot and not by a mathematical proof.
 
